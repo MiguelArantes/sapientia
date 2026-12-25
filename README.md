@@ -20,10 +20,13 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão inicial inclui 225 reflexões distribuídas por três temas:
-- Sabedoria
-- Relações Humanas
-- Vida e Superação
+A versão em revisão inclui 426 conteúdos distribuídos por seis temas:
+- Ideias e Perspectivas
+- Entre Pessoas
+- Força e Caminho
+- Memória do Mundo
+- Mundo por Descobrir
+- A Arte de Crescer
 
 ## Desenvolvimento
 
