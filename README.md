@@ -20,7 +20,7 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 240 conteúdos distribuídos por cinco temas:
+A versão em revisão inclui 241 conteúdos distribuídos por cinco temas:
 - Sabedoria
 - Relações Humanas
 - Vida e Superação
