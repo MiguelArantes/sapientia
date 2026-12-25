@@ -145,8 +145,8 @@ function messagesInTimeOrder(){
 }
 function postHTML(x){
  const themes={'Ideias e Perspectivas':'🧠','Entre Pessoas':'💜','Força e Caminho':'🌱','Memória do Mundo':'📜','Mundo por Descobrir':'🔎','A Arte de Crescer':'🌿'};
- const palette=['violet','coral','blue','lime','pink','orange'];
- const skin=palette[(Number(x.id)||0)%palette.length];
+ const themeSkin={'Ideias e Perspectivas':'violet','Entre Pessoas':'coral','Força e Caminho':'blue','Memória do Mundo':'lime','Mundo por Descobrir':'orange','A Arte de Crescer':'pink'};
+ const skin=themeSkin[x.theme]||'violet';
  const preview=x.post.length>245?x.post.slice(0,242).trimEnd()+'…':x.post;
  return `<article class="post stash ${skin}" data-id="${x.id}" role="button" tabindex="0" aria-label="Abrir reflexão: ${esc(x.title)}">
    <div class="stash-top"><span class="stash-icon">${themes[x.theme]||'✦'}</span><span class="post-tag">${esc(x.theme)}</span><span class="stash-mark">✦</span></div>
