@@ -9,7 +9,7 @@
 - [ ] Activar GitHub Pages e validar instalação em Android, iOS e desktop
 
 ## Próximas etapas
-- Completar a expansão editorial para 100 entradas de Conhecimentos históricos e 100 de Coisas interessantes.
+- Continuar a expansão editorial: existem 20 entradas de Conhecimentos históricos e 20 de Coisas interessantes; objectivo de 100 por tema.
 - Validar individualmente factos, exemplos e fontes antes de publicar novos lotes.
 - Rever editorialmente as reflexões com leitura humana.
 - Melhorar acessibilidade, navegação por teclado e leitores de ecrã.
