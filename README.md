@@ -10,6 +10,10 @@ Depois de activar o GitHub Pages, a aplicação ficará disponível em:
 
 https://miguelarantes.github.io/sapientia/
 
+## Identidade visual
+
+A identidade visual usa um símbolo de livro aberto e crescimento, em tons de índigo, dourado e verde. O ícone é disponibilizado em SVG escalável para os diferentes tamanhos da aplicação e instalação PWA.
+
 ## Instalar
 
 - **Android / Chrome:** abrir o endereço e escolher «Instalar aplicação» ou «Adicionar ao ecrã principal».
