@@ -143,3 +143,52 @@ As entradas apresentam sínteses introdutórias. Antes de uma publicação final
 - Australian Institute of Marine Science — biologia dos recifes de coral.
 
 As novas entradas são sínteses introdutórias e mantêm referências internas para revisão editorial. A indicação de uma instituição não substitui a confirmação da formulação exacta, sobretudo em afirmações comparativas ou históricas.
+
+
+## Fontes adicionais — expansão para 80 entradas históricas e 81 curiosidades
+
+### História
+- Museu de Lisboa — terramoto de 1755 e reconstrução pombalina.
+- World Medical Association — Declaração de Helsínquia e ética em investigação.
+- Secretariat of the Antarctic Treaty — Tratado da Antártida.
+- US Department of State — Plano Marshall.
+- Imperial War Museums — ponte aérea de Berlim.
+- OPCW — Convenção sobre Armas Químicas.
+- National Human Genome Research Institute — Projecto Genoma Humano.
+- Event Horizon Telescope Collaboration — primeira imagem de um buraco negro.
+- UNEP Ozone Secretariat — Convenção de Viena e Protocolo de Montreal.
+- Nações Unidas — Conferência de Bandung.
+- NASA — Valentina Tereshkova.
+- UNEP — desastre de Bhopal e segurança industrial.
+- BBC — história da televisão.
+- Science Museum Group — avião de Havilland Comet.
+- UNHCR — Convenção de 1951 relativa ao Estatuto dos Refugiados.
+- EarthDay.org — história do Dia da Terra.
+- Science Museum Group — Marconi e telegrafia sem fios.
+- Diário da República — Lei de Bases do Ambiente (Lei n.º 11/87).
+- The Fram Museum — Amundsen e a chegada ao Pólo Sul.
+- NASA — satélite meteorológico TIROS-1.
+
+### Ciência e natureza
+- University of Bristol — visão e percepção da luz polarizada nos camarões-mantis.
+- NOAA — anéis das árvores e reconstrução climática.
+- Max Planck Institute — magnetorrecepção em aves.
+- Smithsonian Ocean — camuflagem dos polvos e sentidos dos tubarões.
+- American Chemical Society — diminuição do ponto de congelação.
+- Smithsonian National Zoo — comunicação dos elefantes.
+- Merck Veterinary Manual — anatomia dentária dos roedores.
+- National Honey Board — composição e conservação do mel.
+- NOAA Fisheries — sono dos golfinhos.
+- NASA — forma e dimensões da Terra.
+- Royal Botanic Gardens Victoria — fumo e germinação de sementes.
+- Australian Institute of Marine Science — fluorescência dos corais.
+- NIDCD — percepção do paladar.
+- San Diego Zoo Wildlife Alliance — mudança de cor dos camaleões.
+- Royal Society of Chemistry — efeito Mpemba.
+- British Antarctic Survey — clima antárctico.
+- WWF — migração da borboleta-monarca.
+- NINDS — barreira hematoencefálica.
+- Royal Botanic Gardens, Kew — musgos e briófitas.
+- NASA — tempo de viagem da luz e astronomia.
+
+As entradas são sínteses editoriais para leitura introdutória. As fontes devem ser consultadas directamente numa revisão final, em particular quando a investigação ainda está em curso ou os resultados dependem das condições experimentais.
