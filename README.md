@@ -1,0 +1,40 @@
+# SAPIENTIA
+
+**Ideias para pensar melhor.**
+
+A SAPIENTIA é uma aplicação de leitura e descoberta de reflexões breves, organizada num feed contínuo. A experiência pública é secular e acessível; o trabalho editorial mantém referências de origem apenas para verificação interna.
+
+## Experimentar
+
+Depois de activar o GitHub Pages, a aplicação ficará disponível em:
+
+https://miguelarantes.github.io/sapientia/
+
+## Instalar
+
+- **Android / Chrome:** abrir o endereço e escolher «Instalar aplicação» ou «Adicionar ao ecrã principal».
+- **iPhone / iPad:** abrir no Safari, tocar em Partilhar e escolher «Adicionar ao ecrã principal».
+- **Computador:** usar a opção de instalação disponibilizada pelo navegador, quando suportada.
+
+A aplicação guarda a estrutura essencial em cache para permitir a abertura offline depois da primeira visita.
+
+## Conteúdo
+
+A versão inicial inclui 225 reflexões distribuídas por três temas:
+- Sabedoria
+- Relações Humanas
+- Vida e Superação
+
+## Desenvolvimento
+
+É uma aplicação estática, sem contas, servidor de utilizadores ou sincronização entre dispositivos. O conteúdo e a interface estão em `index.html`; o manifesto e o service worker asseguram a experiência PWA.
+
+Ver:
+- [Visão](docs/vision.md)
+- [Roteiro](docs/roadmap.md)
+- [Arquitectura](docs/architecture.md)
+- [Orientações editoriais](docs/editorial-guidelines.md)
+
+## Licença
+
+Código disponibilizado sob licença MIT. O conteúdo editorial da SAPIENTIA não deve ser republicado ou reutilizado separadamente sem autorização.
