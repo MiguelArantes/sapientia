@@ -98,3 +98,48 @@ As fontes são referências de verificação editorial e não aparecem na experi
 - National Institute of Neurological Disorders and Stroke — consumo energético do cérebro.
 
 As entradas apresentam sínteses introdutórias. Antes de uma publicação final, devem ser verificadas quanto a datas, valores e formulações específicas nas fontes primárias ou institucionais indicadas.
+
+
+## Fontes adicionais — expansão para 60 entradas por tema
+
+### História
+- Encyclopaedia Britannica — Biblioteca de Alexandria.
+- UNICEF — Convenção sobre os Direitos da Criança.
+- Nobel Prize — Marie Curie e os prémios de 1903 e 1911.
+- Ramsar Convention Secretariat — Convenção sobre Zonas Húmidas.
+- Library of Congress — Alexander Graham Bell e história do telefone.
+- Panama Canal Authority — história do Canal do Panamá.
+- UNESCO World Heritage Centre — Convenção do Património Mundial.
+- UNEP — Conferência de Estocolmo de 1972.
+- International Paralympic Committee — história dos Jogos Paralímpicos.
+- US National Park Service — Yellowstone e conservação.
+- UK Parliament — Slave Trade Act de 1807.
+- NASA — primeiras fotografias da Terra a partir do espaço.
+- Universal Postal Union — história dos serviços postais.
+- Observatorio Astronómico Nacional — calendário gregoriano.
+- Universidade de Coimbra — história da instituição.
+- Arquivo Nacional do Brasil — Lei Áurea.
+- NASA — programa Apollo e missões robóticas precursoras.
+- Conselho da Europa — Convenção de Berna.
+- Museu Nacional de Arte Antiga — história institucional.
+- Nações Unidas — Conferências Mundiais sobre as Mulheres.
+
+### Ciência e natureza
+- University of Washington — estudos de reconhecimento de rostos por corvos.
+- Max Planck Institute — comunicação química entre plantas.
+- National Eye Institute — anatomia do olho e ponto cego.
+- Smithsonian Ocean — hemocianina e biologia dos cefalópodes; lula-gigante.
+- NASA — propriedades de Saturno e atmosfera de Marte.
+- Natural History Museum — sentidos das borboletas e classificação de aranhas.
+- Smithsonian Ocean — anatomia da baleia-azul.
+- San Diego Zoo Wildlife Alliance — pigmentos e alimentação dos flamingos.
+- National Institutes of Health — vitamina C e síntese em mamíferos.
+- Royal Society of Chemistry — sublimação do dióxido de carbono.
+- NOAA Ocean Service — propagação do som na água.
+- Millennium Seed Bank, Kew — dormência e conservação de sementes.
+- Smithsonian National Zoo — anatomia dos pinguins.
+- Nobel Prize — efeito fotoeléctrico e teoria quântica.
+- CERN — estrutura do átomo.
+- Australian Institute of Marine Science — biologia dos recifes de coral.
+
+As novas entradas são sínteses introdutórias e mantêm referências internas para revisão editorial. A indicação de uma instituição não substitui a confirmação da formulação exacta, sobretudo em afirmações comparativas ou históricas.
