@@ -15,3 +15,10 @@
 - Melhorar acessibilidade, navegação por teclado e leitores de ecrã.
 - Avaliar uma experiência de favoritos e histórico, sem introduzir contas antes de existir necessidade real.
 - Separar progressivamente conteúdo, interface e testes.
+
+
+## Novo tema: Crescimento pessoal
+- [x] Criar o tema Crescimento pessoal e integrá-lo no filtro e na apresentação dos conteúdos
+- [x] Adicionar o primeiro lote de 20 práticas quotidianas
+- [ ] Expandir o tema com novas áreas: hábitos, atenção, comunicação, organização pessoal, empatia e aprendizagem
+- [ ] Rever a variedade e evitar sobreposição entre práticas
