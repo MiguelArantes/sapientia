@@ -192,3 +192,20 @@ As novas entradas são sínteses introdutórias e mantêm referências internas 
 - NASA — tempo de viagem da luz e astronomia.
 
 As entradas são sínteses editoriais para leitura introdutória. As fontes devem ser consultadas directamente numa revisão final, em particular quando a investigação ainda está em curso ou os resultados dependem das condições experimentais.
+
+
+## Crescimento pessoal — primeiro lote
+
+Este tema introduz práticas pequenas e repetíveis para melhorar a comunicação, a atenção aos outros e a autorregulação. As entradas são propostas editoriais originais da SAPIENTIA, baseadas em princípios gerais de comunicação interpessoal e reflexão prática; não são apresentadas como conselhos clínicos nem como regras universais.
+
+O primeiro lote inclui:
+- Iniciar conversas informais a partir do contexto.
+- Fazer perguntas abertas e perguntas de seguimento.
+- Escutar para compreender e tolerar pausas.
+- Equilibrar partilha pessoal e espaço para o outro.
+- Recordar detalhes, elogiar com especificidade e terminar conversas com clareza.
+- Discordar sem atacar, pedir esclarecimentos e receber feedback.
+- Fazer pausas antes de reagir, cumprir pequenos compromissos e perguntar antes de aconselhar.
+- Incluir pessoas, explicar ideias com clareza e rever o dia em dois minutos.
+
+O objectivo é que cada entrada proponha uma acção concreta, pequena e possível de experimentar no quotidiano.
