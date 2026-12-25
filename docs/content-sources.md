@@ -209,3 +209,9 @@ O primeiro lote inclui:
 - Incluir pessoas, explicar ideias com clareza e rever o dia em dois minutos.
 
 O objectivo é que cada entrada proponha uma acção concreta, pequena e possível de experimentar no quotidiano.
+
+
+## A Arte de Crescer — segundo lote
+
+Este lote alarga o tema para além da conversa informal, incluindo autoconhecimento, inteligência emocional, pensamento crítico, atenção, hábitos, organização, assertividade, empatia, cooperação, resiliência e aprendizagem contínua. São propostas editoriais originais da SAPIENTIA, com acções pequenas e experimentáveis no quotidiano; não são apresentadas como aconselhamento clínico.
+
