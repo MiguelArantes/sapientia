@@ -1,6 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
-<rect width="192" height="192" rx="42" fill="#10131b"/>
-<circle cx="96" cy="96" r="61" fill="none" stroke="#b7f36b" stroke-width="3" opacity=".22"/>
-<path d="M96 35 108 79 151 96 108 113 96 157 84 113 41 96 84 79Z" fill="#b7f36b"/>
-<circle cx="96" cy="96" r="10" fill="#10131b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">SAPIENTIA — símbolo</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#21143b"/><stop offset=".55" stop-color="#120d25"/><stop offset="1" stop-color="#090b18"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b0"/><stop offset=".45" stop-color="#f4bd54"/><stop offset="1" stop-color="#d77a35"/></linearGradient>
+ <linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9e8"/><stop offset="1" stop-color="#d9c8a9"/></linearGradient>
+ <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1ff83"/><stop offset="1" stop-color="#7ebd42"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#f4b94f" stop-opacity=".3"/><stop offset="1" stop-color="#f4b94f" stop-opacity="0"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<circle cx="256" cy="236" r="177" fill="url(#glow)" filter="url(#soft)"/>
+<path d="M92 264a164 164 0 0 1 328 0" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round" opacity=".92"/>
+<path d="M256 332V181" stroke="url(#gold)" stroke-width="13" stroke-linecap="round"/>
+<path d="M256 248c-35-43-67-58-91-55 8 34 36 58 91 55Z" fill="url(#leaf)" stroke="#efffa8" stroke-opacity=".65" stroke-width="2"/>
+<path d="M256 224c30-45 62-59 86-54-7 34-34 59-86 54Z" fill="url(#leaf)" stroke="#efffa8" stroke-opacity=".65" stroke-width="2"/>
+<path d="M256 196c-18-35-17-62 1-81 22 22 24 49-1 81Z" fill="url(#leaf)" stroke="#efffa8" stroke-opacity=".65" stroke-width="2"/>
+<path d="M256 286c-27-31-52-40-72-34 8 26 29 42 72 34Z" fill="url(#leaf)" stroke="#efffa8" stroke-opacity=".65" stroke-width="2"/>
+<path d="M256 278c27-32 52-41 72-35-8 26-29 43-72 35Z" fill="url(#leaf)" stroke="#efffa8" stroke-opacity=".65" stroke-width="2"/>
+<path d="M256 332c-48-49-91-60-132-42 29 38 73 55 132 42Z" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+<path d="M256 332c48-49 91-60 132-42-29 38-73 55-132 42Z" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+<path d="M256 326c-49-2-93-20-132-36l-20 83c53-1 103 8 152 33 49-25 99-34 152-33l-20-83c-39 16-83 34-132 36Z" fill="url(#page)" stroke="url(#gold)" stroke-width="7" stroke-linejoin="round"/>
+<path d="M256 326v80M112 302c52 7 100 25 144 54 44-29 92-47 144-54" fill="none" stroke="#9e7547" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+<path d="M139 355c39 1 77 10 117 29M373 355c-39 1-77 10-117 29" fill="none" stroke="#b99b71" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+<circle cx="256" cy="105" r="5" fill="#fff1ba"/>
 </svg>
