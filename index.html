@@ -101,7 +101,7 @@ footer{padding:25px 20px}
   <div class="hero-copy"><span class="hero-kicker">UM MOMENTO PARA PENSAR</span><h2>Uma ideia pode<br>mudar a tua perspectiva.</h2><p>Explora ensinamentos, questiona ideias e encontra perspectivas que continuam contigo.</p><a href="#feed">Começar a explorar <b>→</b></a></div>
   <div class="hero-art"><div class="orb orb1"></div><div class="orb orb2"></div><div class="hero-star">✦</div><div class="hero-word">THINK<br>DIFFERENT.</div></div>
 </section>
-<div class="feed-tools" id="feed"><input id="search" placeholder="Pesquisar no feed…"><select id="theme"><option value="">Todos os temas</option><option>Ideias e Perspectivas</option><option>Entre Pessoas</option><option>Força e Caminho</option><option>Memória do Mundo</option><option>Mundo por Descobrir</option><option>A Arte de Crescer</option></select></div>
+<div class="feed-tools" id="feed"><input id="search" placeholder="Pesquisar no feed…"></div>
 <div id="posts"></div><button class="load" id="load">Mostrar mais mensagens ↓</button>
 <footer id="sobre">SAPIENTIA · Ideias que ficam contigo.</footer>
 </main>
@@ -186,14 +186,14 @@ $('#posts').addEventListener('keydown',e=>{
  if((e.key==='Enter'||e.key===' ')&&e.target.matches('.post[data-id]')){e.preventDefault();open(+e.target.dataset.id)}
 });
 $('#search').addEventListener('input',filter);
-$('#theme').addEventListener('change',()=>{selectedThemes.clear();if($('#theme').value)selectedThemes.add($('#theme').value);filter()});
-document.querySelector('[data-home]').addEventListener('click',()=>{$('#search').value='';$('#theme').value='';selectedThemes.clear();filter();window.scrollTo({top:0,behavior:'smooth'})});
-document.querySelector('[data-all]').addEventListener('click',()=>{selectedThemes.clear();$('#theme').value='';filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
-document.querySelectorAll('[data-theme-filter]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.themeFilter;if(selectedThemes.has(t))selectedThemes.delete(t);else selectedThemes.add(t);$('#theme').value=selectedThemes.size===1?[...selectedThemes][0]:'';filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})}));
+
+document.querySelector('[data-home]').addEventListener('click',()=>{$('#search').value='';selectedThemes.clear();filter();window.scrollTo({top:0,behavior:'smooth'})});
+document.querySelector('[data-all]').addEventListener('click',()=>{selectedThemes.clear();filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
+document.querySelectorAll('[data-theme-filter]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.themeFilter;if(selectedThemes.has(t))selectedThemes.delete(t);else selectedThemes.add(t);filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})}));
 $('#load').addEventListener('click',()=>{shown+=24;render()});
 $('#close').addEventListener('click',()=>$('#modalBg').style.display='none');
 $('#modalBg').addEventListener('click',e=>{if(e.target.id==='modalBg')$('#modalBg').style.display='none'});
-document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{$('#theme').value=b.dataset.topic;filter();$('#feed').scrollIntoView({behavior:'smooth'})}));
+document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{selectedThemes.clear();selectedThemes.add(b.dataset.topic);filter();$('#feed').scrollIntoView({behavior:'smooth'})}));
 $('#surprise').addEventListener('click',()=>{const x=messages[Math.floor(Math.random()*messages.length)];open(x.id)});
 filter();
 if ("serviceWorker" in navigator) {
