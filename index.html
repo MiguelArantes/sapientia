@@ -61,7 +61,7 @@ footer{padding:25px 20px}
 .mobile-nav button{flex:1 0 49px;min-width:49px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;border-radius:11px;background:transparent;color:#aaa5bd;padding:4px 3px;font:inherit;cursor:pointer}
 .mobile-nav button b{font-size:19px;line-height:1.15;font-weight:600}
 .mobile-nav button span{font-size:9px;white-space:nowrap}
-.mobile-nav button.active{background:#302a46;color:#c8ff63}
+.mobile-nav button.active{background:#302a46;color:#c8ff63}.stash-like{align-self:flex-start;display:inline-flex;align-items:center;justify-content:center;margin-top:10px;padding:5px 7px;border:0;border-radius:9px;background:transparent;color:var(--cardMuted);font:inherit;font-size:21px;line-height:1;cursor:pointer}.stash-like:hover{background:#ffffff20;color:#fff}.stash-like.liked{color:#ffb4d3}.stash-like:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .mobile-nav button.mobile-home{color:#f5efff;flex-basis:52px}
 .layout{display:block;padding:0 0 75px}.left{display:none}.center{width:100%}.topbar{padding:20px 17px 14px}.topbar h1{font-size:25px}.hero{margin:7px 13px 16px;min-height:205px;padding:22px 20px}.hero-art{width:35%;opacity:.8}.hero p{max-width:245px;font-size:12px}.hero h2{font-size:31px}.composer{margin:0 13px 14px}.feed-tools{margin:0 13px 12px;flex-wrap:wrap}.feed-tools input{flex-basis:100%}#posts{padding:0 13px;grid-template-columns:1fr;gap:12px}.post.stash{min-height:285px}.stash h2{font-size:22px}.nav-mobile{display:flex}}
 
@@ -116,11 +116,12 @@ footer{padding:25px 20px}
   <button class="mobile-home" type="button" data-home aria-label="Voltar ao início" title="Início"><b>⌂</b><span>Início</span></button>
   <button class="mobile-filter active" type="button" data-all aria-label="Todos os temas" title="Todos"><b>✦</b><span>Todos</span></button>
   <button class="mobile-filter" type="button" data-theme-filter="Ideias e Perspectivas" aria-label="Filtrar Ideias e Perspectivas" title="Ideias e Perspectivas"><b>◈</b><span>Ideias</span></button>
-  <button class="mobile-filter" type="button" data-theme-filter="Entre Pessoas" aria-label="Filtrar Entre Pessoas" title="Entre Pessoas"><b>♡</b><span>Pessoas</span></button>
+  <button class="mobile-filter" type="button" data-theme-filter="Entre Pessoas" aria-label="Filtrar Entre Pessoas" title="Entre Pessoas"><b>◉</b><span>Pessoas</span></button>
   <button class="mobile-filter" type="button" data-theme-filter="Força e Caminho" aria-label="Filtrar Força e Caminho" title="Força e Caminho"><b>↗</b><span>Força</span></button>
   <button class="mobile-filter" type="button" data-theme-filter="Memória do Mundo" aria-label="Filtrar Memória do Mundo" title="Memória do Mundo"><b>▤</b><span>Memória</span></button>
   <button class="mobile-filter" type="button" data-theme-filter="Mundo por Descobrir" aria-label="Filtrar Mundo por Descobrir" title="Mundo por Descobrir"><b>⌕</b><span>Mundo</span></button>
   <button class="mobile-filter" type="button" data-theme-filter="A Arte de Crescer" aria-label="Filtrar A Arte de Crescer" title="A Arte de Crescer"><b>✧</b><span>Crescer</span></button>
+  <button class="mobile-filter" type="button" data-liked-filter aria-label="Mostrar mensagens de que gostei" title="Gostei"><b>♡</b><span>Gostei</span></button>
 </nav>
 <div class="modal-bg" id="modalBg"><article class="modal"><button class="close" id="close">×</button><div class="post-head"><span class="post-name">SAPIENTIA</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action"><div class="detail-label">UM EXEMPLO REAL</div><p id="mExample"></p></div><div class="detail-action"><div class="detail-label">LEVA PARA A VIDA</div><p id="mAction"></p></div></article></div>
 <script>
@@ -151,16 +152,23 @@ function postHTML(x){
  return `<article class="post stash ${skin}" data-id="${x.id}" role="button" tabindex="0" aria-label="Abrir reflexão: ${esc(x.title)}">
    <div class="stash-top"><span class="stash-icon">${themes[x.theme]||'✦'}</span><span class="post-tag">${esc(x.theme)}</span><span class="stash-mark">✦</span></div>
    <div class="stash-content"><h2>${esc(x.title||'Uma ideia para pensar')}</h2><div class="post-body">${esc(preview)}</div></div>
+   <button class="stash-like${likedIds.has(Number(x.id))?' liked':''}" type="button" data-like="${x.id}" aria-label="${likedIds.has(Number(x.id))?'Retirar gosto':'Gosto'}" aria-pressed="${likedIds.has(Number(x.id))}" title="${likedIds.has(Number(x.id))?'Retirar gosto':'Gosto'}">♡</button>
  </article>`
 }
 const selectedThemes=new Set();
+const likedKey='sapientia-liked-v1';
+let likedIds=new Set();
+try{likedIds=new Set(JSON.parse(localStorage.getItem(likedKey)||'[]').map(Number))}catch(e){likedIds=new Set()}
+let likedOnly=false;
+function saveLikes(){try{localStorage.setItem(likedKey,JSON.stringify([...likedIds]))}catch(e){console.warn('SAPIENTIA: não foi possível guardar os gostos neste dispositivo.',e)}}
 function syncMobileNav(){
  document.querySelectorAll('[data-theme-filter]').forEach(b=>b.classList.toggle('active',selectedThemes.has(b.dataset.themeFilter)));
- document.querySelector('[data-all]').classList.toggle('active',selectedThemes.size===0);
+ document.querySelector('[data-all]').classList.toggle('active',selectedThemes.size===0&&!likedOnly);
+ document.querySelector('[data-liked-filter]').classList.toggle('active',likedOnly);
 }
 function filter(){
  const q=$('#search').value.toLocaleLowerCase('pt-PT');
- filtered=messagesInTimeOrder().filter(x=>(selectedThemes.size===0||selectedThemes.has(x.theme))&&(!q||[x.title,x.post,x.theme,x.angle].join(' ').toLocaleLowerCase('pt-PT').includes(q)));
+ filtered=messagesInTimeOrder().filter(x=>(selectedThemes.size===0||selectedThemes.has(x.theme))&&(!likedOnly||likedIds.has(Number(x.id)))&&(!q||[x.title,x.post,x.theme,x.angle].join(' ').toLocaleLowerCase('pt-PT').includes(q)));
  shown=24;syncMobileNav();render()
 }
 function render(){
@@ -179,6 +187,8 @@ function open(id){
  $('#modalBg').style.display='flex'
 }
 $('#posts').addEventListener('click',e=>{
+ const like=e.target.closest('[data-like]');
+ if(like){e.stopPropagation();const id=Number(like.dataset.like);if(likedIds.has(id))likedIds.delete(id);else likedIds.add(id);saveLikes();if(likedOnly)filter();else{like.classList.toggle('liked',likedIds.has(id));like.setAttribute('aria-pressed',String(likedIds.has(id)));like.setAttribute('aria-label',likedIds.has(id)?'Retirar gosto':'Gosto');like.title=likedIds.has(id)?'Retirar gosto':'Gosto'}return}
  const card=e.target.closest('.post[data-id]');
  if(card)open(+card.dataset.id)
 });
@@ -187,13 +197,14 @@ $('#posts').addEventListener('keydown',e=>{
 });
 $('#search').addEventListener('input',filter);
 
-document.querySelector('[data-home]').addEventListener('click',()=>{$('#search').value='';selectedThemes.clear();filter();window.scrollTo({top:0,behavior:'smooth'})});
-document.querySelector('[data-all]').addEventListener('click',()=>{selectedThemes.clear();filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
+document.querySelector('[data-home]').addEventListener('click',()=>{$('#search').value='';selectedThemes.clear();likedOnly=false;filter();window.scrollTo({top:0,behavior:'smooth'})});
+document.querySelector('[data-all]').addEventListener('click',()=>{selectedThemes.clear();likedOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
+document.querySelector('[data-liked-filter]').addEventListener('click',()=>{likedOnly=!likedOnly;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
 document.querySelectorAll('[data-theme-filter]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.themeFilter;if(selectedThemes.has(t))selectedThemes.delete(t);else selectedThemes.add(t);filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})}));
 $('#load').addEventListener('click',()=>{shown+=24;render()});
 $('#close').addEventListener('click',()=>$('#modalBg').style.display='none');
 $('#modalBg').addEventListener('click',e=>{if(e.target.id==='modalBg')$('#modalBg').style.display='none'});
-document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{selectedThemes.clear();selectedThemes.add(b.dataset.topic);filter();$('#feed').scrollIntoView({behavior:'smooth'})}));
+document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{selectedThemes.clear();selectedThemes.add(b.dataset.topic);likedOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth'})}));
 $('#surprise').addEventListener('click',()=>{const x=messages[Math.floor(Math.random()*messages.length)];open(x.id)});
 filter();
 if ("serviceWorker" in navigator) {
