@@ -9,6 +9,8 @@
 - [ ] Activar GitHub Pages e validar instalação em Android, iOS e desktop
 
 ## Próximas etapas
+- Completar a expansão editorial para 100 entradas de Conhecimentos históricos e 100 de Coisas interessantes.
+- Validar individualmente factos, exemplos e fontes antes de publicar novos lotes.
 - Rever editorialmente as reflexões com leitura humana.
 - Melhorar acessibilidade, navegação por teclado e leitores de ecrã.
 - Avaliar uma experiência de favoritos e histórico, sem introduzir contas antes de existir necessidade real.
