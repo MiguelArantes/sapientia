@@ -110,6 +110,9 @@ footer{padding:25px 20px}
 
 .detail-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid #ffffff20}.detail-share{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:10px;background:#ffffff12;color:#e8e1f4;padding:9px 11px;font:inherit;font-size:12px;cursor:pointer}.detail-share:hover{background:#ffffff22;color:#fff}.detail-controls .stash-like{margin:0;padding:7px 3px}.stash-read-mark{font-size:11px;color:#c8ff63;margin-top:8px;font-weight:750}.mobile-nav button[data-read-filter].active{color:#c8ff63}
 
+/* Ideia do Dia só aparece na vista inicial, sem filtros */
+.daily-hero[hidden]{display:none}
+
 /* Mobile feed: browser-native offscreen rendering and hidden scrollbar */
 @media(max-width:700px){
  html,body{scrollbar-width:none;-ms-overflow-style:none}
@@ -235,6 +238,8 @@ function syncMobileNav(){
 }
 function filter(){
  const q=$('#search').value.toLocaleLowerCase('pt-PT');
+ const hasFilters=selectedThemes.size>0||likedOnly||readOnly||unreadOnly||Boolean(q);
+ $('.daily-hero').hidden=hasFilters;
  filtered=messagesInTimeOrder().filter(x=>(selectedThemes.size===0||selectedThemes.has(x.theme))&&(!likedOnly||likedIds.has(Number(x.id)))&&(!readOnly||readIds.has(Number(x.id)))&&(!unreadOnly||!readIds.has(Number(x.id)))&&(!q||[x.title,x.post,x.theme,x.angle].join(' ').toLocaleLowerCase('pt-PT').includes(q)));
  shown=24;syncMobileNav();render(true)
 }
