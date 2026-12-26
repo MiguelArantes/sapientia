@@ -1,4 +1,4 @@
-const CACHE_NAME = "sapientia-v42";
+const CACHE_NAME = "sapientia-v43";
 const APP_SHELL = [
   "./",
   "./index.html",
