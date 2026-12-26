@@ -93,7 +93,7 @@ footer{padding:25px 20px}
 .daily-hero .hero-copy{max-width:510px;width:100%}.daily-meta{display:flex;align-items:center;justify-content:space-between;gap:12px}.daily-meta time{font-size:10px;font-weight:800;letter-spacing:.1em;color:#f8e9ff}.daily-hero h2{max-width:480px;font-size:clamp(27px,4vw,39px);line-height:1.04;margin:17px 0 10px}.daily-hero #dailyPost{max-width:470px;font-size:14px;line-height:1.55;margin:0 0 13px}.daily-question{border-left:2px solid #ffe29a;padding:3px 0 3px 11px;margin:12px 0 13px}.daily-question span{font-size:9px;font-weight:900;letter-spacing:.14em;color:#ffe7a8}.daily-question p{font-size:12px;line-height:1.5;margin:5px 0 0;color:#fff}.daily-hero #dailyOpen{display:inline-flex;gap:12px;align-items:center;margin-top:3px;padding:11px 17px;border:0;border-radius:30px;background:#fff;color:#37204f;font:inherit;font-weight:850;font-size:12px;cursor:pointer}.daily-orbit{position:absolute;right:26px;top:50%;transform:translateY(-50%);width:155px;height:155px;border:1px solid #ffffff50;border-radius:50%;display:grid;place-items:center;color:#ffe29a;font-size:62px;opacity:.72}.daily-orbit:before,.daily-orbit:after{content:"";position:absolute;border:1px solid #ffffff38;border-radius:50%;inset:13px}.daily-orbit:after{inset:28px}.daily-orbit span{z-index:1;text-shadow:0 5px 25px #5b2677}
 @media(max-width:700px){.daily-hero{min-height:0;padding:22px 20px}.daily-hero .hero-copy{max-width:100%}.daily-hero h2{font-size:30px;max-width:85%}.daily-hero #dailyPost{max-width:88%;font-size:13px}.daily-orbit{right:-38px;top:54%;width:135px;height:135px;opacity:.35}.daily-question{max-width:90%}}
 
-.detail-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid #ffffff20}.detail-read,.detail-share{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:10px;background:#ffffff12;color:#e8e1f4;padding:9px 11px;font:inherit;font-size:12px;cursor:pointer}.detail-read:hover,.detail-share:hover{background:#ffffff22;color:#fff}.detail-read.is-read{color:#c8ff63;background:#c8ff6318}.detail-controls .stash-like{margin:0;padding:7px 3px}.stash-read-mark{font-size:11px;color:#c8ff63;margin-top:8px;font-weight:750}.mobile-nav button[data-read-filter].active{color:#c8ff63}
+.detail-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid #ffffff20}.detail-share{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:10px;background:#ffffff12;color:#e8e1f4;padding:9px 11px;font:inherit;font-size:12px;cursor:pointer}.detail-share:hover{background:#ffffff22;color:#fff}.detail-controls .stash-like{margin:0;padding:7px 3px}.stash-read-mark{font-size:11px;color:#c8ff63;margin-top:8px;font-weight:750}.mobile-nav button[data-read-filter].active{color:#c8ff63}
 </style></head><body>
 <div class="layout">
 <aside class="left"><div class="brand"><img class="brand-icon" src="./assets/icons/icon-192.svg" alt="">Sapientia<span>.</span></div><nav class="nav">
@@ -138,7 +138,6 @@ footer{padding:25px 20px}
   <button class="mobile-filter" type="button" data-read-filter aria-label="Mostrar reflexões lidas" title="Lidas"><b>✓</b><span>Lidas</span></button>
 </nav>
 <div class="modal-bg" id="modalBg"><article class="modal"><button class="close" id="close">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action"><div class="detail-label">UM EXEMPLO REAL</div><p id="mExample"></p></div><div class="detail-action"><div class="detail-label">LEVA PARA A VIDA</div><p id="mAction"></p></div><div class="detail-controls">
-<button class="detail-read" id="mRead" type="button" aria-pressed="false">○ Marcar como lida</button>
 <button class="stash-like" id="mLike" type="button" aria-label="Gosto" aria-pressed="false" title="Gosto">♡ Gosto</button>
 <button class="detail-share" id="mShare" type="button" aria-label="Partilhar reflexão" title="Partilhar">↗ Partilhar</button>
 </div></article></div>
@@ -222,8 +221,6 @@ function render(){
 function open(id){
  const x=allMessages().find(m=>m.id===id);if(!x)return;
  currentMessageId=Number(id);
- const read=readIds.has(currentMessageId),readButton=$('#mRead');
- readButton.classList.toggle('is-read',read);readButton.setAttribute('aria-pressed',String(read));readButton.textContent=read?'✓ Lida':'○ Marcar como lida';
  const liked=likedIds.has(currentMessageId),likeButton=$('#mLike');
  likeButton.classList.toggle('liked',liked);likeButton.setAttribute('aria-pressed',String(liked));likeButton.textContent=liked?'♥ Gostei':'♡ Gosto';likeButton.dataset.id=String(currentMessageId);
  $('#mTitle').textContent=x.title;
@@ -231,19 +228,25 @@ function open(id){
  $('#mQuestion').textContent=x.question;
  $('#mExample').textContent=x.example;
  $('#mAction').textContent=x.action;
- $('#modalBg').style.display='flex'
+ $('#modalBg').style.display='flex';
+ const modal=$('.modal');modal.scrollTop=0;
+ requestAnimationFrame(()=>{if(modal.scrollHeight<=modal.clientHeight+2)markCurrentAsRead()});
 }
+function markCurrentAsRead(){
+ if(!currentMessageId||readIds.has(currentMessageId))return;
+ readIds.add(currentMessageId);saveReads();
+ const card=document.querySelector('.post[data-id="'+currentMessageId+'"]');
+ if(card&&!card.querySelector('.stash-read-mark'))card.insertAdjacentHTML('beforeend','<div class="stash-read-mark">✓ Lida</div>');
+}
+$('.modal').addEventListener('scroll',e=>{
+ const el=e.currentTarget;
+ if(el.scrollTop+el.clientHeight>=el.scrollHeight-24)markCurrentAsRead();
+},{passive:true});
 $('#dailyOpen').addEventListener('click',e=>open(Number(e.currentTarget.dataset.id)));
 renderDailyIdea();
 $('#posts').addEventListener('click',e=>{
  const card=e.target.closest('.post[data-id]');
  if(card)open(+card.dataset.id)
-});
-$('#mRead').addEventListener('click',e=>{
- const id=currentMessageId;if(!id)return;
- if(readIds.has(id))readIds.delete(id);else readIds.add(id);
- saveReads();const active=readIds.has(id),b=e.currentTarget;
- b.classList.toggle('is-read',active);b.setAttribute('aria-pressed',String(active));b.textContent=active?'✓ Lida':'○ Marcar como lida';
 });
 $('#mShare').addEventListener('click',async()=>{
  const x=allMessages().find(m=>m.id===currentMessageId);if(!x)return;
