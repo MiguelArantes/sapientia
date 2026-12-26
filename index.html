@@ -130,7 +130,7 @@ footer{padding:25px 20px}
   <div class="daily-orbit" aria-hidden="true"><span>✦</span></div>
 </section>
 <div class="feed-tools" id="feed"><input id="search" placeholder="Pesquisar no feed…"></div>
-<div id="posts"></div><button class="load" id="load">Mostrar mais mensagens ↓</button>
+<div id="posts"></div>
 <footer id="sobre">Sapientia · Ideias que ficam contigo.</footer>
 </main>
 <aside class="right">
@@ -151,6 +151,7 @@ footer{padding:25px 20px}
   <button class="mobile-filter" type="button" data-theme-filter="Evolução" aria-label="Filtrar Evolução" title="Evolução"><b>✧</b><span>Evolução</span></button>
   <button class="mobile-filter" type="button" data-liked-filter aria-label="Mostrar mensagens de que gostei" title="Gostei"><b>♡</b><span>Gostei</span></button>
   <button class="mobile-filter" type="button" data-read-filter aria-label="Mostrar reflexões lidas" title="Lidas"><b>✓</b><span>Lidas</span></button>
+  <button class="mobile-filter" type="button" data-unread-filter aria-label="Mostrar reflexões não lidas" title="Não lidas"><b>◷</b><span>Não lidas</span></button>
 </nav>
 <div class="modal-bg" id="modalBg"><article class="modal"><button class="close" id="close">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action"><div class="detail-label">UM EXEMPLO REAL</div><p id="mExample"></p></div><div class="detail-action"><div class="detail-label">LEVA PARA A VIDA</div><p id="mAction"></p></div><div class="detail-controls">
 <button class="stash-like" id="mLike" type="button" aria-label="Gosto" aria-pressed="false" title="Gosto">♡ Gosto</button>
@@ -210,6 +211,7 @@ const readKey='sapientia-read-v1';
 let readIds=new Set();
 try{readIds=new Set(JSON.parse(localStorage.getItem(readKey)||'[]').map(Number))}catch(e){readIds=new Set()}
 let readOnly=false;
+let unreadOnly=false;
 let currentMessageId=null;
 function saveReads(){try{localStorage.setItem(readKey,JSON.stringify([...readIds]))}catch(e){console.warn('Sapientia: não foi possível guardar as leituras neste dispositivo.',e)}}
 let likedIds=new Set();
@@ -221,17 +223,17 @@ function syncMobileNav(){
  document.querySelector('[data-all]').classList.toggle('active',selectedThemes.size===0&&!likedOnly&&!readOnly);
  document.querySelector('[data-liked-filter]').classList.toggle('active',likedOnly);
  document.querySelector('[data-read-filter]').classList.toggle('active',readOnly);
+ document.querySelector('[data-unread-filter]').classList.toggle('active',unreadOnly);
 }
 function filter(){
  const q=$('#search').value.toLocaleLowerCase('pt-PT');
- filtered=messagesInTimeOrder().filter(x=>(selectedThemes.size===0||selectedThemes.has(x.theme))&&(!likedOnly||likedIds.has(Number(x.id)))&&(!readOnly||readIds.has(Number(x.id)))&&(!q||[x.title,x.post,x.theme,x.angle].join(' ').toLocaleLowerCase('pt-PT').includes(q)));
+ filtered=messagesInTimeOrder().filter(x=>(selectedThemes.size===0||selectedThemes.has(x.theme))&&(!likedOnly||likedIds.has(Number(x.id)))&&(!readOnly||readIds.has(Number(x.id)))&&(!unreadOnly||!readIds.has(Number(x.id)))&&(!q||[x.title,x.post,x.theme,x.angle].join(' ').toLocaleLowerCase('pt-PT').includes(q)));
  shown=24;syncMobileNav();render()
 }
 function render(){
  const slice=filtered.slice(0,shown);
  $('#posts').innerHTML=slice.length?slice.map(postHTML).join(''):'<div class="post"><div></div><div class="muted">Não encontrámos mensagens com esses critérios.</div></div>';
- $('#load').style.display=shown<filtered.length?'block':'none';
- $('#load').textContent=`Mostrar mais mensagens (${Math.max(0,filtered.length-shown).toLocaleString('pt-PT')} restantes) ↓`
+ 
 }
 function open(id){
  const x=allMessages().find(m=>m.id===id);if(!x)return;
@@ -285,12 +287,15 @@ $('#posts').addEventListener('keydown',e=>{
 });
 $('#search').addEventListener('input',filter);
 
-document.querySelector('[data-home]').addEventListener('click',()=>{$('#search').value='';selectedThemes.clear();likedOnly=false;readOnly=false;filter();window.scrollTo({top:0,behavior:'smooth'})});
-document.querySelector('[data-all]').addEventListener('click',()=>{selectedThemes.clear();likedOnly=false;readOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
-document.querySelector('[data-liked-filter]').addEventListener('click',()=>{likedOnly=!likedOnly;readOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
-document.querySelector('[data-read-filter]').addEventListener('click',()=>{readOnly=!readOnly;likedOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
-document.querySelectorAll('[data-theme-filter]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.themeFilter;if(selectedThemes.has(t))selectedThemes.delete(t);else selectedThemes.add(t);filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})}));
-$('#load').addEventListener('click',()=>{shown+=24;render()});
+document.querySelector('[data-home]').addEventListener('click',()=>{$('#search').value='';selectedThemes.clear();likedOnly=false;readOnly=false;unreadOnly=false;filter();window.scrollTo({top:0,behavior:'smooth'})});
+document.querySelector('[data-all]').addEventListener('click',()=>{selectedThemes.clear();likedOnly=false;readOnly=false;unreadOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
+document.querySelector('[data-liked-filter]').addEventListener('click',()=>{likedOnly=!likedOnly;readOnly=false;unreadOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
+document.querySelector('[data-read-filter]').addEventListener('click',()=>{readOnly=!readOnly;likedOnly=false;unreadOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
+document.querySelector('[data-unread-filter]').addEventListener('click',()=>{unreadOnly=!unreadOnly;readOnly=false;likedOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
+document.querySelectorAll('[data-theme-filter]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.themeFilter;if(selectedThemes.has(t))selectedThemes.delete(t);else selectedThemes.add(t);likedOnly=false;readOnly=false;unreadOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})}));
+let loadingMore=false;
+function loadMoreOnScroll(){if(loadingMore||shown>=filtered.length)return;const remaining=document.documentElement.scrollHeight-(window.scrollY+window.innerHeight);if(remaining<650){loadingMore=true;shown=Math.min(shown+24,filtered.length);render();requestAnimationFrame(()=>{loadingMore=false})}}
+window.addEventListener('scroll',loadMoreOnScroll,{passive:true});
 $('#close').addEventListener('click',()=>$('#modalBg').style.display='none');
 $('#modalBg').addEventListener('click',e=>{if(e.target.id==='modalBg')$('#modalBg').style.display='none'});
 document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{selectedThemes.clear();selectedThemes.add(b.dataset.topic);likedOnly=false;readOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth'})}));
