@@ -241,3 +241,21 @@ Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 
 | 1730 | Limites da democracia ateniense | [Encyclopaedia Britannica — Athenian democracy](https://www.britannica.com/topic/Athenian-democracy) | Confirmado no essencial; a participação política estava limitada aos cidadãos homens adultos. |
 
 **Resultado do lote:** 16/16 afirmações centrais confirmadas ou confirmadas com nuance. Não foram encontradas razões para alterar o texto factual destas entradas nesta passagem. A verificação deve ser repetida se forem acrescentadas afirmações, datas ou números.
+
+
+## Verificação individual — segundo lote (IDs 1731–1741)
+
+| ID | Tema / assunto | Fonte consultada | Resultado |
+|---:|---|---|---|
+| 1731 | Código de Hamurábi | [Museu do Louvre](https://www.louvre.fr/en/the-code-of-hammurabi) | Confirmado; estela datada de cerca de 1750 a.C. e não deve ser descrita como código jurídico moderno. A comparação com Ur-Nammu é coerente com a existência de colecções legais anteriores. |
+| 1732 | Primeiros usos da escrita cuneiforme | [British Museum — Cuneiform](https://smarthistory.org/cuneiform/) | Confirmado; os primeiros registos conhecidos incluem distribuição de rações e movimento/armazenamento de bens. |
+| 1733 | Rotas da Seda | [UNESCO — About the Silk Roads](https://www.unesco.org/en/silk-roads/about-silk-roads) | Confirmado; rede de rotas terrestres e marítimas que transportava bens, pessoas, conhecimentos e culturas. |
+| 1735 | Peste Negra e economia | [Journal of Economic Literature — The Economic Impact of the Black Death](https://pubs.aeaweb.org/doi/10.1257/jel.20201639) | Confirmado com nuance; houve impactos salariais e económicos, mas variaram entre regiões e no curto e longo prazo. |
+| 1736 | Circum-navegação Magalhães–Elcano | [UNESCO — First Voyage of Circumnavigation](https://www.unesco.org/en/memory-world/first-voyage-circumnavigation-fernao-de-magalhaes-and-juan-sebastian-elcano-1519-1522); [The Mariners' Museum — Ferdinand Magellan](https://exploration.marinersmuseum.org/subject/ferdinand-magellan/) | Confirmado; expedição iniciada por Magalhães e concluída por Elcano; Magalhães morreu nas Filipinas. |
+| 1737 | Royal Society e ciência moderna | [Royal Society — History](https://www.royalsociety.org/about-us/who-we-are/history/); [Philosophical Transactions — History](https://www.royalsociety.org/journals/publishing-activities/publishing350/history-philosophical-transactions/) | Confirmado; primeira reunião em 1660 e publicação de *Philosophical Transactions* a partir de 1665. |
+| 1738 | Revolução Francesa e direitos | [Assemblée nationale — Déclaration des droits de l'homme et du citoyen](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-declaration-des-droits-de-l-homme-et-du-citoyen) | Confirmado; declaração aprovada em Agosto de 1789. A entrada preserva correctamente a ressalva de que o processo não foi linear nem universal. |
+| 1739 | Fundação do Comité Internacional da Cruz Vermelha | [CICV — History of the ICRC](https://www.icrc.org/en/document/history-icrc) | Confirmado; Henry Dunant, após Solferino, publicou a sua proposta e o comité reuniu-se pela primeira vez em 1863. |
+| 1740 | Sufrágio feminino na Nova Zelândia | [NZ History — Women and the vote](https://nzhistory.govt.nz/politics/womens-suffrage) | Confirmado; lei de 19 de Setembro de 1893, seguida da primeira votação nacional das mulheres em Novembro. |
+| 1741 | Protocolo de Montreal | [UNEP — About the Montreal Protocol](https://www.unep.org/ozonaction/index.php/who-we-are/about-montreal-protocol); [UNEP Ozone Secretariat](https://ozone.unep.org/treaties/montreal-protocol) | Confirmado; adoptado em 16 de Setembro de 1987 e orientado para eliminar gradualmente substâncias que destroem a camada de ozono. |
+
+**Resultado do lote:** 10/10 afirmações centrais confirmadas ou confirmadas com nuance. O ID 1734 não existe no conjunto de dados e não foi tratado como entrada.
