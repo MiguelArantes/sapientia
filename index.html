@@ -221,6 +221,11 @@ function render(){
 }
 function open(id){
  const x=allMessages().find(m=>m.id===id);if(!x)return;
+ currentMessageId=Number(id);
+ const read=readIds.has(currentMessageId),readButton=$('#mRead');
+ readButton.classList.toggle('is-read',read);readButton.setAttribute('aria-pressed',String(read));readButton.textContent=read?'✓ Lida':'○ Marcar como lida';
+ const liked=likedIds.has(currentMessageId),likeButton=$('#mLike');
+ likeButton.classList.toggle('liked',liked);likeButton.setAttribute('aria-pressed',String(liked));likeButton.textContent=liked?'♥ Gostei':'♡ Gosto';likeButton.dataset.id=String(currentMessageId);
  $('#mTitle').textContent=x.title;
  $('#mBody').textContent=x.post;
  $('#mQuestion').textContent=x.question;
@@ -234,7 +239,24 @@ $('#posts').addEventListener('click',e=>{
  const card=e.target.closest('.post[data-id]');
  if(card)open(+card.dataset.id)
 });
-$('#mRead').addEventListener('click',e=>{\n const id=currentMessageId;if(!id)return;\n if(readIds.has(id))readIds.delete(id);else readIds.add(id);\n saveReads();const active=readIds.has(id),b=e.currentTarget;\n b.classList.toggle('is-read',active);b.setAttribute('aria-pressed',String(active));b.textContent=active?'✓ Lida':'○ Marcar como lida';\n});\n$('#mShare').addEventListener('click',async()=>{\n const x=allMessages().find(m=>m.id===currentMessageId);if(!x)return;\n const url=new URL(window.location.href);url.search='';url.hash='';url.searchParams.set('ideia',String(x.id));\n const payload={title:x.title+' — Sapientia',text:x.post+'\\n\\nUma reflexão da Sapientia.',url:url.toString()};\n try{if(navigator.share){await navigator.share(payload)}else if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(payload.title+'\\n\\n'+payload.text+'\\n'+payload.url);const b=$('#mShare');b.textContent='✓ Copiado';setTimeout(()=>b.textContent='↗ Partilhar',1800)}else{window.prompt('Copia esta ligação para partilhar:',url.toString())}}catch(err){if(err?.name!=='AbortError')console.warn('Sapientia: não foi possível partilhar.',err)}\n});\n$('#mLike').addEventListener('click',e=>{
+$('#mRead').addEventListener('click',e=>{
+ const id=currentMessageId;if(!id)return;
+ if(readIds.has(id))readIds.delete(id);else readIds.add(id);
+ saveReads();const active=readIds.has(id),b=e.currentTarget;
+ b.classList.toggle('is-read',active);b.setAttribute('aria-pressed',String(active));b.textContent=active?'✓ Lida':'○ Marcar como lida';
+});
+$('#mShare').addEventListener('click',async()=>{
+ const x=allMessages().find(m=>m.id===currentMessageId);if(!x)return;
+ const url=new URL(window.location.href);url.search='';url.hash='';url.searchParams.set('ideia',String(x.id));
+ const payload={title:x.title+' — Sapientia',text:x.post+'\
+\
+Uma reflexão da Sapientia.',url:url.toString()};
+ try{if(navigator.share){await navigator.share(payload)}else if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(payload.title+'\
+\
+'+payload.text+'\
+'+payload.url);const b=$('#mShare');b.textContent='✓ Copiado';setTimeout(()=>b.textContent='↗ Partilhar',1800)}else{window.prompt('Copia esta ligação para partilhar:',url.toString())}}catch(err){if(err?.name!=='AbortError')console.warn('Sapientia: não foi possível partilhar.',err)}
+});
+$('#mLike').addEventListener('click',e=>{
  const id=Number(e.currentTarget.dataset.id);if(!id)return;
  if(likedIds.has(id))likedIds.delete(id);else likedIds.add(id);
  saveLikes();const active=likedIds.has(id),like=e.currentTarget;
@@ -247,7 +269,8 @@ $('#search').addEventListener('input',filter);
 
 document.querySelector('[data-home]').addEventListener('click',()=>{$('#search').value='';selectedThemes.clear();likedOnly=false;readOnly=false;filter();window.scrollTo({top:0,behavior:'smooth'})});
 document.querySelector('[data-all]').addEventListener('click',()=>{selectedThemes.clear();likedOnly=false;readOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
-document.querySelector('[data-liked-filter]').addEventListener('click',()=>{likedOnly=!likedOnly;readOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});\ndocument.querySelector('[data-read-filter]').addEventListener('click',()=>{readOnly=!readOnly;likedOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
+document.querySelector('[data-liked-filter]').addEventListener('click',()=>{likedOnly=!likedOnly;readOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
+document.querySelector('[data-read-filter]').addEventListener('click',()=>{readOnly=!readOnly;likedOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
 document.querySelectorAll('[data-theme-filter]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.themeFilter;if(selectedThemes.has(t))selectedThemes.delete(t);else selectedThemes.add(t);filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})}));
 $('#load').addEventListener('click',()=>{shown+=24;render()});
 $('#close').addEventListener('click',()=>$('#modalBg').style.display='none');
@@ -255,6 +278,7 @@ $('#modalBg').addEventListener('click',e=>{if(e.target.id==='modalBg')$('#modalB
 document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{selectedThemes.clear();selectedThemes.add(b.dataset.topic);likedOnly=false;readOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth'})}));
 $('#surprise').addEventListener('click',()=>{const x=messages[Math.floor(Math.random()*messages.length)];open(x.id)});
 filter();
+const sharedIdea=new URLSearchParams(window.location.search).get('ideia');if(sharedIdea&&Number.isFinite(Number(sharedIdea)))open(Number(sharedIdea));
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./service-worker.js").catch(error => {
