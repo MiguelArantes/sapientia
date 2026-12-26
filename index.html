@@ -230,10 +230,22 @@ function filter(){
  filtered=messagesInTimeOrder().filter(x=>(selectedThemes.size===0||selectedThemes.has(x.theme))&&(!likedOnly||likedIds.has(Number(x.id)))&&(!readOnly||readIds.has(Number(x.id)))&&(!unreadOnly||!readIds.has(Number(x.id)))&&(!q||[x.title,x.post,x.theme,x.angle].join(' ').toLocaleLowerCase('pt-PT').includes(q)));
  shown=24;syncMobileNav();render()
 }
-function render(){
- const slice=filtered.slice(0,shown);
- $('#posts').innerHTML=slice.length?slice.map(postHTML).join(''):'<div class="post"><div></div><div class="muted">Não encontrámos mensagens com esses critérios.</div></div>';
- 
+function render(force=false){
+ const items=filtered.slice(0,shown),posts=$('#posts');
+ if(!items.length){posts.innerHTML='<div class="post"><div></div><div class="muted">Não encontrámos mensagens com esses critérios.</div></div>';renderedWindow={start:-1,end:-1};return}
+ const range=feedRange(items);
+ if(!force&&range.start===renderedWindow.start&&range.end===renderedWindow.end)return;
+ posts.querySelectorAll('.post[data-id]').forEach(card=>feedHeights.set(Number(card.dataset.id),card.getBoundingClientRect().height));
+ const oldTop=Number(posts.dataset.topHeight||0);
+ const topHeight=items.slice(0,range.start).reduce((sum,item)=>sum+cardHeight(item),0);
+ const bottomHeight=items.slice(range.end).reduce((sum,item)=>sum+cardHeight(item),0);
+ const slice=items.slice(range.start,range.end);
+ posts.innerHTML=spacer(topHeight,'top')+slice.map(postHTML).join('')+spacer(bottomHeight,'bottom');
+ posts.dataset.topHeight=String(topHeight);renderedWindow=range;
+ posts.querySelectorAll('.post[data-id]').forEach(card=>feedHeights.set(Number(card.dataset.id),card.getBoundingClientRect().height));
+ const measuredTop=items.slice(0,range.start).reduce((sum,item)=>sum+cardHeight(item),0);
+ const delta=measuredTop-topHeight;
+ if(delta){posts.dataset.topHeight=String(measuredTop);posts.querySelector('[data-spacer="top"]').style.height=measuredTop+'px';window.scrollBy(0,delta)}
 }
 function open(id){
  const x=allMessages().find(m=>m.id===id);if(!x)return;
@@ -293,9 +305,15 @@ document.querySelector('[data-liked-filter]').addEventListener('click',()=>{like
 document.querySelector('[data-read-filter]').addEventListener('click',()=>{readOnly=!readOnly;likedOnly=false;unreadOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
 document.querySelector('[data-unread-filter]').addEventListener('click',()=>{unreadOnly=!unreadOnly;readOnly=false;likedOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})});
 document.querySelectorAll('[data-theme-filter]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.themeFilter;if(selectedThemes.has(t))selectedThemes.delete(t);else selectedThemes.add(t);likedOnly=false;readOnly=false;unreadOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth',block:'start'})}));
-let loadingMore=false;
-function loadMoreOnScroll(){if(loadingMore||shown>=filtered.length)return;const remaining=document.documentElement.scrollHeight-(window.scrollY+window.innerHeight);if(remaining<650){loadingMore=true;shown=Math.min(shown+24,filtered.length);render();requestAnimationFrame(()=>{loadingMore=false})}}
+let loadingMore=false,scrollFrame=0;
+function loadMoreOnScroll(){
+ if(scrollFrame)return;scrollFrame=requestAnimationFrame(()=>{scrollFrame=0;render();
+ const posts=$('#posts'),bottom=posts.getBoundingClientRect().bottom;
+ if(!loadingMore&&shown<filtered.length&&bottom-window.innerHeight<1100){loadingMore=true;shown=Math.min(shown+24,filtered.length);render(true);loadingMore=false}
+ });
+}
 window.addEventListener('scroll',loadMoreOnScroll,{passive:true});
+window.addEventListener('resize',()=>render(true),{passive:true});
 $('#close').addEventListener('click',()=>$('#modalBg').style.display='none');
 $('#modalBg').addEventListener('click',e=>{if(e.target.id==='modalBg')$('#modalBg').style.display='none'});
 document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{selectedThemes.clear();selectedThemes.add(b.dataset.topic);likedOnly=false;readOnly=false;unreadOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth'})}));
