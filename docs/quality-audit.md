@@ -45,6 +45,10 @@ Foi feita uma comparação lexical entre textos de temas diferentes. Depois da c
 
 O workflow de GitHub Actions `Sapientia quality checks` foi executado com sucesso na versão actual da branch `main`. A verificação automática confirma contagem, distribuição por tema, IDs únicos e campos essenciais preenchidos. Não executa testes de navegador nem auditoria factual.
 
+## Quarta verificação factual — IDs 1754–1772
+
+Foi verificado um quarto lote de 15 entradas históricas. As afirmações centrais foram confirmadas ou confirmadas com nuance através de arquivos, organismos internacionais, museus e instituições científicas. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 53 entradas verificadas em 263 de História e Descoberta.
+
 ## Auditoria funcional e PWA
 
 A leitura do código confirma que a aplicação:
