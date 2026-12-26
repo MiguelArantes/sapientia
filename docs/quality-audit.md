@@ -29,6 +29,10 @@ A validação estrutural confirmou 638 entradas, IDs únicos e presença dos cam
 
 Foi concluída uma primeira amostra de 16 entradas de História e Descoberta, confrontando as afirmações centrais com fontes institucionais ou académicas. O lote ficou confirmado, com nuances assinaladas para Magna Carta, Revolução de 25 de Abril e história do zero. O registo individual, com ligações e observações, está em [content-sources.md](content-sources.md). Esta amostra não permite extrapolar a confirmação às restantes 247 entradas.
 
+## Segunda verificação factual — IDs 1731–1741
+
+Foi verificado um segundo lote de dez entradas históricas e científicas (IDs 1731–1741; o ID 1734 não existe). As dez afirmações centrais foram confirmadas ou confirmadas com nuance. O registo individual está em [content-sources.md](content-sources.md). Em conjunto com o primeiro lote, são 26 entradas verificadas de 263 entradas de História e Descoberta.
+
 ## Auditoria funcional e PWA
 
 A leitura do código confirma que a aplicação:
