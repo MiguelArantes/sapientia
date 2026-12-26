@@ -17,9 +17,7 @@
 - Separar progressivamente conteúdo, interface e testes.
 
 
-## Novo tema: Evolução
-- [x] Criar o tema Crescimento pessoal e integrá-lo no filtro e na apresentação dos conteúdos
-- [x] Adicionar o primeiro lote de 20 práticas quotidianas
-- [x] Expandir o tema com novas áreas: hábitos, atenção, comunicação, organização pessoal, empatia, pensamento crítico e resiliência
-- [ ] Continuar a diversificar práticas e rever sobreposições
-- [ ] Rever a variedade e evitar sobreposição entre práticas
+## Organização editorial
+- [x] Integrar as 80 reflexões de Evolução nos temas Sabedoria, Resiliência e Comunidade
+- [x] Retirar Evolução como separador autónomo, preservando todos os conteúdos
+- [ ] Rever a distribuição temática e evitar sobreposições nos próximos lotes
