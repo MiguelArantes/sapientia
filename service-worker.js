@@ -1,10 +1,11 @@
-const CACHE_NAME = "sapientia-v37";
+const CACHE_NAME = "sapientia-v38";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./assets/icons/icon-192.svg",
-  "./assets/icons/icon-512.svg"
+  "./assets/icons/icon-512.svg",
+  "./assets/icons/share-preview.svg"
 ];
 
 self.addEventListener("install", event => {
