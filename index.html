@@ -213,7 +213,9 @@ function open(id){
  $('#mAction').textContent=x.action;
  $('#modalBg').style.display='flex'
 }
-$('#dailyOpen').addEventListener('click',e=>open(Number(e.currentTarget.dataset.id)));\nrenderDailyIdea();\n$('#posts').addEventListener('click',e=>{
+$('#dailyOpen').addEventListener('click',e=>open(Number(e.currentTarget.dataset.id)));
+renderDailyIdea();
+$('#posts').addEventListener('click',e=>{
  const card=e.target.closest('.post[data-id]');
  if(card)open(+card.dataset.id)
 });
