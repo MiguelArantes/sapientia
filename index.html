@@ -33,9 +33,11 @@
 .post{padding:17px 19px 12px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:42px 1fr;gap:12px;transition:background .15s}.post:hover{background:#171b26}.post-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px}.post-name{font-weight:850}.verified{color:var(--accent);font-size:13px}.post-handle,.post-time{color:var(--muted);font-size:12px}.post-tag{margin-left:auto;color:var(--muted);font-size:10px;border:1px solid var(--line);border-radius:20px;padding:3px 8px}
 .post-body{white-space:pre-line;font-size:15px;line-height:1.62;margin:9px 0 12px;color:#e8edf5}.post-question{border-left:2px solid var(--accent);padding:8px 11px;margin:10px 0;color:#c4d0df;background:#1b2230;border-radius:0 9px 9px 0;font-size:13px;line-height:1.5}.post-actions{display:flex;justify-content:space-between;max-width:410px;color:var(--muted);padding:3px 0 0}.action{border:0;background:none;color:inherit;cursor:pointer;padding:6px 7px;border-radius:9px;font:inherit;font-size:12px}.action:hover{color:var(--accent);background:#252d3b}.action.liked{color:#f28fb6}.action.saved{color:var(--accent)}
 .load{display:block;margin:20px auto 35px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);padding:11px 20px;border-radius:25px;font-weight:750;cursor:pointer}
-.right{padding:24px 0}.widget{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:16px;margin-bottom:14px}.widget h3{font-size:15px;margin:0 0 13px}.big{font-size:28px;font-weight:900;color:var(--accent)}.muted{font-size:12px;line-height:1.5;color:var(--muted)}.topic{display:block;padding:10px 0;border-top:1px solid var(--line);font-size:12px;color:#dce4f0;cursor:pointer}.topic:hover{color:var(--accent)}.right button{cursor:pointer}
-.modal-bg{display:none;position:fixed;inset:0;background:#07090fdc;z-index:8;align-items:center;justify-content:center;padding:16px}.modal{width:min(560px,100%);background:#1b2130;border:1px solid #394356;border-radius:20px;padding:22px}.modal h2{margin:0 0 10px;font-size:22px}.modal p{color:#d8dfeb;line-height:1.6}.modal .close{float:right;background:none;color:var(--muted);border:0;font-size:20px;cursor:pointer}
+.right{padding:24px 0}.widget{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:16px;margin-bottom:14px}.widget h3{font-size:15px;margin:0 0 13px}.big{font-size:28px;font-weight:900;color:var(--accent)}.muted{font-size:12px;line-height:1.5;color:var(--muted)}.topic{display:block;width:100%;padding:10px 0;border:0;border-top:1px solid var(--line);background:transparent;text-align:left;font:inherit;font-size:12px;color:#dce4f0;cursor:pointer}.topic:hover{color:var(--accent)}.right button{cursor:pointer}
+.modal-bg{display:none;position:fixed;inset:0;background:#07090fdc;z-index:8;align-items:center;justify-content:center;padding:16px}.modal{width:min(560px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;background:#1b2130;border:1px solid #394356;border-radius:20px;padding:22px}.modal h2{margin:0 0 10px;font-size:22px}.modal p{color:#d8dfeb;line-height:1.6}.modal .close{float:right;background:none;color:var(--muted);border:0;font-size:20px;cursor:pointer}
 footer{padding:20px;color:#727d91;font-size:10px;line-height:1.5}
+:focus-visible{outline:2px solid #c8ff63;outline-offset:3px}
+body.modal-open{overflow:hidden}
 @media(max-width:900px){.layout{grid-template-columns:74px minmax(0,620px);justify-content:center}.left{padding:24px 4px}.brand{font-size:0;text-align:center}.brand:after{content:"S";font-size:23px;color:var(--accent)}.nav a{justify-content:center;font-size:0;padding:13px 5px}.nav b{font-size:21px}.nav .navtext{display:none}.left-note,.right{display:none}}
 @media(max-width:600px){.layout{display:block;padding:0}.left{position:fixed;z-index:5;top:auto;bottom:0;left:0;right:0;width:100%;height:58px;padding:4px 12px;background:#121722;border-right:0;border-top:1px solid var(--line)}.brand,.left-note{display:none}.nav{display:flex;justify-content:space-around}.nav a{margin:0;padding:9px 12px}.center{border:0;padding-bottom:58px}.topbar{padding:13px 16px}.composer{padding:15px 16px}.post{padding:15px 15px 11px;gap:10px}.feed-tools{padding:10px 12px}.post-body{font-size:14px}.avatar{width:38px;height:38px;flex-basis:38px}}
 
@@ -139,13 +141,13 @@ footer{padding:25px 20px}
   </div>
   <div class="daily-orbit" aria-hidden="true"><span>✦</span></div>
 </section>
-<div class="feed-tools" id="feed"><input id="search" placeholder="Pesquisar no feed…"></div>
+<div class="feed-tools" id="feed"><input id="search" type="search" aria-label="Pesquisar reflexões" placeholder="Pesquisar no feed…"></div>
 <div id="posts"></div>
 <footer id="sobre">Sapientia · Ideias que ficam contigo.</footer>
 </main>
 <aside class="right">
-<div class="widget"><h3>O universo Sapientia</h3><div class="big">426</div><div class="muted">ideias à tua espera</div></div>
-<div class="widget"><h3>Encontra o teu mood</h3><span class="topic" data-topic="Sabedoria">✦ Sabedoria</span><span class="topic" data-topic="Comunidade">♡ Comunidade</span><span class="topic" data-topic="Resiliência">↗ Resiliência</span></div>
+<div class="widget"><h3>O universo Sapientia</h3><div class="big">638</div><div class="muted">ideias à tua espera</div></div>
+<div class="widget"><h3>Encontra o teu mood</h3><button class="topic" type="button" data-topic="Sabedoria">✦ Sabedoria</button><button class="topic" type="button" data-topic="Comunidade">♡ Comunidade</button><button class="topic" type="button" data-topic="Resiliência">↗ Resiliência</button><button class="topic" type="button" data-topic="História">▤ História</button><button class="topic" type="button" data-topic="Descoberta">⌕ Descoberta</button></div>
 <div class="widget"><h3>✨ Pausa para pensar</h3><p class="muted" id="dailyText">Não precisas de mudar tudo hoje. Uma escolha consciente já é um começo.</p><button class="action" id="surprise">Outra ideia ↗</button></div>
 <div class="widget"><h3>Mais do que scroll</h3><p class="muted">Menos ruído. Mais sentido. Pequenas leituras que podem mudar a forma como olhas para o mundo.</p></div>
 </aside>
@@ -162,7 +164,7 @@ footer{padding:25px 20px}
   <button class="mobile-filter" type="button" data-read-filter aria-label="Mostrar reflexões lidas" title="Lidas"><b>✓</b><span>Lidas</span></button>
   <button class="mobile-filter" type="button" data-unread-filter aria-label="Mostrar reflexões não lidas" title="Não lidas"><b>◷</b><span>Não lidas</span></button>
 </nav>
-<div class="modal-bg" id="modalBg"><article class="modal"><button class="close" id="close">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action"><div class="detail-label">UM EXEMPLO REAL</div><p id="mExample"></p></div><div class="detail-action"><div class="detail-label">LEVA PARA A VIDA</div><p id="mAction"></p></div><div class="detail-controls">
+<div class="modal-bg" id="modalBg" aria-hidden="true"><article class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1"><button class="close" id="close" type="button" aria-label="Fechar reflexão">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action"><div class="detail-label">UM EXEMPLO REAL</div><p id="mExample"></p></div><div class="detail-action"><div class="detail-label">LEVA PARA A VIDA</div><p id="mAction"></p></div><div class="detail-controls">
 <button class="stash-like" id="mLike" type="button" aria-label="Gosto" aria-pressed="false" title="Gosto">♡ Gosto</button>
 <button class="detail-share" id="mShare" type="button" aria-label="Partilhar reflexão" title="Partilhar">↗ Partilhar</button>
 </div></article></div>
@@ -202,6 +204,7 @@ function renderDailyIdea(){
  $('#dailyTitle').textContent=x.title;
  $('#dailyPost').textContent=x.post;
  $('#dailyQuestion').textContent=x.question;
+ $('#dailyText').textContent=x.takeaway;
  $('#dailyOpen').dataset.id=String(x.id);
 }
 function postHTML(x){
@@ -223,6 +226,7 @@ try{readIds=new Set(JSON.parse(localStorage.getItem(readKey)||'[]').map(Number))
 let readOnly=false;
 let unreadOnly=false;
 let currentMessageId=null;
+let lastFocusedElement=null;
 function saveReads(){try{localStorage.setItem(readKey,JSON.stringify([...readIds]))}catch(e){console.warn('Sapientia: não foi possível guardar as leituras neste dispositivo.',e)}}
 let likedIds=new Set();
 try{likedIds=new Set(JSON.parse(localStorage.getItem(likedKey)||'[]').map(Number))}catch(e){likedIds=new Set()}
@@ -239,7 +243,7 @@ function filter(){
  const q=$('#search').value.toLocaleLowerCase('pt-PT');
  const hasFilters=selectedThemes.size>0||likedOnly||readOnly||unreadOnly||Boolean(q);
  $('.daily-hero').hidden=hasFilters;
- filtered=messagesInTimeOrder().filter(x=>(selectedThemes.size===0||selectedThemes.has(x.theme))&&(!likedOnly||likedIds.has(Number(x.id)))&&(!readOnly||readIds.has(Number(x.id)))&&(!unreadOnly||!readIds.has(Number(x.id)))&&(!q||[x.title,x.post,x.theme,x.angle].join(' ').toLocaleLowerCase('pt-PT').includes(q)));
+ filtered=messagesInTimeOrder().filter(x=>(selectedThemes.size===0||selectedThemes.has(x.theme))&&(!likedOnly||likedIds.has(Number(x.id)))&&(!readOnly||readIds.has(Number(x.id)))&&(!unreadOnly||!readIds.has(Number(x.id)))&&(!q||[x.title,x.post,x.theme,x.angle,x.question,x.example,x.action,x.takeaway].join(' ').toLocaleLowerCase('pt-PT').includes(q)));
  shown=24;syncMobileNav();render(true)
 }
 function render(){
@@ -250,6 +254,7 @@ function render(){
 function open(id){
  const x=allMessages().find(m=>m.id===id);if(!x)return;
  currentMessageId=Number(id);
+ lastFocusedElement=document.activeElement;
  const liked=likedIds.has(currentMessageId),likeButton=$('#mLike');
  likeButton.classList.toggle('liked',liked);likeButton.setAttribute('aria-pressed',String(liked));likeButton.textContent=liked?'♥ Gostei':'♡ Gosto';likeButton.dataset.id=String(currentMessageId);
  $('#mTitle').textContent=x.title;
@@ -258,7 +263,10 @@ function open(id){
  $('#mExample').textContent=x.example;
  $('#mAction').textContent=x.action;
  $('#modalBg').style.display='flex';
+ $('#modalBg').setAttribute('aria-hidden','false');
+ document.body.classList.add('modal-open');
  const modal=$('.modal');modal.scrollTop=0;
+ $('#close').focus();
  requestAnimationFrame(()=>{if(modal.scrollHeight<=modal.clientHeight+2)markCurrentAsRead()});
 }
 function markCurrentAsRead(){
@@ -312,8 +320,25 @@ function loadMoreOnScroll(){
  });
 }
 window.addEventListener('scroll',loadMoreOnScroll,{passive:true});
-$('#close').addEventListener('click',()=>$('#modalBg').style.display='none');
-$('#modalBg').addEventListener('click',e=>{if(e.target.id==='modalBg')$('#modalBg').style.display='none'});
+function closeModal(){
+ $('#modalBg').style.display='none';
+ $('#modalBg').setAttribute('aria-hidden','true');
+ document.body.classList.remove('modal-open');
+ if(lastFocusedElement&&typeof lastFocusedElement.focus==='function')lastFocusedElement.focus();
+}
+$('#close').addEventListener('click',closeModal);
+$('#modalBg').addEventListener('click',e=>{if(e.target.id==='modalBg')closeModal()});
+document.addEventListener('keydown',e=>{
+ if($('#modalBg').style.display!=='flex')return;
+ if(e.key==='Escape'){e.preventDefault();closeModal();return}
+ if(e.key==='Tab'){
+  const focusable=[...$('.modal').querySelectorAll('button:not([disabled]),a[href],input:not([disabled]),[tabindex]:not([tabindex="-1"])')];
+  if(!focusable.length)return;
+  const first=focusable[0],last=focusable[focusable.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+ }
+});
 document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{selectedThemes.clear();selectedThemes.add(b.dataset.topic);likedOnly=false;readOnly=false;unreadOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth'})}));
 $('#surprise').addEventListener('click',()=>{const x=messages[Math.floor(Math.random()*messages.length)];open(x.id)});
 filter();
