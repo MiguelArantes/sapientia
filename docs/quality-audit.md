@@ -25,6 +25,10 @@ A validação estrutural confirmou 638 entradas, IDs únicos e presença dos cam
 4. **Reflexões do Novo Testamento.** Existem 225 entradas identificadas como `source_testament: "Novo"`. A validação estrutural não confirma a correspondência teológica e textual de cada reflexão com a passagem indicada.
 5. **Conteúdo original de prática.** As restantes 150 entradas de Sabedoria, Comunidade e Resiliência devem ser revistas quanto a clareza, limites, aplicabilidade e ausência de generalizações apresentadas como regras universais.
 
+## Primeira verificação factual — IDs 1715–1730
+
+Foi concluída uma primeira amostra de 16 entradas de História e Descoberta, confrontando as afirmações centrais com fontes institucionais ou académicas. O lote ficou confirmado, com nuances assinaladas para Magna Carta, Revolução de 25 de Abril e história do zero. O registo individual, com ligações e observações, está em [content-sources.md](content-sources.md). Esta amostra não permite extrapolar a confirmação às restantes 247 entradas.
+
 ## Auditoria funcional e PWA
 
 A leitura do código confirma que a aplicação:
