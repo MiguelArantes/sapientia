@@ -33,6 +33,10 @@ Foi concluída uma primeira amostra de 16 entradas de História e Descoberta, co
 
 Foi verificado um segundo lote de dez entradas históricas e científicas (IDs 1731–1741; o ID 1734 não existe). As dez afirmações centrais foram confirmadas ou confirmadas com nuance. O registo individual está em [content-sources.md](content-sources.md). Em conjunto com o primeiro lote, são 26 entradas verificadas de 263 entradas de História e Descoberta.
 
+## Terceira verificação factual — IDs 1742–1753
+
+Foi verificado um terceiro lote de 12 entradas de Descoberta. As afirmações centrais foram confirmadas com fontes institucionais ou científicas, incluindo NINDS, APA, Smithsonian, NIH, NIDCD, NASA e IPCC. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 38 entradas verificadas em 263 de História e Descoberta.
+
 ## Auditoria funcional e PWA
 
 A leitura do código confirma que a aplicação:
