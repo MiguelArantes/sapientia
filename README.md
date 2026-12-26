@@ -44,3 +44,17 @@ Ver:
 ## Licença
 
 Código disponibilizado sob licença MIT. O conteúdo editorial da Sapientia não deve ser republicado ou reutilizado separadamente sem autorização.
+
+## Qualidade e auditorias
+
+- [Estado das auditorias](docs/quality-audit.md)
+- [Registo de fontes e verificações factuais](docs/content-sources.md)
+- [Roteiro de validação](docs/roadmap.md)
+
+Executar localmente a validação estrutural dos conteúdos:
+
+```bash
+node scripts/validate-content.mjs
+```
+
+O GitHub Actions executa esta validação em cada push para `main` e em pull requests. O teste confirma estrutura, campos obrigatórios, IDs e distribuição por tema; não substitui a verificação factual das fontes nem os testes em dispositivos reais.
