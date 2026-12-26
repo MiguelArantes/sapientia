@@ -37,6 +37,14 @@ Foi verificado um segundo lote de dez entradas históricas e científicas (IDs 1
 
 Foi verificado um terceiro lote de 12 entradas de Descoberta. As afirmações centrais foram confirmadas com fontes institucionais ou científicas, incluindo NINDS, APA, Smithsonian, NIH, NIDCD, NASA e IPCC. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 38 entradas verificadas em 263 de História e Descoberta.
 
+## Coerência transversal — primeira passagem automática
+
+Foi feita uma comparação lexical entre textos de temas diferentes. Depois da correcção do ID 1443, não foram encontrados títulos duplicados nem pares de textos com semelhança lexical elevada nesta primeira varredura. Isto reduz a probabilidade de duplicações evidentes, mas não substitui a leitura humana: ideias semelhantes podem ser expressas com vocabulário diferente.
+
+## Validação contínua
+
+O workflow de GitHub Actions `Sapientia quality checks` foi executado com sucesso na versão actual da branch `main`. A verificação automática confirma contagem, distribuição por tema, IDs únicos e campos essenciais preenchidos. Não executa testes de navegador nem auditoria factual.
+
 ## Auditoria funcional e PWA
 
 A leitura do código confirma que a aplicação:
