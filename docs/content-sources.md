@@ -259,3 +259,23 @@ Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 
 | 1741 | Protocolo de Montreal | [UNEP — About the Montreal Protocol](https://www.unep.org/ozonaction/index.php/who-we-are/about-montreal-protocol); [UNEP Ozone Secretariat](https://ozone.unep.org/treaties/montreal-protocol) | Confirmado; adoptado em 16 de Setembro de 1987 e orientado para eliminar gradualmente substâncias que destroem a camada de ozono. |
 
 **Resultado do lote:** 10/10 afirmações centrais confirmadas ou confirmadas com nuance. O ID 1734 não existe no conjunto de dados e não foi tratado como entrada.
+
+
+## Verificação individual — terceiro lote (IDs 1742–1753)
+
+| ID | Tema / assunto | Fonte consultada | Resultado |
+|---:|---|---|---|
+| 1742 | Actividade cerebral durante o sono | [NINDS — Understanding Sleep](https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep) | Confirmado; o cérebro e o corpo mantêm actividade e o sono participa em funções relacionadas com aprendizagem e memória. |
+| 1743 | Memória reconstrutiva | [APA Dictionary — Reconstructive memory](https://dictionary.apa.org/reconstructive-memory) | Confirmado; recordar envolve reconstruir uma experiência parcialmente armazenada, usando conhecimento e esquemas. |
+| 1744 | Dança das abelhas | [University of Sussex — The Waggle Dance](https://www.sussex.ac.uk/lasi/resources/factsandquotes/beepoems/waggledance) | Confirmado no essencial; a dança comunica direcção e distância aproximada de alimento, usando a posição do Sol como referência. |
+| 1745 | Ecolocalização dos morcegos | [Smithsonian Institution — Bat Facts](https://www.si.edu/spotlight/bats/batfacts) | Confirmado; espécies insectívoras usam sons ultrassónicos e ecos para localizar presas. |
+| 1746 | Vértebras cervicais das girafas | [San Diego Zoo — Giraffe](https://animals.sandiegozoo.org/animals/giraffe) | Confirmado; sete vértebras cervicais, alongadas em comparação com as humanas. |
+| 1747 | Regeneração do axolote | [NIH — The Amazing Axolotl](https://research.nih.gov/about-orip/research-highlights/amazing-axolotl-valuable-model-regenerative-medicine) | Confirmado; regenera membros e outros tecidos; a entrada evita extrapolar directamente para medicina humana. |
+| 1748 | Capsaicina e sensação de picante | [PubMed Central — Capsaicin and TRPV1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4738735/) | Confirmado; a capsaicina activa receptores TRPV1 ligados à sensação de calor/ardor, não um receptor gustativo básico. |
+| 1749 | Sistema vestibular e equilíbrio | [NIDCD — Balance Disorders](https://www.nidcd.nih.gov/health/balance-disorders) | Confirmado; o ouvido interno contribui para orientação e equilíbrio em articulação com visão e informação músculo-esquelética. |
+| 1750 | Arco-íris circular | [NASA — A Full Circle Rainbow over Norway](https://science.nasa.gov/image-article/apod-2022-december-27-a-full-circle-rainbow-over-norway/) | Confirmado; o arco é parte de um círculo e o centro geométrico está na direcção oposta ao Sol. |
+| 1751 | Queda livre em órbita | [NASA — What Is Microgravity?](https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/) | Confirmado; estação, astronautas e objectos caem juntos enquanto percorrem a órbita. |
+| 1752 | Gravidade lunar | [NASA — Moon facts](https://science.nasa.gov/moon/facts/); [NASA Glenn — Moon](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/moon/) | Confirmado; cerca de 1,62 m/s², aproximadamente 0,165 da gravidade terrestre. |
+| 1753 | Calor absorvido pelos oceanos | [IPCC — Special Report on the Ocean and Cryosphere, Summary for Policymakers](https://www.ipcc.ch/site/assets/uploads/sites/3/2019/12/SROCC_FullReport_FINAL.pdf) | Confirmado; o oceano absorveu mais de 90% do excesso de calor no sistema climático, segundo o relatório citado. |
+
+**Resultado do lote:** 12/12 afirmações centrais confirmadas. A verificação não avalia se todas as analogias e perguntas são as melhores escolhas editoriais; essa revisão é feita separadamente.
