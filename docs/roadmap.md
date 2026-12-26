@@ -14,6 +14,7 @@
 - [x] Primeira validação estrutural automatizada dos 638 conteúdos
 - [x] Correcção de uma entrada com pergunta, acção e exemplo desalinhados
 - [x] Respeito pela preferência do sistema por movimento reduzido
+- [x] Ícone PNG dedicado para ecrã inicial iOS e incluído na cache PWA
 
 ## Auditorias e validação pendentes
 - [ ] Verificar individualmente as afirmações e fontes das 147 entradas de História
@@ -24,7 +25,8 @@
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
 - [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas
 - [ ] Testar pesquisa, filtros, partilha, leitura e selecção da Ideia do Dia em navegadores reais
-- [ ] Rever a apresentação pública, onboarding e metadados de partilha
+- [ ] Rever a apresentação pública e onboarding
+- [ ] Substituir a imagem de partilha SVG por PNG/JPEG e testar pré-visualizações em redes sociais e mensagens
 
 ## Evolução técnica
 - [ ] Separar progressivamente conteúdo, interface e lógica para facilitar manutenção e testes
