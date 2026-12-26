@@ -49,6 +49,13 @@ O workflow de GitHub Actions `Sapientia quality checks` foi executado com sucess
 
 Foi verificado um quarto lote de 15 entradas históricas. As afirmações centrais foram confirmadas ou confirmadas com nuance através de arquivos, organismos internacionais, museus e instituições científicas. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 53 entradas verificadas em 263 de História e Descoberta.
 
+## Identidade, acessibilidade e PWA — correcções aplicadas
+
+- Cor de tema do navegador e cores de fundo do manifesto PWA alinhadas com a interface.
+- Regra CSS para respeitar a preferência `prefers-reduced-motion`.
+- Ícone PNG de 180 × 180 dedicado ao ecrã inicial iOS; a referência `apple-touch-icon` foi actualizada e o ficheiro incluído na cache do service worker (versão v51).
+- A imagem Open Graph/Twitter continua em SVG. A compatibilidade das pré-visualizações deve ser testada; recomenda-se disponibilizar também PNG/JPEG.
+
 ## Auditoria funcional e PWA
 
 A leitura do código confirma que a aplicação:
