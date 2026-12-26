@@ -33,7 +33,7 @@ A versão em revisão inclui 638 conteúdos distribuídos por cinco temas:
 
 ## Desenvolvimento
 
-É uma aplicação estática, sem contas, servidor de utilizadores ou sincronização entre dispositivos. O conteúdo e a interface estão em `index.html`; o manifesto e o service worker asseguram a experiência PWA.
+É uma aplicação estática, sem contas, servidor de utilizadores ou sincronização entre dispositivos. Os gostos e as leituras ficam guardados localmente no navegador e não acompanham o utilizador para outro dispositivo. O conteúdo e a interface estão em `index.html`; o manifesto e o service worker asseguram a experiência PWA.
 
 Ver:
 - [Visão](docs/vision.md)
