@@ -1,8 +1,8 @@
-# SAPIENTIA
+# Sapientia
 
 **Ideias para pensar melhor.**
 
-A SAPIENTIA é uma aplicação de leitura e descoberta de reflexões breves, organizada num feed contínuo. A experiência pública é secular e acessível; o trabalho editorial mantém referências de origem apenas para verificação interna.
+A Sapientia é uma aplicação de leitura e descoberta de reflexões breves, organizada num feed contínuo. A experiência pública é secular e acessível; o trabalho editorial mantém referências de origem apenas para verificação interna.
 
 ## Experimentar
 
@@ -44,4 +44,4 @@ Ver:
 
 ## Licença
 
-Código disponibilizado sob licença MIT. O conteúdo editorial da SAPIENTIA não deve ser republicado ou reutilizado separadamente sem autorização.
+Código disponibilizado sob licença MIT. O conteúdo editorial da Sapientia não deve ser republicado ou reutilizado separadamente sem autorização.
