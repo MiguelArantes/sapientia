@@ -24,7 +24,7 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 426 conteúdos distribuídos por seis temas:
+A versão em revisão inclui 466 conteúdos distribuídos por seis temas:
 - Ideias e Perspectivas
 - Entre Pessoas
 - Força e Caminho
