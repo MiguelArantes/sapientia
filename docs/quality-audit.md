@@ -1,0 +1,65 @@
+# Auditoria de qualidade — Sapientia
+
+**Estado:** primeira passagem concluída; auditorias de conteúdo, dispositivos e utilização real continuam abertas.
+
+## Âmbito verificado
+
+Foi inspeccionado o conteúdo de `index.html` na branch `main`, bem como o manifesto PWA, o service worker e a documentação existente.
+
+| Tema | Entradas |
+|---|---:|
+| Sabedoria | 116 |
+| Comunidade | 143 |
+| Resiliência | 116 |
+| História | 147 |
+| Descoberta | 116 |
+| **Total** | **638** |
+
+A validação estrutural confirmou 638 entradas, IDs únicos e presença dos campos essenciais: título, tema, texto, pergunta, acção, síntese, exemplo e origem.
+
+## Achados da primeira passagem
+
+1. **Desalinhamento editorial na entrada 1443.** A reflexão abordava compaixão, mas a pergunta, a acção e o exemplo eram sobre verificação de notícias. A entrada foi corrigida para recuperar a coerência entre texto, pergunta, acção, exemplo e origem.
+2. **Título repetido entre temas.** O título anterior da entrada 1443 também existia na entrada 1457, em Comunidade. A entrada 1443 recebeu um título distinto.
+3. **Rastreabilidade das fontes.** As 147 entradas de História e as 116 de Descoberta identificam instituições ou obras no campo `origin`, mas a documentação de fontes é sobretudo uma lista de instituições e temas, não um registo individual com URL, página e afirmação sustentada para cada entrada. A presença de uma instituição não prova, por si só, que a formulação específica esteja confirmada.
+4. **Reflexões do Novo Testamento.** Existem 225 entradas identificadas como `source_testament: "Novo"`. A validação estrutural não confirma a correspondência teológica e textual de cada reflexão com a passagem indicada.
+5. **Conteúdo original de prática.** As restantes 150 entradas de Sabedoria, Comunidade e Resiliência devem ser revistas quanto a clareza, limites, aplicabilidade e ausência de generalizações apresentadas como regras universais.
+
+## Auditoria funcional e PWA
+
+A leitura do código confirma que a aplicação:
+- funciona sem backend e sem contas;
+- guarda gostos e leituras em `localStorage`, no dispositivo e navegador;
+- apresenta uma Ideia do Dia determinística por data local;
+- permite pesquisa, filtros, partilha por ligação e leitura detalhada;
+- usa um service worker com cache da estrutura essencial e fallback offline após uma primeira visita online.
+
+Foi acrescentada uma regra CSS para respeitar `prefers-reduced-motion`.
+
+**Ainda não foi possível certificar** instalação, cache offline, partilha nativa, acessibilidade com leitores de ecrã ou comportamento em dispositivos físicos. A inspecção do código não substitui testes reais nos navegadores e sistemas operativos de destino.
+
+## Critérios para fechar as auditorias
+
+### Conteúdo e fontes
+- Cada afirmação factual deve ter uma fonte identificável e consultável.
+- A fonte deve sustentar a afirmação concreta, não apenas o tema geral.
+- Datas, números, causalidade e afirmações de prioridade devem ser confirmados.
+- Distinguir consenso, hipótese, interpretação e simplificação.
+- Pergunta, acção, exemplo e síntese devem corresponder à ideia central.
+
+### Coerência editorial
+- Procurar repetição de ideias, não apenas títulos iguais.
+- Preservar diferenças legítimas entre temas.
+- Evitar moralizações forçadas e fórmulas genéricas.
+- Não confundir persistência com obrigação de suportar dano, nem compaixão com ausência de limites.
+
+### Produto e tecnologia
+- Testar os fluxos principais com teclado e leitor de ecrã.
+- Verificar contraste, foco, semântica e movimento reduzido.
+- Testar instalação e actualização PWA, primeira visita, modo offline e recuperação após falhas.
+- Testar ligações partilhadas, pesquisa, filtros, gostos e leituras em Android, iOS e desktop.
+- Manter as limitações de armazenamento local explícitas.
+
+## Regra de comunicação
+
+A Sapientia só deve ser descrita como factualmente auditada quando as afirmações e as fontes das entradas relevantes tiverem sido verificadas individualmente. A validação estrutural e a revisão editorial são etapas necessárias, mas diferentes.
