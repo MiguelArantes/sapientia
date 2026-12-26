@@ -215,3 +215,29 @@ O objectivo é que cada entrada proponha uma acção concreta, pequena e possív
 
 Este lote alarga o tema para além da conversa informal, incluindo autoconhecimento, inteligência emocional, pensamento crítico, atenção, hábitos, organização, assertividade, empatia, cooperação, resiliência e aprendizagem contínua. São propostas editoriais originais da SAPIENTIA, com acções pequenas e experimentáveis no quotidiano; não são apresentadas como aconselhamento clínico.
 
+
+
+## Verificação individual — primeiro lote (IDs 1715–1730)
+
+Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 entradas com fontes institucionais ou académicas. A verificação abaixo confirma o núcleo factual descrito, não transforma automaticamente cada interpretação ou aplicação prática numa conclusão da fonte.
+
+| ID | Tema / assunto | Fonte consultada | Resultado |
+|---:|---|---|---|
+| 1715 | Magna Carta | [The National Archives](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/); [UK Parliament](https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/) | Confirmado; manter a ressalva de que não criou a democracia moderna nem se destinava a direitos universais. |
+| 1716 | Imprensa de tipos móveis | [University of Cambridge — Print and the material book](https://www.cai.cam.ac.uk/discover/library/online-exhibitions/print-and-material-book); [Cambridge University Library — Gutenberg Bible](https://www.50treasures.divinity.cam.ac.uk/treasure/gutenberg-bible/) | Confirmado; a entrada já reconhece tecnologias de impressão anteriores na Ásia. |
+| 1717 | Vacinação e erradicação da varíola | [OMS — Smallpox](https://www.who.int/emergencies/situations/smallpox) | Confirmado; a OMS certificou a erradicação em 1980 e identifica 1977 como último caso natural conhecido. |
+| 1718 | Revolução de 25 de Abril | [Assembleia da República — 25 de Abril](https://www.parlamento.pt/Paginas/2023/abril/25-de-Abril-2023.aspx); [Centro de Documentação 25 de Abril — cronologia](https://cd25a.uc.pt/pt/page/1496) | Confirmado no essencial; preservar a distinção entre o golpe militar, a revolução e o processo posterior de democratização e descolonização. |
+| 1719 | Origem da World Wide Web | [CERN — The birth of the Web](https://home.cern/science/computing/the-birth-of-the-web) | Confirmado; proposta em 1989 no CERN para facilitar a partilha de informação entre investigadores. |
+| 1720 | Declaração Universal dos Direitos Humanos | [Nações Unidas](https://www.un.org/en/about-us/universal-declaration-of-human-rights) | Confirmado; adoptada em 10 de Dezembro de 1948; não é, por si só, um tratado. |
+| 1721 | Abertura do Muro de Berlim | [Berlin Wall Foundation](https://www.stiftung-berliner-mauer.de/en/topics/berlin-wall/); [Berlin.de](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html) | Confirmado; abertura em 9 de Novembro de 1989 e reunificação alemã em 1990. |
+| 1722 | Três corações dos polvos | [Smithsonian Magazine — Octopuses](https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/) | Confirmado; dois corações associados às brânquias e um à circulação para o corpo; a fonte também descreve o sangue azulado. |
+| 1723 | Som no vácuo | [NASA — Anatomy of an Electromagnetic Wave](https://science.nasa.gov/ems/02_anatomy/) | Confirmado; o som é uma onda mecânica e precisa de um meio material. |
+| 1724 | Tempo de viagem da luz solar | [NASA — What Is a Light-Day](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) | Confirmado; cerca de 8 minutos e 20 segundos. |
+| 1725 | Densidade do gelo | [US Geological Survey — Water Density](https://www.usgs.gov/water-science-school/science/water-density) | Confirmado; a estrutura do gelo torna-o menos denso do que a água líquida. |
+| 1726 | Antártida como deserto polar | [British Antarctic Survey — Antarctic factsheet](https://www.bas.ac.uk/about/education-and-schools/antarctic-factsheet/) | Confirmado; a classificação baseia-se na baixa precipitação, não na temperatura. |
+| 1727 | Afastamento da Lua | [NASA — Laser Beams Reflected Between Earth and Moon](https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/) | Confirmado; cerca de 3,8 cm por ano, medidos por laser. |
+| 1728 | Parentesco evolutivo dos fungos | [Kew — What are fungi?](https://www.kew.org/sites/default/files/2020-02/What-are-fungi-infographic-KS2.pdf) | Confirmado; fungos partilham um antepassado comum mais recente com animais do que com plantas. |
+| 1729 | História do zero | [MacTutor History of Mathematics — A history of Zero](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/) | Confirmado com nuance; o desenvolvimento ocorreu em várias tradições, com papel decisivo da matemática indiana. |
+| 1730 | Limites da democracia ateniense | [Encyclopaedia Britannica — Athenian democracy](https://www.britannica.com/topic/Athenian-democracy) | Confirmado no essencial; a participação política estava limitada aos cidadãos homens adultos. |
+
+**Resultado do lote:** 16/16 afirmações centrais confirmadas ou confirmadas com nuance. Não foram encontradas razões para alterar o texto factual destas entradas nesta passagem. A verificação deve ser repetida se forem acrescentadas afirmações, datas ou números.
