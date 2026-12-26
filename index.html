@@ -187,7 +187,7 @@ function postHTML(x){
  const readMark=readIds.has(Number(x.id))?'<div class="stash-read-mark">✓ Lida</div>':'';
  return `<article class="post stash ${skin}" data-id="${x.id}" role="button" tabindex="0" aria-label="Abrir reflexão: ${esc(x.title)}">
    <div class="stash-top"><span class="stash-icon">${themes[x.theme]||'✦'}</span><span class="post-tag">${esc(x.theme)}</span><span class="stash-mark">✦</span></div>
-   <div class="stash-content"><h2>${esc(x.title||'Uma ideia para pensar')}</h2><div class="post-body">${esc(preview)}</div></div>
+   <div class="stash-content"><h2>${esc(x.title||'Uma ideia para pensar')}</h2><div class="post-body">${esc(preview)}</div></div>${readMark}
  </article>`
 }
 const selectedThemes=new Set();
@@ -204,7 +204,7 @@ let likedOnly=false;
 function saveLikes(){try{localStorage.setItem(likedKey,JSON.stringify([...likedIds]))}catch(e){console.warn('Sapientia: não foi possível guardar os gostos neste dispositivo.',e)}}
 function syncMobileNav(){
  document.querySelectorAll('[data-theme-filter]').forEach(b=>b.classList.toggle('active',selectedThemes.has(b.dataset.themeFilter)));
- document.querySelector('[data-all]').classList.toggle('active',selectedThemes.size===0&&!likedOnly);
+ document.querySelector('[data-all]').classList.toggle('active',selectedThemes.size===0&&!likedOnly&&!readOnly);
  document.querySelector('[data-liked-filter]').classList.toggle('active',likedOnly);
  document.querySelector('[data-read-filter]').classList.toggle('active',readOnly);
 }
