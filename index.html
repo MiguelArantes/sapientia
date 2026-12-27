@@ -1,26 +1,28 @@
 <!doctype html>
-<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100f1b"><meta name="description" content="Reflexões breves para pensar melhor, questionar ideias e encontrar novas perspectivas."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icons/icon-192.svg?v=38" type="image/svg+xml">
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100f1b"><meta name="description" content="Fazer as pessoas parar para pensar. Reflexões breves em cinco temas."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icons/icon-192.svg?v=38" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png?v=1">
 <meta name="application-name" content="Sapientia">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sapientia">
-<meta property="og:title" content="Sapientia — Ideias que ficam">
-<meta property="og:description" content="Reflexões breves para pensar melhor e encontrar novas perspectivas.">
+<meta property="og:title" content="SAPIENTIA — Fazer as pessoas parar para pensar">
+<meta property="og:description" content="Fazer as pessoas parar para pensar.">
 <meta property="og:url" content="https://miguelarantes.github.io/sapientia/">
 <meta property="og:image" content="https://miguelarantes.github.io/sapientia/assets/icons/share-preview.svg?v=38">
 <meta property="og:image:type" content="image/svg+xml">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sapientia — Ideias que ficam">
-<meta name="twitter:description" content="Reflexões breves para pensar melhor e encontrar novas perspectivas.">
+<meta name="twitter:title" content="SAPIENTIA — Fazer as pessoas parar para pensar">
+<meta name="twitter:description" content="Fazer as pessoas parar para pensar.">
 <meta name="twitter:image" content="https://miguelarantes.github.io/sapientia/assets/icons/share-preview.svg?v=38"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Sapientia — Descobre ideias</title>
+<title>SAPIENTIA — Fazer as pessoas parar para pensar</title>
 <style>
 :root{--bg:#10131b;--panel:#171b26;--panel2:#202635;--ink:#f0f3f8;--muted:#929bad;--line:#2b3242;--accent:#b7f36b;--blue:#7db6ff;--pink:#f39ac7}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 .layout{max-width:1120px;margin:auto;display:grid;grid-template-columns:230px minmax(0,620px) 250px;gap:24px;padding:0 18px}
 .left{height:100vh;position:sticky;top:0;padding:28px 8px;border-right:1px solid var(--line)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 14px;border-radius:10px;background:#c8ff63;color:#171526;font-weight:800}.skip-link:focus{top:12px}
 .brand{font-size:21px;font-weight:950;letter-spacing:.14em;margin:4px 0 30px}.brand span{color:var(--accent)}
 .nav a{display:flex;gap:14px;align-items:center;padding:13px 12px;margin:4px 0;border-radius:13px;color:var(--muted);text-decoration:none;font-weight:650}.nav a:hover,.nav a.active{background:var(--panel2);color:var(--ink)}.nav b{font-size:19px;width:24px;text-align:center}
 .left-note{position:absolute;bottom:24px;left:8px;right:18px;color:var(--muted);font-size:11px;line-height:1.5}
@@ -128,15 +130,16 @@ footer{padding:25px 20px}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style></head><body>
+<a class="skip-link" href="#feed">Saltar para as reflexões</a>
 <div class="layout">
 <aside class="left"><div class="brand"><img class="brand-icon" src="./assets/icons/icon-192.svg" alt="">Sapientia<span>.</span></div><nav class="nav">
 <a class="active" href="#inicio"><b>⌂</b><span class="navtext">Início</span></a>
 <a href="#feed"><b>⌕</b><span class="navtext">Explorar</span></a>
 
 <a href="#sobre"><b>◉</b><span class="navtext">Sobre</span></a>
-</nav><div class="left-note">Uma ideia de cada vez.<br>Um passo de cada vez.</div></aside>
+</nav><div class="left-note">Uma ideia de cada vez.<br>Um instante para pensar.</div></aside>
 <main class="center" id="inicio">
-<div class="topbar"><div class="eyebrow">✨ PEQUENAS IDEIAS. GRANDES MUDANÇAS.</div><h1>Ideias para pensar melhor.</h1><small>Reflexões com profundidade, para todas as fases da vida.</small></div>
+<div class="topbar"><div class="eyebrow">UMA PAUSA PARA PENSAR</div><h1>Fazer as pessoas parar para pensar.</h1><small>Reflexões breves. Um momento para pensar.</small></div>
 <section class="hero daily-hero" aria-labelledby="dailyTitle">
   <div class="hero-copy">
     <div class="daily-meta"><span class="hero-kicker">✦ IDEIA DO DIA</span><time id="dailyDate"></time></div>
@@ -148,14 +151,15 @@ footer{padding:25px 20px}
   <div class="daily-orbit" aria-hidden="true"><span>✦</span></div>
 </section>
 <div class="feed-tools" id="feed"><input id="search" type="search" aria-label="Pesquisar reflexões" placeholder="Pesquisar no feed…"></div>
-<div id="posts"></div>
-<footer id="sobre">Sapientia · Ideias que ficam contigo.</footer>
+<p id="feedStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+<div id="posts" aria-label="Reflexões"></div>
+<footer id="sobre">SAPIENTIA · Fazer as pessoas parar para pensar.</footer>
 </main>
 <aside class="right">
-<div class="widget"><h3>O universo Sapientia</h3><div class="big">638</div><div class="muted">ideias à tua espera</div></div>
-<div class="widget"><h3>Encontra o teu mood</h3><button class="topic" type="button" data-topic="Sabedoria">✦ Sabedoria</button><button class="topic" type="button" data-topic="Comunidade">♡ Comunidade</button><button class="topic" type="button" data-topic="Resiliência">↗ Resiliência</button><button class="topic" type="button" data-topic="História">▤ História</button><button class="topic" type="button" data-topic="Descoberta">⌕ Descoberta</button></div>
-<div class="widget"><h3>✨ Pausa para pensar</h3><p class="muted" id="dailyText">Não precisas de mudar tudo hoje. Uma escolha consciente já é um começo.</p><button class="action" id="surprise">Outra ideia ↗</button></div>
-<div class="widget"><h3>Mais do que scroll</h3><p class="muted">Menos ruído. Mais sentido. Pequenas leituras que podem mudar a forma como olhas para o mundo.</p></div>
+<div class="widget"><h3>O universo Sapientia</h3><div class="big">938</div><div class="muted">reflexões disponíveis</div></div>
+<div class="widget"><h3>Explora os temas</h3><button class="topic" type="button" data-topic="Sabedoria">✦ Sabedoria</button><button class="topic" type="button" data-topic="Comunidade">♡ Comunidade</button><button class="topic" type="button" data-topic="Resiliência">↗ Resiliência</button><button class="topic" type="button" data-topic="História">▤ História</button><button class="topic" type="button" data-topic="Descoberta">⌕ Descoberta</button></div>
+<div class="widget"><h3>✨ Pausa para pensar</h3><p class="muted" id="dailyText">Uma pergunta pode abrir outra perspectiva.</p><button class="action" id="surprise">Outra ideia ↗</button></div>
+<div class="widget"><h3>Uma pausa no feed</h3><p class="muted">Uma reflexão de cada vez. Sem pressa e sem respostas impostas.</p></div>
 </aside>
 </div>
 <nav class="mobile-nav" aria-label="Navegação e filtros">
@@ -170,7 +174,7 @@ footer{padding:25px 20px}
   <button class="mobile-filter" type="button" data-read-filter aria-label="Mostrar reflexões lidas" title="Lidas"><b>✓</b><span>Lidas</span></button>
   <button class="mobile-filter" type="button" data-unread-filter aria-label="Mostrar reflexões não lidas" title="Não lidas"><b>◷</b><span>Não lidas</span></button>
 </nav>
-<div class="modal-bg" id="modalBg" aria-hidden="true"><article class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1"><button class="close" id="close" type="button" aria-label="Fechar reflexão">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question" id="mQuestionBlock"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action" id="mExampleBlock"><div class="detail-label">UM EXEMPLO</div><p id="mExample"></p></div><div class="detail-action" id="mActionBlock"><div class="detail-label">EXPLORA, SE FIZER SENTIDO</div><p id="mAction"></p></div><div class="detail-controls">
+<div class="modal-bg" id="modalBg" aria-hidden="true"><article class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1"><button class="close" id="close" type="button" aria-label="Fechar reflexão">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question" id="mQuestionBlock"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action" id="mExampleBlock"><div class="detail-label">EXEMPLO</div><p id="mExample"></p></div><div class="detail-action" id="mTakeawayWrap"><div class="detail-label">IDEIA A RETER</div><p id="mTakeaway"></p></div><div class="detail-action" id="mActionWrap"><div class="detail-label">EXPERIMENTA, SE FIZER SENTIDO</div><p id="mAction"></p></div><div class="detail-controls">
 <button class="stash-like" id="mLike" type="button" aria-label="Gosto" aria-pressed="false" title="Gosto">♡ Gosto</button>
 <button class="detail-share" id="mShare" type="button" aria-label="Partilhar reflexão" title="Partilhar">↗ Partilhar</button>
 </div></article></div>
@@ -220,8 +224,10 @@ function renderDailyIdea(){
  $('#dailyDate').textContent=dateLabel;
  $('#dailyTitle').textContent=x.title;
  $('#dailyPost').textContent=x.post;
- $('#dailyQuestion').textContent=x.question;
- $('#dailyText').textContent=x.question||x.post;
+ $('#dailyQuestion').textContent=x.question||'';
+ $('#dailyQuestion').hidden=!x.question;
+ $('#dailyText').textContent=x.takeaway||'';
+ $('#dailyText').hidden=!x.takeaway;
  $('#dailyOpen').dataset.id=String(x.id);
 }
 function postHTML(x){
@@ -265,6 +271,7 @@ function filter(){
 }
 function render(){
  const items=filtered.slice(0,shown),posts=$('#posts');
+ $('#feedStatus').textContent=filtered.length?`A mostrar ${items.length} de ${filtered.length} reflexões.`:'Não foram encontradas reflexões.';
  if(!items.length){posts.innerHTML='<div class="post"><div></div><div class="muted">Não encontrámos mensagens com esses critérios.</div></div>';return}
  posts.innerHTML=items.map(postHTML).join('');
 }
@@ -280,8 +287,10 @@ function open(id){
  $('#mQuestionBlock').hidden=!x.question;
  $('#mExample').textContent=x.example||'';
  $('#mExampleBlock').hidden=!x.example;
+ $('#mTakeaway').textContent=x.takeaway||'';
+ $('#mTakeawayWrap').hidden=!x.takeaway;
  $('#mAction').textContent=x.action||'';
- $('#mActionBlock').hidden=!x.action;
+ $('#mActionWrap').hidden=!x.action?.trim();
  $('#modalBg').style.display='flex';
  $('#modalBg').setAttribute('aria-hidden','false');
  document.body.classList.add('modal-open');
