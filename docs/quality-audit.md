@@ -94,3 +94,30 @@ Foi acrescentada uma regra CSS para respeitar `prefers-reduced-motion`.
 ## Regra de comunicação
 
 A Sapientia só deve ser descrita como factualmente auditada quando as afirmações e as fontes das entradas relevantes tiverem sido verificadas individualmente. A validação estrutural e a revisão editorial são etapas necessárias, mas diferentes.
+
+## Revisão editorial transversal — 27 de Dezembro de 2026
+
+A revisão foi alargada aos cinco ficheiros de conteúdo da branch de trabalho, num total de **718 entradas**: Sabedoria (116), Comunidade (143), Resiliência (116), História (147) e Descoberta (196).
+
+### Verificações estruturais e de consistência
+
+- Os 718 registos têm os campos essenciais preenchidos.
+- Não foram encontrados títulos duplicados após normalização de maiúsculas, minúsculas e acentos.
+- Não foram encontrados textos principais integralmente repetidos.
+- Foram identificados pares com proximidade temática elevada, sobretudo em História e Descoberta. A semelhança lexical é um sinal para revisão humana, não uma decisão automática de eliminar conteúdos.
+- Foram identificadas 80 entradas de expansão em Descoberta (5000117–5000196) com a acção editorial genérica «Procura uma fonte fiável...» e com o exemplo igual ao texto principal. As 80 entradas foram revistas: cada uma recebeu uma acção de observação ou análise adequada ao fenómeno e um exemplo distinto e concreto. As perguntas e sínteses existentes foram preservadas.
+
+### Limite da verificação
+
+A revisão acima confirma a integridade estrutural e corrige uma falha editorial identificável no lote de Descoberta. **Não equivale a uma auditoria factual individual das 718 entradas.** As afirmações históricas e científicas continuam a exigir confronto com fontes específicas; as reflexões baseadas no Novo Testamento exigem verificação de correspondência com as passagens indicadas. As referências institucionais no campo `origin` são pistas de rastreabilidade, não prova automática de que cada formulação esteja sustentada.
+
+### Trabalho ainda necessário antes de declarar a auditoria concluída
+
+1. Confirmar individualmente as afirmações factuais de História e Descoberta, registando a fonte directa e as nuances necessárias.
+2. Rever a correspondência entre as entradas de Sabedoria, Comunidade e Resiliência e as passagens do Novo Testamento indicadas.
+3. Concluir a revisão de profundidade, originalidade e coerência de cada entrada dos cinco temas, incluindo os pares com proximidade temática.
+4. Confirmar que o objectivo editorial permanece único: **fazer as pessoas parar para pensar**. Os cinco temas são domínios de conteúdo, não cinco objectivos diferentes.
+5. Executar a validação automatizada e os testes funcionais e de acessibilidade antes da publicação.
+
+A SAPIENTIA não deve ser descrita como totalmente auditada enquanto estes pontos permanecerem por concluir.
+
