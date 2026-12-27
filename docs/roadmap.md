@@ -16,7 +16,7 @@
 - [x] Validação estrutural automatizada dos conteúdos JSON
 - [x] Cinco temas expandidos para pelo menos 200 mensagens cada (1043 no total)
 - [x] Eliminação de duplicações literais em títulos, textos, perguntas, acções, sínteses e exemplos
-- [x] Verificação factual de lotes específicos e registo explícito das fontes e limitações
+- [x] 48 verificações directas de História e 35 de Descoberta, com registo explícito das fontes e limitações
 - [x] Correcção de uma entrada com pergunta, acção e exemplo desalinhados
 - [x] Respeito pela preferência do sistema por movimento reduzido
 - [x] Ícone PNG dedicado para ecrã inicial iOS e incluído na cache PWA
