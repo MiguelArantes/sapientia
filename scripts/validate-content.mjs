@@ -40,11 +40,11 @@ for (const [theme, file] of Object.entries(themes)) {
     all.push(item);
   }
 }
-const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 116, História: 147, Descoberta: 196 };
+const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 215, História: 147, Descoberta: 196 };
 for (const [theme, count] of Object.entries(expected)) {
   if (counts[theme] !== count) errors.push(`Contagem de ${theme}: esperado ${count}, encontrado ${counts[theme] ?? 0}`);
 }
-if (all.length !== 718) errors.push(`Total esperado: 718; encontrado: ${all.length}`);
+if (all.length !== 817) errors.push(`Total esperado: 817; encontrado: ${all.length}`);
 
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
