@@ -10,7 +10,7 @@
 - [x] Interface responsiva para computador e dispositivos móveis
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] 718 conteúdos distribuídos por cinco temas
+- [x] 777 conteúdos distribuídos por cinco temas
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
 - [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
 - [x] Validação estrutural automatizada dos conteúdos JSON\n- [x] IDs globais migrados para intervalos exclusivos por tema
@@ -22,8 +22,8 @@
 - [ ] Verificar individualmente as afirmações e fontes das 147 entradas de História
 - [ ] Verificar individualmente as afirmações e fontes das 196 entradas de Descoberta
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
-- [ ] Rever as 150 entradas de prática e crescimento pessoal quanto a clareza, utilidade e ausência de promessas universais
-- [ ] Rever sobreposições temáticas, repetições de ideias e equilíbrio entre os cinco temas
+- [ ] Rever as 209 entradas de prática dos temas Sabedoria, Comunidade e Resiliência quanto à coerência com o único objectivo editorial
+- [ ] Rever sobreposições temáticas, repetições de ideias e equilíbrio entre os cinco temas (incluindo a expansão de Comunidade para 202 entradas)
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
 - [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas
 - [ ] Testar pesquisa, filtros, partilha, leitura e selecção da Ideia do Dia em navegadores reais
@@ -37,7 +37,7 @@
 
 ## Princípios de evolução
 - Preservar a experiência pública secular, simples e acessível a adolescentes e adultos.
-- Privilegiar qualidade, rigor e diversidade editorial em vez de aumentar o volume por si só.
+- Privilegiar qualidade, rigor e diversidade editorial em vez de aumentar o volume por si só. O único objectivo editorial é fazer as pessoas parar para pensar.
 - Não introduzir contas, sincronização ou notificações sem uma necessidade clara.
 - Manter as preferências locais transparentes: gostos e leituras ficam guardados neste dispositivo e navegador.
 - Não declarar uma auditoria factual concluída apenas porque a estrutura dos conteúdos passou nos testes.
