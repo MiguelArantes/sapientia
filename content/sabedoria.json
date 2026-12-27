@@ -1,19 +1,5 @@
 [
   {
-    "id": 1000001,
-    "title": "Uma ideia precisa de encontrar terreno",
-    "theme": "Sabedoria",
-    "angle": "Escolhas",
-    "post": "Uma ideia pode ser clara e interessante e, ainda assim, não encontrar condições para crescer. O contexto, os recursos, o tempo e as experiências de quem a recebe influenciam o que consegue fazer com ela. Por isso, quando uma ideia não produz efeito, vale a pena perguntar não apenas se era boa, mas em que condições foi apresentada e acolhida.",
-    "question": "Que condição está a faltar para uma ideia que consideras valiosa poder ser compreendida ou experimentada?",
-    "action": "Identifica um obstáculo concreto entre uma ideia e a sua aplicação e considera se pode ser alterado.",
-    "origin": "Mateus 13:1–23",
-    "source_testament": "Novo",
-    "likes": 49,
-    "takeaway": "O valor de uma ideia e as condições para a desenvolver são questões diferentes.",
-    "example": "Uma proposta de formação pode ser relevante, mas não chegar a quem dela precisa se for marcada num horário incompatível com o trabalho."
-  },
-  {
     "id": 1000002,
     "title": "Nem toda a intervenção melhora aquilo que pretende corrigir",
     "theme": "Sabedoria",
@@ -82,20 +68,6 @@
     "likes": 239,
     "takeaway": "Uma prioridade torna-se real quando influencia a distribuição dos recursos disponíveis.",
     "example": "Alguém considera importante manter amizades, mas precisa de reservar tempo para encontros em vez de esperar que surjam intervalos livres."
-  },
-  {
-    "id": 1000007,
-    "title": "Escolher é aceitar que não viverás todas as possibilidades",
-    "theme": "Sabedoria",
-    "angle": "Escolhas",
-    "post": "Cada escolha abre um caminho e deixa outros por seguir. Isso não significa que a decisão seja errada, mas que a liberdade também envolve renúncia. Procurar uma opção sem qualquer perda pode tornar impossível decidir, porque as alternativas reais raramente oferecem tudo ao mesmo tempo.",
-    "question": "Que possibilidade estás a a tentar manter aberta, mesmo sabendo que isso impede uma escolha concreta?",
-    "action": "Identifica o que ganhas e o que deixas de viver com uma decisão, e pergunta se a troca corresponde às tuas prioridades.",
-    "origin": "Mateus 13:47–50",
-    "source_testament": "Novo",
-    "likes": 37,
-    "takeaway": "Escolher é dar forma a uma possibilidade entre muitas, não encontrar uma vida sem renúncias.",
-    "example": "Estudar no estrangeiro pode abrir oportunidades e, ao mesmo tempo, significar passar menos tempo perto de pessoas importantes."
   },
   {
     "id": 1000008,
@@ -238,20 +210,6 @@
     "example": "Consultar repetidamente notícias alarmantes pode deixar pouco espaço mental para tarefas e relações que também precisam de cuidado."
   },
   {
-    "id": 1000018,
-    "title": "Um método antigo pode deixar de servir",
-    "theme": "Sabedoria",
-    "angle": "Adaptação e aprendizagem",
-    "post": "Uma estratégia que funcionou durante anos pode tornar-se inadequada quando mudam as pessoas, os recursos ou o problema. Manter um método apenas por familiaridade pode transformar experiência em rigidez. A sabedoria não consiste em abandonar tudo o que é antigo, mas em perceber o que continua a funcionar e o que precisa de ser revisto.",
-    "question": "Que hábito ou método manténs sobretudo porque te é familiar, apesar de já não produzir o resultado que procuras?",
-    "action": "Escolhe uma prática que perdeu eficácia e testa uma alternativa pequena, definindo como vais avaliar o resultado.",
-    "origin": "Reflexão editorial original — adaptação e discernimento",
-    "source_testament": "Novo",
-    "likes": 167,
-    "takeaway": "A experiência é valiosa quando nos ajuda a adaptar, não quando nos impede de reconsiderar.",
-    "example": "Uma equipa pode continuar a realizar reuniões longas porque sempre o fez, mesmo quando uma actualização escrita resolveria melhor a necessidade."
-  },
-  {
     "id": 1000019,
     "title": "Os padrões contam mais do que os rótulos",
     "theme": "Sabedoria",
@@ -264,20 +222,6 @@
     "likes": 243,
     "takeaway": "A identidade não se resume a um episódio, mas os padrões repetidos merecem ser assumidos.",
     "example": "Dizer «sou desorganizado» pode parecer uma explicação definitiva; reconhecer que adias a preparação de certas tarefas permite procurar uma mudança concreta."
-  },
-  {
-    "id": 1000020,
-    "title": "O entusiasmo não substitui a preparação",
-    "theme": "Sabedoria",
-    "angle": "Planeamento e responsabilidade",
-    "post": "Começar com entusiasmo pode dar energia a um projecto, mas não resolve a falta de tempo, recursos ou competências. Preparar não significa prever tudo; significa reconhecer as exigências mais prováveis, esclarecer responsabilidades e deixar margem para imprevistos. Um plano honesto protege tanto quem assume o compromisso como quem depende dele.",
-    "question": "Que compromisso aceitaste com base na vontade de o fazer, sem verificares ainda se tens condições para o cumprir?",
-    "action": "Antes de assumires uma nova tarefa, lista os recursos necessários e comunica cedo qualquer condição que ainda não esteja assegurada.",
-    "origin": "Reflexão editorial original — planeamento e responsabilidade",
-    "source_testament": "Novo",
-    "likes": 41,
-    "takeaway": "A preparação transforma intenção em compromisso realista.",
-    "example": "Organizar uma actividade sem confirmar local, orçamento e disponibilidade de pessoas pode obrigar outros a resolver problemas que poderiam ter sido antecipados."
   },
   {
     "id": 1000021,
@@ -378,20 +322,6 @@
     "example": "Um profissional que documenta um processo permite que a equipa trabalhe com autonomia, em vez de ser a única pessoa capaz de o executar."
   },
   {
-    "id": 1000028,
-    "title": "Aquilo a que damos atenção muda a forma como vemos",
-    "theme": "Sabedoria",
-    "angle": "Atenção e interpretação",
-    "post": "Se passamos muito tempo a procurar sinais de ameaça, falha ou comparação, esses temas podem começar a dominar a nossa leitura do mundo. Não significa que os problemas sejam imaginários; significa que a atenção selecciona e amplifica certos aspectos da experiência. Uma visão mais equilibrada exige procurar também informação que contrarie a lente habitual.",
-    "question": "Que tema ocupa tanto a tua atenção que começa a influenciar a forma como interpretas situações sem relação directa com ele?",
-    "action": "Durante alguns dias, observa que conteúdos alimentam a tua atenção e procura deliberadamente uma perspectiva diferente.",
-    "origin": "Reflexão editorial original — atenção e pensamento crítico",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A atenção não muda os factos, mas influencia quais deles vemos primeiro e como os interpretamos.",
-    "example": "Depois de acompanhar notícias sobre burlas, alguém pode começar a desconfiar de qualquer contacto desconhecido, mesmo quando não existem sinais concretos de perigo."
-  },
-  {
     "id": 1000029,
     "title": "Preparar o futuro sem viver dentro dele",
     "theme": "Sabedoria",
@@ -420,20 +350,6 @@
     "example": "Uma pessoa pode defender a transparência e esconder um erro profissional por receio de perder reconhecimento."
   },
   {
-    "id": 1000031,
-    "title": "A preparação protege também quem depende de nós",
-    "theme": "Sabedoria",
-    "angle": "Preparação e compromisso",
-    "post": "Quando assumimos uma responsabilidade, a falta de preparação raramente afecta apenas quem a aceitou. Pode obrigar outras pessoas a improvisar, compensar falhas ou suportar consequências que não lhes pertencem. Preparar-se é uma forma de respeito por quem conta connosco, mesmo quando ninguém nos pede para mostrar o trabalho feito.",
-    "question": "Que compromisso teu pode estar a depender de outras pessoas resolverem, à última hora, aquilo que te cabia preparar?",
-    "action": "Confirma hoje uma responsabilidade futura e comunica antecipadamente qualquer risco ou necessidade de apoio.",
-    "origin": "Reflexão editorial original — compromisso e responsabilidade",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Preparar a nossa parte é uma forma de não transferir silenciosamente o custo para os outros.",
-    "example": "Se não testares o equipamento antes de uma apresentação, podes obrigar toda a equipa a lidar com a falha diante do público."
-  },
-  {
     "id": 1000032,
     "title": "A segurança material não responde a todas as necessidades",
     "theme": "Sabedoria",
@@ -446,20 +362,6 @@
     "likes": 0,
     "takeaway": "Os recursos podem apoiar uma vida boa, mas não substituem aquilo que dá sentido às relações e ao tempo.",
     "example": "Comprar presentes pode ser uma forma de demonstrar afecto, mas não substitui a presença e a atenção numa relação."
-  },
-  {
-    "id": 1000033,
-    "title": "Um compromisso deve ser maior do que o entusiasmo inicial",
-    "theme": "Sabedoria",
-    "angle": "Decisão e responsabilidade",
-    "post": "O entusiasmo ajuda a começar, mas tende a mudar quando surgem tarefas repetitivas, dificuldades e imprevistos. Um compromisso responsável precisa de sobreviver a essa mudança de energia. Antes de aceitar, importa compreender o que será exigido nos dias menos motivadores e se estamos dispostos a assumir essa parte do caminho.",
-    "question": "Que compromisso aceitaste pela ideia do resultado, sem considerar o trabalho menos interessante que o acompanha?",
-    "action": "Revê um compromisso actual e identifica a tarefa menos apelativa que é necessária para o cumprir; decide quando a vais realizar.",
-    "origin": "Reflexão editorial original — compromisso e perseverança",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A seriedade de um compromisso mede-se também pela disponibilidade para fazer o trabalho que não entusiasma.",
-    "example": "Organizar um evento pode parecer atractivo, mas exige confirmar inscrições, resolver imprevistos e tratar de detalhes pouco visíveis."
   },
   {
     "id": 1000034,
@@ -532,20 +434,6 @@
     "example": "Aceitar uma função pode parecer uma escolha de carreira, mas também pode estar a ser motivado pelo receio de desiludir alguém ou pela necessidade de reconhecimento."
   },
   {
-    "id": 1000039,
-    "title": "Uma convicção merece conhecer as suas próprias razões",
-    "theme": "Sabedoria",
-    "angle": "Convicção e evidência",
-    "post": "Podemos defender uma ideia porque a ouvimos de alguém em quem confiamos, porque corresponde à nossa experiência ou porque parece evidente. Essas origens não são necessariamente más, mas não substituem a compreensão das razões. Uma convicção torna-se mais consciente quando conseguimos explicar o que a sustenta e o que poderia levá-la a mudar.",
-    "question": "Que ideia defendes sobretudo porque sempre a ouviste de pessoas em quem confias?",
-    "action": "Escolhe uma convicção e procura a melhor evidência que a sustenta e a crítica mais forte que lhe é feita.",
-    "origin": "Reflexão editorial original — convicção e pensamento crítico",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Saber por que acreditamos numa ideia é diferente de apenas estarmos habituados a repeti-la.",
-    "example": "Uma pessoa pode repetir uma afirmação sobre educação porque a ouviu em casa, sem conhecer dados ou experiências que a confirmem."
-  },
-  {
     "id": 1000040,
     "title": "Fazer o bem não precisa de construir uma imagem",
     "theme": "Sabedoria",
@@ -588,20 +476,6 @@
     "example": "Poder responder imediatamente a uma provocação não significa que essa resposta contribua para resolver o conflito."
   },
   {
-    "id": 1000043,
-    "title": "Conhecer os limites do que sabemos",
-    "theme": "Sabedoria",
-    "angle": "Humildade intelectual",
-    "post": "O conhecimento permite compreender e agir, mas nunca elimina todos os pontos cegos. Quanto maior a responsabilidade de uma decisão, mais importante é perceber que informação falta, que pressupostos estamos a usar e quem pode trazer uma perspectiva diferente. Admitir limites não é desistir de saber; é evitar que a confiança ultrapasse a evidência.",
-    "question": "Que decisão importante estás a tomar com informação incompleta sem reconheceres claramente o que ainda desconheces?",
-    "action": "Antes de decidires, lista as três incertezas mais relevantes e procura saber quais podem ser reduzidas.",
-    "origin": "Reflexão editorial original — humildade e decisão",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A humildade intelectual torna-se prática quando influencia a forma como decidimos perante informação incompleta.",
-    "example": "Um médico pode precisar de exames adicionais antes de concluir um diagnóstico, mesmo quando a primeira hipótese parece provável."
-  },
-  {
     "id": 1000044,
     "title": "Os valores precisam de aparecer nas escolhas",
     "theme": "Sabedoria",
@@ -614,20 +488,6 @@
     "likes": 0,
     "takeaway": "Os valores tornam-se visíveis quando orientam escolhas que não são as mais convenientes.",
     "example": "Admitir um erro num relatório pode prejudicar a imagem imediata, mas protege a confiança e a qualidade da decisão que será tomada."
-  },
-  {
-    "id": 1000045,
-    "title": "Um plano precisa de espaço para o imprevisto",
-    "theme": "Sabedoria",
-    "angle": "Planeamento e incerteza",
-    "post": "Planear ajuda a transformar intenções em passos concretos, mas nenhum plano contém todas as variáveis do futuro. Quando tratamos a previsão como garantia, podemos insistir numa estratégia que deixou de fazer sentido. Um bom plano inclui critérios para perceber quando é necessário adaptar, pedir ajuda ou mudar de direcção.",
-    "question": "Que plano teu depende de condições que podem mudar sem que tenhas preparado uma alternativa?",
-    "action": "Escolhe um plano importante e define um sinal que te indicaria que chegou o momento de o rever.",
-    "origin": "Reflexão editorial original — planeamento e adaptação",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Planear bem inclui preparar a possibilidade de o plano precisar de mudar.",
-    "example": "Uma viagem pode ter um itinerário definido e, ao mesmo tempo, prever alternativas para atrasos, mau tempo ou indisponibilidade de transportes."
   },
   {
     "id": 1000046,
@@ -756,34 +616,6 @@
     "example": "Uma pessoa eloquente pode parecer competente numa reunião, mas a qualidade do seu trabalho só se percebe quando acompanha as decisões e assume responsabilidades."
   },
   {
-    "id": 1000055,
-    "title": "Preparar não é tentar controlar o futuro",
-    "theme": "Sabedoria",
-    "angle": "Preparação",
-    "post": "Há quem confunda preparação com antecipar todos os cenários. Mas nenhum plano elimina a incerteza. Preparar é reconhecer o que pode ser previsto, tratar o que já depende de nós e deixar margem para responder ao inesperado. A diferença está entre construir condições para agir e gastar energia a tentar garantir um resultado que nunca esteve totalmente sob o nosso controlo.",
-    "question": "Em que situação estás a confundir estar preparado com ter a certeza de que tudo correrá como planeaste?",
-    "action": "Separa o que podes preparar do que não podes controlar e concentra o próximo passo na primeira parte.",
-    "origin": "Lucas 12:35–40",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A preparação aumenta a capacidade de resposta; não promete domínio sobre o que vai acontecer.",
-    "example": "Antes de uma viagem, confirmar documentos e transporte é preparação; tentar prever cada atraso ou mudança meteorológica é tentar controlar o imprevisível."
-  },
-  {
-    "id": 1000056,
-    "title": "A pergunta que revela o limite do teu conhecimento",
-    "theme": "Sabedoria",
-    "angle": "Conhecimento",
-    "post": "Saber alguma coisa pode dar a sensação de que já compreendemos o assunto inteiro. Uma pergunta bem colocada revela muitas vezes o contrário: há pressupostos por verificar, conceitos por distinguir e consequências que ainda não considerámos. Reconhecer uma lacuna não é diminuir o conhecimento que temos; é identificar com precisão onde ele termina e onde a investigação deve começar.",
-    "question": "Que assunto conheces o suficiente para falar sobre ele, mas talvez não o suficiente para reconhecer as suas limitações?",
-    "action": "Escolhe uma opinião tua e procura uma pergunta difícil que ainda não saibas responder sobre ela.",
-    "origin": "Lucas 2:41–52",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "O conhecimento torna-se mais fiável quando sabemos identificar as fronteiras daquilo que compreendemos.",
-    "example": "Alguém pode conhecer os benefícios de uma tecnologia e ainda não ter estudado os seus custos, riscos ou efeitos secundários."
-  },
-  {
     "id": 1000057,
     "title": "O exemplo também é uma consequência",
     "theme": "Sabedoria",
@@ -810,48 +642,6 @@
     "likes": 0,
     "takeaway": "Uma regra não se torna justa apenas porque foi criada com boas intenções ou aplicada de forma igual.",
     "example": "Um horário escolar igual para todos pode parecer imparcial, mas criar dificuldades muito diferentes a alunos que dependem de transportes com horários limitados."
-  },
-  {
-    "id": 1000059,
-    "title": "Compreender também exige mudar de perspectiva",
-    "theme": "Sabedoria",
-    "angle": "Aprendizagem",
-    "post": "Quando uma explicação não resulta, repetir exactamente as mesmas palavras raramente resolve o problema. Talvez falte contexto, talvez o exemplo não seja adequado ou talvez a pergunta esteja mal formulada. A dificuldade pode estar no assunto, mas também no caminho que escolhemos para o compreender. Aprender exige, por vezes, abandonar a abordagem inicial e experimentar outra.",
-    "question": "Que dificuldade tens interpretado como falta de capacidade, quando talvez seja a abordagem que precisa de mudar?",
-    "action": "Retoma um assunto que não compreendeste e procura uma explicação que use outro exemplo ou ponto de vista.",
-    "origin": "Lucas 24:44–49",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Persistir na aprendizagem não é insistir sempre no mesmo método; é continuar a procurar uma forma de compreender.",
-    "example": "Uma pessoa pode não perceber uma demonstração matemática abstracta, mas compreender o mesmo princípio quando o relaciona com uma situação concreta."
-  },
-  {
-    "id": 1000060,
-    "title": "Uma boa intenção pode esconder uma falha no processo",
-    "theme": "Sabedoria",
-    "angle": "Decisão e organização",
-    "post": "Uma organização pode querer tratar todos com justiça e, mesmo assim, criar procedimentos que deixam algumas pessoas sem resposta. Quando isso acontece, repetir a intenção inicial não resolve o problema. É necessário observar quem fica de fora, perceber em que etapa o processo falha e aceitar que a experiência de quem recebe o serviço pode revelar problemas invisíveis para quem o organiza.",
-    "question": "Que processo conheces que parece funcionar bem para quem o criou, mas não necessariamente para quem depende dele?",
-    "action": "Segue o percurso de alguém que tenta aceder a esse processo e identifica onde encontra obstáculos desnecessários.",
-    "origin": "Atos 6:1–7",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A qualidade de um processo mede-se também pela experiência de quem depende dele, não apenas pela intenção de quem o desenhou.",
-    "example": "Uma associação pode anunciar apoio disponível, mas exigir formulários ou deslocações que impedem precisamente as famílias com maiores dificuldades de o receber."
-  },
-  {
-    "id": 1000061,
-    "title": "A confiança não deve depender apenas da palavra",
-    "theme": "Sabedoria",
-    "angle": "Integridade e prestação de contas",
-    "post": "Quando alguém recebe responsabilidade sobre recursos ou decisões de outras pessoas, a honestidade individual é importante, mas não chega. Critérios claros, registos e possibilidade de prestar contas protegem quem confia e quem é responsável. Estes mecanismos não provam que alguém é desonesto; reconhecem que a confiança é mais sólida quando não exige que os outros aceitem tudo sem poder compreender.",
-    "question": "Em que situação estás a pedir confiança sem dar às outras pessoas meios para perceberem como decidiste?",
-    "action": "Torna explícitos os critérios de uma decisão pela qual és responsável e explica como pode ser acompanhada.",
-    "origin": "2 Coríntios 8:16–21",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A transparência não substitui a confiança: dá-lhe condições para existir sem depender de fé cega.",
-    "example": "Numa associação, publicar os critérios de atribuição de apoios permite compreender por que razão alguns pedidos foram aceites e outros não."
   },
   {
     "id": 1000062,
@@ -882,20 +672,6 @@
     "example": "Em vez de reorganizar a vida de um familiar sem o consultar, podes perguntar de que tarefa concreta precisa de apoio."
   },
   {
-    "id": 1000064,
-    "title": "A clareza começa por saber o que é essencial",
-    "theme": "Sabedoria",
-    "angle": "Comunicação e clareza",
-    "post": "Uma explicação pode tornar-se confusa não por falta de informação, mas por excesso dela. Quando todos os pormenores recebem o mesmo destaque, quem ouve tem dificuldade em perceber o que realmente importa. Ser claro implica escolher uma ideia central, distinguir o essencial do acessório e reconhecer o que ainda não sabemos. A simplicidade é útil quando preserva a precisão.",
-    "example": "Ao apresentar os resultados de um estudo, começar pela pergunta investigada e pela principal limitação ajuda a interpretar os números que vêm depois.",
-    "question": "Quando explicas um assunto, sabes identificar a ideia sem a qual o resto deixa de fazer sentido?",
-    "action": "Resume um assunto que conheces em duas frases e verifica se manténs a ideia central sem distorcer os limites ou as condições.",
-    "origin": "Prática Sapientia — comunicação clara",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A clareza não está em dizer menos a qualquer preço, mas em dar a cada informação o peso certo."
-  },
-  {
     "id": 1000065,
     "title": "O que aconteceu não é sempre o que pensas que aconteceu",
     "theme": "Sabedoria",
@@ -908,20 +684,6 @@
     "likes": 0,
     "takeaway": "Separar factos de interpretações não elimina os sentimentos; impede que uma hipótese seja confundida com prova.",
     "example": "Um colega não respondeu ao convite. Pode estar desinteressado, mas também pode não o ter visto ou ainda não saber se está disponível."
-  },
-  {
-    "id": 1000066,
-    "title": "A urgência dos outros pode ocupar o teu dia inteiro",
-    "theme": "Sabedoria",
-    "angle": "Prioridades",
-    "post": "Mensagens, alertas e pedidos imediatos criam a sensação de que tudo exige resposta agora. Mas a facilidade com que uma tarefa interrompe o nosso trabalho não mede a sua importância. Se reagirmos sempre ao estímulo mais recente, decisões relevantes e tarefas que exigem concentração ficam continuamente adiadas. Proteger a atenção também é escolher a que damos prioridade.",
-    "question": "Que parte importante do teu trabalho ou da tua vida fica repetidamente para depois porque outras coisas reclamam atenção primeiro?",
-    "action": "Reserva um período concreto para essa tarefa e decide antecipadamente que interrupções podem esperar.",
-    "origin": "Prática Sapientia — Prioridades",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A atenção segue facilmente o que faz mais ruído, não necessariamente o que mais importa.",
-    "example": "Responder a cada notificação durante a preparação de um exame pode consumir o tempo que seria necessário para compreender a matéria."
   },
   {
     "id": 1000067,
@@ -1064,48 +826,6 @@
     "example": "Ao testemunhares uma humilhação no trabalho, podes interromper a situação se for seguro, apoiar a pessoa afectada e recorrer aos canais adequados."
   },
   {
-    "id": 1000077,
-    "title": "A atenção também é uma escolha",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Cada interrupção parece pequena quando acontece isoladamente. Mas alternar constantemente entre tarefas tem um custo: precisamos de reconstruir o raciocínio, recuperar o contexto e voltar a concentrar-nos. Nem toda a interrupção pode ser evitada, mas tratar a atenção como um recurso limitado ajuda a perceber porque é que estar sempre disponível pode impedir um trabalho profundo.",
-    "question": "Que interrupções parecem inofensivas quando acontecem, mas acabam por fragmentar o teu tempo?",
-    "action": "Durante uma tarefa que exige concentração, observa quantas vezes mudas de actividade e quais dessas mudanças eram realmente necessárias.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A atenção não se perde apenas em grandes distracções; também se dispersa em pequenas mudanças repetidas.",
-    "example": "Consultar mensagens durante a escrita de um relatório pode transformar uma hora de trabalho concentrado em várias tentativas de retomar o mesmo raciocínio."
-  },
-  {
-    "id": 1000078,
-    "title": "O familiar pode parecer verdadeiro só por ser familiar",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Uma ideia repetida muitas vezes pode começar a parecer evidente, mesmo que nunca tenhamos verificado a sua origem. A familiaridade dá conforto e reduz o esforço de avaliação, mas não transforma uma afirmação em verdade. Por isso, convém perguntar de onde vem uma crença, que provas a sustentam e se a repetição está a substituir a verificação.",
-    "question": "Que ideia aceitas como evidente sobretudo porque a ouviste muitas vezes?",
-    "action": "Escolhe uma afirmação comum no teu meio e procura a sua origem e uma fonte independente que permita avaliá-la.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A repetição aumenta a familiaridade de uma ideia, não necessariamente a sua fiabilidade.",
-    "example": "Uma expressão como «sempre foi assim» pode manter uma prática durante gerações sem que alguém volte a perguntar se continua a fazer sentido."
-  },
-  {
-    "id": 1000079,
-    "title": "Um modelo útil também deixa coisas de fora",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Mapas, estatísticas, categorias e modelos ajudam-nos a lidar com uma realidade demasiado complexa para observarmos todos os detalhes ao mesmo tempo. A sua utilidade depende precisamente da selecção: mostram algumas relações e escondem outras. O erro começa quando esquecemos essa escolha e passamos a tratar a representação como se fosse a própria realidade.",
-    "question": "Que decisão estás a apoiar num indicador que talvez não represente aquilo que realmente queres avaliar?",
-    "action": "Escolhe um indicador usado para avaliar pessoas ou resultados e identifica pelo menos um aspecto importante que ele não consegue medir.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Um modelo é uma lente: torna certas coisas visíveis e outras menos perceptíveis.",
-    "example": "Uma escola pode acompanhar resultados de testes, mas esses números não mostram, por si só, a curiosidade, a confiança ou a evolução individual dos alunos."
-  },
-  {
     "id": 1000080,
     "title": "O esforço passado não obriga a continuar",
     "theme": "Sabedoria",
@@ -1134,62 +854,6 @@
     "example": "Uma empresa recompensa apenas o número de chamadas atendidas. A métrica melhora, mas os trabalhadores podem começar a terminar conversas depressa, prejudicando a qualidade do apoio."
   },
   {
-    "id": 1000082,
-    "title": "A autoridade não substitui a evidência",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "O conhecimento especializado merece atenção, sobretudo quando não temos ferramentas para avaliar tudo por nós próprios. Mas a posição de autoridade de alguém não torna infalível cada afirmação que faz. É importante distinguir o respeito pela experiência de uma pessoa da aceitação automática de qualquer conclusão, tendo em conta as provas, os limites da área e a possibilidade de desacordo entre especialistas.",
-    "question": "Quando aceitas uma afirmação por vir de alguém reconhecido, sabes que evidência está por detrás dela?",
-    "action": "Perante uma afirmação importante feita por uma autoridade, procura a fonte, o contexto e os limites da conclusão apresentada.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A experiência é uma razão para escutar com atenção, não uma razão para deixar de avaliar.",
-    "example": "Um médico pode ser especialista na sua área, mas uma recomendação sobre um tema fora da sua especialidade merece confirmação adequada."
-  },
-  {
-    "id": 1000083,
-    "title": "Uma ideia séria deve permitir ser posta à prova",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Há afirmações que parecem explicar tudo porque qualquer resultado é usado para as confirmar. Se algo acontece, provam que tinham razão; se não acontece, encontram outra justificação. Uma ideia que não admite nenhuma condição em que possa estar errada torna-se impossível de avaliar. Pensar com rigor implica identificar o que contaríamos como evidência a favor e o que nos faria rever a hipótese.",
-    "question": "Que observação concreta te levaria a reconhecer que uma ideia em que acreditas pode estar errada?",
-    "action": "Escolhe uma afirmação que costumas defender e escreve que resultado observável seria contrário àquilo que esperas.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Uma convicção ganha rigor quando aceitamos definir o que poderia contrariá-la.",
-    "example": "Se afirmas que um método de estudo melhora os resultados, decide antecipadamente que dados compararias e durante quanto tempo, em vez de considerar qualquer resultado uma confirmação."
-  },
-  {
-    "id": 1000084,
-    "title": "Aquilo que nos impressiona pode distorcer a escala",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Um acontecimento raro, quando é dramático ou fácil de contar, ocupa muito espaço na memória. Por isso, podemos sobrestimar a frequência de fenómenos que nos impressionam e ignorar problemas menos visíveis, mas muito mais comuns. A experiência pessoal é importante, mas não representa automaticamente o conjunto.",
-    "question": "Que problema te parece frequente porque conheces histórias marcantes, mas nunca procuraste perceber a sua dimensão real?",
-    "action": "Quando uma história te levar a uma conclusão geral, procura dados que mostrem a frequência do fenómeno e a forma como foram recolhidos.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A força de uma história não mede a frequência daquilo que conta.",
-    "example": "Depois de ouvires vários relatos de acidentes num determinado local, comparas essa impressão com os registos de tráfego e o número de ocorrências."
-  },
-  {
-    "id": 1000085,
-    "title": "Duas coisas que variam juntas podem ter outra explicação",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Quando dois fenómenos aparecem associados, é tentador concluir que um provoca o outro. Mas podem ser influenciados por uma terceira variável, ou a relação pode ser apenas circunstancial. A associação é um ponto de partida para investigar; compreender uma causa exige comparar explicações e procurar evidência que as distinga.",
-    "question": "Que explicação alternativa poderia existir para uma relação que tens observado entre dois acontecimentos?",
-    "action": "Antes de atribuíres uma causa, identifica outros factores que possam influenciar ambos os fenómenos.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Encontrar uma relação é descobrir uma pergunta; não é ainda encontrar a resposta causal.",
-    "example": "As vendas de gelados e os casos de insolação podem aumentar ao mesmo tempo. Isso não significa que os gelados provoquem insolação: a temperatura elevada influencia ambos."
-  },
-  {
     "id": 1000086,
     "title": "O silêncio deixa espaço para várias histórias",
     "theme": "Sabedoria",
@@ -1202,20 +866,6 @@
     "likes": 0,
     "takeaway": "A ausência de resposta é um dado; o significado que lhe atribuímos continua por confirmar.",
     "example": "Uma mensagem fica por responder durante um dia. Isso não permite concluir, sem mais informação, que a relação mudou ou que a pessoa está zangada."
-  },
-  {
-    "id": 1000087,
-    "title": "Uma ideia melhora quando deixa de ser apenas tua",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Enquanto uma ideia permanece apenas na nossa cabeça, é fácil não reparar nas suas falhas. Ao explicá-la, confrontá-la com outras perspectivas ou experimentá-la, surgem perguntas que não tínhamos previsto. Partilhar uma ideia inacabada exige alguma vulnerabilidade, mas também permite que deixe de depender apenas dos limites de quem a imaginou.",
-    "question": "Que ideia poderia ganhar com uma perspectiva exterior antes de a considerares concluída?",
-    "action": "Expõe uma ideia ainda em construção a alguém com uma experiência diferente da tua e pergunta o que não está suficientemente claro.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Uma ideia não perde autoria por receber contributos; pode ganhar profundidade ao ser confrontada com outras perspectivas.",
-    "example": "Uma proposta de actividade parece completa a quem a organizou, mas alguém que a vai utilizar identifica uma dificuldade prática que passou despercebida."
   },
   {
     "id": 1000088,
@@ -1260,20 +910,6 @@
     "example": "Depois de uma amizade terminar mal, alguém evita qualquer nova proximidade, embora as pessoas e as circunstâncias seguintes sejam diferentes."
   },
   {
-    "id": 1000091,
-    "title": "Escolher exige critérios, não uma comparação interminável",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Quando existem muitas alternativas, podemos adiar a decisão à espera de encontrar uma opção sem desvantagens. Mas cada comparação acrescenta informação e também consome tempo, podendo tornar-se uma forma de evitar a responsabilidade de escolher. Critérios claros ajudam a reconhecer quando já sabemos o suficiente para avançar.",
-    "question": "Estás a procurar informação que pode realmente mudar a decisão ou apenas a adiar o momento de escolher?",
-    "action": "Define antecipadamente que informação é indispensável e em que momento considerarás a decisão suficientemente fundamentada.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Uma boa decisão não exige eliminar toda a incerteza; exige saber quando a informação já chega para agir.",
-    "example": "Ao escolher um computador, defines orçamento, utilização e requisitos técnicos. Continuar a comparar modelos fora desses critérios dificilmente melhora a escolha."
-  },
-  {
     "id": 1000092,
     "title": "Nem todo o tempo precisa de justificar a sua existência",
     "theme": "Sabedoria",
@@ -1316,34 +952,6 @@
     "example": "Uma pessoa nota que procura comida sempre que termina uma tarefa difícil. O padrão pode estar ligado ao alívio ou à pausa, e não à fome."
   },
   {
-    "id": 1000095,
-    "title": "Repetir não é o mesmo que aprender",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "A repetição pode tornar uma tarefa familiar, mas não garante que a executemos melhor. Para desenvolver uma competência, precisamos de reparar no resultado, identificar o que falhou e ajustar a tentativa seguinte. Sem essa atenção, podemos repetir durante anos o mesmo erro e confundir experiência acumulada com aperfeiçoamento.",
-    "question": "Em que actividade tens acumulado experiência sem verificar se a tua forma de a fazer está realmente a melhorar?",
-    "action": "Escolhe uma competência e define um aspecto observável para avaliar em cada tentativa, ajustando a prática com base no resultado.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A experiência só se transforma em aprendizagem quando existe espaço para observar e corrigir.",
-    "example": "Um músico pode tocar uma peça muitas vezes sem melhorar uma passagem difícil se nunca abrandar para perceber o erro e experimentar outra abordagem."
-  },
-  {
-    "id": 1000096,
-    "title": "Reconhecer uma explicação não é o mesmo que a compreender",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Ao ler ou ouvir uma explicação, podemos sentir que tudo faz sentido. Essa sensação nem sempre significa que conseguimos reconstruir o raciocínio sem ajuda. A compreensão revela-se quando conseguimos explicar as relações, responder a dúvidas ou transferir a ideia para uma situação diferente. Há uma diferença importante entre reconhecer algo familiar e saber utilizá-lo.",
-    "question": "Que assunto parece claro enquanto o estudas, mas se torna difícil quando tentas explicá-lo sem apoio?",
-    "action": "Fecha os apontamentos e explica o conceito por palavras tuas; identifica exactamente onde o raciocínio deixa de ser claro.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A familiaridade com uma explicação pode criar uma falsa sensação de domínio.",
-    "example": "Um aluno acompanha todos os passos de uma resolução no quadro, mas só percebe o que ainda não domina quando tenta resolver um exercício novo sozinho."
-  },
-  {
     "id": 1000097,
     "title": "Também é preciso actualizar a imagem que tens de ti",
     "theme": "Sabedoria",
@@ -1356,48 +964,6 @@
     "likes": 0,
     "takeaway": "O autoconhecimento também exige rever as histórias antigas que contamos sobre nós próprios.",
     "example": "Alguém que sempre se considerou mau a matemática começa a resolver problemas com confiança, mas continua a evitar desafios por causa da imagem que guardou dos anos de escola."
-  },
-  {
-    "id": 1000098,
-    "title": "Uma pergunta diferente pode revelar outro problema",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Quando procuramos resolver uma dificuldade, tendemos a aceitar a forma como ela foi apresentada. Mas a pergunta inicial pode conter pressupostos que limitam as respostas possíveis. Perguntar como fazer mais depressa, por exemplo, parte da ideia de que a tarefa tem de continuar a existir. Reformular o problema pode revelar que a verdadeira oportunidade está noutro lugar.",
-    "question": "Que pressuposto está escondido na forma como estás a formular um problema?",
-    "action": "Reescreve um problema actual retirando uma suposição que tens tratado como inevitável e observa que soluções novas aparecem.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A forma como descrevemos um problema influencia as soluções que conseguimos imaginar.",
-    "example": "Uma equipa pergunta como reduzir o tempo de resposta aos pedidos. Ao questionar a necessidade de cada etapa, descobre que alguns pedidos podiam ser resolvidos sem passar pelo processo inteiro."
-  },
-  {
-    "id": 1000099,
-    "title": "A simplicidade é uma forma de rigor",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Explicar de forma simples não é retirar as partes difíceis de um assunto. É perceber quais são essenciais, encontrar uma linguagem que as torne acessíveis e não esconder as limitações. Uma explicação clara exige trabalho porque obriga a distinguir o que sabemos do que apenas parece importante.",
-    "question": "Que ideia conheces bem, mas ainda tens dificuldade em explicar sem recorrer a jargão ou a detalhes desnecessários?",
-    "action": "Explica um conceito a alguém que não o conhece e pede-lhe que identifique o que ficou por compreender.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A simplicidade rigorosa não empobrece uma ideia; torna visível a sua estrutura.",
-    "example": "Ao explicar uma decisão técnica, apresentas primeiro o problema e as consequências práticas, deixando os detalhes especializados para quando forem necessários."
-  },
-  {
-    "id": 1000100,
-    "title": "Nem tudo o que importa cabe num indicador",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Medir permite comparar, acompanhar tendências e detectar problemas. Mas quando um indicador passa a representar sozinho o sucesso, aquilo que não mede pode desaparecer das decisões. A qualidade de uma relação, a confiança ou a sensação de segurança podem ser difíceis de quantificar e, ainda assim, alterar profundamente os resultados.",
-    "question": "Que dimensão importante pode estar a desaparecer porque a organização só acompanha aquilo que consegue contar?",
-    "action": "Ao analisar um indicador, identifica que comportamento pode incentivar e que realidade deixa por observar.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Os indicadores ajudam a ver; tornam-se perigosos quando decidem o que merece ser visto.",
-    "example": "Uma escola acompanha a média dos testes, mas não percebe que alguns alunos deixaram de participar por receio de errar."
   },
   {
     "id": 1000101,
@@ -1456,48 +1022,6 @@
     "example": "Em vez de dizeres apenas «boa reunião», agradeces a quem organizou os argumentos contraditórios e permitiu chegar a uma decisão."
   },
   {
-    "id": 1000105,
-    "title": "A curiosidade começa quando a familiaridade deixa de bastar",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Conhecer um assunto pode tornar-nos mais atentos, mas também pode levar-nos a deixar de fazer perguntas. O que se tornou familiar parece dispensar investigação, mesmo quando o contexto mudou ou surgiram novas perspectivas. A curiosidade não exige começar sempre do zero; exige não confundir experiência com conhecimento completo.",
-    "question": "Que tema deixaste de explorar porque sentes que já sabes o suficiente?",
-    "action": "Regressa a um assunto familiar e procura uma descoberta recente ou uma crítica fundamentada que ainda não tenhas considerado.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A experiência aprofunda o conhecimento quando continua aberta à revisão.",
-    "example": "Um profissional experiente acompanha novas práticas da sua área em vez de presumir que os métodos que sempre utilizou continuam a ser os mais adequados."
-  },
-  {
-    "id": 1000106,
-    "title": "A experiência pode repetir erros com muita confiança",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "A experiência dá-nos rapidez e intuição, mas também pode tornar automáticas práticas que nunca foram avaliadas. Quanto mais vezes fazemos algo, mais natural parece continuar da mesma maneira. Reflectir sobre os resultados permite distinguir o que aprendemos do que apenas repetimos.",
-    "question": "Que hábito profissional ou pessoal continua a ser repetido sobretudo porque «sempre foi assim»?",
-    "action": "Escolhe uma rotina recorrente e procura evidência de que continua a produzir o resultado que esperas.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Fazer algo durante muito tempo prova familiaridade, não necessariamente melhoria.",
-    "example": "Uma equipa mantém uma reunião semanal longa por tradição, embora grande parte dos assuntos pudesse ser resolvida de forma mais simples."
-  },
-  {
-    "id": 1000107,
-    "title": "O conhecido pode parecer melhor apenas por ser conhecido",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Uma opção familiar oferece previsibilidade: já sabemos como funciona e que dificuldades esperar. Uma alternativa pode parecer pior apenas porque ainda não dominamos os seus passos. Isso não significa que a novidade seja sempre superior; significa que a familiaridade, por si só, não é um critério suficiente para decidir.",
-    "question": "Que escolha manténs por hábito sem a comparar com alternativas reais?",
-    "action": "Compara a opção habitual com uma alternativa usando critérios definidos antes de experimentares qualquer uma.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "O conforto do conhecido é legítimo, mas não deve ser confundido com prova de qualidade.",
-    "example": "Continuas a usar uma aplicação antiga porque conheces os menus, embora uma alternativa possa responder melhor às necessidades actuais."
-  },
-  {
     "id": 1000108,
     "title": "Aquilo a que dás atenção ganha espaço na tua vida",
     "theme": "Sabedoria",
@@ -1540,20 +1064,6 @@
     "example": "Adiar uma conversa sobre responsabilidades pode evitar uma discussão hoje, mas prolongar uma distribuição de tarefas que todos consideram injusta."
   },
   {
-    "id": 1000111,
-    "title": "O resultado não conta toda a qualidade de uma decisão",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Uma decisão pode ter sido ponderada e ainda assim produzir um resultado desfavorável, porque há factores que não podíamos conhecer ou controlar. Também pode acontecer o contrário: uma escolha descuidada resultar bem por acaso. Para aprender, importa avaliar o processo com a informação disponível na altura e não apenas julgar a decisão pelo desfecho.",
-    "question": "Que decisão consideraste errada apenas porque o resultado não foi o que esperavas?",
-    "action": "Reconstitui uma escolha passada: que informação tinhas, que alternativas consideraste e que factores só conheceste depois?",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Um bom resultado não prova que o processo foi bom, tal como um mau resultado não prova que a decisão foi irracional.",
-    "example": "Uma equipa escolhe um fornecedor após comparar qualidade, preço e referências. Um imprevisto posterior compromete a entrega, mas não torna automaticamente descuidado o processo de selecção."
-  },
-  {
     "id": 1000112,
     "title": "A tua perspectiva é um lugar de observação, não o mundo inteiro",
     "theme": "Sabedoria",
@@ -1566,62 +1076,6 @@
     "likes": 0,
     "takeaway": "Uma perspectiva pode ser verdadeira dentro do seu alcance e insuficiente para explicar o conjunto.",
     "example": "Quem define um procedimento administrativo pode considerá-lo simples; quem precisa de o cumprir sem acesso digital pode encontrar obstáculos que o decisor nunca vê."
-  },
-  {
-    "id": 1000113,
-    "title": "A repetição constrói caminhos, não garantias",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Aquilo que repetimos tende a exigir menos esforço para começar. Isso pode ajudar a consolidar competências e rotinas, mas também tornar automáticos comportamentos que já não escolhemos conscientemente. A repetição cria facilidade; não decide se o caminho continua a ser útil.",
-    "question": "Que comportamento se tornou automático na tua rotina sem voltares a perguntar se ainda faz sentido?",
-    "action": "Observa uma rotina repetida e identifica se continua a servir o propósito que a iniciou.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Um hábito facilita uma escolha, mas não a torna necessariamente a melhor escolha.",
-    "example": "Abres as redes sociais sempre que desbloqueias o telemóvel, mesmo quando só precisavas de consultar uma informação."
-  },
-  {
-    "id": 1000114,
-    "title": "A preparação muda aquilo que consegues reconhecer",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Uma oportunidade pode surgir por acaso, mas a capacidade de a aproveitar raramente aparece do nada. O conhecimento, as relações e a prática acumulados ajudam-nos a reconhecer uma possibilidade e a perceber o que fazer com ela. O acaso pode abrir uma porta; a preparação influencia se conseguimos atravessá-la.",
-    "question": "Que oportunidade poderias reconhecer hoje graças a algo que aprendeste ou praticaste no passado?",
-    "action": "Identifica uma competência que gostarias de ter disponível quando surgir uma oportunidade e cria uma forma concreta de a desenvolver.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Nem tudo se planeia, mas podemos preparar-nos para reconhecer e aproveitar o inesperado.",
-    "example": "Uma conversa informal sobre um projecto torna-se uma oportunidade porque já tens experiência e exemplos que te permitem contribuir."
-  },
-  {
-    "id": 1000115,
-    "title": "Esperar pode ser uma decisão activa",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Há situações em que agir depressa reduz as possibilidades de compreender. Esperar por informação, maturação ou condições mais adequadas pode ser uma escolha ponderada. Mas a espera só é activa quando sabemos o que procuramos e continuamos atentos ao que entretanto muda.",
-    "question": "Que informação ainda não tens e que poderia alterar a decisão que estás prestes a tomar?",
-    "action": "Define o que precisas de observar durante a espera e em que momento voltarás a decidir.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A paciência não é ausência de decisão; pode ser a decisão consciente de ainda não agir.",
-    "example": "Antes de aceitar uma proposta, pedes esclarecimentos sobre responsabilidades e condições, em vez de responder apenas por pressão do momento."
-  },
-  {
-    "id": 1000116,
-    "title": "A pergunta certa pode mudar o campo de visão",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico e discernimento",
-    "post": "Uma pergunta pode limitar a conversa às opções que já conhecemos ou abrir espaço para possibilidades novas. Perguntar «quem falhou?» conduz a uma procura de culpados; perguntar «o que tornou esta falha possível?» pode revelar condições que precisam de mudar. A formulação não é neutra: orienta aquilo que procuramos encontrar.",
-    "question": "Que pergunta diferente poderia ajudar-te a compreender um problema que parece não ter solução?",
-    "action": "Reformula uma pergunta que começa por «quem» ou «porquê» de modo a investigar também as condições e o contexto.",
-    "origin": "Prática Sapientia — Sabedoria",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A pergunta não determina a resposta, mas influencia aquilo que conseguimos descobrir.",
-    "example": "Em vez de perguntar quem atrasou o projecto, a equipa investiga em que etapa a informação deixou de chegar a tempo."
   },
   {
     "id": 1000117,
@@ -1722,20 +1176,6 @@
     "likes": 0
   },
   {
-    "id": 1000124,
-    "title": "Quando a medida passa a ser o objectivo",
-    "theme": "Sabedoria",
-    "angle": "Medida",
-    "post": "Uma medida criada para acompanhar um resultado pode acabar por alterar o comportamento de quem é avaliado. Quando a recompensa depende apenas do número, as pessoas aprendem a optimizar esse número, mesmo que o propósito original fique para trás. O indicador deixa então de ser apenas uma janela: passa a influenciar aquilo que deveria observar.",
-    "question": "Que comportamento pode surgir quando as pessoas sabem que serão avaliadas apenas por um indicador?",
-    "action": "Escolhe uma meta medida por números e pergunta que formas existem de a cumprir sem alcançar o objectivo real.",
-    "takeaway": "Quando uma medida se transforma no alvo, pode deixar de representar aquilo que pretendia avaliar.",
-    "example": "Se um serviço for avaliado apenas pelo tempo médio de atendimento, pode encurtar conversas sem resolver os problemas dos clientes.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000125,
     "title": "Mudar de caminho não apaga o caminho percorrido",
     "theme": "Sabedoria",
@@ -1745,20 +1185,6 @@
     "action": "Avalia uma decisão antiga a partir das condições actuais e reconhece o que aprendeste, independentemente de continuares ou não no mesmo caminho.",
     "takeaway": "É possível respeitar o que uma escolha te ensinou sem ficar obrigado a repeti-la.",
     "example": "Alguém muda de área profissional depois de anos de formação e experiência, levando consigo competências que continuam a ter valor.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000126,
-    "title": "Os problemas raramente têm uma única camada",
-    "theme": "Sabedoria",
-    "angle": "Complexidade",
-    "post": "Uma explicação simples pode ser útil para começar, mas alguns problemas resultam da interacção entre causas diferentes. Se escolhermos cedo demais um único culpado ou uma solução rápida, podemos tratar apenas o sintoma. Compreender a complexidade não significa tornar tudo impossível; significa evitar respostas que ignoram factores decisivos.",
-    "question": "Que factor importante desaparece quando explicas este problema com uma única causa?",
-    "action": "Desenha as ligações entre pelo menos três factores que podem contribuir para o mesmo problema antes de escolheres uma intervenção.",
-    "takeaway": "Uma explicação suficiente precisa de considerar as relações entre as causas, não apenas enumerá-las.",
-    "example": "O absentismo escolar pode envolver dificuldades de aprendizagem, transporte, saúde, ambiente familiar e relação com a escola.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1848,20 +1274,6 @@
     "likes": 0
   },
   {
-    "id": 1000133,
-    "title": "Guardar informação pode dar a ilusão de aprender",
-    "theme": "Sabedoria",
-    "angle": "Aprendizagem",
-    "post": "Guardar artigos, vídeos e notas cria a sensação de que estamos a avançar num assunto. Mas acumular materiais não garante que consigamos relacionar ideias, explicar causas ou usar o que lemos. Aprender exige transformar informação em compreensão, e essa transformação nem sempre é visível na quantidade de conteúdos que consumimos.",
-    "question": "Que assunto tens vindo a acompanhar sem conseguires ainda explicar o que realmente compreendeste?",
-    "action": "Escolhe uma informação que guardaste e transforma-a numa explicação tua, com um exemplo e uma dúvida que permaneça.",
-    "takeaway": "A quantidade de informação recolhida não é uma medida fiável da aprendizagem alcançada.",
-    "example": "Uma pasta cheia de tutoriais não significa que saibas programar; construir uma pequena solução revela melhor o que já consegues fazer.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000134,
     "title": "Um comportamento isolado não define um padrão",
     "theme": "Sabedoria",
@@ -1890,20 +1302,6 @@
     "likes": 0
   },
   {
-    "id": 1000136,
-    "title": "A memória guarda uma versão, não um registo perfeito",
-    "theme": "Sabedoria",
-    "angle": "Memória",
-    "post": "As recordações são reconstruídas sempre que as evocamos. Emoções, conversas posteriores e informação nova podem alterar os detalhes que julgamos recordar com segurança. Isso não torna a memória inútil, mas aconselha prudência quando duas pessoas apresentam lembranças diferentes do mesmo episódio.",
-    "question": "Em que situação uma lembrança muito segura pode estar a ser influenciada pelo que soubeste depois?",
-    "action": "Quando uma recordação estiver em disputa, separa os detalhes que observaste directamente das conclusões que construíste mais tarde.",
-    "takeaway": "A certeza com que recordamos não garante a exactidão de cada detalhe.",
-    "example": "Duas pessoas lembram-se de forma diferente de quem propôs uma ideia numa reunião; as notas da reunião podem ajudar a esclarecer o que a memória já não distingue.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000137,
     "title": "Ser corrigido pode melhorar uma ideia",
     "theme": "Sabedoria",
@@ -1927,20 +1325,6 @@
     "action": "Escolhe um momento partilhado e pergunta à outra pessoa o que tornaria a tua atenção mais presente.",
     "takeaway": "Estar perto é uma condição física; estar presente é uma forma de participação.",
     "example": "Durante uma visita, podes estar ao lado de um amigo enquanto respondes continuamente a mensagens, sem acompanhar a conversa.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000139,
-    "title": "A crítica também revela quem a faz",
-    "theme": "Sabedoria",
-    "angle": "Discernimento",
-    "post": "Uma crítica fala sobre o trabalho ou comportamento observado, mas também pode revelar as expectativas, os receios e os critérios de quem a apresenta. Isso não significa desvalorizar a crítica nem presumir más intenções. Significa perceber que qualquer avaliação tem um ponto de vista e que compreender esse ponto de vista pode ajudar a interpretar o comentário.",
-    "question": "Que expectativa ou critério pode estar por trás de uma crítica que recebeste?",
-    "action": "Pergunta que resultado ou padrão a outra pessoa esperava e compara-o com os critérios que orientaram o teu trabalho.",
-    "takeaway": "Uma crítica informa sobre o objecto avaliado e sobre os critérios usados para o avaliar.",
-    "example": "Um colega considera uma apresentação demasiado longa porque valoriza decisões rápidas; outro considera-a necessária para documentar riscos.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2030,34 +1414,6 @@
     "likes": 0
   },
   {
-    "id": 1000146,
-    "title": "Um plano deve saber o que o faria mudar",
-    "theme": "Sabedoria",
-    "angle": "Planeamento",
-    "post": "Um plano útil dá direcção, mas também precisa de critérios para ser revisto. Se nenhum resultado ou acontecimento puder levar-nos a alterar o caminho, talvez já não estejamos a avaliar a realidade: estamos apenas a defender o plano. Definir antecipadamente sinais de mudança torna a adaptação menos dependente do orgulho ou do medo.",
-    "question": "Que evidência concreta te faria reconhecer que o teu plano deixou de ser adequado?",
-    "action": "Escolhe um plano em curso e define um sinal observável que justificaria rever uma das suas etapas.",
-    "takeaway": "A flexibilidade é mais fácil quando sabemos antecipadamente o que merece fazer-nos mudar de rumo.",
-    "example": "Uma equipa estabelece que, se os testes revelarem falhas críticas, adiará o lançamento em vez de manter a data a qualquer custo.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000147,
-    "title": "A actividade pode esconder a falta de progresso",
-    "theme": "Sabedoria",
-    "angle": "Tempo",
-    "post": "Responder, organizar, rever e ocupar o calendário pode dar uma sensação de controlo. Mas nem toda a actividade altera o estado de um problema. Às vezes, as tarefas mais visíveis são apenas manutenção, enquanto a decisão que permitiria avançar continua por tomar. Distinguir movimento de progresso exige olhar para o resultado, não para o esforço aparente.",
-    "question": "Que resultado importante continua por alcançar apesar de estares sempre ocupado?",
-    "action": "No fim do dia, identifica uma actividade que produziu um resultado e outra que apenas consumiu tempo.",
-    "takeaway": "Estar ocupado descreve o uso do tempo; progredir descreve o que mudou graças a ele.",
-    "example": "Uma equipa actualiza continuamente uma apresentação, mas adia a conversa com o cliente que permitiria validar a proposta.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000148,
     "title": "Uma pausa pode esclarecer ou esconder",
     "theme": "Sabedoria",
@@ -2067,20 +1423,6 @@
     "action": "Se precisares de tempo, comunica o que estás a ponderar e combina contigo próprio quando retomarás a decisão.",
     "takeaway": "Uma pausa cria espaço para pensar; não elimina aquilo que continua por resolver.",
     "example": "Pedir uma noite para pensar antes de responder a uma proposta é diferente de deixar a outra pessoa sem resposta durante semanas.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000149,
-    "title": "A rotina pode sobreviver ao motivo que a criou",
-    "theme": "Sabedoria",
-    "angle": "Hábitos",
-    "post": "Muitas rotinas começaram por resolver uma necessidade concreta. Com o tempo, a necessidade pode desaparecer, mas o comportamento continua porque já está integrado no dia. Rever uma rotina é perguntar se o motivo original ainda existe e se a forma actual continua a servir esse propósito.",
-    "question": "Que prática manténs mesmo depois de a situação que a justificava ter mudado?",
-    "action": "Escolhe uma rotina antiga e identifica o problema original que resolvia e se esse problema ainda existe.",
-    "takeaway": "Uma rotina merece ser preservada pelo valor que continua a ter, não apenas pela sua antiguidade.",
-    "example": "Uma reunião criada para coordenar uma equipa pequena continua com a mesma duração depois de a equipa adoptar ferramentas que resolvem grande parte da coordenação.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2156,34 +1498,6 @@
     "likes": 0
   },
   {
-    "id": 1000155,
-    "title": "Conhecer uma ideia pela voz de quem a defende",
-    "theme": "Sabedoria",
-    "angle": "Diálogo",
-    "post": "As posições de que discordamos chegam-nos muitas vezes através de resumos feitos por críticos. Esses resumos podem ser úteis, mas também seleccionam os argumentos mais frágeis ou os aspectos mais polémicos. Ler ou ouvir a versão de quem realmente defende a ideia permite avaliar o argumento em vez de apenas a sua representação.",
-    "question": "Que opinião contrária à tua conheces sobretudo através de pessoas que também a rejeitam?",
-    "action": "Procura uma fonte representativa de quem defende essa posição e identifica o argumento que consideram mais forte.",
-    "takeaway": "Para avaliar uma ideia, é mais justo conhecer a sua melhor versão do que apenas a crítica que recebe.",
-    "example": "Antes de rejeitares uma proposta de alteração escolar, lês a justificação de quem a propôs e comparas com as objecções apresentadas.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000156,
-    "title": "As pequenas excepções podem mudar o padrão",
-    "theme": "Sabedoria",
-    "angle": "Integridade",
-    "post": "Uma excepção pode ser razoável quando responde a uma circunstância específica. O problema surge quando se repete sem ser reconhecida como uma mudança de critério. Aos poucos, aquilo que era excepcional passa a ser normal, mesmo que ninguém tenha decidido conscientemente alterar a regra.",
-    "question": "Que excepção repetida se tornou tão comum que já ninguém a questiona?",
-    "action": "Observa uma regra que costumas flexibilizar e decide que condições justificam realmente uma excepção.",
-    "takeaway": "Um padrão pode mudar gradualmente sem que alguém tenha tomado a decisão de o mudar.",
-    "example": "Uma equipa começa por alterar um prazo uma única vez por causa de uma emergência; meses depois, os atrasos tornaram-se a expectativa habitual.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000157,
     "title": "A confiança mede-se também na forma de falhar",
     "theme": "Sabedoria",
@@ -2193,34 +1507,6 @@
     "action": "Se não conseguires cumprir uma promessa, comunica cedo, explica o essencial e propõe uma alternativa realista.",
     "takeaway": "A fiabilidade não é perfeição; inclui a forma como respondemos quando não conseguimos cumprir.",
     "example": "Um colega percebe que vai falhar um prazo, avisa antes da data e renegocia a entrega em vez de deixar a equipa descobrir no último momento.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000158,
-    "title": "A urgência precisa de contexto",
-    "theme": "Sabedoria",
-    "angle": "Prioridades",
-    "post": "Um pedido pode ser urgente porque existe um risco imediato, porque alguém se atrasou ou porque a pessoa que o faz prefere não esperar. Estas situações não têm o mesmo peso. Antes de reorganizar tudo, importa perceber o que acontece se a resposta demorar e quem será realmente afectado.",
-    "question": "Que pedido recente pareceu urgente sem que estivesse claro o que aconteceria se esperasse?",
-    "action": "Quando receberes um pedido urgente, pergunta qual é o prazo real e qual a consequência concreta de não responder nesse momento.",
-    "takeaway": "A urgência deve ser avaliada pelas consequências do atraso, não apenas pela pressão de quem pede.",
-    "example": "Uma mensagem marcada como urgente pode esperar até ao fim da reunião, enquanto uma falha de segurança exige intervenção imediata.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000159,
-    "title": "Distinguir o que sabes daquilo que concluis",
-    "theme": "Sabedoria",
-    "angle": "Conhecimento",
-    "post": "Uma observação pode ser correcta e a explicação que lhe damos estar errada. Quando misturamos factos com interpretações, apresentamos uma hipótese como se fosse uma certeza e dificultamos a sua revisão. Separar os dois níveis não elimina a opinião; torna mais claro em que se apoia.",
-    "question": "Que parte de uma afirmação tua é observação directa e que parte é interpretação?",
-    "action": "Escolhe uma conclusão recente e escreve separadamente os factos observados e o significado que lhes atribuístes.",
-    "takeaway": "Uma opinião torna-se mais honesta quando mostra a distância entre evidência e interpretação.",
-    "example": "«A reunião começou atrasada» é observável; «ninguém respeita o meu tempo» é uma interpretação que exige mais contexto.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2249,20 +1535,6 @@
     "action": "Pergunta à pessoa afectada que reparação concreta seria possível, sem exigir que aceite a tua proposta.",
     "takeaway": "Reconhecer o erro importa; reparar o que pode ser reparado dá consequência a esse reconhecimento.",
     "example": "Depois de partilhares uma informação falsa sobre alguém, corriges a informação junto das mesmas pessoas que a receberam.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000162,
-    "title": "Esperar sem observar é apenas deixar passar o tempo",
-    "theme": "Sabedoria",
-    "angle": "Paciência",
-    "post": "A paciência pode ser necessária quando algo exige maturação, mas não significa ficar à espera sem prestar atenção. Um processo pode estar a avançar lentamente, ter parado ou estar a seguir uma direcção indesejada. Observar sinais de progresso ajuda a distinguir estas possibilidades e a perceber quando é preciso intervir.",
-    "question": "Que sinais te permitem saber se uma situação está a evoluir ou apenas a prolongar-se?",
-    "action": "Define um sinal de progresso observável e uma data para rever a situação.",
-    "takeaway": "A paciência informada acompanha o processo; não confunde demora com evolução.",
-    "example": "Acompanhar a aprendizagem de uma competência exige tempo, mas também observar se o método está a produzir melhorias.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2310,34 +1582,6 @@
     "likes": 0
   },
   {
-    "id": 1000166,
-    "title": "Confirmar o entendimento pode poupar mais tempo do que acelerar",
-    "theme": "Sabedoria",
-    "angle": "Comunicação",
-    "post": "A pressa em executar pode parecer eficiência, mas avançar com uma interpretação errada cria retrabalho e frustração. Uma breve confirmação permite alinhar expectativas antes de investir tempo. A clareza inicial é especialmente importante quando uma instrução pode ter vários significados ou quando o resultado será usado por outras pessoas.",
-    "question": "Que tarefa poderia ter sido mais simples se tivesses confirmado primeiro o que era esperado?",
-    "action": "Antes de iniciares uma tarefa ambígua, resume o resultado esperado e confirma os critérios de conclusão.",
-    "takeaway": "A velocidade de execução pouco vale se estivermos a executar a tarefa errada.",
-    "example": "Uma equipa prepara um relatório extenso e só depois descobre que o destinatário precisava de uma recomendação de uma página.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000167,
-    "title": "A pergunta que escolhes define o que procuras",
-    "theme": "Sabedoria",
-    "angle": "Pensamento",
-    "post": "Perante um problema, a primeira pergunta costuma orientar toda a investigação. Se perguntamos apenas quem falhou, podemos ignorar as condições que tornaram a falha provável. Se perguntamos apenas pelas condições, podemos esquecer decisões individuais. Uma boa investigação precisa de perguntas que iluminem diferentes níveis sem antecipar a conclusão.",
-    "question": "Que dimensão do problema desaparece quando fazes sempre a mesma pergunta?",
-    "action": "Formula duas perguntas diferentes sobre o mesmo problema: uma sobre as decisões individuais e outra sobre as condições em que ocorreram.",
-    "takeaway": "Uma investigação melhora quando não deixa que a primeira pergunta determine todos os caminhos possíveis.",
-    "example": "Depois de um erro clínico, analisar a decisão individual e as condições de trabalho pode revelar factores diferentes e complementares.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000168,
     "title": "Aplicar a mesma regra pode produzir efeitos diferentes",
     "theme": "Sabedoria",
@@ -2347,20 +1591,6 @@
     "action": "Analisa uma regra e distingue diferenças irrelevantes de condições que alteram a possibilidade de a cumprir.",
     "takeaway": "A imparcialidade exige critérios comuns, mas não obriga a ignorar circunstâncias que mudam o significado de uma decisão.",
     "example": "Dar o mesmo prazo a todos pode parecer igual, mas uma adaptação razoável pode ser necessária para quem recebeu instruções acessíveis mais tarde.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000169,
-    "title": "Aprender com alguém é compreender o processo",
-    "theme": "Sabedoria",
-    "angle": "Aprendizagem",
-    "post": "O resultado de outra pessoa pode inspirar, mas copiá-lo sem compreender o caminho raramente funciona. O que pode ser aprendido está nas decisões, nos métodos, nas tentativas falhadas e nas condições que permitiram chegar ao resultado. A experiência alheia torna-se útil quando conseguimos adaptar os seus princípios à nossa realidade.",
-    "question": "Que resultado admiras sem conheceres as escolhas e condições que o tornaram possível?",
-    "action": "Em vez de perguntares apenas como alguém teve sucesso, procura perceber uma decisão difícil ou um erro que tenha influenciado o percurso.",
-    "takeaway": "A aprendizagem mais útil está muitas vezes no processo que o resultado final esconde.",
-    "example": "Em vez de imitares a rotina de um escritor, procuras perceber como protege o tempo de trabalho e adapta essa ideia à tua vida.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2389,48 +1619,6 @@
     "action": "Procura um comportamento recente que confirme ou contrarie o rótulo que costumas usar.",
     "takeaway": "Um rótulo simplifica a percepção, mas pode tornar invisível a mudança.",
     "example": "Um aluno conhecido por ser distraído começa a preparar-se melhor, mas os adultos continuam a não lhe confiar tarefas importantes.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000172,
-    "title": "A oportunidade encontra-se melhor quando sabes o que procuras",
-    "theme": "Sabedoria",
-    "angle": "Futuro",
-    "post": "Preparar-se não garante que uma oportunidade apareça, mas ajuda a reconhecê-la quando surge. Sem clareza sobre o que procuramos, podemos confundir qualquer novidade com uma oportunidade ou deixar passar algo relevante. Preparação inclui competências, mas também critérios para perceber se uma possibilidade corresponde ao que queremos.",
-    "question": "Que critérios te ajudariam a reconhecer uma oportunidade adequada, em vez de aceitares apenas porque apareceu?",
-    "action": "Define duas condições que uma oportunidade precisa de cumprir e uma competência que podes desenvolver enquanto esperas.",
-    "takeaway": "Estar preparado é também saber distinguir uma oportunidade interessante de uma oportunidade adequada.",
-    "example": "Receber uma proposta de trabalho é uma oportunidade; avaliar responsabilidades, condições e valores ajuda a perceber se é a oportunidade certa.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000173,
-    "title": "A honestidade começa por calibrar a certeza",
-    "theme": "Sabedoria",
-    "angle": "Humildade",
-    "post": "Não precisamos de saber tudo para participar numa conversa ou tomar uma decisão. Precisamos, isso sim, de distinguir aquilo que conhecemos bem, aquilo que inferimos e aquilo que ainda desconhecemos. Quando a confiança excede a evidência, podemos transmitir uma segurança que não temos e dificultar a correcção posterior.",
-    "question": "Em que assunto seria mais rigoroso dizer «não tenho informação suficiente» do que apresentar uma resposta definitiva?",
-    "action": "Numa próxima conversa, explicita o que sabes, o que estás a inferir e o que ainda precisas de confirmar.",
-    "takeaway": "A honestidade intelectual não exige omniscência; exige proporção entre a certeza e a evidência.",
-    "example": "Um responsável apresenta uma estimativa como preliminar e identifica os dados que ainda faltam, em vez de a comunicar como previsão garantida.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000174,
-    "title": "Uma conversa precisa de deixar claro o que mudou",
-    "theme": "Sabedoria",
-    "angle": "Relações",
-    "post": "Podemos terminar uma conversa com a sensação de que tudo ficou esclarecido e descobrir depois que cada pessoa entendeu algo diferente. Isto acontece quando não distinguimos ideias discutidas, decisões tomadas e assuntos ainda em aberto. Tornar essa diferença explícita evita que a confiança dependa de memórias ou expectativas incompatíveis.",
-    "question": "Que conversa importante pode ter deixado interpretações diferentes sobre o que ficou combinado?",
-    "action": "No fim de uma conversa decisiva, resume o que foi acordado e pergunta se a outra pessoa entendeu da mesma forma.",
-    "takeaway": "A clareza de uma conversa depende também de tornar explícito aquilo que ficou decidido e por decidir.",
-    "example": "Depois de uma reunião, enviar os responsáveis e os prazos evita que duas pessoas assumam que a mesma tarefa pertence à outra.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2478,20 +1666,6 @@
     "likes": 0
   },
   {
-    "id": 1000178,
-    "title": "Uma resposta provisória pode ser a mais rigorosa",
-    "theme": "Sabedoria",
-    "angle": "Incerteza",
-    "post": "Em assuntos complexos, a informação disponível pode permitir uma resposta parcial sem justificar uma conclusão definitiva. Assinalar o que ainda não sabemos ajuda outras pessoas a interpretar a resposta e a decidir se precisam de mais dados. A honestidade não exige silêncio até existir certeza absoluta; exige comunicar os limites com clareza.",
-    "question": "Que conclusão provisória poderias comunicar com mais rigor se explicasses também o que ainda falta saber?",
-    "action": "Ao apresentar uma conclusão, acrescenta uma frase sobre a principal limitação da informação disponível.",
-    "takeaway": "Uma resposta torna-se mais fiável quando os seus limites são visíveis.",
-    "example": "Uma sondagem indica uma tendência, mas quem a apresenta explica a margem de erro e que grupos podem estar sub-representados.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000179,
     "title": "Terminar pode ser uma decisão responsável",
     "theme": "Sabedoria",
@@ -2534,20 +1708,6 @@
     "likes": 0
   },
   {
-    "id": 1000182,
-    "title": "Explicar a alguém revela as ligações que ainda não viste",
-    "theme": "Sabedoria",
-    "angle": "Conhecimento",
-    "post": "Quando estudamos sozinhos, podemos reconhecer definições sem perceber como as ideias se relacionam. Ao explicar a outra pessoa, precisamos de construir essas ligações e responder a dúvidas que não tínhamos previsto. O valor do ensino está também na oportunidade de descobrir onde a nossa compreensão ainda é superficial.",
-    "question": "Que ideia consegues repetir, mas ainda não consegues relacionar com outras partes do assunto?",
-    "action": "Explica um conceito e pede à outra pessoa que faça uma pergunta que não esteja respondida na tua explicação.",
-    "takeaway": "Compreender é mais do que recordar uma definição; é conseguir relacioná-la e usá-la.",
-    "example": "Um aluno sabe enunciar uma fórmula, mas ao explicar por que funciona percebe que ainda não compreendeu as condições em que se aplica.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000183,
     "title": "Reparar é também compreender como algo funciona",
     "theme": "Sabedoria",
@@ -2571,34 +1731,6 @@
     "action": "Reescreve uma afirmação absoluta com um exemplo concreto, um período e uma condição verificável.",
     "takeaway": "A precisão das palavras ajuda a manter a dimensão do problema próxima daquilo que realmente aconteceu.",
     "example": "«Nunca me ouves» pode ser substituído por «ontem interrompeste-me duas vezes quando tentei explicar isto».",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000185,
-    "title": "O custo total importa mais do que a velocidade inicial",
-    "theme": "Sabedoria",
-    "angle": "Trabalho",
-    "post": "Uma tarefa feita depressa pode exigir correcções, explicações ou trabalho adicional a outras pessoas. A eficiência não se mede apenas pelo tempo de execução, mas pelo conjunto de recursos necessários para alcançar um resultado útil. A pressa pode ser adequada em certas situações; torna-se cara quando transfere custos para depois.",
-    "question": "Que atalho te poupa tempo agora, mas cria trabalho para alguém mais tarde?",
-    "action": "Ao rever uma tarefa recorrente, considera o tempo de execução, os erros e o retrabalho que provoca.",
-    "takeaway": "A eficiência avalia o resultado e os custos que o acompanham, não apenas a rapidez.",
-    "example": "Enviar dados sem validação poupa alguns minutos, mas obriga a equipa seguinte a detectar e corrigir inconsistências.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000186,
-    "title": "A dúvida precisa de saber o que procura",
-    "theme": "Sabedoria",
-    "angle": "Pensamento crítico",
-    "post": "Questionar uma ideia pode melhorar uma decisão, mas duvidar de tudo sem critério torna impossível avançar. A dúvida útil identifica uma incerteza concreta, procura informação capaz de a reduzir e reconhece quando já existe base suficiente para agir. Sem esse caminho, a prudência pode transformar-se em adiamento permanente.",
-    "question": "Que informação concreta falta para tomares uma decisão e como saberás que já tens o suficiente?",
-    "action": "Define a dúvida principal, a fonte que pode esclarecê-la e o limite a partir do qual decidirás com a informação disponível.",
-    "takeaway": "A dúvida torna-se útil quando orienta a investigação e reconhece um ponto de decisão.",
-    "example": "Ao escolher um fornecedor, defines requisitos mínimos e verificas referências, em vez de prolongares a comparação indefinidamente.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2660,20 +1792,6 @@
     "likes": 0
   },
   {
-    "id": 1000191,
-    "title": "A curiosidade precisa de continuidade",
-    "theme": "Sabedoria",
-    "angle": "Atenção",
-    "post": "Seguir muitos assuntos pode dar uma sensação de descoberta constante, mas a atenção fragmentada nem sempre permite compreender algum deles. A curiosidade aprofunda-se quando permanecemos tempo suficiente numa pergunta para relacionar informação, testar ideias e reconhecer o que ainda falta saber.",
-    "question": "Que pergunta abandonas repetidamente quando surge um tema novo e mais estimulante?",
-    "action": "Escolhe uma pergunta e acompanha-a até conseguires formular uma resposta provisória sustentada, antes de mudares de assunto.",
-    "takeaway": "A descoberta não depende apenas de encontrar temas novos; também depende de permanecer com uma pergunta.",
-    "example": "Em vez de abrir sucessivos artigos sobre inteligência artificial, investigas uma questão específica até conseguires explicar os principais argumentos e limites.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000192,
     "title": "Partilhar também é assumir responsabilidade",
     "theme": "Sabedoria",
@@ -2725,20 +1843,6 @@
     "action": "Antes de uma decisão de consumo, identifica a necessidade que procuras satisfazer e se existem outras formas de o fazer.",
     "takeaway": "Reconhecer um desejo pelo que é permite escolhê-lo sem fingir que não havia alternativa.",
     "example": "Querer um telemóvel mais recente pode ser legítimo, mas é diferente de precisar de substituir um aparelho que já não funciona.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000196,
-    "title": "A clareza também se confirma do outro lado",
-    "theme": "Sabedoria",
-    "angle": "Comunicação",
-    "post": "Podemos escolher palavras cuidadosas e ainda assim não ser compreendidos. A comunicação não termina quando enviamos a mensagem: importa perceber o sentido que chegou ao destinatário. Confirmar entendimento não é desconfiar da inteligência de ninguém; é reconhecer que as pessoas interpretam instruções a partir de contextos diferentes.",
-    "question": "Que mensagem tua pode ter sido entendida de forma diferente daquilo que pretendias?",
-    "action": "Depois de uma instrução importante, pede à outra pessoa que confirme o resultado esperado com as suas próprias palavras.",
-    "takeaway": "A comunicação é eficaz quando existe entendimento partilhado, não apenas uma mensagem enviada.",
-    "example": "«Trata disto quando puderes» pode significar hoje para quem pede e para a próxima semana para quem recebe.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2870,34 +1974,6 @@
     "likes": 0
   },
   {
-    "id": 1000206,
-    "title": "Nem todas as decisões merecem a mesma velocidade",
-    "theme": "Sabedoria",
-    "angle": "Reflexão",
-    "post": "Há escolhas reversíveis que podemos corrigir facilmente e decisões cujos efeitos são difíceis de desfazer. Tratar ambas com a mesma pressa ou o mesmo nível de análise desperdiça atenção. Pensar devagar é reservar mais cuidado para aquilo que tem consequências duradouras, sem transformar cada escolha quotidiana num processo interminável.",
-    "question": "Que decisão estás a tomar com demasiada rapidez para o impacto que pode ter?",
-    "action": "Antes de uma escolha difícil de reverter, identifica as consequências duradouras e a informação que ainda precisas de confirmar.",
-    "takeaway": "O tempo dedicado a decidir deve ser proporcional ao impacto e à dificuldade de corrigir a escolha.",
-    "example": "Escolher o que almoçar pode ser espontâneo; assinar um contrato de vários anos merece leitura e comparação cuidadosas.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000207,
-    "title": "A clareza não exige apagar as excepções",
-    "theme": "Sabedoria",
-    "angle": "Clareza",
-    "post": "Uma explicação torna-se simples quando organiza o essencial, não quando finge que as excepções não existem. Se uma condição altera a conclusão, escondê-la torna a mensagem mais curta, mas menos verdadeira. Comunicar com clareza é ajudar alguém a compreender tanto a regra como os limites em que ela funciona.",
-    "question": "Que ressalva importante estás a omitir para tornar uma explicação mais convincente?",
-    "action": "Revê uma explicação tua e acrescenta a condição que poderia alterar a conclusão de quem a ouve.",
-    "takeaway": "Uma explicação clara preserva as nuances que fazem diferença para compreender o assunto.",
-    "example": "Dizer que uma actividade física faz bem à saúde é razoável, mas a recomendação concreta depende da condição e das limitações de cada pessoa.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000208,
     "title": "A integridade não depende de haver testemunhas",
     "theme": "Sabedoria",
@@ -2912,20 +1988,6 @@
     "likes": 0
   },
   {
-    "id": 1000209,
-    "title": "Compreender uma ideia não obriga a aceitá-la",
-    "theme": "Sabedoria",
-    "angle": "Diálogo",
-    "post": "Podemos reconstruir o raciocínio de alguém e continuar a discordar da conclusão. Esta distinção é importante porque evita confundir desacordo com falta de compreensão. Também permite reconhecer quando a posição contrária tem razões legítimas, mesmo que não sejam suficientes para nos convencer.",
-    "question": "Que ideia consegues compreender melhor agora, apesar de continuares a discordar dela?",
-    "action": "Explica a lógica de uma posição contrária e identifica exactamente o ponto em que deixas de a acompanhar.",
-    "takeaway": "A compreensão é uma condição para avaliar uma ideia, não uma obrigação de concordar com ela.",
-    "example": "Um cidadão pode compreender por que razão alguém defende uma determinada política e ainda discordar dos seus efeitos ou prioridades.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 1000210,
     "title": "Dizer que não há tempo pode esconder uma escolha",
     "theme": "Sabedoria",
@@ -2935,20 +1997,6 @@
     "action": "Observa uma semana real da tua agenda e distingue obrigações, imprevistos e escolhas pessoais.",
     "takeaway": "Reconhecer como o tempo é distribuído permite falar com mais honestidade sobre prioridades e limites.",
     "example": "Alguém diz que não tem tempo para aprender uma competência, mas reserva várias horas para actividades que considera mais importantes neste momento.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000211,
-    "title": "A confiança pode ser forte sem ser absoluta",
-    "theme": "Sabedoria",
-    "angle": "Conhecimento",
-    "post": "Em muitas decisões, não temos provas que eliminem toda a incerteza. Ainda assim, podemos ter razões sólidas para confiar numa conclusão e agir com base nela. A questão é ajustar o grau de confiança à qualidade da informação e permanecer disponível para rever a posição se surgirem dados relevantes.",
-    "question": "Que convicção tua é bem fundamentada, mas não precisa de ser apresentada como infalível?",
-    "action": "Ao defenderes uma conclusão, explica as razões que a sustentam e reconhece o que ainda poderia alterá-la.",
-    "takeaway": "A confiança madura reconhece a força das razões sem fingir que a incerteza desapareceu.",
-    "example": "Uma previsão meteorológica pode justificar a preparação para chuva sem garantir que choverá em cada local.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2977,20 +2025,6 @@
     "action": "Reformula essa frase de modo a descrever o que aconteceu, o que falta aprender e o que pode mudar.",
     "takeaway": "Descrever uma dificuldade com precisão mantém aberta a possibilidade de evolução.",
     "example": "«Não consegui falar nesta reunião» descreve um episódio; «não sou capaz de comunicar» transforma-o numa sentença sobre o futuro.",
-    "origin": "Reflexão editorial original",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 1000214,
-    "title": "O ambiente prepara algumas escolhas antes de decidires",
-    "theme": "Sabedoria",
-    "angle": "Hábitos",
-    "post": "Nem todas as escolhas começam no momento em que pensamos nelas. A disposição dos objectos, a facilidade de acesso e os hábitos do espaço podem tornar certas respostas quase automáticas. Preparar o ambiente não elimina a liberdade, mas altera o esforço necessário para seguir uma opção em vez de outra.",
-    "question": "Que elemento do teu espaço torna mais provável um comportamento que gostarias de mudar?",
-    "action": "Altera uma pequena condição do ambiente para facilitar a escolha que queres tornar mais frequente.",
-    "takeaway": "As condições que preparas hoje influenciam as escolhas que amanhã exigirão menos esforço.",
-    "example": "Deixar o material de leitura visível e o telemóvel fora do quarto pode facilitar a leitura antes de dormir.",
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
