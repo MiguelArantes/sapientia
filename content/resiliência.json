@@ -1136,5 +1136,65 @@
     "origin": "Síntese editorial original — expressão emocional e procura de apoio; referências metodológicas: O Novelo de Emoções — O Meu Diário Secreto, de Elizabete Neves; Karen Bluth, The Self-Compassion Workbook for Teens.",
     "takeaway": "Pedir companhia não exige ter uma explicação pronta para aquilo que estás a viver.",
     "example": "Depois de um dia difícil, não consegues identificar se estás triste, frustrado ou cansado. Em vez de desapareceres, dizes a um amigo que precisas de conversar ou simplesmente de companhia."
+  },
+  {
+    "id": 3000220,
+    "title": "A confiança pode crescer depois de começares",
+    "theme": "Resiliência",
+    "angle": "Autoconfiança e aprendizagem",
+    "post": "Esperar por sentir confiança total pode impedir-nos de experimentar aquilo que nos ajudaria a desenvolvê-la. Muitas competências só se tornam mais familiares depois de começarmos, com preparação adequada e espaço para errar. Isto não significa ignorar riscos ou avançar sem pensar; significa não exigir uma certeza impossível antes de cada primeira tentativa.",
+    "question": "Que experiência estás a adiar porque acreditas que primeiro precisas de te sentir completamente preparado?",
+    "action": "Escolhe uma versão pequena e segura dessa experiência. Define o que precisas de preparar e experimenta-a como aprendizagem, não como prova definitiva das tuas capacidades.",
+    "origin": "Síntese editorial original — autoconfiança, experiência e aprendizagem; referências metodológicas: Lisa M. Schab, The Self-Esteem Workbook for Teens; Karen Bluth, The Self-Compassion Workbook for Teens.",
+    "takeaway": "A confiança nem sempre antecede a acção; por vezes desenvolve-se através de tentativas cuidadosas e realistas.",
+    "example": "Tens receio de falar numa reunião. Preparas uma pergunta e decides colocá-la, sem exigir que a primeira intervenção seja perfeita."
+  },
+  {
+    "id": 3000221,
+    "title": "Uma rejeição não é uma avaliação completa de quem és",
+    "theme": "Resiliência",
+    "angle": "Autoestima e frustração",
+    "post": "Ser recusado numa candidatura, numa amizade ou numa oportunidade pode magoar e levantar dúvidas sobre nós próprios. Mas uma rejeição resulta de uma decisão tomada num contexto específico, com critérios e informação que nem sempre conhecemos. Pode haver algo a aprender, mas não permite concluir, por si só, que não temos valor ou capacidade para outras possibilidades.",
+    "question": "Que conclusão sobre ti próprio tiraste de uma rejeição, sem conheceres todos os factores que influenciaram a decisão?",
+    "action": "Separa três coisas: o facto de teres recebido um não, aquilo que sabes sobre os motivos e aquilo que estás a concluir sobre ti. Mantém apenas as conclusões apoiadas pela informação disponível.",
+    "origin": "Síntese editorial original — autoestima, interpretação e autocompaixão; referências metodológicas: Kristin Neff, Autocompaixão; Lisa M. Schab, The Self-Esteem Workbook for Teens.",
+    "takeaway": "Uma rejeição pode informar sobre uma situação; não tem autoridade para resumir o teu valor ou o teu futuro.",
+    "example": "Não és escolhido para uma equipa. Podes procurar feedback útil, se estiver disponível, sem concluir que nunca serás capaz de integrar uma equipa semelhante."
+  },
+  {
+    "id": 3000222,
+    "title": "A vergonha e a responsabilidade não são a mesma coisa",
+    "theme": "Resiliência",
+    "angle": "Autocompaixão e reparação",
+    "post": "A responsabilidade dirige a atenção para aquilo que fizemos, para quem foi afectado e para o que podemos corrigir. A vergonha pode transformar esse comportamento numa condenação de toda a pessoa e levar-nos a esconder, negar ou desistir. Reconhecer a diferença não elimina a gravidade de um erro; ajuda a responder-lhe de forma mais útil e honesta.",
+    "question": "Quando reconheces um erro, consegues concentrar-te no impacto e na reparação ou ficas preso à ideia de que há algo de errado contigo por inteiro?",
+    "action": "Descreve um comportamento concreto de que te arrependes, identifica quem foi afectado e escolhe uma forma possível de reparar. Evita transformar o comportamento numa definição total da tua identidade.",
+    "origin": "Síntese editorial original — autocompaixão, vergonha e responsabilidade; referências metodológicas: Kristin Neff, Autocompaixão; Karen Bluth, The Self-Compassion Workbook for Teens.",
+    "takeaway": "A responsabilidade pede uma resposta ao que fizeste; a vergonha global pode impedir-te de a dar.",
+    "example": "Depois de excluíres alguém de uma actividade, reconheces a decisão, procuras reparar a exclusão e mudas a forma como o grupo decide convites, em vez de te limitares a dizer que és uma pessoa horrível."
+  },
+  {
+    "id": 3000223,
+    "title": "A comparação com a pessoa que imaginavas ser também pode ser injusta",
+    "theme": "Resiliência",
+    "angle": "Autocompaixão e expectativas",
+    "post": "Nem todas as comparações são feitas com outras pessoas. Por vezes medimos o presente contra uma versão ideal de nós próprios: alguém que nunca se atrasa, não hesita, tem sempre energia e toma todas as decisões certas. Essa imagem ignora mudanças de circunstâncias, limites e aprendizagens. Rever expectativas não significa abandonar valores; significa ajustá-las à realidade para poderes agir com responsabilidade.",
+    "question": "Que versão ideal de ti estás a usar como medida, apesar de ela não considerar as condições reais da tua vida?",
+    "action": "Escolhe uma expectativa que tens sobre ti. Identifica que condições ela pressupõe e reformula-a para continuar a desafiar-te sem exigir perfeição ou ignorar os teus limites.",
+    "origin": "Síntese editorial original — autocompaixão, expectativas e autoestima; referências metodológicas: Kristin Neff, Autocompaixão; The Essential Self-Compassion Workbook for Teens, Katie Krimer.",
+    "takeaway": "Uma expectativa pode orientar o crescimento sem transformar uma versão idealizada de ti numa medida impossível.",
+    "example": "Esperavas estudar todos os dias durante duas horas, mas as tuas responsabilidades mudaram. Reorganizas o plano para manter a aprendizagem sem fingir que o tempo disponível continua igual."
+  },
+  {
+    "id": 3000224,
+    "title": "Reconhecer uma necessidade não é uma fraqueza",
+    "theme": "Resiliência",
+    "angle": "Autoconhecimento e autocuidado",
+    "post": "Podemos sentir vergonha por precisar de descanso, apoio, silêncio ou orientação, como se essas necessidades provassem que somos menos capazes. Mas reconhecer uma necessidade é informação importante para decidir como agir. Ignorá-la não nos torna mais fortes; pode apenas adiar o momento em que teremos de lidar com as suas consequências.",
+    "question": "Que necessidade tens dificuldade em admitir por receio de parecer menos capaz ou independente?",
+    "action": "Nomeia uma necessidade que tens adiado reconhecer e identifica uma forma proporcional de lhe responder: ajustar uma expectativa, pedir ajuda, fazer uma pausa ou procurar orientação.",
+    "origin": "Síntese editorial original — autocompaixão, necessidades e autonomia; referências metodológicas: Karen Bluth, The Self-Compassion Workbook for Teens; Patricia Rockman, Allison McLay e M. Lee Freedman, The Mindful Teen Workbook.",
+    "takeaway": "Reconhecer aquilo de que precisas não diminui a tua autonomia; pode ajudar-te a exercê-la com mais lucidez.",
+    "example": "Percebes que não estás a compreender uma matéria. Em vez de esconder a dificuldade, pedes ao professor que esclareça um passo específico."
   }
 ]
