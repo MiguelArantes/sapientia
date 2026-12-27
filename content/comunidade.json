@@ -1863,20 +1863,6 @@
   },
   {
     "id": 2000134,
-    "title": "Perdoar não é fingir que nada aconteceu",
-    "theme": "Comunidade",
-    "angle": "Perdão e reconstrução",
-    "post": "Perdoar não exige negar o dano, apagar a memória ou dispensar responsabilidade. É possível deixar de alimentar o desejo de vingança e, ao mesmo tempo, reconhecer que houve uma ferida que precisa de ser tratada.",
-    "question": "Que diferença precisas de fazer entre libertar ressentimento e voltar a confiar?",
-    "action": "Escreve o que precisas de reconhecer sobre o dano e que limites continuam a ser necessários para te protegeres.",
-    "origin": "Prática Sapientia — Perdão e reconstrução",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Perdoar não apaga o dano nem obriga a devolver imediatamente a confiança.",
-    "example": "Decides não procurar vingança, mas manténs distância enquanto a outra pessoa não demonstra uma mudança consistente."
-  },
-  {
-    "id": 2000135,
     "title": "Reparar vale mais do que pedir desculpa depressa",
     "theme": "Comunidade",
     "angle": "Perdão e reconstrução",
@@ -1890,7 +1876,7 @@
     "example": "Depois de falhares um compromisso, reorganizas o trabalho para não voltares a deixar a pessoa sem resposta."
   },
   {
-    "id": 2000136,
+    "id": 2000135,
     "title": "Não confundas paz com evitar conversas difíceis",
     "theme": "Comunidade",
     "angle": "Perdão e reconstrução",
@@ -1904,7 +1890,7 @@
     "example": "Dizes a um familiar que uma decisão te afectou e procuras combinar uma forma de comunicarem melhor no futuro."
   },
   {
-    "id": 2000137,
+    "id": 2000136,
     "title": "Reconstrói a confiança com consistência",
     "theme": "Comunidade",
     "angle": "Perdão e reconstrução",
@@ -1918,7 +1904,7 @@
     "example": "Depois de falhares vários prazos, passas a comunicar antecipadamente os atrasos e a cumprir as novas datas acordadas."
   },
   {
-    "id": 2000138,
+    "id": 2000137,
     "title": "Aceita que algumas relações precisam de novos limites",
     "theme": "Comunidade",
     "angle": "Perdão e reconstrução",
@@ -1932,7 +1918,7 @@
     "example": "Continuas disponível para conversar com alguém, mas deixas de aceitar chamadas agressivas a qualquer hora."
   },
   {
-    "id": 2000139,
+    "id": 2000138,
     "title": "Faz o bem sem precisares de reconhecimento",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",
@@ -1946,7 +1932,7 @@
     "example": "Arrumas o espaço comum depois de uma actividade, mesmo sabendo que ninguém vai reparar."
   },
   {
-    "id": 2000140,
+    "id": 2000139,
     "title": "Descobre o que podes oferecer, não apenas o que podes obter",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",
@@ -1960,7 +1946,7 @@
     "example": "Usas a tua facilidade com tecnologia para ajudar alguém a aceder a um serviço de que precisa."
   },
   {
-    "id": 2000141,
+    "id": 2000140,
     "title": "Não esperes pelo momento ideal para contribuir",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",
@@ -1974,7 +1960,7 @@
     "example": "Não consegues assumir a organização de uma iniciativa, mas disponibilizas uma hora para apoiar quem a está a preparar."
   },
   {
-    "id": 2000142,
+    "id": 2000141,
     "title": "Faz do teu sucesso uma oportunidade para levantar outros",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",
@@ -1988,7 +1974,7 @@
     "example": "Depois de aprenderes uma competência no trabalho, ajudas um colega novo a ganhar autonomia."
   },
   {
-    "id": 2000143,
+    "id": 2000142,
     "title": "Pergunta que diferença deixas no teu caminho",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",
@@ -2002,7 +1988,7 @@
     "example": "Ao reveres a semana, percebes que o momento mais importante foi teres acompanhado alguém numa fase difícil."
   },
   {
-    "id": 2000144,
+    "id": 2000143,
     "title": "A maioria pode estar errada em conjunto",
     "theme": "Comunidade",
     "angle": "Conformidade",
@@ -2016,7 +2002,7 @@
     "example": "Numa reunião, todos aprovam uma estimativa que ninguém verificou."
   },
   {
-    "id": 2000145,
+    "id": 2000144,
     "title": "O trabalho invisível também sustenta a comunidade",
     "theme": "Comunidade",
     "angle": "Reconhecimento",
@@ -2030,7 +2016,7 @@
     "example": "Numa associação, a mesma pessoa prepara a sala, confirma presenças e arruma no fim."
   },
   {
-    "id": 2000146,
+    "id": 2000145,
     "title": "A intenção não apaga o impacto",
     "theme": "Comunidade",
     "angle": "Responsabilidade",
@@ -2044,7 +2030,7 @@
     "example": "Uma observação dita como brincadeira faz um colega deixar de participar."
   },
   {
-    "id": 2000147,
+    "id": 2000146,
     "title": "Nem toda a neutralidade é imparcial",
     "theme": "Comunidade",
     "angle": "Justiça",
@@ -2058,7 +2044,7 @@
     "example": "Num conflito laboral, uma das partes controla o horário e a avaliação da outra."
   },
   {
-    "id": 2000148,
+    "id": 2000147,
     "title": "A reputação pode sobreviver aos factos",
     "theme": "Comunidade",
     "angle": "Rótulos",
@@ -2072,7 +2058,7 @@
     "example": "Um aluno continua a ser tratado como irresponsável apesar de cumprir os compromissos recentes."
   },
   {
-    "id": 2000149,
+    "id": 2000148,
     "title": "O favor pode criar uma dívida invisível",
     "theme": "Comunidade",
     "angle": "Reciprocidade",
@@ -2086,7 +2072,7 @@
     "example": "Um familiar lembra um favor sempre que quer obter concordância."
   },
   {
-    "id": 2000150,
+    "id": 2000149,
     "title": "A pressa pode transformar pessoas em obstáculos",
     "theme": "Comunidade",
     "angle": "Convivência",
@@ -2100,7 +2086,7 @@
     "example": "Um utente demora a preencher um formulário porque as instruções estão pouco claras."
   },
   {
-    "id": 2000151,
+    "id": 2000150,
     "title": "O silêncio distribui poder",
     "theme": "Comunidade",
     "angle": "Participação",
@@ -2114,7 +2100,7 @@
     "example": "Numa reunião, a proposta de um elemento novo é ignorada até ser repetida pela chefia."
   },
   {
-    "id": 2000152,
+    "id": 2000151,
     "title": "Ajudar sem perguntar pode ser uma invasão",
     "theme": "Comunidade",
     "angle": "Autonomia",
@@ -2128,7 +2114,7 @@
     "example": "Alguém reorganiza a casa de um familiar sem lhe perguntar o que prefere."
   },
   {
-    "id": 2000153,
+    "id": 2000152,
     "title": "A pertença pode exigir que escondas uma parte de ti",
     "theme": "Comunidade",
     "angle": "Identidade",
@@ -2142,7 +2128,7 @@
     "example": "Um trabalhador evita questionar uma prática porque a equipa ridiculariza quem discorda."
   },
   {
-    "id": 2000154,
+    "id": 2000153,
     "title": "A confiança não é ausência de verificação",
     "theme": "Comunidade",
     "angle": "Confiança",
@@ -2156,7 +2142,7 @@
     "example": "Uma equipa define marcos de progresso conhecidos por todos, sem monitorizar cada minuto."
   },
   {
-    "id": 2000155,
+    "id": 2000154,
     "title": "A piada revela quem pode ser sacrificado",
     "theme": "Comunidade",
     "angle": "Humor",
@@ -2170,7 +2156,7 @@
     "example": "Num grupo, os comentários sobre a aparência recaem sempre sobre o mesmo membro."
   },
   {
-    "id": 2000156,
+    "id": 2000155,
     "title": "A ausência também comunica",
     "theme": "Comunidade",
     "angle": "Compromisso",
@@ -2184,7 +2170,7 @@
     "example": "Um amigo deixa de aparecer aos encontros e nunca diz se quer continuar a relação."
   },
   {
-    "id": 2000157,
+    "id": 2000156,
     "title": "O conflito não começa sempre onde explode",
     "theme": "Comunidade",
     "angle": "Conflito",
@@ -2198,7 +2184,7 @@
     "example": "Uma discussão por causa de uma tarefa doméstica revela meses de divisão desigual."
   },
   {
-    "id": 2000158,
+    "id": 2000157,
     "title": "O consenso pode proteger o conforto, não a verdade",
     "theme": "Comunidade",
     "angle": "Decisão",
@@ -2212,7 +2198,7 @@
     "example": "Uma equipa aprova um plano frágil porque ninguém quer prolongar a reunião."
   },
   {
-    "id": 2000159,
+    "id": 2000158,
     "title": "A gratidão não deve comprar silêncio",
     "theme": "Comunidade",
     "angle": "Gratidão",
@@ -2226,7 +2212,7 @@
     "example": "Um mentor toma uma decisão errada, mas o aprendiz cala-se por dívida emocional."
   },
   {
-    "id": 2000160,
+    "id": 2000159,
     "title": "A igualdade de regras pode produzir desigualdade",
     "theme": "Comunidade",
     "angle": "Equidade",
@@ -2240,7 +2226,7 @@
     "example": "Uma formação obrigatória decorre num horário inacessível a quem trabalha por turnos."
   },
   {
-    "id": 2000161,
+    "id": 2000160,
     "title": "A segunda versão merece ser ouvida",
     "theme": "Comunidade",
     "angle": "Escuta",
@@ -2254,7 +2240,7 @@
     "example": "Um colega é acusado com base numa conversa recontada por várias pessoas."
   },
   {
-    "id": 2000162,
+    "id": 2000161,
     "title": "A comunidade também é feita de desconhecidos",
     "theme": "Comunidade",
     "angle": "Cidadania",
@@ -2268,7 +2254,7 @@
     "example": "Deixar objectos num passeio obriga alguém com mobilidade reduzida a desviar-se."
   },
   {
-    "id": 2000163,
+    "id": 2000162,
     "title": "O reconhecimento distribuído muda o grupo",
     "theme": "Comunidade",
     "angle": "Mérito",
@@ -2282,7 +2268,7 @@
     "example": "O evento recebe elogios pelo palco, mas ninguém menciona a equipa de montagem."
   },
   {
-    "id": 2000164,
+    "id": 2000163,
     "title": "A liberdade pode transferir custos para os outros",
     "theme": "Comunidade",
     "angle": "Liberdade",
@@ -2296,7 +2282,7 @@
     "example": "Uma pessoa ocupa sistematicamente uma área comum com os seus pertences."
   },
   {
-    "id": 2000165,
+    "id": 2000164,
     "title": "O pedido de desculpa pode recentrar quem causou o dano",
     "theme": "Comunidade",
     "angle": "Reparação",
@@ -2310,7 +2296,7 @@
     "example": "Depois de pedir desculpa, alguém insiste para que o outro diga que está tudo bem."
   },
   {
-    "id": 2000166,
+    "id": 2000165,
     "title": "A lealdade pode tornar-se cumplicidade",
     "theme": "Comunidade",
     "angle": "Lealdade",
@@ -2324,7 +2310,7 @@
     "example": "Um amigo pede que confirmes uma versão falsa para evitar consequências."
   },
   {
-    "id": 2000167,
+    "id": 2000166,
     "title": "A pertença não se mede pela quantidade de contactos",
     "theme": "Comunidade",
     "angle": "Solidão",
@@ -2338,7 +2324,7 @@
     "example": "Alguém participa em vários grupos mas não sabe a quem pedir apoio num momento difícil."
   },
   {
-    "id": 2000168,
+    "id": 2000167,
     "title": "A diferença pode ser útil antes de ser confortável",
     "theme": "Comunidade",
     "angle": "Diversidade",
@@ -2352,7 +2338,7 @@
     "example": "Uma equipa convida um utilizador para a reunião, mas ignora todas as suas observações."
   },
   {
-    "id": 2000169,
+    "id": 2000168,
     "title": "A confiança pública exige transparência",
     "theme": "Comunidade",
     "angle": "Instituições",
@@ -2366,7 +2352,7 @@
     "example": "Uma associação muda as regras de apoio sem explicar os critérios."
   },
   {
-    "id": 2000170,
+    "id": 2000169,
     "title": "A responsabilidade cresce com a capacidade de decidir",
     "theme": "Comunidade",
     "angle": "Autoridade",
@@ -2380,7 +2366,7 @@
     "example": "Uma equipa é responsabilizada por um prazo que só a direcção podia tornar viável."
   },
   {
-    "id": 2000171,
+    "id": 2000170,
     "title": "O cuidado pode tornar-se controlo",
     "theme": "Comunidade",
     "angle": "Autonomia",
@@ -2394,7 +2380,7 @@
     "example": "Um familiar exige acesso às mensagens privadas de um adulto para o proteger."
   },
   {
-    "id": 2000172,
+    "id": 2000171,
     "title": "O boato oferece uma explicação demasiado fácil",
     "theme": "Comunidade",
     "angle": "Rumor",
@@ -2408,7 +2394,7 @@
     "example": "Cinco pessoas repetem uma acusação que ouviram todas do mesmo conhecido."
   },
   {
-    "id": 2000173,
+    "id": 2000172,
     "title": "A participação sem influência é apenas presença",
     "theme": "Comunidade",
     "angle": "Participação",
@@ -2422,7 +2408,7 @@
     "example": "Os moradores comentam um projecto cujo orçamento já está fechado."
   },
   {
-    "id": 2000174,
+    "id": 2000173,
     "title": "A competição muda o que a equipa considera sucesso",
     "theme": "Comunidade",
     "angle": "Cooperação",
@@ -2436,7 +2422,7 @@
     "example": "Uma equipa premia vendas individuais e os membros deixam de partilhar oportunidades."
   },
   {
-    "id": 2000175,
+    "id": 2000174,
     "title": "A vergonha mantém problemas privados e intactos",
     "theme": "Comunidade",
     "angle": "Vergonha",
@@ -2450,7 +2436,7 @@
     "example": "Um estudante esconde que não compreende a matéria porque os colegas gozam com as dúvidas."
   },
   {
-    "id": 2000176,
+    "id": 2000175,
     "title": "O espaço comum revela o acordo entre desconhecidos",
     "theme": "Comunidade",
     "angle": "Bens comuns",
@@ -2464,7 +2450,7 @@
     "example": "Uma sala partilhada fica desarrumada porque cada equipa espera que a seguinte limpe."
   },
   {
-    "id": 2000177,
+    "id": 2000176,
     "title": "A reconciliação não é voltar ao estado anterior",
     "theme": "Comunidade",
     "angle": "Reconstrução",
@@ -2478,7 +2464,7 @@
     "example": "Duas pessoas retomam contacto, mas estabelecem uma forma diferente de resolver desacordos."
   },
   {
-    "id": 2000178,
+    "id": 2000177,
     "title": "A opinião popular pode ter um custo para a minoria",
     "theme": "Comunidade",
     "angle": "Maioria",
@@ -2492,7 +2478,7 @@
     "example": "Um condomínio aprova uma alteração que dificulta o acesso de um morador com mobilidade reduzida."
   },
   {
-    "id": 2000179,
+    "id": 2000178,
     "title": "A pessoa difícil pode estar a revelar uma falha do grupo",
     "theme": "Comunidade",
     "angle": "Conflito",
@@ -2506,7 +2492,7 @@
     "example": "Um trabalhador é rotulado como resistente por apontar riscos que a equipa não avaliou."
   },
   {
-    "id": 2000180,
+    "id": 2000179,
     "title": "O tempo dos outros também é um recurso comum",
     "theme": "Comunidade",
     "angle": "Tempo",
@@ -2520,7 +2506,7 @@
     "example": "Uma reunião começa sempre tarde porque quem a coordena não prepara a agenda."
   },
   {
-    "id": 2000181,
+    "id": 2000180,
     "title": "O agradecimento pode esconder uma distribuição injusta",
     "theme": "Comunidade",
     "angle": "Justiça",
@@ -2534,7 +2520,7 @@
     "example": "Uma voluntária é elogiada pela dedicação enquanto recebe todas as tarefas urgentes."
   },
   {
-    "id": 2000182,
+    "id": 2000181,
     "title": "A intimidade não dá direito a invadir",
     "theme": "Comunidade",
     "angle": "Privacidade",
@@ -2548,7 +2534,7 @@
     "example": "Um familiar conta a terceiros um assunto confidencial sem autorização."
   },
   {
-    "id": 2000183,
+    "id": 2000182,
     "title": "O grupo pode normalizar aquilo que cada pessoa reprova",
     "theme": "Comunidade",
     "angle": "Normas",
@@ -2562,7 +2548,7 @@
     "example": "Todos desaprovam piadas ofensivas, mas ninguém o diz no grupo."
   },
   {
-    "id": 2000184,
+    "id": 2000183,
     "title": "A ajuda pública pode servir mais a imagem do que a necessidade",
     "theme": "Comunidade",
     "angle": "Solidariedade",
@@ -2576,7 +2562,7 @@
     "example": "Uma campanha divulga imagens de uma família vulnerável sem explicar onde serão usadas."
   },
   {
-    "id": 2000185,
+    "id": 2000184,
     "title": "A responsabilidade colectiva começa antes da crise",
     "theme": "Comunidade",
     "angle": "Prevenção",
@@ -2590,7 +2576,7 @@
     "example": "Os moradores adiam uma reparação de segurança comunicada várias vezes."
   },
   {
-    "id": 2000186,
+    "id": 2000185,
     "title": "O desacordo pode ser uma forma de respeito",
     "theme": "Comunidade",
     "angle": "Discordância",
@@ -2604,7 +2590,7 @@
     "example": "Um amigo aceita um plano arriscado para evitar que o outro se sinta contrariado."
   },
   {
-    "id": 2000187,
+    "id": 2000186,
     "title": "A comunidade que acolhe também precisa de limites",
     "theme": "Comunidade",
     "angle": "Acolhimento",
@@ -2618,7 +2604,7 @@
     "example": "Uma associação permite o regresso de um membro após acordar medidas para impedir nova intimidação."
   },
   {
-    "id": 2000188,
+    "id": 2000187,
     "title": "O que não é dito também molda uma relação",
     "theme": "Comunidade",
     "angle": "Expectativas",
@@ -2632,7 +2618,7 @@
     "example": "Duas pessoas esperam que a outra organize os encontros e interpretam a inércia como desinteresse."
   },
   {
-    "id": 2000189,
+    "id": 2000188,
     "title": "A influência mais forte pode ser a que não se vê",
     "theme": "Comunidade",
     "angle": "Cultura",
@@ -2646,7 +2632,7 @@
     "example": "Uma equipa diz valorizar respeito, mas ri quando alguém é humilhado."
   },
   {
-    "id": 2000190,
+    "id": 2000189,
     "title": "A comunidade precisa de memória, não apenas de novidade",
     "theme": "Comunidade",
     "angle": "Memória",
@@ -2660,7 +2646,7 @@
     "example": "Uma associação repete um projecto que já falhou por falta de adesão."
   },
   {
-    "id": 2000191,
+    "id": 2000190,
     "title": "A justiça começa por perguntar quem não está na sala",
     "theme": "Comunidade",
     "angle": "Representação",
@@ -2674,7 +2660,7 @@
     "example": "Uma escola altera horários sem ouvir famílias dependentes de transportes pouco frequentes."
   },
   {
-    "id": 2000192,
+    "id": 2000191,
     "title": "O perdão não pode ser exigido pela comunidade",
     "theme": "Comunidade",
     "angle": "Perdão",
@@ -2688,7 +2674,7 @@
     "example": "Um grupo pressiona alguém a esquecer uma ofensa para poder voltar à rotina."
   },
   {
-    "id": 2000193,
+    "id": 2000192,
     "title": "A cooperação exige tornar o contributo visível",
     "theme": "Comunidade",
     "angle": "Cooperação",
@@ -2702,7 +2688,7 @@
     "example": "Num projecto, todos dizem ajudar, mas só uma pessoa sabe o que falta fazer."
   },
   {
-    "id": 2000194,
+    "id": 2000193,
     "title": "A diferença entre ouvir e dar razão",
     "theme": "Comunidade",
     "angle": "Escuta",
@@ -2716,7 +2702,7 @@
     "example": "Duas pessoas reconhecem os motivos uma da outra, mas mantêm posições diferentes."
   },
   {
-    "id": 2000195,
+    "id": 2000194,
     "title": "A comunidade revela-se no tratamento de quem não pode retribuir",
     "theme": "Comunidade",
     "angle": "Dignidade",
@@ -2730,7 +2716,7 @@
     "example": "Uma equipa é cordial com clientes importantes e desrespeitosa com quem limpa o espaço."
   },
   {
-    "id": 2000196,
+    "id": 2000195,
     "title": "A pressa de resolver pode impedir alguém de ser ouvido",
     "theme": "Comunidade",
     "angle": "Escuta",
@@ -2744,7 +2730,7 @@
     "example": "Um amigo recebe conselhos imediatos quando ainda está a tentar explicar o problema."
   },
   {
-    "id": 2000197,
+    "id": 2000196,
     "title": "O direito de mudar de opinião também merece respeito",
     "theme": "Comunidade",
     "angle": "Mudança",
@@ -2758,7 +2744,7 @@
     "example": "Uma direcção mantém um plano ultrapassado para não admitir que a decisão inicial estava errada."
   },
   {
-    "id": 2000198,
+    "id": 2000197,
     "title": "A comunidade não é uma plateia",
     "theme": "Comunidade",
     "angle": "Participação",
@@ -2772,7 +2758,7 @@
     "example": "Todos elogiam uma associação, mas quase ninguém ajuda a organizar a actividade seguinte."
   },
   {
-    "id": 2000199,
+    "id": 2000198,
     "title": "A forma de decidir importa tanto como a decisão",
     "theme": "Comunidade",
     "angle": "Legitimidade",
@@ -2786,7 +2772,7 @@
     "example": "Uma direcção consulta os membros quando a decisão já não pode ser alterada."
   },
   {
-    "id": 2000200,
+    "id": 2000199,
     "title": "O respeito não exige concordância",
     "theme": "Comunidade",
     "angle": "Discordância",
@@ -2800,7 +2786,7 @@
     "example": "Dois colegas discutem uma proposta sem se atacarem pessoalmente."
   },
   {
-    "id": 2000201,
+    "id": 2000200,
     "title": "A ajuda deve preservar a dignidade",
     "theme": "Comunidade",
     "angle": "Solidariedade",
@@ -2814,7 +2800,7 @@
     "example": "Uma campanha angaria fundos usando a imagem de alguém que não escolheu ser identificado."
   },
   {
-    "id": 2000202,
+    "id": 2000201,
     "title": "A comunidade é testada quando alguém falha",
     "theme": "Comunidade",
     "angle": "Responsabilidade",
