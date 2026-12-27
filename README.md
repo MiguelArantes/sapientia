@@ -2,7 +2,7 @@
 
 **Ajudar uma pessoa a crescer através do pensamento.**
 
-A SAPIENTIA é uma aplicação de reflexões breves, organizada num feed contínuo. Tem um único objectivo: **fazer as pessoas parar para pensar**. Cada mensagem deve oferecer uma ideia, pergunta, situação ou perspectiva que mereça um momento de atenção. A experiência pública é secular e acessível; as referências de origem são mantidas apenas para verificação editorial interna. A aplicação não dá lições nem impõe respostas.
+A SAPIENTIA é uma aplicação de reflexões breves, organizada num feed contínuo. Tem um único propósito: **ajudar uma pessoa a crescer através do pensamento**. Cada mensagem deve criar uma oportunidade genuína de reflexão, sem impor respostas, lições ou acções. A experiência pública é secular e acessível; as referências de origem são mantidas apenas para verificação editorial interna. A aplicação não dá lições nem impõe respostas.
 
 ## Experimentar
 
@@ -24,12 +24,12 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 985 conteúdos distribuídos por cinco temas:
+A versão actual inclui 1039 mensagens distribuídos por cinco temas:
 - Sabedoria (216)
-- Comunidade (143)
+- Comunidade (202)
 - Resiliência (215)
 - História (200)
-- Descoberta (211)
+- Descoberta (206)
 
 ## Desenvolvimento
 
