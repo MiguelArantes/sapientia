@@ -44,7 +44,11 @@ A validação automática não detecta necessariamente paráfrases, ideias repet
 
 **Nota sobre as fontes históricas:** as novas referências para os IDs 4000063–4000146 são pistas de verificação, não uma confirmação individual das afirmações. Cada fonte tem ainda de ser confrontada com a frase exacta que pretende sustentar. O estado das restantes 135 entradas não deve ser descrito como factualmente auditado.
 
-## Verificação factual registada nesta ronda\n\nForam verificadas directamente 12 entradas de História (IDs 4000063, 4000067, 4000080, 4000099, 4000113, 4000114, 4000137, 4000140, 4000141, 4000144, 4000145 e 4000146). As fontes, o âmbito exacto da confirmação e as ressalvas estão registados em `content-sources.md`. A confirmação destas 12 não permite extrapolar para as restantes entradas.\n\n## Verificação factual registada nesta ronda\n\nForam verificadas directamente 12 entradas de História (IDs 4000063, 4000067, 4000080, 4000099, 4000113, 4000114, 4000137, 4000140, 4000141, 4000144, 4000145 e 4000146). As fontes, o âmbito exacto da confirmação e as ressalvas estão registados em `content-sources.md`. A confirmação destas 12 não permite extrapolar para as restantes entradas.\n\n## Revisão técnica por inspecção do código
+## Verificação factual registada nesta ronda
+
+Foram verificadas directamente 12 entradas de História (IDs 4000063, 4000067, 4000080, 4000099, 4000113, 4000114, 4000137, 4000140, 4000141, 4000144, 4000145 e 4000146). As fontes, o âmbito exacto da confirmação e as ressalvas estão registados em `content-sources.md`. A confirmação destas 12 não permite extrapolar para as restantes entradas.
+
+## Revisão técnica por inspecção do código
 
 A aplicação é estática e não depende de contas ou de um backend. O código implementa pesquisa, filtros, gostos e leituras locais, Ideia do Dia, partilha por ligação, diálogo de leitura e cache offline. O diálogo tem semântica de diálogo modal, nome acessível, fecho por Escape, contenção de foco e reposição do foco ao fechar. Os cartões de reflexão suportam teclado. Existe uma regra para movimento reduzido.
 
