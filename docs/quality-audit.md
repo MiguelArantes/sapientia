@@ -121,3 +121,12 @@ A revisão acima confirma a integridade estrutural e corrige uma falha editorial
 
 A SAPIENTIA não deve ser descrita como totalmente auditada enquanto estes pontos permanecerem por concluir.
 
+
+
+## Expansão de Sabedoria — 27 de Dezembro de 2026
+
+A colecção de Sabedoria foi ampliada de 116 para **216 entradas**, ultrapassando o mínimo de 200 solicitado. Foram acrescentadas 100 reflexões originais, com IDs 1000117–1000216. Cada registo inclui título, ângulo editorial, reflexão, pergunta, acção, síntese e exemplo; as novas entradas estão identificadas como conteúdo editorial original e não como citações bíblicas.
+
+A expansão foi orientada pelo único objectivo da SAPIENTIA: **fazer as pessoas parar para pensar**. Os temas internos de cada entrada são ângulos de reflexão, não objectivos adicionais. A validação cruzada dos cinco ficheiros confirmou agora 818 entradas no total (Sabedoria 216, Comunidade 143, Resiliência 116, História 147 e Descoberta 196), com 818 IDs únicos, 818 títulos únicos após normalização de acentos e maiúsculas/minúsculas, 818 textos principais únicos e todos os campos essenciais preenchidos.
+
+**Limite importante:** esta validação confirma estrutura e ausência de duplicados exactos, não certifica por si só a qualidade editorial de cada reflexão, nem a exactidão factual das entradas históricas e científicas. A revisão factual individual e os testes reais de acessibilidade, instalação e funcionamento offline continuam por concluir; não se declara a auditoria global fechada.
