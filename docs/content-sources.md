@@ -21,7 +21,7 @@ Este registo documenta as fontes institucionais consultadas para os primeiros co
 - MacTutor History of Mathematics — história do zero.
 
 ## Critério de utilização
-As fontes institucionais servem de ponto de partida para verificação. Não substituem a leitura crítica do contexto, nem justificam extrapolações para além do que documentam. Cada entrada deve manter uma ideia factual, uma pergunta relacionada, um exemplo concreto e uma aplicação prática.
+As fontes institucionais servem de base à verificação factual. Não substituem a leitura crítica do contexto nem justificam extrapolações. Na SAPIENTIA, a informação só é seleccionada quando oferece matéria para parar e pensar; perguntas, exemplos, acções e sínteses são recursos opcionais, não campos a preencher mecanicamente.
 
 
 ## Fontes adicionais — expansão para 20 entradas por tema
@@ -194,29 +194,6 @@ As novas entradas são sínteses introdutórias e mantêm referências internas 
 As entradas são sínteses editoriais para leitura introdutória. As fontes devem ser consultadas directamente numa revisão final, em particular quando a investigação ainda está em curso ou os resultados dependem das condições experimentais.
 
 
-## Crescimento pessoal — primeiro lote
-
-Este tema introduz práticas pequenas e repetíveis para melhorar a comunicação, a atenção aos outros e a autorregulação. As entradas são propostas editoriais originais da SAPIENTIA, baseadas em princípios gerais de comunicação interpessoal e reflexão prática; não são apresentadas como conselhos clínicos nem como regras universais.
-
-O primeiro lote inclui:
-- Iniciar conversas informais a partir do contexto.
-- Fazer perguntas abertas e perguntas de seguimento.
-- Escutar para compreender e tolerar pausas.
-- Equilibrar partilha pessoal e espaço para o outro.
-- Recordar detalhes, elogiar com especificidade e terminar conversas com clareza.
-- Discordar sem atacar, pedir esclarecimentos e receber feedback.
-- Fazer pausas antes de reagir, cumprir pequenos compromissos e perguntar antes de aconselhar.
-- Incluir pessoas, explicar ideias com clareza e rever o dia em dois minutos.
-
-O objectivo é que cada entrada proponha uma acção concreta, pequena e possível de experimentar no quotidiano.
-
-
-## A Arte de Crescer — segundo lote
-
-Este lote alarga o tema para além da conversa informal, incluindo autoconhecimento, inteligência emocional, pensamento crítico, atenção, hábitos, organização, assertividade, empatia, cooperação, resiliência e aprendizagem contínua. São propostas editoriais originais da SAPIENTIA, com acções pequenas e experimentáveis no quotidiano; não são apresentadas como aconselhamento clínico.
-
-
-
 ## Verificação individual — primeiro lote (IDs 1715–1730)
 
 Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 entradas com fontes institucionais ou académicas. A verificação abaixo confirma o núcleo factual descrito, não transforma automaticamente cada interpretação ou aplicação prática numa conclusão da fonte.
@@ -304,11 +281,9 @@ Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 
 **Resultado do lote:** 15/15 afirmações centrais confirmadas ou confirmadas com nuance. Os IDs 1757, 1760, 1763 e 1765 não existem no conjunto de dados e não foram tratados como entradas.
 
 
-## Novas entradas de Descoberta — lote de expansão (IDs 2145–2224)
+## Revisão de exemplos — IDs 2145–2224
 
-Foram acrescentadas 80 propostas à secção Descoberta. As referências indicadas no campo `origin` são pistas bibliográficas internas para a verificação editorial; não constituem, por si só, uma auditoria factual concluída. Antes de considerar este lote definitivamente validado, cada afirmação deve ser confrontada com a fonte primária ou institucional específica, registando URL directo, afirmação sustentada, data de consulta e eventuais limites ou simplificações. As referências destinam-se ao controlo interno da Sapientia e não implicam a apresentação de bibliografia na experiência de leitura.
-
-**Estado do lote:** 80 entradas integradas estruturalmente; verificação individual das afirmações e afinação editorial pendentes. Não contabilizar este lote como factualmente auditado.
+Estas 80 mensagens já faziam parte do conjunto anterior de Descoberta. A auditoria detectou que o campo `example` repetia literalmente o `post` em todas elas. Os 80 exemplos foram reescritos individualmente com situações concretas e relacionadas com cada assunto. Esta correcção editorial não equivale a uma verificação factual integral das afirmações das 80 mensagens; essa revisão permanece pendente.
 
 
 ## Novas entradas propostas — IDs 5000001–5000015
