@@ -2,7 +2,7 @@
 
 **Objectivo único:** fazer as pessoas parar para pensar.
 
-Este documento separa o que foi implementado, o que foi verificado automaticamente e o que ainda exige verificação humana ou testes em dispositivos reais. A existência de uma entrada, de uma fonte no campo `origin` ou de um teste estrutural não prova, por si só, a qualidade nem a exactidão dessa entrada.
+Este documento separa o que foi implementado, o que foi verificado automaticamente e o que ainda exige verificação humana ou testes em dispositivos reais. A presença de uma fonte em `origin` não prova, por si só, a exactidão da afirmação.
 
 ## Estado da colecção
 
@@ -17,51 +17,44 @@ Este documento separa o que foi implementado, o que foi verificado automaticamen
 | Descoberta | 211 |
 | **Total** | **833** |
 
-Sabedoria ultrapassa o mínimo de 200 mensagens definido para este tema. Foram acrescentadas 100 reflexões com IDs 1000117–1000216.
+Sabedoria e Descoberta ultrapassam cada uma o mínimo de 200 mensagens definido para os respectivos temas.
 
 ## Verificações automatizadas
 
-A validação cruzada dos cinco ficheiros confirmou:
+A validação cruzada dos cinco ficheiros confirmou 833 registos, 833 IDs únicos nos intervalos temáticos, 833 títulos únicos após normalização e 833 textos principais sem duplicação exacta. Todos os campos essenciais estão preenchidos.
 
-- 818 registos;
-- 818 IDs globalmente únicos e dentro dos intervalos dos respectivos temas;
-- 818 títulos únicos após normalização de maiúsculas, minúsculas e acentos;
-- 818 textos principais sem duplicação exacta;
-- campos essenciais preenchidos;
-- Sabedoria com pelo menos 200 entradas.
-
-O script `scripts/validate-content.mjs` foi reforçado para aplicar estes controlos em cada execução. O workflow `Sapientia quality checks` executa o script em pull requests e em pushes para `main`.
+O validador verifica ainda duplicações literais nos campos editoriais de Descoberta e impede que o exemplo repita o texto principal. Os campos `action`, `takeaway` e `example` são opcionais quando não acrescentam valor; não devem ser inventados para satisfazer uma estrutura.
 
 A validação automática não detecta necessariamente paráfrases, ideias repetidas, raciocínios frágeis, erros factuais ou correspondências bíblicas incorrectas.
 
-## Correcções editoriais aplicadas
+## Correcções editoriais e factuais aplicadas
 
-- As 80 entradas de expansão de Descoberta (5000117–5000196) receberam acções e exemplos próprios, em substituição de formulações genéricas ou repetidas do texto principal.
-- As entradas de História 4000063–4000146 deixaram de usar a origem genérica `Prática Sapientia — História`. Foram associadas a pistas bibliográficas institucionais ou académicas específicas no campo interno `origin`; 15 dessas afirmações foram já confrontadas directamente com fontes e têm resultado registado em `content-sources.md`.
-- As orientações editoriais, a visão, o README, a interface e o manifesto PWA foram alinhados com o propósito único.
-- A leitura detalhada distingue agora reflexão, pergunta, exemplo, ideia a reter e acção opcional.
-- A cache do service worker foi actualizada para a versão v56.
+- As 80 entradas preexistentes de Descoberta receberam exemplos distintos e acções revistas.
+- Foi integrada uma nova entrada sobre as propriedades do vidro, substituindo a formulação anterior mais limitada.
+- Foram acrescentadas 15 novas mensagens de Descoberta, com IDs 5000197–5000211 e fontes directas.
+- As entradas de História 4000063–4000146 que tinham origem genérica passaram a ter pistas bibliográficas específicas.
+- Foram verificadas directamente **48 entradas de História** e **35 de Descoberta**. Fontes, afirmações e ressalvas estão registadas em `docs/content-sources.md`.
+- As orientações editoriais, a visão, o README, a interface e o manifesto PWA estão alinhados com o objectivo único.
 
-**Nota sobre as fontes históricas:** as novas referências para os IDs 4000063–4000146 são pistas de verificação, não uma confirmação individual das afirmações. Cada fonte tem ainda de ser confrontada com a frase exacta que pretende sustentar. O estado das restantes 135 entradas não deve ser descrito como factualmente auditado.
-
-## Verificação factual registada nesta ronda
-
-Foram verificadas directamente 48 entradas de História e 35 de Descoberta (IDs 4000063, 4000067, 4000079, 4000080, 4000081, 4000099, 4000113, 4000114, 4000123, 4000137, 4000140, 4000141, 4000144, 4000145 e 4000146). As fontes, o âmbito exacto da confirmação e as ressalvas estão registados em `content-sources.md`. A confirmação destas 12 não permite extrapolar para as restantes entradas.
+**Pendências factuais:** 99 entradas de História e 176 de Descoberta continuam por confrontar individualmente com fontes directas. As 225 reflexões identificadas como derivadas do Novo Testamento ainda precisam de verificação individual da passagem e da fidelidade ao contexto.
 
 ## Revisão técnica por inspecção do código
 
-A aplicação é estática e não depende de contas ou de um backend. O código implementa pesquisa, filtros, gostos e leituras locais, Ideia do Dia, partilha por ligação, diálogo de leitura e cache offline. O diálogo tem semântica de diálogo modal, nome acessível, fecho por Escape, contenção de foco e reposição do foco ao fechar. Os cartões de reflexão suportam teclado. Existe uma regra para movimento reduzido.
+A aplicação é estática e não depende de contas ou de um backend. O código implementa pesquisa, filtros, gostos e leituras locais, Ideia do Dia, partilha por ligação, diálogo de leitura e cache offline. O diálogo tem semântica modal, nome acessível, fecho por Escape, contenção de foco e reposição do foco ao fechar. Os cartões suportam teclado, existe atalho para saltar para o feed e a actualização de resultados é anunciada sem ler todo o feed. Existe suporte para movimento reduzido.
 
-Esta inspecção é uma revisão de implementação, não um teste de execução. Não certifica comportamento em todos os navegadores, leitores de ecrã ou dispositivos.
+Foi acrescentada validação estática da sintaxe JavaScript, manifesto PWA, ícones, cache offline e estrutura de acessibilidade. Esta inspecção e os testes estáticos não substituem a execução em navegadores reais nem testes com leitores de ecrã.
 
 ## Pendências para fechar a auditoria
 
-1. **História:** confrontar as restantes 99 afirmações com fontes directas, confirmar datas, causalidade, números e contexto; registar URL e resultado por entrada.
-2. **Descoberta:** confrontar individualmente as 196 afirmações com fontes científicas ou institucionais, distinguindo consenso, hipótese e simplificação.
-3. **Novo Testamento:** verificar cada uma das 225 entradas identificadas como derivadas do Novo Testamento, confirmando a passagem e a fidelidade ao sentido original.
-4. **Revisão editorial:** ler as 818 mensagens, não apenas os títulos, e avaliar se cada uma cria uma oportunidade real de reflexão, sem moralização, repetição ou conselhos artificiais.
-5. **Testes de produto:** executar testes de acessibilidade, pesquisa, filtros, partilha, instalação, actualização e funcionamento offline em dispositivos e navegadores reais.
-6. **Publicação:** confirmar o resultado do GitHub Actions no último commit e só depois integrar e publicar.
+1. Verificar as restantes 99 afirmações de História e 176 de Descoberta, com URL e passagem exacta por ID.
+2. Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens.
+3. Fazer leitura editorial humana das 833 mensagens, avaliando se cada uma cria uma oportunidade real de reflexão, sem moralização, repetição conceptual ou campos artificiais.
+4. Rever sobreposições e equilíbrio entre os cinco temas.
+5. Executar testes de navegador para pesquisa, filtros, gostos, leituras, partilha e ligações directas.
+6. Testar instalação, actualização e modo offline em Android, iOS e desktop reais.
+7. Testar acessibilidade com leitores de ecrã, teclado e ferramentas automáticas.
+8. Validar pré-visualizações de partilha em redes sociais e aplicações de mensagens.
+9. Confirmar o GitHub Actions no commit de integração e só depois integrar/publicar.
 
 ## Critério de aprovação
 
