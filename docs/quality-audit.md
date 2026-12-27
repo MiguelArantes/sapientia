@@ -14,8 +14,8 @@ A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. O s
 | Comunidade | 202 |
 | Resiliência | 214 |
 | História | 200 |
-| Descoberta | 211 |
-| **Total** | **943** |
+| Descoberta | 206 |
+| **Total** | **938** |
 
 ## Estrutura e IDs
 
@@ -32,13 +32,15 @@ O validador verifica os campos obrigatórios, o tema, os intervalos, a unicidade
 
 A comparação das cinco bibliotecas detectou duplicações literais de acções e exemplos, concentradas em Resiliência. Como os campos `action` e `example` são opcionais, as repetições foram removidas em vez de manter texto genérico apenas para preencher a estrutura. Foram removidas 36 repetições de acções e 36 de exemplos, preservando a primeira ocorrência de cada formulação. Foi também removida uma entrada de Resiliência cujo título e ideia repetiam uma mensagem de Sabedoria. A biblioteca de Resiliência ficou com 214 mensagens.
 
-Foram integradas 59 mensagens novas em Comunidade e 53 em História, preservando o conteúdo já existente na versão principal. A colecção total é agora de 943 mensagens.
+Na biblioteca de Descoberta foram removidas cinco entradas que repetiam factos já apresentados: Antártida como deserto, movimento das placas tectónicas, depressão do ponto de congelação da água com sal, petricor e ponto triplo da água. A biblioteca ficou com 206 mensagens, mantendo-se acima de 200.
 
-A ausência de duplicações literais não prova que todas as mensagens apresentem ideias distintas. A revisão semântica completa continua pendente: mensagens diferentes podem continuar a repetir a mesma ideia com palavras diferentes.
+Foram integradas 59 mensagens novas em Comunidade e 53 em História, preservando o conteúdo já existente na versão principal. A colecção total é agora de 938 mensagens.
+
+A comparação lexical também assinalou grupos de História que tratam do mesmo acontecimento com perspectivas próximas, incluindo a partição da Índia, Yellowstone, o Tratado da Antártida, a ponte aérea de Berlim, a Restauração Meiji e a primeira imagem de um buraco negro. Algumas entradas parecem trabalhar ângulos diferentes; a distinção conceptual ainda exige leitura humana. A ausência de duplicações literais não prova que todas as mensagens apresentem ideias distintas.
 
 ## Descoberta
 
-A biblioteca de Descoberta contém 211 mensagens. As 15 mensagens novas foram confrontadas com fontes institucionais ou académicas específicas; o registo de fontes documenta URLs e o âmbito da confirmação. Esta verificação não cobre individualmente todas as mensagens anteriores. A presença de uma instituição no campo `origin` não prova, por si só, que a formulação específica esteja confirmada.
+A biblioteca de Descoberta contém 206 mensagens. As 15 mensagens novas da expansão anterior foram confrontadas com fontes institucionais ou académicas específicas; o registo de fontes documenta URLs e o âmbito da confirmação. Esta verificação não cobre individualmente todas as mensagens anteriores. A presença de uma instituição no campo `origin` não prova, por si só, que a formulação específica esteja confirmada.
 
 ## Resiliência
 
