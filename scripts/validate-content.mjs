@@ -53,8 +53,7 @@ for (const [theme, config] of Object.entries(themes)) {
     if (!Number.isInteger(item.id) || item.id < config.min || item.id > config.max) errors.push(`${config.file}, entrada ${item.id}: ID fora do intervalo ${config.min}–${config.max}.`);
   }
 }
-if ((counts.Sabedoria ?? 0) < 200) errors.push(`Sabedoria tem ${counts.Sabedoria ?? 0} entradas; mínimo editorial definido: 200.`);
-if ((counts.Descoberta ?? 0) < 200) errors.push(`Descoberta tem ${counts.Descoberta ?? 0} entradas; mínimo editorial definido: 200.`)
+for (const [theme, count] of Object.entries(counts)) if (count < 200) errors.push(`${theme} tem ${count} entradas; mínimo editorial definido: 200.`)
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
   for (const error of errors) console.error(`- ${error}`);
