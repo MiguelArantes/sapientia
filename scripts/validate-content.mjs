@@ -14,6 +14,7 @@ const errors = [];
 const ids = new Set();
 const counts = {};
 const all = [];
+const questions = new Set();
 const descobertaText = Object.fromEntries(["title", "post", "question", "action", "takeaway", "example"].map(field => [field, new Set()]));
 
 for (const [theme, file] of Object.entries(themes)) {
@@ -39,6 +40,9 @@ for (const [theme, file] of Object.entries(themes)) {
     if (ids.has(item.id)) errors.push(`ID duplicado: ${item.id}`);
     ids.add(item.id);
     if (item.theme !== theme) errors.push(`${file}, entrada ${item.id}: tema esperado "${theme}", encontrado "${item.theme}".`);
+    if (questions.has(item.question)) errors.push("Pergunta duplicada: " + item.question);
+    questions.add(item.question);
+    if (theme === "Resiliência" && (item.id < 3000001 || item.id > 3999999)) errors.push(file + ", entrada " + item.id + ": ID fora do intervalo reservado a Resiliência.");
     for (const field of optionalText) {
       if (item[field] !== undefined && item[field] !== null && typeof item[field] !== "string") errors.push(`${file}, entrada ${item.id}: ${field} tem de ser texto quando existe.`);
     }
@@ -54,7 +58,7 @@ for (const [theme, file] of Object.entries(themes)) {
     all.push(item);
   }
 }
-const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 116, História: 147, Descoberta: 211 };
+const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 215, História: 147, Descoberta: 211 };
 for (const [theme, count] of Object.entries(expected)) {
   if (counts[theme] !== count) errors.push(`Contagem de ${theme}: esperado ${count}, encontrado ${counts[theme] ?? 0}`);
 }
@@ -62,7 +66,7 @@ if (counts.Descoberta < 200) errors.push(`Descoberta tem de ter pelo menos 200 e
 for (const item of all.filter(item => item.id >= 5000000)) {
   if (item.id < 5000000 || item.id > 5999999) errors.push(`ID de Descoberta fora do intervalo reservado: ${item.id}`);
 }
-if (all.length !== 733) errors.push(`Total esperado: 733; encontrado: ${all.length}`);
+if (all.length !== 832) errors.push(`Total esperado: 832; encontrado: ${all.length}`);
 
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
