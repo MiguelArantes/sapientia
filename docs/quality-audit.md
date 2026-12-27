@@ -9,7 +9,7 @@
 - Total actual na branch: **211**.
 - Total dos cinco temas: **733**.
 - As 80 entradas cujo `example` repetia o `post` foram corrigidas individualmente com exemplos distintos.
-- As 80 acções repetitivas foram substituídas por convites variados de observação, comparação ou investigação.
+- As 80 acções repetitivas foram reescritas individualmente, com propostas ligadas ao tema de cada mensagem; não há acções repetidas neste lote.
 - Os IDs existentes foram preservados; as 15 novas mensagens usam o intervalo reservado 5000000–5999999.
 - A validação estrutural exige pelo menos 200 mensagens em Descoberta e verifica campos, IDs e contagens.
 
