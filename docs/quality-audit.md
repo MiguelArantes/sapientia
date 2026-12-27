@@ -12,10 +12,10 @@ A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. O s
 |---|---:|
 | Sabedoria | 216 |
 | Comunidade | 201 |
-| Resiliência | 214 |
+| Resiliência | 213 |
 | História | 200 |
 | Descoberta | 205 |
-| **Total** | **1036** |
+| **Total** | **1035** |
 
 Todos os cinco temas têm pelo menos 200 mensagens.
 
@@ -32,15 +32,15 @@ O schema e o validador verificam os intervalos temáticos. O validador também v
 
 ## Correcções resultantes da revisão transversal
 
-Na biblioteca de Resiliência foram removidas 36 repetições literais de acções e 36 de exemplos, preservando a primeira ocorrência de cada formulação. Como estes campos são opcionais, as repetições foram removidas em vez de manter texto genérico apenas para preencher a estrutura. Foi também removida uma entrada cujo título e ideia repetiam uma mensagem de Sabedoria. Resiliência ficou com 214 mensagens.
+Na biblioteca de Resiliência foram removidas 36 repetições literais de acções e 36 de exemplos, preservando a primeira ocorrência de cada formulação. Como estes campos são opcionais, as repetições foram removidas em vez de manter texto genérico apenas para preencher a estrutura. Foram também removidas duas reflexões demasiado próximas sobre fazer uma pausa antes de responder, e uma entrada cujo título repetia uma mensagem de Sabedoria. Resiliência ficou com 213 mensagens.
 
 Em Descoberta foram removidas seis entradas que repetiam factos já apresentados: Antártida como deserto, movimento das placas tectónicas, depressão do ponto de congelação da água com sal, petricor, ponto triplo da água e tamanhos diferentes do infinito. Descoberta ficou com 205 mensagens.
 
 Em Comunidade foi removida uma entrada sobre perdão cuja ideia e pergunta se sobrepunham fortemente a uma reflexão de Sabedoria. O tema ficou com 201 mensagens.
 
-A comparação lexical de História também assinalou grupos que tratam do mesmo acontecimento com perspectivas próximas, incluindo a partição da Índia, Yellowstone, o Tratado da Antártida, a ponte aérea de Berlim, a Restauração Meiji e a primeira imagem de um buraco negro. Algumas entradas parecem trabalhar ângulos diferentes; a distinção conceptual ainda exige leitura humana.
+Na revisão de História, duas entradas foram reformuladas para se distinguirem melhor de mensagens sobre a Rota da Seda e a democracia ateniense. Outra entrada foi reformulada para distinguir a ideia de natureza intocada da história específica da criação de Yellowstone. Permanecem grupos que tratam do mesmo acontecimento com perspectivas próximas, incluindo a partição da Índia, Yellowstone, o Tratado da Antártida, a ponte aérea de Berlim, a Restauração Meiji e a primeira imagem de um buraco negro; a distinção conceptual ainda exige leitura humana.
 
-Foram integradas 100 mensagens novas em Sabedoria. A colecção total é agora de 1036 mensagens. A ausência de duplicações literais não prova que todas as mensagens apresentem ideias distintas; a revisão semântica integral continua pendente.
+Foram integradas 100 mensagens novas em Sabedoria. A colecção total é agora de 1035 mensagens. A ausência de duplicações literais não prova que todas as mensagens apresentem ideias distintas; a revisão semântica integral continua pendente.
 
 ## Sabedoria
 
@@ -52,7 +52,7 @@ A biblioteca contém 201 mensagens. As 59 entradas acrescentadas receberam pergu
 
 ## Resiliência
 
-A biblioteca contém 214 mensagens. As 99 perguntas acrescentadas foram reescritas individualmente para evitar fórmulas genéricas. A revisão transversal removeu acções e exemplos literalmente repetidos e uma entrada conceptualmente sobreposta com Sabedoria. A revisão editorial não equivale a uma verificação factual de cada origem nem certifica que todas as mensagens contribuem adequadamente para o crescimento através do pensamento.
+A biblioteca contém 213 mensagens. As 99 perguntas acrescentadas foram reescritas individualmente para evitar fórmulas genéricas. A revisão transversal removeu acções e exemplos literalmente repetidos e duas reflexões demasiado próximas sobre a pausa antes de responder. A revisão editorial não equivale a uma verificação factual de cada origem nem certifica que todas as mensagens contribuem adequadamente para o crescimento através do pensamento.
 
 ## História
 
