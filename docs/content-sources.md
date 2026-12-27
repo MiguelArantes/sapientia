@@ -119,3 +119,13 @@ Para cada nova verificação, registar o ID actual, URL directo, passagem que su
 ## Fonte adicional — memória e perguntas sugestivas
 
 - **5000025 — A forma de perguntar pode influenciar a memória:** Loftus, E. F. & Palmer, J. C. (1974), *Reconstruction of automobile destruction: An example of the interaction between language and memory*, Journal of Verbal Learning and Verbal Behavior, 13(5), 585–589. [DOI: 10.1016/S0022-5371(74)80011-3](https://doi.org/10.1016/S0022-5371(74)80011-3). Os autores observaram que a formulação das perguntas após um acontecimento podia influenciar as estimativas e recordações posteriores.
+
+
+## Fontes adicionais — segunda ronda de revisão semântica
+
+- **4000041 — Uma pioneira não transforma sozinha uma instituição:** NASA, [Sally Ride and Valentina Tereshkova: Changing the Course of Human Space Exploration](https://www.nasa.gov/history/sally-ride-and-valentina-tereshkova-changing-the-course-of-human-space-exploration/). A fonte sustenta o marco de Tereshkova e permite contextualizar a diferença entre pioneirismo individual e mudança institucional.
+- **4000064 — A seda era apenas uma das mercadorias em circulação:** UNESCO, [About the Silk Roads](https://www.unesco.org/en/silk-roads/about-silk-roads). A fonte descreve uma rede terrestre e marítima e a diversidade de bens trocados.
+- **4000025 — A ideia de natureza intocada também tem história:** U.S. National Park Service, [Historic Tribes — Yellowstone National Park](https://www.nps.gov/yell/learn/historyculture/historic-tribes.htm). A fonte documenta a utilização da região por povos indígenas durante milhares de anos antes da criação do parque.
+- **4000028 — A navegação polinésia continua a ser transmitida e praticada:** Hōkūleʻa, [Polynesian Wayfinding](https://worldwidevoyage.hokulea.com/education-at-sea/polynesian-navigation/polynesian-non-instrument-wayfinding/). A fonte descreve a navegação sem instrumentos e a transmissão contemporânea destas técnicas.
+- **5000202 — As faixas magnéticas do fundo oceânico revelam a expansão dos mares:** U.S. Geological Survey, [This Dynamic Earth — Developing the theory](https://pubs.usgs.gov/gip/dynamic/developing.html). A fonte explica o alinhamento dos minerais magnéticos durante o arrefecimento do basalto e o padrão simétrico das faixas no fundo oceânico.
+- **5000204 — A Lua roda enquanto mantém quase sempre a mesma face voltada para a Terra:** NASA Scientific Visualization Studio, [The Moon's Rotation](https://svs.gsfc.nasa.gov/4709/). A fonte explica a rotação síncrona e o bloqueio de marés.
