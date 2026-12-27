@@ -1,7 +1,13 @@
-const CACHE_NAME = "sapientia-v52";
+const CACHE_NAME = "sapientia-v53";
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./content/sabedoria.json",
+  "./content/comunidade.json",
+  "./content/resiliencia.json",
+  "./content/historia.json",
+  "./content/descoberta.json",
+  "./content/schema.json",
   "./manifest.webmanifest",
   "./assets/icons/icon-192.svg",
   "./assets/icons/icon-512.svg",\n  "./assets/icons/apple-touch-icon.png",

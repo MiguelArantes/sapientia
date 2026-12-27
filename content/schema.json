@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://miguelarantes.github.io/sapientia/content/schema.json",
+  "title": "Entrada editorial Sapientia",
+  "description": "Schema comum às entradas de conteúdo da SAPIENTIA. Os campos adicionais são preservados para compatibilidade e evolução editorial.",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "theme",
+    "post",
+    "question",
+    "action",
+    "takeaway",
+    "example",
+    "origin"
+  ],
+  "properties": {
+    "id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "theme": {
+      "type": "string",
+      "enum": [
+        "Sabedoria",
+        "Comunidade",
+        "Resiliência",
+        "História",
+        "Descoberta"
+      ]
+    },
+    "angle": {
+      "type": "string"
+    },
+    "post": {
+      "type": "string",
+      "minLength": 1
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "takeaway": {
+      "type": "string",
+      "minLength": 1
+    },
+    "example": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Referência editorial interna; não apresentar na interface pública."
+    },
+    "source_testament": {
+      "type": "string"
+    },
+    "likes": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "additionalProperties": true
+}
