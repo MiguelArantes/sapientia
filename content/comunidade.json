@@ -1728,5 +1728,29 @@
     "origin": "Síntese editorial original — presença, compaixão e apoio; referências metodológicas: Lorraine M. Hobbs e Niina Tamura, Teaching Self-Compassion to Teens; O Novelo de Emoções — O Meu Diário Secreto, de Elizabete Neves.",
     "takeaway": "A presença sincera pode ser mais valiosa do que um conselho que a outra pessoa não pediu.",
     "example": "Um colega recebe uma notícia difícil. Em vez de tentares explicar que tudo vai correr bem, perguntas se quer companhia durante a pausa ou ajuda com uma tarefa."
+  },
+  {
+    "id": 2000206,
+    "title": "Uma confidência não é uma história tua para contar",
+    "theme": "Comunidade",
+    "angle": "Confiança e privacidade",
+    "post": "Quando alguém partilha connosco algo íntimo, entrega-nos também uma responsabilidade. Repetir a história pode parecer inofensivo se omitirmos o nome, mas detalhes suficientes podem identificar a pessoa ou expô-la sem consentimento. A confiança não depende apenas de não mentirmos; depende também de sabermos guardar aquilo que não nos pertence divulgar.",
+    "question": "Já partilhaste uma confidência por achares que, sem dizer o nome, não estavas a revelar nada importante?",
+    "action": "Antes de contares a história de outra pessoa, pergunta-te se tens autorização, se é realmente necessário e se os detalhes podem identificá-la. Quando houver risco, não a partilhes.",
+    "origin": "Síntese editorial original — confiança, privacidade e respeito; referência metodológica: Sav Lucia, Eu, Sem Filtros (privacidade e reflexão pessoal).",
+    "takeaway": "O que alguém confia a ti não se transforma automaticamente numa história tua para partilhar.",
+    "example": "Um amigo conta-te que está a atravessar um problema familiar. Mesmo num grupo sem a presença dele, evitas usar essa situação como assunto de conversa."
+  },
+  {
+    "id": 2000207,
+    "title": "Incluir alguém também é deixar que escolha como participar",
+    "theme": "Comunidade",
+    "angle": "Inclusão e autonomia",
+    "post": "Convidar alguém a participar é um primeiro gesto de inclusão, mas decidir por essa pessoa como deve integrar-se pode voltar a retirar-lhe espaço. Nem todos querem falar logo, assumir uma tarefa ou participar da mesma maneira. Uma comunidade acolhedora apresenta possibilidades, explica o que está em causa e respeita a forma como cada pessoa escolhe contribuir.",
+    "question": "Quando tentas incluir alguém, deixas espaço para essa pessoa escolher como quer participar?",
+    "action": "Num grupo ou actividade, apresenta mais do que uma forma de participação e pergunta à pessoa o que prefere, em vez de lhe atribuíres imediatamente um papel.",
+    "origin": "Síntese editorial original — pertença, autonomia e participação; referências metodológicas: Sav Lucia, Eu, Sem Filtros; Teaching Self-Compassion to Teens, Lorraine M. Hobbs e Niina Tamura.",
+    "takeaway": "Incluir não é escolher o lugar de alguém; é criar condições para que possa encontrar o seu próprio lugar.",
+    "example": "Uma pessoa nova chega a um grupo. Em vez de a colocar imediatamente no centro da conversa, explicas as actividades, apresentas as pessoas e deixas que escolha quando quer participar."
   }
 ]
