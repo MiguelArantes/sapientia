@@ -73,6 +73,7 @@ Ver:
 - [Arquitectura](docs/architecture.md)
 - [Orientações editoriais](docs/editorial-guidelines.md)
 - [Leituras de referência e inspiração editorial](docs/reading-inspirations.md)
+- [Exercícios editoriais — aplicação prática](docs/editorial-exercises.md)
 
 ## Licença
 
