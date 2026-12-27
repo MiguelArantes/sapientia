@@ -1,59 +1,69 @@
-# Auditoria de qualidade — SAPIENTIA
+# Auditoria editorial e de qualidade — SAPIENTIA
 
-**Filosofia única:** ajudar uma pessoa a crescer através do pensamento.
+**Data:** 27 de Dezembro de 2026  
+**Estado:** auditoria estrutural e revisão editorial integradas na branch de consolidação; aguarda CI, revisão final do diff e merge para `main`.
 
-O pensamento é o caminho; o crescimento é o efeito humano que a reflexão pode produzir. A aplicação não deve impor respostas, moralizar ou transformar cada mensagem numa tarefa. Este documento distingue verificações automatizadas, verificações factuais documentadas e trabalho ainda pendente.
+## Critério central
 
-## Estado da colecção
+A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. O seu propósito é ajudar cada pessoa a crescer através do pensamento.
 
-Última revisão: 27 de Dezembro de 2026.
+O objectivo descreve o que a aplicação faz; o propósito descreve o que a reflexão pode tornar possível. Não são duas metas concorrentes. A SAPIENTIA não diz às pessoas como crescer: dá-lhes motivos para pensar, questionar, confrontar perspectivas e chegar às suas próprias conclusões.
 
-| Tema | Entradas |
+Nenhuma mensagem tem de dar um conselho, propor uma tarefa, ensinar uma lição ou terminar numa conclusão positiva. `action`, `takeaway` e `example` são campos complementares e opcionais.
+
+## Biblioteca consolidada
+
+| Tema | Mensagens |
 |---|---:|
 | Sabedoria | 216 |
 | Comunidade | 202 |
-| Resiliência | 215 |
+| Resiliência | 214 |
 | História | 200 |
-| Descoberta | 206 |
-| **Total** | **1039** |
+| Descoberta | 211 |
+| **Total** | **1043** |
 
-Sabedoria, Comunidade, Resiliência, História e Descoberta têm uma colecção consolidada. Sabedoria e Descoberta ultrapassam o mínimo de 200 mensagens definido para cada um destes temas; História e Comunidade também chegaram a 200.
+Todos os temas ultrapassam o mínimo de 200 mensagens. Os IDs são únicos e usam intervalos exclusivos por tema:
 
-## Verificações automatizadas
+- Sabedoria: 1000001–1999999
+- Comunidade: 2000001–2999999
+- Resiliência: 3000001–3999999
+- História: 4000001–4999999
+- Descoberta: 5000001–5999999
 
-A execução anterior do GitHub Actions confirmou a estrutura editorial, os IDs globais únicos, os títulos únicos após normalização e os textos principais sem duplicação exacta. Nesta consolidação, os cinco ficheiros foram combinados preservando os conteúdos exclusivos de Sabedoria e Resiliência, integrando a expansão de Comunidade e mantendo as correcções de História e Descoberta. A validação automatizada é executada novamente no commit de integração actual.
+## Resultados estruturais e editoriais
 
-A colecção consolidada contém 1039 entradas. A validação automática verifica IDs globais únicos nos intervalos temáticos, títulos únicos após normalização, textos principais sem duplicação exacta e campos essenciais preenchidos.
+- 1043 mensagens, sem campos essenciais vazios.
+- Zero IDs duplicados.
+- Zero duplicações literais nos campos `title`, `post`, `question`, `action`, `takeaway` e `example`.
+- Zero exemplos iguais ao texto principal.
+- 36 mensagens de Resiliência deixaram de ter `action` e `example` repetidos. Esses campos ficam ausentes quando não acrescentam algo próprio.
+- Uma mensagem de Resiliência que repetia quase integralmente uma reflexão de Sabedoria foi retirada.
+- Títulos repetidos entre temas foram diferenciados.
+- Foram revistas sobreposições conceptuais detectadas por análise lexical: água no ponto triplo/densidade, petricor/memória olfactiva, deserto antárctico/núcleos de gelo, deriva continental/magnetização de rochas, infinitude dos conjuntos/infinitude dos primos, democracia ateniense/ostracismo e duas entradas sobre a imagem de M87.
+- Algumas mensagens continuam a tratar do mesmo acontecimento ou fenómeno a partir de ângulos diferentes. A semelhança lexical é um sinal para revisão, não prova automática de duplicação.
 
-A validação automática não prova qualidade reflexiva, não detecta necessariamente paráfrases ou ideias repetidas e não confirma a exactidão factual nem a correspondência das referências bíblicas.
+## Correcções técnicas
 
-## Verificação factual documentada
+- O schema e o validador deixam de exigir `action`, `takeaway` e `example`.
+- O validador verifica os intervalos de IDs, unicidade global, campos essenciais, ausência de duplicações literais e mínimo de 200 mensagens por tema.
+- A interface esconde secções opcionais vazias e coloca a pergunta de reflexão no centro da pausa diária.
+- O título, os metadados, o manifesto PWA e a apresentação da contagem reflectem a identidade editorial.
+- Foi acrescentado um link de salto para o conteúdo e uma região de estado acessível para resultados de pesquisa.
+- O service worker foi actualizado e passou a guardar também `content/id-migrations.json`.
+- Os IDs guardados em gostos, leituras e ligações partilhadas são migrados sempre que existe correspondência.
 
-- **História:** 33 entradas verificadas directamente, de um total actual de 200. Permanecem 167 por confrontar individualmente.
-- **Descoberta:** 35 entradas verificadas directamente, de um total actual de 206. Permanecem 171 por confrontar individualmente.
-- **Novo Testamento:** 225 reflexões estão identificadas como derivadas do Novo Testamento. A correspondência entre cada reflexão e a passagem indicada ainda precisa de verificação individual.
+## Compatibilidade de IDs
 
-As fontes, afirmações verificadas e ressalvas estão registadas em `docs/content-sources.md`. Uma referência em `origin` é uma pista editorial, não prova de que a afirmação concreta esteja confirmada.
+A biblioteca anterior tinha 885 entradas. O mapa de migração cobre 575 identificadores. Vinte e sete mensagens antigas de Comunidade foram substituídas por conteúdos editorialmente diferentes e uma mensagem de Resiliência foi retirada por duplicação conceptual; esses 28 identificadores não têm correspondência automática. Os restantes gostos, leituras e links antigos são migrados para os novos IDs.
 
-## Revisão técnica
+## Limites que permanecem
 
-A aplicação é estática e não depende de contas ou de um backend. O código implementa pesquisa, filtros, gostos e leituras locais, Ideia do Dia, partilha por ligação e cache offline. O diálogo de leitura tem semântica modal, nome acessível, fecho por Escape, contenção de foco e reposição do foco ao fechar. Os cartões suportam teclado, existe atalho para saltar para o feed e há suporte para movimento reduzido.
+A auditoria não é uma verificação factual individual das 1043 mensagens. Existem 390 registos cuja origem é uma nota editorial interna do tipo «Prática Sapientia», sem uma fonte externa directa identificada: Sabedoria 53, Comunidade 100, Resiliência 154 e História 83. Esses registos não devem ser considerados factualmente verificados apenas por terem um campo `origin`.
 
-A inspecção do código e os testes estáticos não substituem a execução em navegadores reais nem testes com leitores de ecrã. Não foram realizados testes em dispositivos Android, iOS e desktop nesta auditoria.
+Também permanecem por concluir:
+1. Verificação factual individual de todas as mensagens históricas, científicas e de reflexão.
+2. Confirmação individual das passagens do Novo Testamento associadas às mensagens que as indicam.
+3. Revisão semântica humana de todas as 1043 mensagens, para além da detecção lexical e da revisão das sobreposições identificadas.
+4. Testes funcionais em Android, iOS e desktop, incluindo funcionamento offline e leitor de ecrã.
 
-## Trabalho ainda necessário
-
-1. Verificar individualmente as restantes 167 afirmações de História e 171 de Descoberta, com URL e passagem exacta por ID.
-2. Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens.
-3. Fazer leitura editorial humana das 1039 mensagens, avaliando se cada uma ajuda a crescer através do pensamento, sem moralização, repetição conceptual ou campos artificiais.
-4. Rever sobreposições e equilíbrio entre os cinco temas.
-5. Executar testes de navegador para pesquisa, filtros, gostos, leituras, partilha e ligações directas.
-6. Testar instalação, actualização e modo offline em Android, iOS e desktop reais.
-7. Testar acessibilidade com leitores de ecrã, teclado e ferramentas automáticas.
-8. Validar pré-visualizações de partilha em redes sociais e aplicações de mensagens.
-
-## Critério de aprovação
-
-Uma mensagem só cumpre a filosofia se a reflexão tiver substância e puder ajudar uma pessoa a crescer através do pensamento. Curiosidade isolada, informação sem reflexão, uma frase inspiracional ou uma instrução genérica não são suficientes.
-
-Os cinco temas são áreas de organização editorial, não objectivos independentes. Não declarar a auditoria editorial ou factual integralmente concluída enquanto as verificações acima não estiverem feitas.
+**Conclusão:** a biblioteca consolidada cumpre o mínimo quantitativo e os controlos estruturais definidos, e as correcções editoriais identificadas foram aplicadas. A identidade filosófica está reflectida na documentação e na interface. Não se declara concluída a auditoria factual integral nem a validação em dispositivos reais.
