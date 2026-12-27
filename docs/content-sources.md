@@ -114,3 +114,8 @@ Este documento distingue **fontes directamente consultadas** de **pistas bibliog
 ## Regra de rastreabilidade
 
 Para cada nova verificação, registar o ID actual, URL directo, passagem que sustenta a afirmação, data de consulta, resultado (confirmado, confirmado com nuance ou corrigir) e qualquer alteração efectuada. A fonte tem de sustentar a afirmação concreta; tratar do mesmo assunto não é suficiente.
+
+
+## Fonte adicional — memória e perguntas sugestivas
+
+- **5000025 — A forma de perguntar pode influenciar a memória:** Loftus, E. F. & Palmer, J. C. (1974), *Reconstruction of automobile destruction: An example of the interaction between language and memory*, Journal of Verbal Learning and Verbal Behavior, 13(5), 585–589. [DOI: 10.1016/S0022-5371(74)80011-3](https://doi.org/10.1016/S0022-5371(74)80011-3). Os autores observaram que a formulação das perguntas após um acontecimento podia influenciar as estimativas e recordações posteriores.
