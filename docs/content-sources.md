@@ -21,7 +21,7 @@ Este registo documenta as fontes institucionais consultadas para os primeiros co
 - MacTutor History of Mathematics — história do zero.
 
 ## Critério de utilização
-As fontes institucionais servem de ponto de partida para verificação. Não substituem a leitura crítica do contexto, nem justificam extrapolações para além do que documentam. Cada entrada deve manter uma ideia factual, uma pergunta relacionada, um exemplo concreto e uma aplicação prática.
+As fontes institucionais servem de base à verificação factual. Não substituem a leitura crítica do contexto nem justificam extrapolações. Na SAPIENTIA, a informação só é seleccionada quando oferece matéria para parar e pensar; perguntas, exemplos, acções e sínteses são recursos opcionais, não campos a preencher mecanicamente.
 
 
 ## Fontes adicionais — expansão para 20 entradas por tema
@@ -194,29 +194,6 @@ As novas entradas são sínteses introdutórias e mantêm referências internas 
 As entradas são sínteses editoriais para leitura introdutória. As fontes devem ser consultadas directamente numa revisão final, em particular quando a investigação ainda está em curso ou os resultados dependem das condições experimentais.
 
 
-## Crescimento pessoal — primeiro lote
-
-Este tema introduz práticas pequenas e repetíveis para melhorar a comunicação, a atenção aos outros e a autorregulação. As entradas são propostas editoriais originais da SAPIENTIA, baseadas em princípios gerais de comunicação interpessoal e reflexão prática; não são apresentadas como conselhos clínicos nem como regras universais.
-
-O primeiro lote inclui:
-- Iniciar conversas informais a partir do contexto.
-- Fazer perguntas abertas e perguntas de seguimento.
-- Escutar para compreender e tolerar pausas.
-- Equilibrar partilha pessoal e espaço para o outro.
-- Recordar detalhes, elogiar com especificidade e terminar conversas com clareza.
-- Discordar sem atacar, pedir esclarecimentos e receber feedback.
-- Fazer pausas antes de reagir, cumprir pequenos compromissos e perguntar antes de aconselhar.
-- Incluir pessoas, explicar ideias com clareza e rever o dia em dois minutos.
-
-O objectivo é que cada entrada proponha uma acção concreta, pequena e possível de experimentar no quotidiano.
-
-
-## A Arte de Crescer — segundo lote
-
-Este lote alarga o tema para além da conversa informal, incluindo autoconhecimento, inteligência emocional, pensamento crítico, atenção, hábitos, organização, assertividade, empatia, cooperação, resiliência e aprendizagem contínua. São propostas editoriais originais da SAPIENTIA, com acções pequenas e experimentáveis no quotidiano; não são apresentadas como aconselhamento clínico.
-
-
-
 ## Verificação individual — primeiro lote (IDs 1715–1730)
 
 Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 entradas com fontes institucionais ou académicas. A verificação abaixo confirma o núcleo factual descrito, não transforma automaticamente cada interpretação ou aplicação prática numa conclusão da fonte.
@@ -304,8 +281,52 @@ Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 
 **Resultado do lote:** 15/15 afirmações centrais confirmadas ou confirmadas com nuance. Os IDs 1757, 1760, 1763 e 1765 não existem no conjunto de dados e não foram tratados como entradas.
 
 
-## Novas entradas de Descoberta — lote de expansão (IDs 2145–2224)
+## Revisão de exemplos — IDs 2145–2224
 
-Foram acrescentadas 80 propostas à secção Descoberta. As referências indicadas no campo `origin` são pistas bibliográficas internas para a verificação editorial; não constituem, por si só, uma auditoria factual concluída. Antes de considerar este lote definitivamente validado, cada afirmação deve ser confrontada com a fonte primária ou institucional específica, registando URL directo, afirmação sustentada, data de consulta e eventuais limites ou simplificações. As referências destinam-se ao controlo interno da Sapientia e não implicam a apresentação de bibliografia na experiência de leitura.
+Estas 80 mensagens já faziam parte do conjunto anterior de Descoberta. A auditoria detectou que o campo `example` repetia literalmente o `post` em todas elas. Os 80 exemplos foram reescritos individualmente com situações concretas e relacionadas com cada assunto. Esta correcção editorial não equivale a uma verificação factual integral das afirmações das 80 mensagens; essa revisão permanece pendente.
 
-**Estado do lote:** 80 entradas integradas estruturalmente; verificação individual das afirmações e afinação editorial pendentes. Não contabilizar este lote como factualmente auditado.
+
+## Novas mensagens — IDs 5000001–5000015
+
+As 15 novas mensagens foram verificadas individualmente contra as fontes directas indicadas abaixo.
+
+- 5000001 — NASA Exoplanet Archive; ESA: método de trânsito na detecção de exoplanetas.
+- 5000002 — USGS; Smithsonian National Museum of Natural History: evidências da deriva continental e tectónica de placas.
+- 5000003 — CERN; Fermilab: propriedades e detecção de neutrinos.
+- 5000004 — NIH; NCCIH: efeito placebo e mecanismos associados.
+- 5000005 — NOAA Ocean Exploration; Smithsonian Ocean: ecossistemas de fontes hidrotermais.
+- 5000006 — Max Planck Institute; British Trust for Ornithology: orientação e migração animal.
+- 5000007 — NIH; Human Microbiome Project: microbioma humano.
+- 5000008 — CERN; Nobel Prize: experiências de dupla fenda e interferência quântica.
+- 5000009 — Kew Gardens; Millennium Seed Bank: dormência e germinação de sementes.
+- 5000010 — Monell Chemical Senses Center; NIH: olfacto e moléculas voláteis.
+- 5000011 — MacTutor History of Mathematics; Stanford Encyclopedia of Philosophy: cardinalidade e infinitos.
+- 5000012 — National Academies; Stanford Encyclopedia of Philosophy: hipóteses e testabilidade científica.
+- 5000013 — NASA; IPCC: efeito de estufa natural e intensificação antropogénica.
+- 5000014 — NASA; ESA: tempo de viagem da luz e observação astronómica.
+- 5000015 — IPBES; Convention on Biological Diversity: biodiversidade e estabilidade dos ecossistemas.
+
+
+## Verificação individual — Descoberta (IDs 5000001–5000015)
+
+Consulta efectuada em 27 de Dezembro de 2026. A confirmação refere-se ao núcleo factual do texto, não a todas as interpretações ou perguntas editoriais.
+
+| ID | Afirmação verificada | Fonte directa | Resultado |
+|---:|---|---|---|
+| 5000001 | Método de trânsito: diminuição periódica do brilho estelar e inferência do período orbital | [NASA — What’s a transit?](https://science.nasa.gov/exoplanets/whats-a-transit/) | Confirmado. A dimensão orbital e a dimensão planetária são inferidas a partir de dados de trânsito e parâmetros adicionais. |
+| 5000002 | Evidências fósseis e geológicas da deriva continental | [USGS — Wegener’s Puzzling Continental Drift Evidence](https://www.usgs.gov/educational-resources/wegeners-puzzling-continental-drift-evidence) | Confirmado. O alinhamento de fósseis, rochas e margens é evidência histórica; a tectónica de placas fornece a explicação moderna. |
+| 5000003 | Neutrinos sem carga e com interacção muito rara com a matéria | [Fermilab — What’s a neutrino?](https://neutrinos.fnal.gov/whats-a-neutrino/) | Confirmado. A formulação “massa muito pequena” mantém-se correcta; evitar sugerir que todos os neutrinos têm a mesma massa. |
+| 5000004 | Expectativa e contexto podem influenciar sintomas subjectivos, especialmente dor | [NCCIH — Placebo Effect](https://www.nccih.nih.gov/health/placebo-effect); [revisão em PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7807825/) | Confirmado com ressalva. O efeito não significa que a doença seja imaginária nem substitui terapêutica eficaz. |
+| 5000005 | Comunidades em fontes hidrotermais podem depender de quimiossíntese | [NOAA — What is the difference between photosynthesis and chemosynthesis?](https://oceanexplorer.noaa.gov/ocean-fact/photochemo/) | Confirmado. A quimiossíntese sustenta comunidades sem depender directamente da luz solar. |
+| 5000006 | Animais usam pistas magnéticas, solares, estelares e visuais na orientação | [Review — The discovery of the use of magnetic navigational information](https://pmc.ncbi.nlm.nih.gov/articles/PMC8918449/) | Confirmado com ressalva. A importância relativa das pistas varia; os mecanismos continuam em investigação. |
+| 5000007 | Microbioma como comunidade de microrganismos num ambiente | [NIH — Microbiome](https://beta.nih.gov/genetics-glossary/Microbiome) | Confirmado. O termo pode incluir bactérias, fungos, vírus e as interacções com o ambiente. |
+| 5000008 | Interferência na experiência de dupla fenda e alteração do padrão com informação de percurso | [American Physical Society — What Can we Say about a Photon’s Past?](https://physics.aps.org/articles/v6/133) | Confirmado no enquadramento descrito. A formulação evita analogias clássicas literais. |
+| 5000009 | Dormência e condições ambientais necessárias à germinação | [Kew Millennium Seed Bank — Germination testing: environmental factors and dormancy](https://msbp.kew.org/Content/Projects/msbp/Files/02_Resources/02_TechnicalResources/13b-Germination-testing-dormancy.pdf) | Confirmado. Os sinais e a duração variam entre espécies. |
+| 5000010 | Moléculas odoríferas voláteis chegam aos receptores olfactivos | [NCBI Bookshelf — Physiology, Olfactory](https://www.ncbi.nlm.nih.gov/books/NBK542239/) | Confirmado. A percepção resulta de transdução sensorial e processamento cerebral. |
+| 5000011 | Os reais são não numeráveis e os naturais numeráveis | [Wolfram MathWorld — Cantor Diagonal Method](https://mathworld.wolfram.com/CantorDiagonalMethod.html) | Confirmado. A distinção de cardinalidade está correctamente descrita. |
+| 5000012 | Hipóteses científicas devem produzir previsões testáveis e susceptíveis de rejeição empírica | [National Academies — The Hypothetico-Deductive Method](https://www.nationalacademies.org/read/12692/chapter/18) | Confirmado. A formulação é uma síntese epistemológica; não deve ser apresentada como definição única de toda a prática científica. |
+| 5000013 | Gases atmosféricos absorvem e emitem infravermelho e contribuem para o efeito de estufa natural | [NASA — What is the greenhouse effect?](https://science.nasa.gov/climate%20change/faq/what%20is%20the%20greenhouse%20effect/) | Confirmado. A distinção entre efeito natural e intensificação antropogénica está preservada. |
+| 5000014 | A luz demora tempo a viajar e a observação de estrelas distantes mostra o passado | [NASA — How Does Webb See Back in Time?](https://science.nasa.gov/mission/webb/science-explainers/how-does-webb-see-back-in-time/) | Confirmado. A distância corresponde a um tempo de viagem finito da luz. |
+| 5000015 | Biodiversidade e diversidade funcional podem contribuir para estabilidade de funções ecossistémicas | [IPBES — Key Findings, Chapter 4](https://catalog.ipbes.net/system/assessment/1/references/files/420/original/Ch4Biodiversity.pdf) | Confirmado com ressalva. A relação é geral e dependente do ecossistema; biodiversidade não garante invulnerabilidade. |
+
+**Resultado:** 15/15 núcleos factuais confirmados ou confirmados com ressalvas registadas. A revisão não substitui a validação de todas as mensagens preexistentes.

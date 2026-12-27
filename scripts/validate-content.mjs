@@ -13,6 +13,7 @@ const errors = [];
 const ids = new Set();
 const counts = {};
 const all = [];
+const descobertaText = Object.fromEntries(["title", "post", "question", "action", "takeaway", "example"].map(field => [field, new Set()]));
 
 for (const [theme, file] of Object.entries(themes)) {
   let entries;
@@ -37,14 +38,27 @@ for (const [theme, file] of Object.entries(themes)) {
     if (ids.has(item.id)) errors.push(`ID duplicado: ${item.id}`);
     ids.add(item.id);
     if (item.theme !== theme) errors.push(`${file}, entrada ${item.id}: tema esperado "${theme}", encontrado "${item.theme}".`);
+    if (item.example === item.post) errors.push(`${file}, entrada ${item.id}: example repete literalmente o post.`);
+    if (item.id >= 5000000 && (theme !== "Descoberta" || item.id > 5999999)) errors.push(`${file}, entrada ${item.id}: ID fora do intervalo reservado para Descoberta.`);
+    if (theme === "Descoberta") {
+      for (const field of Object.keys(descobertaText)) {
+        const value = String(item[field] ?? "").trim().toLocaleLowerCase("pt-PT");
+        if (descobertaText[field].has(value)) errors.push(`${file}, entrada ${item.id}: valor repetido no campo ${field}.`);
+        descobertaText[field].add(value);
+      }
+    }
     all.push(item);
   }
 }
-const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 116, História: 147, Descoberta: 196 };
+const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 116, História: 147, Descoberta: 211 };
 for (const [theme, count] of Object.entries(expected)) {
   if (counts[theme] !== count) errors.push(`Contagem de ${theme}: esperado ${count}, encontrado ${counts[theme] ?? 0}`);
 }
-if (all.length !== 718) errors.push(`Total esperado: 718; encontrado: ${all.length}`);
+if (counts.Descoberta < 200) errors.push(`Descoberta tem de ter pelo menos 200 entradas; encontrado: ${counts.Descoberta ?? 0}`);
+for (const item of all.filter(item => item.id >= 5000000)) {
+  if (item.id < 5000000 || item.id > 5999999) errors.push(`ID de Descoberta fora do intervalo reservado: ${item.id}`);
+}
+if (all.length !== 733) errors.push(`Total esperado: 733; encontrado: ${all.length}`);
 
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");

@@ -2,7 +2,7 @@
 
 **Ideias para pensar melhor.**
 
-A Sapientia é uma aplicação de leitura e descoberta de reflexões breves, organizada num feed contínuo. A experiência pública é secular e acessível; o trabalho editorial mantém referências de origem apenas para verificação interna. O seu propósito é provocar novas perspectivas — «nunca tinha olhado para isto desta maneira» — e transformar essa descoberta numa oportunidade de crescimento: pensar melhor, compreender os outros e o mundo com maior profundidade e agir com mais consciência. Não pretende dar lições nem impor respostas, mas criar espaço para cada pessoa se tornar mais completa.
+A SAPIENTIA é uma aplicação de leitura de pequenas mensagens. Tem um único objectivo: fazer as pessoas parar para pensar. A experiência pública é secular e acessível; as referências de origem são mantidas internamente para verificação. Não pretende dar lições, impor respostas ou exigir uma acção: cria espaço para a reflexão.
 
 ## Experimentar
 
@@ -24,12 +24,12 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 718 conteúdos distribuídos por cinco temas:
+A versão em revisão inclui 733 conteúdos distribuídos por cinco temas:
 - Sabedoria (116)
 - Comunidade (143)
 - Resiliência (116)
 - História (147)
-- Descoberta (196)
+- Descoberta (211)
 
 ## Desenvolvimento
 
