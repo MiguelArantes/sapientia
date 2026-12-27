@@ -11,16 +11,16 @@ A qualidade e a relevância humana são mais importantes do que a quantidade. Um
 
 ## Estado actual da biblioteca
 
-A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 579 mensagens:
+A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 584 mensagens:
 
 | Tema | Mensagens actuais |
 |---|---:|
-| Sabedoria | 149 |
+| Sabedoria | 152 |
 | Comunidade | 124 |
-| Resiliência | 82 |
+| Resiliência | 84 |
 | História | 170 |
 | Descoberta | 54 |
-| **Total** | **579** |
+| **Total** | **584** |
 
 Os números anteriores que ainda aparecem em registos de auditoria ou fontes correspondem à biblioteca antes desta revisão. Não devem ser apresentados como contagens actuais. A redução não deve ser revertida apenas para recuperar o volume anterior.
 
@@ -35,7 +35,7 @@ Os IDs usam intervalos exclusivos:
 
 Foi feita uma verificação directa dos cinco ficheiros JSON actuais:
 
-- 579 mensagens analisadas.
+- 584 mensagens analisadas.
 - Zero campos obrigatórios vazios.
 - Zero IDs duplicados.
 - Zero duplicações literais nos campos `title`, `post`, `question`, `action`, `takeaway` e `example`.
@@ -70,7 +70,7 @@ Foram integradas quatro práticas editoriais originais, sem copiar textos ou exe
 - **3000016 — Uma falha merece análise, não uma sentença:** separar responsabilidade, factores externos e aprendizagem sem auto-agressão.
 - **3000065 — Dá um nome ao que estás a sentir:** identificar emoção, acontecimento, sinal corporal e necessidade possível.
 
-A bibliografia e os padrões de exercícios estão em `docs/reading-inspirations.md` e `docs/editorial-exercises.md`. O primeiro lote acrescentou dez conteúdos originais (1000217, 1000218, 2000203–2000205 e 3000215–3000219), avaliados editorialmente e verificados quanto à estrutura, unicidade de IDs e ausência de duplicações literais. Estas práticas são convites opcionais de reflexão, não instrumentos de diagnóstico ou tratamento.
+A bibliografia e os padrões de exercícios estão em `docs/reading-inspirations.md` e `docs/editorial-exercises.md`. O primeiro lote acrescentou dez conteúdos originais (1000217, 1000218, 2000203–2000205 e 3000215–3000219). Um segundo lote de dez candidatos foi revisto: cinco foram aprovados (1000219–1000221 e 3000222–3000223) e cinco removidos por redundância semântica com conteúdos existentes (2000206–2000207 e 3000220–3000221, 3000224). Os conteúdos aprovados foram verificados quanto à estrutura, unicidade de IDs e ausência de duplicações literais. Estas práticas são convites opcionais de reflexão, não instrumentos de diagnóstico ou tratamento.
 
 ## Pendências
 
