@@ -1,53 +1,78 @@
-# Auditoria de qualidade — Sapientia
+# Auditoria de qualidade — SAPIENTIA
 
-**Estado:** revisão quantitativa e estrutural anterior integrada na `main`. Esta auditoria de filosofia detectou e corrigiu uma contradição documental: o propósito de crescimento através do pensamento tinha sido excluído em vez de ser distinguido de um objectivo editorial por mensagem.
+**Estado:** validação estrutural e revisão de duplicações literais concluídas; auditoria semântica integral, verificação factual completa e testes em dispositivos continuam pendentes.
 
-## Descoberta — estado quantitativo e estrutural
+## Filosofia da aplicação
 
-- Conteúdos anteriores à revisão: 196.
-- Novas mensagens: 15.
-- Total actual na branch: **211**.
-- Total dos cinco temas: **733**.
-- As 80 entradas cujo `example` repetia o `post` foram corrigidas individualmente com exemplos distintos.
-- Nos 211 registos, os campos `title`, `post`, `question`, `action`, `takeaway` e `example` não apresentam duplicações literais.
-- As 80 acções repetitivas foram reescritas individualmente, com propostas ligadas ao tema de cada mensagem; não há acções repetidas neste lote.
-- Os IDs existentes foram preservados; as 15 novas mensagens usam o intervalo reservado 5000000–5999999.
-- A validação estrutural exige pelo menos 200 mensagens em Descoberta e verifica campos, IDs, contagens e duplicações literais nos seis campos editoriais.
+A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. O seu propósito é **ajudar cada pessoa a crescer através do pensamento**. O crescimento é o propósito global da experiência, não uma obrigação artificial imposta a cada mensagem. A aplicação não deve transformar cada reflexão numa lição, conselho ou tarefa.
 
-## Verificação factual
+## Inventário actual
 
-As 15 mensagens novas (5000001–5000015) foram confrontadas com fontes institucionais ou académicas específicas. O registo de fontes inclui URLs directos e o âmbito da confirmação. O núcleo factual foi confirmado; foram mantidas ressalvas quando os mecanismos ou efeitos dependem do contexto.
+| Tema | Mensagens |
+|---|---:|
+| Sabedoria | 116 |
+| Comunidade | 202 |
+| Resiliência | 214 |
+| História | 200 |
+| Descoberta | 211 |
+| **Total** | **943** |
 
-**Limite importante:** esta verificação não cobre ainda, individualmente, as restantes 196 mensagens que já existiam. A lista de instituições no campo `origin` não equivale a uma auditoria. O workflow `Sapientia quality checks` (run 68) executou com sucesso a validação Node no commit `e8af497`. Os commits posteriores até ao estado actual alteraram apenas documentação. Este workflow valida estrutura e dados; não substitui testes funcionais da aplicação em dispositivos reais.
+## Estrutura e IDs
 
-## Filosofia editorial
+Os cinco ficheiros foram migrados para intervalos exclusivos de IDs:
+- Sabedoria: 1000000–1999999
+- Comunidade: 2000000–2999999
+- Resiliência: 3000000–3999999
+- História: 4000000–4999999
+- Descoberta: 5000000–5999999
 
-A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. O seu propósito é ajudar cada pessoa a crescer através do pensamento. Os temas são territórios editoriais diferentes ao serviço desse objectivo. Crescimento não é um segundo objectivo independente nem um requisito que cada mensagem tenha de cumprir; é o propósito global que a reflexão pode servir.
+O validador verifica os campos obrigatórios, o tema, os intervalos, a unicidade global dos IDs, as contagens e a ausência de duplicações literais em título, texto, pergunta, acção, síntese e exemplo.
 
-## Resultado da auditoria filosófica
+## Correcções resultantes da revisão transversal
 
-A leitura dos documentos revelou uma contradição: as orientações editoriais diziam que não existia obrigação de promover crescimento pessoal, mas não distinguiam essa regra local do propósito global da aplicação. Essa formulação podia ser interpretada como se o crescimento não fizesse parte da identidade da SAPIENTIA. A visão, as orientações editoriais e este relatório foram alinhados: a aplicação ajuda a crescer através do pensamento, sem transformar cada mensagem numa lição, conselho ou tarefa.
+A comparação das cinco bibliotecas detectou duplicações literais de acções e exemplos, concentradas em Resiliência. Como os campos `action` e `example` são opcionais, as repetições foram removidas em vez de manter texto genérico apenas para preencher a estrutura. Foi também removida uma entrada de Resiliência cujo título e ideia repetiam uma mensagem de Sabedoria. A biblioteca de Resiliência ficou com 214 mensagens.
 
-A auditoria estrutural das cinco bibliotecas (832 mensagens) encontrou IDs únicos, campos actualmente preenchidos, zero títulos/textos/perguntas/sínteses/exemplos exactamente repetidos, zero exemplos iguais ao texto principal e uma acção repetida em duas mensagens de Comunidade. Essa acção foi corrigida. Foi também detectada uma duplicação conceptual entre as entradas 1788 e 2180 sobre vidro amorfo; a entrada 2180 foi reescrita sobre a composição dos tipos de vidro e verificada em fontes do Corning Museum of Glass e SCHOTT. Uma heurística lexical encontrou ainda proximidade entre as entradas 1831 e 2224 sobre dualidade onda-partícula; são assuntos relacionados mas com focos distintos (luz e partículas materiais), pelo que ficam assinalados para revisão editorial humana.
+Foram integradas 59 mensagens novas em Comunidade e 53 em História, preservando o conteúdo já existente na versão principal. A colecção total é agora de 943 mensagens.
 
-A revisão de amostras e da interface identificou risco de automatismo nos campos `action` e `takeaway`: alguns textos encaminham o leitor para uma resposta ou comportamento demasiado prescrito. A interface apresentava a síntese (`takeaway`) como texto principal da pausa diária; foi alterada para apresentar primeiro a pergunta de reflexão, deixando de antecipar uma conclusão. O esquema, o validador e a interface foram alterados para que `action`, `takeaway` e `example` sejam opcionais; a interface oculta secções sem conteúdo e deixa de exigir um conselho ou tarefa em cada reflexão. A validação estrutural não mede profundidade, autonomia de pensamento nem adequação filosófica. A análise lexical encontrou concentração de inícios imperativos nas acções (80 entradas começam por «Escolhe» e 67 por «Procura»); apesar de não haver duplicados literais após a correcção, esta repetição de fórmula é um sinal de que as acções ainda precisam de uma revisão editorial mensagem a mensagem. Esses critérios exigem revisão semântica individual e não podem ser declarados aprovados apenas com base em contagens ou ausência de duplicados literais.
+A ausência de duplicações literais não prova que todas as mensagens apresentem ideias distintas. A revisão semântica completa continua pendente: mensagens diferentes podem continuar a repetir a mesma ideia com palavras diferentes.
 
-## Critérios ainda por concluir
+## Descoberta
 
-1. Verificação factual individual das mensagens preexistentes de Descoberta (excepto os lotes já documentados).
-2. Verificação factual individual das mensagens de História e restantes temas.
-3. Revisão semântica de duplicações conceptuais entre os cinco temas.
-4. Testes automáticos e funcionais da aplicação em navegadores e dispositivos reais.
+A biblioteca de Descoberta contém 211 mensagens. As 15 mensagens novas foram confrontadas com fontes institucionais ou académicas específicas; o registo de fontes documenta URLs e o âmbito da confirmação. Esta verificação não cobre individualmente todas as mensagens anteriores. A presença de uma instituição no campo `origin` não prova, por si só, que a formulação específica esteja confirmada.
 
-A meta de 200 mensagens foi atingida e a duplicação literal dos exemplos foi corrigida. Isso não significa que toda a biblioteca editorial esteja auditada ou pronta para publicação definitiva.
+## Resiliência
 
+A biblioteca foi expandida de 116 para 215 mensagens. As 99 perguntas acrescentadas foram reescritas individualmente para evitar fórmulas genéricas. Foram corrigidos conjuntos de acção/exemplo repetidos ou desalinhados. Na revisão transversal seguinte, foram ainda removidas acções e exemplos literalmente repetidos e uma entrada conceptualmente sobreposta com Sabedoria, resultando em 214 mensagens.
 
-## Revisão editorial de Resiliência — 27 de Dezembro de 2026
+A revisão editorial não equivale a uma verificação factual de cada origem nem certifica que todas as 214 mensagens contribuam adequadamente para o crescimento através do pensamento.
 
-A biblioteca de Resiliência foi revista e expandida de 116 para 215 mensagens. A revisão detectou que as 99 entradas acrescentadas tinham perguntas demasiado formulaicas, repetindo a mesma construção em vez de partir da tensão específica de cada reflexão. As 99 perguntas foram reescritas individualmente.
+## Comunidade
 
-Foram também corrigidos 12 conjuntos de acção/exemplo que estavam repetidos ou insuficientemente alinhados com a ideia central. A revisão procurou preservar a definição editorial do tema: compreender a mudança, a dificuldade, a adaptação, os limites e a capacidade de recuperar, sem romantizar o sofrimento.
+A biblioteca contém 202 mensagens, incluindo 59 entradas acrescentadas. A revisão anterior reescreveu as entradas 2000103–2000124 para evitar o formato de manual de técnicas sociais e privilegiar reflexão sobre autenticidade, reciprocidade, limites e relações de poder. A validação estrutural confirma IDs únicos e campos essenciais completos.
 
-A distribuição actual da biblioteca é: Sabedoria 116, Comunidade 143, Resiliência 215, História 147 e Descoberta 211 — 832 mensagens no total. A validação estrutural foi actualizada para estes valores, para verificar o intervalo de IDs reservado a Resiliência e para rejeitar perguntas duplicadas.
+## História
 
-**Limite:** esta etapa revê editorialmente o tema Resiliência. Não constitui uma verificação factual individual das origens nem fecha a auditoria semântica integral dos restantes temas. Os testes em dispositivos reais também permanecem em aberto.
+A biblioteca contém 200 mensagens, incluindo 53 entradas acrescentadas sobre processos históricos, instituições, relações entre sociedades e escolhas colectivas. As origens estão registadas nos próprios conteúdos, mas as afirmações das 53 novas entradas ainda precisam de verificação factual individual antes de serem descritas como confirmadas.
+
+## Fontes e limites factuais
+
+O registo [content-sources.md](content-sources.md) documenta amostras de verificações factuais anteriores. As 15 novas mensagens de Descoberta foram verificadas individualmente. As verificações anteriores de História e Descoberta abrangem amostras, não a totalidade das bibliotecas. As mensagens de Comunidade e Resiliência também não foram todas verificadas contra as respectivas fontes.
+
+As reflexões identificadas como provenientes do Novo Testamento devem ser confrontadas individualmente com as passagens indicadas. A presença de uma referência bíblica não garante, por si só, fidelidade textual ou teológica.
+
+## Produto, acessibilidade e PWA
+
+A inspecção do código confirma funcionamento sem backend e sem contas, armazenamento local de gostos e leituras, Ideia do Dia determinística por data local, pesquisa, filtros, partilha por ligação e leitura detalhada. O service worker inclui cache da estrutura essencial e fallback offline após uma primeira visita online.
+
+Ainda não estão certificados por testes em dispositivos reais a instalação, o funcionamento offline, a partilha nativa, a acessibilidade com leitores de ecrã ou o comportamento em todos os navegadores e sistemas operativos de destino.
+
+## Critérios para fechar a auditoria
+
+1. Ler cada mensagem à luz da filosofia: ajuda a pessoa a crescer através do pensamento?
+2. Avaliar a ideia e a reflexão que a mensagem abre, não apenas a presença de campos editoriais.
+3. Identificar repetições conceptuais mesmo quando o vocabulário e os títulos são diferentes.
+4. Verificar individualmente as afirmações factuais e a correspondência das fontes.
+5. Confirmar a fidelidade das reflexões associadas a passagens do Novo Testamento.
+6. Testar os fluxos principais, a acessibilidade e o funcionamento PWA em dispositivos reais.
+
+A validação estrutural e a revisão de duplicações literais são resultados concretos, mas não permitem declarar a biblioteca editorial integralmente auditada.
