@@ -1,9 +1,39 @@
 # Sapientia
 
-**Fazer as pessoas parar para pensar.**
+**Uma aplicação para ajudar as pessoas a crescer como seres humanos.**
 
-A SAPIENTIA é uma aplicação de leitura de pequenas mensagens. Tem um único objectivo: fazer as pessoas parar para pensar. O seu propósito é ajudar cada pessoa a crescer através do pensamento. A experiência pública é secular e acessível; as referências de origem são mantidas internamente para verificação. Não pretende dar lições, impor respostas ou exigir uma acção: cria espaço para a reflexão e para que cada leitor chegue às suas próprias conclusões.
+A SAPIENTIA existe para contribuir para o crescimento pessoal e interior de quem a utiliza. Quer ajudar as pessoas a tornarem-se mais bondosas, justas, compassivas, íntegras e responsáveis; a compreenderem melhor a si próprias e aos outros; a construírem relações mais saudáveis; e a desenvolverem recursos para enfrentar dificuldades, perdas, frustrações e mudanças.
 
+O objectivo não é simplesmente fazer pensar, apresentar informação interessante, transmitir cultura geral ou incentivar as pessoas a «pensar de maneira diferente». O objectivo é o crescimento humano concreto: ajudar cada pessoa a desenvolver qualidades, atitudes e capacidades que façam diferença na forma como vive, trata os outros e enfrenta a vida.
+
+A SAPIENTIA não é uma aplicação de sermões nem pretende impor uma forma única de viver. Deve oferecer conteúdos que apoiem esse crescimento com humanidade, respeito e profundidade, sem moralismos, respostas pré-fabricadas ou exigências artificiais.
+
+## Princípio editorial — critério obrigatório
+
+Cada conteúdo tem de merecer o seu lugar na SAPIENTIA pelo contributo que pode dar ao crescimento pessoal e humano.
+
+Antes de criar, manter ou rever um conteúdo, é necessário perguntar:
+
+- **Que dimensão do crescimento humano pode desenvolver?** Por exemplo: bondade, justiça, empatia, compaixão, integridade, autoconhecimento, responsabilidade, capacidade de lidar com emoções e adversidades, qualidade das relações ou participação na comunidade.
+- **De que forma concreta contribui para esse crescimento?** A ligação tem de estar no próprio conteúdo, não ser inventada através de uma pergunta, moral ou actividade acrescentada no fim.
+- **É genuinamente útil para quem o lê?** Deve oferecer compreensão, orientação, experiência, conhecimento ou uma oportunidade de desenvolvimento que possa ter significado na vida real.
+- **É honesto e respeita a inteligência e a liberdade do leitor?** Não deve pregar, manipular, culpabilizar, simplificar dificuldades humanas nem fingir que existe uma resposta fácil.
+
+Se não existir uma ligação clara e genuína ao crescimento humano, o conteúdo não deve ser incluído. Uma curiosidade não se torna adequada só por ser interessante. Um acontecimento histórico não se torna relevante só por terminar com uma pergunta. Uma informação científica não se transforma em desenvolvimento pessoal através de uma actividade escolar ou de uma moral forçada.
+
+Os campos técnicos do formato JSON nunca justificam acrescentar texto artificial. Os campos action, takeaway e example só devem conter elementos que acrescentem valor real e sejam coerentes com a mensagem. A estrutura serve o conteúdo; o conteúdo não deve ser deformado para preencher a estrutura.
+
+**Regra fundamental: não confundir informação com crescimento, reflexão com desenvolvimento pessoal, nem texto bem escrito com conteúdo valioso. A qualidade e a relevância humana são mais importantes do que a quantidade de mensagens.**
+
+## Temas
+
+Os temas são áreas de conteúdo ao serviço do mesmo propósito — o crescimento pessoal e humano. Não são fins em si mesmos nem justificam a inclusão de conteúdos sem relevância para esse propósito.
+
+- **Sabedoria:** desenvolver discernimento, autoconhecimento, maturidade, pensamento responsável e capacidade de decisão.
+- **Comunidade:** cultivar bondade, empatia, justiça, respeito, cooperação e relações humanas saudáveis.
+- **Resiliência:** desenvolver recursos para enfrentar dificuldades, sofrimento, perda, frustração, mudança e incerteza, reconhecendo também limites e vulnerabilidades.
+- **História:** compreender experiências humanas do passado — escolhas, injustiças, coragem, conflitos, consequências e transformações — de modo que possam contribuir para a maturidade e compreensão do presente.
+- **Descoberta:** explorar conhecimentos e fenómenos quando estes ajudam a desenvolver compreensão, humildade intelectual, consciência de si, dos outros ou do mundo. A curiosidade isolada não é critério suficiente.
 ## Experimentar
 
 Depois de activar o GitHub Pages, a aplicação ficará disponível em:
