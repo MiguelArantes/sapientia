@@ -10,17 +10,20 @@
 - [x] Interface responsiva para computador e dispositivos móveis
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] 718 conteúdos distribuídos por cinco temas
+- [x] 733 conteúdos distribuídos por cinco temas
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
 - [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
 - [x] Validação estrutural automatizada dos conteúdos JSON
+- [x] Descoberta expandida para 211 mensagens (mínimo editorial de 200 atingido)
+- [x] Reescrita dos 80 exemplos que repetiam literalmente o texto principal
+- [x] Primeira verificação factual individual das 15 novas mensagens de Descoberta
 - [x] Correcção de uma entrada com pergunta, acção e exemplo desalinhados
 - [x] Respeito pela preferência do sistema por movimento reduzido
 - [x] Ícone PNG dedicado para ecrã inicial iOS e incluído na cache PWA
 
 ## Auditorias e validação pendentes
 - [ ] Verificar individualmente as afirmações e fontes das 147 entradas de História
-- [ ] Verificar individualmente as afirmações e fontes das 196 entradas de Descoberta
+- [ ] Verificar individualmente as afirmações e fontes das 211 entradas de Descoberta
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
 - [ ] Rever as 150 entradas de prática e crescimento pessoal quanto a clareza, utilidade e ausência de promessas universais
 - [ ] Rever sobreposições temáticas, repetições de ideias e equilíbrio entre os cinco temas
