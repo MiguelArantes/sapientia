@@ -10,22 +10,19 @@
 - [x] Interface responsiva para computador e dispositivos móveis
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] 733 conteúdos distribuídos por cinco temas
+- [x] 943 mensagens distribuídas por cinco temas
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
-- [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
-- [x] Validação estrutural automatizada dos conteúdos JSON
-- [x] Descoberta expandida para 211 mensagens (mínimo editorial de 200 atingido)
-- [x] Reescrita dos 80 exemplos que repetiam literalmente o texto principal
-- [x] Primeira verificação factual individual das 15 novas mensagens de Descoberta
-- [x] Correcção de uma entrada com pergunta, acção e exemplo desalinhados
-- [x] Respeito pela preferência do sistema por movimento reduzido
-- [x] Ícone PNG dedicado para ecrã inicial iOS e incluído na cache PWA
+- [x] IDs globais migrados para intervalos exclusivos por tema
+- [x] Validação estrutural de IDs, campos e duplicações literais nos campos editoriais
+- [x] Sabedoria: 116; Comunidade: 202; Resiliência: 214; História: 200; Descoberta: 211
+- [x] Remoção de duplicações literais de acções e exemplos detectadas na revisão transversal
 
 ## Auditorias e validação pendentes
-- [ ] Verificar individualmente as afirmações e fontes das 147 entradas de História
-- [ ] Verificar individualmente as afirmações e fontes das 196 entradas preexistentes de Descoberta (15 novas já verificadas)
-- [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
-- [ ] Rever sobreposições temáticas, repetições de ideias e equilíbrio entre os cinco temas
+- [ ] Rever semanticamente todas as 943 mensagens à luz da filosofia: ajudar uma pessoa a crescer através do pensamento
+- [ ] Verificar individualmente as afirmações e fontes das 200 mensagens de História
+- [ ] Verificar individualmente as afirmações e fontes das 211 mensagens de Descoberta (15 mensagens novas já verificadas)
+- [ ] Confirmar a correspondência entre as reflexões identificadas como Novo Testamento e as respectivas passagens
+- [ ] Rever sobreposições conceptuais entre os cinco temas, para além de duplicações literais
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
 - [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas
 - [ ] Testar pesquisa, filtros, partilha, leitura e selecção da Ideia do Dia em navegadores reais
@@ -39,7 +36,7 @@
 
 ## Princípios de evolução
 - Preservar a experiência pública secular, simples e acessível a adolescentes e adultos.
-- Privilegiar qualidade, rigor e diversidade editorial em vez de aumentar o volume por si só.
+- A SAPIENTIA tem um único objectivo: fazer as pessoas parar para pensar. O seu propósito é ajudar cada pessoa a crescer através do pensamento.
 - Não introduzir contas, sincronização ou notificações sem uma necessidade clara.
 - Manter as preferências locais transparentes: gostos e leituras ficam guardados neste dispositivo e navegador.
-- Não declarar uma auditoria factual concluída apenas porque a estrutura dos conteúdos passou nos testes.
+- Não declarar uma auditoria factual ou editorial concluída apenas porque a estrutura dos conteúdos passou nos testes.
