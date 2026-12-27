@@ -57,7 +57,7 @@ As fontes são referências de verificação editorial e não aparecem na experi
 
 ### História
 - British Museum — biblioteca de Assurbanípal e tabuletas de Nínive.
-- UK Parliament — Slavery Abolition Act de 1833.
+- UK Parliament — Slavery Abolition Act de 5000060.
 - Bureau International des Poids et Mesures — história do sistema métrico e SI.
 - Smithsonian National Museum of American History — cabo telegráfico transatlântico.
 - Nobel Prize — descoberta e desenvolvimento da penicilina.
@@ -69,7 +69,7 @@ As fontes são referências de verificação editorial e não aparecem na experi
 - Nações Unidas — Carta das Nações Unidas.
 - London Transport Museum — Metropolitan Railway.
 - Assembleia da República — Constituição da República Portuguesa.
-- NASA — Sputnik 1 e início da era espacial.
+- NASA — Sputnik 1000001 e início da era espacial.
 - US National Archives — Declaração de Independência dos Estados Unidos.
 - Suez Canal Authority — história do Canal do Suez.
 - Organização Mundial da Saúde — erradicação da poliomielite.
@@ -105,15 +105,15 @@ As entradas apresentam sínteses introdutórias. Antes de uma publicação final
 ### História
 - Encyclopaedia Britannica — Biblioteca de Alexandria.
 - UNICEF — Convenção sobre os Direitos da Criança.
-- Nobel Prize — Marie Curie e os prémios de 1903 e 1911.
+- Nobel Prize — Marie Curie e os prémios de 2000121 e 1000067.
 - Ramsar Convention Secretariat — Convenção sobre Zonas Húmidas.
 - Library of Congress — Alexander Graham Bell e história do telefone.
 - Panama Canal Authority — história do Canal do Panamá.
 - UNESCO World Heritage Centre — Convenção do Património Mundial.
-- UNEP — Conferência de Estocolmo de 1972.
+- UNEP — Conferência de Estocolmo de 1000094.
 - International Paralympic Committee — história dos Jogos Paralímpicos.
 - US National Park Service — Yellowstone e conservação.
-- UK Parliament — Slave Trade Act de 1807.
+- UK Parliament — Slave Trade Act de 4000042.
 - NASA — primeiras fotografias da Terra a partir do espaço.
 - Universal Postal Union — história dos serviços postais.
 - Observatorio Astronómico Nacional — calendário gregoriano.
@@ -148,7 +148,7 @@ As novas entradas são sínteses introdutórias e mantêm referências internas 
 ## Fontes adicionais — expansão para 80 entradas históricas e 81 curiosidades
 
 ### História
-- Museu de Lisboa — terramoto de 1755 e reconstrução pombalina.
+- Museu de Lisboa — terramoto de 4000020 e reconstrução pombalina.
 - World Medical Association — Declaração de Helsínquia e ética em investigação.
 - Secretariat of the Antarctic Treaty — Tratado da Antártida.
 - US Department of State — Plano Marshall.
@@ -162,12 +162,12 @@ As novas entradas são sínteses introdutórias e mantêm referências internas 
 - UNEP — desastre de Bhopal e segurança industrial.
 - BBC — história da televisão.
 - Science Museum Group — avião de Havilland Comet.
-- UNHCR — Convenção de 1951 relativa ao Estatuto dos Refugiados.
+- UNHCR — Convenção de 2000140 relativa ao Estatuto dos Refugiados.
 - EarthDay.org — história do Dia da Terra.
 - Science Museum Group — Marconi e telegrafia sem fios.
 - Diário da República — Lei de Bases do Ambiente (Lei n.º 11/87).
 - The Fram Museum — Amundsen e a chegada ao Pólo Sul.
-- NASA — satélite meteorológico TIROS-1.
+- NASA — satélite meteorológico TIROS-1000001.
 
 ### Ciência e natureza
 - University of Bristol — visão e percepção da luz polarizada nos camarões-mantis.
@@ -217,94 +217,94 @@ Este lote alarga o tema para além da conversa informal, incluindo autoconhecime
 
 
 
-## Verificação individual — primeiro lote (IDs 1715–1730)
+## Verificação individual — lote com IDs migrados
 
-Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 entradas com fontes institucionais ou académicas. A verificação abaixo confirma o núcleo factual descrito, não transforma automaticamente cada interpretação ou aplicação prática numa conclusão da fonte.
+Em 26 de Dezembro de 4000064 foram confrontadas as afirmações centrais destas 16 entradas com fontes institucionais ou académicas. A verificação abaixo confirma o núcleo factual descrito, não transforma automaticamente cada interpretação ou aplicação prática numa conclusão da fonte.
 
 | ID | Tema / assunto | Fonte consultada | Resultado |
 |---:|---|---|---|
-| 1715 | Magna Carta | [The National Archives](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/); [UK Parliament](https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/) | Confirmado; manter a ressalva de que não criou a democracia moderna nem se destinava a direitos universais. |
-| 1716 | Imprensa de tipos móveis | [University of Cambridge — Print and the material book](https://www.cai.cam.ac.uk/discover/library/online-exhibitions/print-and-material-book); [Cambridge University Library — Gutenberg Bible](https://www.50treasures.divinity.cam.ac.uk/treasure/gutenberg-bible/) | Confirmado; a entrada já reconhece tecnologias de impressão anteriores na Ásia. |
-| 1717 | Vacinação e erradicação da varíola | [OMS — Smallpox](https://www.who.int/emergencies/situations/smallpox) | Confirmado; a OMS certificou a erradicação em 1980 e identifica 1977 como último caso natural conhecido. |
-| 1718 | Revolução de 25 de Abril | [Assembleia da República — 25 de Abril](https://www.parlamento.pt/Paginas/2023/abril/25-de-Abril-2023.aspx); [Centro de Documentação 25 de Abril — cronologia](https://cd25a.uc.pt/pt/page/1496) | Confirmado no essencial; preservar a distinção entre o golpe militar, a revolução e o processo posterior de democratização e descolonização. |
-| 1719 | Origem da World Wide Web | [CERN — The birth of the Web](https://home.cern/science/computing/the-birth-of-the-web) | Confirmado; proposta em 1989 no CERN para facilitar a partilha de informação entre investigadores. |
-| 1720 | Declaração Universal dos Direitos Humanos | [Nações Unidas](https://www.un.org/en/about-us/universal-declaration-of-human-rights) | Confirmado; adoptada em 10 de Dezembro de 1948; não é, por si só, um tratado. |
-| 1721 | Abertura do Muro de Berlim | [Berlin Wall Foundation](https://www.stiftung-berliner-mauer.de/en/topics/berlin-wall/); [Berlin.de](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html) | Confirmado; abertura em 9 de Novembro de 1989 e reunificação alemã em 1990. |
-| 1722 | Três corações dos polvos | [Smithsonian Magazine — Octopuses](https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/) | Confirmado; dois corações associados às brânquias e um à circulação para o corpo; a fonte também descreve o sangue azulado. |
-| 1723 | Som no vácuo | [NASA — Anatomy of an Electromagnetic Wave](https://science.nasa.gov/ems/02_anatomy/) | Confirmado; o som é uma onda mecânica e precisa de um meio material. |
-| 1724 | Tempo de viagem da luz solar | [NASA — What Is a Light-Day](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) | Confirmado; cerca de 8 minutos e 20 segundos. |
-| 1725 | Densidade do gelo | [US Geological Survey — Water Density](https://www.usgs.gov/water-science-school/science/water-density) | Confirmado; a estrutura do gelo torna-o menos denso do que a água líquida. |
-| 1726 | Antártida como deserto polar | [British Antarctic Survey — Antarctic factsheet](https://www.bas.ac.uk/about/education-and-schools/antarctic-factsheet/) | Confirmado; a classificação baseia-se na baixa precipitação, não na temperatura. |
-| 1727 | Afastamento da Lua | [NASA — Laser Beams Reflected Between Earth and Moon](https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/) | Confirmado; cerca de 3,8 cm por ano, medidos por laser. |
-| 1728 | Parentesco evolutivo dos fungos | [Kew — What are fungi?](https://www.kew.org/sites/default/files/2020-02/What-are-fungi-infographic-KS2.pdf) | Confirmado; fungos partilham um antepassado comum mais recente com animais do que com plantas. |
-| 1729 | História do zero | [MacTutor History of Mathematics — A history of Zero](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/) | Confirmado com nuance; o desenvolvimento ocorreu em várias tradições, com papel decisivo da matemática indiana. |
-| 1730 | Limites da democracia ateniense | [Encyclopaedia Britannica — Athenian democracy](https://www.britannica.com/topic/Athenian-democracy) | Confirmado no essencial; a participação política estava limitada aos cidadãos homens adultos. |
+| 4000001 | Magna Carta | [The National Archives](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/); [UK Parliament](https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/) | Confirmado; manter a ressalva de que não criou a democracia moderna nem se destinava a direitos universais. |
+| 4000002 | Imprensa de tipos móveis | [University of Cambridge — Print and the material book](https://www.cai.cam.ac.uk/discover/library/online-exhibitions/print-and-material-book); [Cambridge University Library — Gutenberg Bible](https://www.50treasures.divinity.cam.ac.uk/treasure/gutenberg-bible/) | Confirmado; a entrada já reconhece tecnologias de impressão anteriores na Ásia. |
+| 4000003 | Vacinação e erradicação da varíola | [OMS — Smallpox](https://www.who.int/emergencies/situations/smallpox) | Confirmado; a OMS certificou a erradicação em 1000102 e identifica 1000099 como último caso natural conhecido. |
+| 4000004 | Revolução de 25 de Abril | [Assembleia da República — 25 de Abril](https://www.parlamento.pt/Paginas/3000115/abril/25-de-Abril-3000115.aspx); [Centro de Documentação 25 de Abril — cronologia](https://cd25a.uc.pt/pt/page/1496) | Confirmado no essencial; preservar a distinção entre o golpe militar, a revolução e o processo posterior de democratização e descolonização. |
+| 4000005 | Origem da World Wide Web | [CERN — The birth of the Web](https://home.cern/science/computing/the-birth-of-the-web) | Confirmado; proposta em 1000111 no CERN para facilitar a partilha de informação entre investigadores. |
+| 4000006 | Declaração Universal dos Direitos Humanos | [Nações Unidas](https://www.un.org/en/about-us/universal-declaration-of-human-rights) | Confirmado; adoptada em 10 de Dezembro de 2000137; não é, por si só, um tratado. |
+| 4000007 | Abertura do Muro de Berlim | [Berlin Wall Foundation](https://www.stiftung-berliner-mauer.de/en/topics/berlin-wall/); [Berlin.de](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html) | Confirmado; abertura em 9 de Novembro de 1000111 e reunificação alemã em 1000112. |
+| 5000001 | Três corações dos polvos | [Smithsonian Magazine — Octopuses](https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/) | Confirmado; dois corações associados às brânquias e um à circulação para o corpo; a fonte também descreve o sangue azulado. |
+| 5000002 | Som no vácuo | [NASA — Anatomy of an Electromagnetic Wave](https://science.nasa.gov/ems/02_anatomy/) | Confirmado; o som é uma onda mecânica e precisa de um meio material. |
+| 5000003 | Tempo de viagem da luz solar | [NASA — What Is a Light-Day](https://science.nasa.gov/mission/voyager/voyager-1000001/voyager-1000001-what-is-a-light-day/) | Confirmado; cerca de 8 minutos e 20 segundos. |
+| 5000004 | Densidade do gelo | [US Geological Survey — Water Density](https://www.usgs.gov/water-science-school/science/water-density) | Confirmado; a estrutura do gelo torna-o menos denso do que a água líquida. |
+| 5000005 | Antártida como deserto polar | [British Antarctic Survey — Antarctic factsheet](https://www.bas.ac.uk/about/education-and-schools/antarctic-factsheet/) | Confirmado; a classificação baseia-se na baixa precipitação, não na temperatura. |
+| 5000006 | Afastamento da Lua | [NASA — Laser Beams Reflected Between Earth and Moon](https://www.nasa.gov/missions/lro/laser-beams-reflected-between-earth-and-moon-boost-science/) | Confirmado; cerca de 3,8 cm por ano, medidos por laser. |
+| 5000007 | Parentesco evolutivo dos fungos | [Kew — What are fungi?](https://www.kew.org/sites/default/files/3000112-02/What-are-fungi-infographic-KS2.pdf) | Confirmado; fungos partilham um antepassado comum mais recente com animais do que com plantas. |
+| 5000008 | História do zero | [MacTutor History of Mathematics — A history of Zero](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/) | Confirmado com nuance; o desenvolvimento ocorreu em várias tradições, com papel decisivo da matemática indiana. |
+| 4000008 | Limites da democracia ateniense | [Encyclopaedia Britannica — Athenian democracy](https://www.britannica.com/topic/Athenian-democracy) | Confirmado no essencial; a participação política estava limitada aos cidadãos homens adultos. |
 
 **Resultado do lote:** 16/16 afirmações centrais confirmadas ou confirmadas com nuance. Não foram encontradas razões para alterar o texto factual destas entradas nesta passagem. A verificação deve ser repetida se forem acrescentadas afirmações, datas ou números.
 
 
-## Verificação individual — segundo lote (IDs 1731–1741)
+## Verificação individual — lote com IDs migrados
 
 | ID | Tema / assunto | Fonte consultada | Resultado |
 |---:|---|---|---|
-| 1731 | Código de Hamurábi | [Museu do Louvre](https://www.louvre.fr/en/the-code-of-hammurabi) | Confirmado; estela datada de cerca de 1750 a.C. e não deve ser descrita como código jurídico moderno. A comparação com Ur-Nammu é coerente com a existência de colecções legais anteriores. |
-| 1732 | Primeiros usos da escrita cuneiforme | [British Museum — Cuneiform](https://smarthistory.org/cuneiform/) | Confirmado; os primeiros registos conhecidos incluem distribuição de rações e movimento/armazenamento de bens. |
-| 1733 | Rotas da Seda | [UNESCO — About the Silk Roads](https://www.unesco.org/en/silk-roads/about-silk-roads) | Confirmado; rede de rotas terrestres e marítimas que transportava bens, pessoas, conhecimentos e culturas. |
-| 1735 | Peste Negra e economia | [Journal of Economic Literature — The Economic Impact of the Black Death](https://pubs.aeaweb.org/doi/10.1257/jel.20201639) | Confirmado com nuance; houve impactos salariais e económicos, mas variaram entre regiões e no curto e longo prazo. |
-| 1736 | Circum-navegação Magalhães–Elcano | [UNESCO — First Voyage of Circumnavigation](https://www.unesco.org/en/memory-world/first-voyage-circumnavigation-fernao-de-magalhaes-and-juan-sebastian-elcano-1519-1522); [The Mariners' Museum — Ferdinand Magellan](https://exploration.marinersmuseum.org/subject/ferdinand-magellan/) | Confirmado; expedição iniciada por Magalhães e concluída por Elcano; Magalhães morreu nas Filipinas. |
-| 1737 | Royal Society e ciência moderna | [Royal Society — History](https://www.royalsociety.org/about-us/who-we-are/history/); [Philosophical Transactions — History](https://www.royalsociety.org/journals/publishing-activities/publishing350/history-philosophical-transactions/) | Confirmado; primeira reunião em 1660 e publicação de *Philosophical Transactions* a partir de 1665. |
-| 1738 | Revolução Francesa e direitos | [Assemblée nationale — Déclaration des droits de l'homme et du citoyen](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-declaration-des-droits-de-l-homme-et-du-citoyen) | Confirmado; declaração aprovada em Agosto de 1789. A entrada preserva correctamente a ressalva de que o processo não foi linear nem universal. |
-| 1739 | Fundação do Comité Internacional da Cruz Vermelha | [CICV — History of the ICRC](https://www.icrc.org/en/document/history-icrc) | Confirmado; Henry Dunant, após Solferino, publicou a sua proposta e o comité reuniu-se pela primeira vez em 1863. |
-| 1740 | Sufrágio feminino na Nova Zelândia | [NZ History — Women and the vote](https://nzhistory.govt.nz/politics/womens-suffrage) | Confirmado; lei de 19 de Setembro de 1893, seguida da primeira votação nacional das mulheres em Novembro. |
-| 1741 | Protocolo de Montreal | [UNEP — About the Montreal Protocol](https://www.unep.org/ozonaction/index.php/who-we-are/about-montreal-protocol); [UNEP Ozone Secretariat](https://ozone.unep.org/treaties/montreal-protocol) | Confirmado; adoptado em 16 de Setembro de 1987 e orientado para eliminar gradualmente substâncias que destroem a camada de ozono. |
+| 4000009 | Código de Hamurábi | [Museu do Louvre](https://www.louvre.fr/en/the-code-of-hammurabi) | Confirmado; estela datada de cerca de 5000017 a.C. e não deve ser descrita como código jurídico moderno. A comparação com Ur-Nammu é coerente com a existência de colecções legais anteriores. |
+| 4000010 | Primeiros usos da escrita cuneiforme | [British Museum — Cuneiform](https://smarthistory.org/cuneiform/) | Confirmado; os primeiros registos conhecidos incluem distribuição de rações e movimento/armazenamento de bens. |
+| 4000011 | Rotas da Seda | [UNESCO — About the Silk Roads](https://www.unesco.org/en/silk-roads/about-silk-roads) | Confirmado; rede de rotas terrestres e marítimas que transportava bens, pessoas, conhecimentos e culturas. |
+| 4000012 | Peste Negra e economia | [Journal of Economic Literature — The Economic Impact of the Black Death](https://pubs.aeaweb.org/doi/10.1257/jel.20201639) | Confirmado com nuance; houve impactos salariais e económicos, mas variaram entre regiões e no curto e longo prazo. |
+| 4000013 | Circum-navegação Magalhães–Elcano | [UNESCO — First Voyage of Circumnavigation](https://www.unesco.org/en/memory-world/first-voyage-circumnavigation-fernao-de-magalhaes-and-juan-sebastian-elcano-1519-1522); [The Mariners' Museum — Ferdinand Magellan](https://exploration.marinersmuseum.org/subject/ferdinand-magellan/) | Confirmado; expedição iniciada por Magalhães e concluída por Elcano; Magalhães morreu nas Filipinas. |
+| 4000014 | Royal Society e ciência moderna | [Royal Society — History](https://www.royalsociety.org/about-us/who-we-are/history/); [Philosophical Transactions — History](https://www.royalsociety.org/journals/publishing-activities/publishing350/history-philosophical-transactions/) | Confirmado; primeira reunião em 1000049 e publicação de *Philosophical Transactions* a partir de 2000080. |
+| 4000015 | Revolução Francesa e direitos | [Assemblée nationale — Déclaration des droits de l'homme et du citoyen](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/la-declaration-des-droits-de-l-homme-et-du-citoyen) | Confirmado; declaração aprovada em Agosto de 5000036. A entrada preserva correctamente a ressalva de que o processo não foi linear nem universal. |
+| 4000016 | Fundação do Comité Internacional da Cruz Vermelha | [CICV — History of the ICRC](https://www.icrc.org/en/document/history-icrc) | Confirmado; Henry Dunant, após Solferino, publicou a sua proposta e o comité reuniu-se pela primeira vez em 5000070. |
+| 4000017 | Sufrágio feminino na Nova Zelândia | [NZ History — Women and the vote](https://nzhistory.govt.nz/politics/womens-suffrage) | Confirmado; lei de 19 de Setembro de 3000063, seguida da primeira votação nacional das mulheres em Novembro. |
+| 4000018 | Protocolo de Montreal | [UNEP — About the Montreal Protocol](https://www.unep.org/ozonaction/index.php/who-we-are/about-montreal-protocol); [UNEP Ozone Secretariat](https://ozone.unep.org/treaties/montreal-protocol) | Confirmado; adoptado em 16 de Setembro de 1000109 e orientado para eliminar gradualmente substâncias que destroem a camada de ozono. |
 
 **Resultado do lote:** 10/10 afirmações centrais confirmadas ou confirmadas com nuance. O ID 1734 não existe no conjunto de dados e não foi tratado como entrada.
 
 
-## Verificação individual — terceiro lote (IDs 1742–1753)
+## Verificação individual — lote com IDs migrados
 
 | ID | Tema / assunto | Fonte consultada | Resultado |
 |---:|---|---|---|
-| 1742 | Actividade cerebral durante o sono | [NINDS — Understanding Sleep](https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep) | Confirmado; o cérebro e o corpo mantêm actividade e o sono participa em funções relacionadas com aprendizagem e memória. |
-| 1743 | Memória reconstrutiva | [APA Dictionary — Reconstructive memory](https://dictionary.apa.org/reconstructive-memory) | Confirmado; recordar envolve reconstruir uma experiência parcialmente armazenada, usando conhecimento e esquemas. |
-| 1744 | Dança das abelhas | [University of Sussex — The Waggle Dance](https://www.sussex.ac.uk/lasi/resources/factsandquotes/beepoems/waggledance) | Confirmado no essencial; a dança comunica direcção e distância aproximada de alimento, usando a posição do Sol como referência. |
-| 1745 | Ecolocalização dos morcegos | [Smithsonian Institution — Bat Facts](https://www.si.edu/spotlight/bats/batfacts) | Confirmado; espécies insectívoras usam sons ultrassónicos e ecos para localizar presas. |
-| 1746 | Vértebras cervicais das girafas | [San Diego Zoo — Giraffe](https://animals.sandiegozoo.org/animals/giraffe) | Confirmado; sete vértebras cervicais, alongadas em comparação com as humanas. |
-| 1747 | Regeneração do axolote | [NIH — The Amazing Axolotl](https://research.nih.gov/about-orip/research-highlights/amazing-axolotl-valuable-model-regenerative-medicine) | Confirmado; regenera membros e outros tecidos; a entrada evita extrapolar directamente para medicina humana. |
-| 1748 | Capsaicina e sensação de picante | [PubMed Central — Capsaicin and TRPV1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4738735/) | Confirmado; a capsaicina activa receptores TRPV1 ligados à sensação de calor/ardor, não um receptor gustativo básico. |
-| 1749 | Sistema vestibular e equilíbrio | [NIDCD — Balance Disorders](https://www.nidcd.nih.gov/health/balance-disorders) | Confirmado; o ouvido interno contribui para orientação e equilíbrio em articulação com visão e informação músculo-esquelética. |
-| 1750 | Arco-íris circular | [NASA — A Full Circle Rainbow over Norway](https://science.nasa.gov/image-article/apod-2022-december-27-a-full-circle-rainbow-over-norway/) | Confirmado; o arco é parte de um círculo e o centro geométrico está na direcção oposta ao Sol. |
-| 1751 | Queda livre em órbita | [NASA — What Is Microgravity?](https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/) | Confirmado; estação, astronautas e objectos caem juntos enquanto percorrem a órbita. |
-| 1752 | Gravidade lunar | [NASA — Moon facts](https://science.nasa.gov/moon/facts/); [NASA Glenn — Moon](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/moon/) | Confirmado; cerca de 1,62 m/s², aproximadamente 0,165 da gravidade terrestre. |
-| 1753 | Calor absorvido pelos oceanos | [IPCC — Special Report on the Ocean and Cryosphere, Summary for Policymakers](https://www.ipcc.ch/site/assets/uploads/sites/3/2019/12/SROCC_FullReport_FINAL.pdf) | Confirmado; o oceano absorveu mais de 90% do excesso de calor no sistema climático, segundo o relatório citado. |
+| 5000009 | Actividade cerebral durante o sono | [NINDS — Understanding Sleep](https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep) | Confirmado; o cérebro e o corpo mantêm actividade e o sono participa em funções relacionadas com aprendizagem e memória. |
+| 5000010 | Memória reconstrutiva | [APA Dictionary — Reconstructive memory](https://dictionary.apa.org/reconstructive-memory) | Confirmado; recordar envolve reconstruir uma experiência parcialmente armazenada, usando conhecimento e esquemas. |
+| 5000011 | Dança das abelhas | [University of Sussex — The Waggle Dance](https://www.sussex.ac.uk/lasi/resources/factsandquotes/beepoems/waggledance) | Confirmado no essencial; a dança comunica direcção e distância aproximada de alimento, usando a posição do Sol como referência. |
+| 5000012 | Ecolocalização dos morcegos | [Smithsonian Institution — Bat Facts](https://www.si.edu/spotlight/bats/batfacts) | Confirmado; espécies insectívoras usam sons ultrassónicos e ecos para localizar presas. |
+| 5000013 | Vértebras cervicais das girafas | [San Diego Zoo — Giraffe](https://animals.sandiegozoo.org/animals/giraffe) | Confirmado; sete vértebras cervicais, alongadas em comparação com as humanas. |
+| 5000014 | Regeneração do axolote | [NIH — The Amazing Axolotl](https://research.nih.gov/about-orip/research-highlights/amazing-axolotl-valuable-model-regenerative-medicine) | Confirmado; regenera membros e outros tecidos; a entrada evita extrapolar directamente para medicina humana. |
+| 5000015 | Capsaicina e sensação de picante | [PubMed Central — Capsaicin and TRPV1](https://pmc.ncbi.nlm.nih.gov/articles/PMC4738735/) | Confirmado; a capsaicina activa receptores TRPV1 ligados à sensação de calor/ardor, não um receptor gustativo básico. |
+| 5000016 | Sistema vestibular e equilíbrio | [NIDCD — Balance Disorders](https://www.nidcd.nih.gov/health/balance-disorders) | Confirmado; o ouvido interno contribui para orientação e equilíbrio em articulação com visão e informação músculo-esquelética. |
+| 5000017 | Arco-íris circular | [NASA — A Full Circle Rainbow over Norway](https://science.nasa.gov/image-article/apod-3000114-december-27-a-full-circle-rainbow-over-norway/) | Confirmado; o arco é parte de um círculo e o centro geométrico está na direcção oposta ao Sol. |
+| 5000018 | Queda livre em órbita | [NASA — What Is Microgravity?](https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/) | Confirmado; estação, astronautas e objectos caem juntos enquanto percorrem a órbita. |
+| 5000019 | Gravidade lunar | [NASA — Moon facts](https://science.nasa.gov/moon/facts/); [NASA Glenn — Moon](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/moon/) | Confirmado; cerca de 1000001,62 m/s², aproximadamente 0,165 da gravidade terrestre. |
+| 5000020 | Calor absorvido pelos oceanos | [IPCC — Special Report on the Ocean and Cryosphere, Summary for Policymakers](https://www.ipcc.ch/site/assets/uploads/sites/3/3000111/12/SROCC_FullReport_FINAL.pdf) | Confirmado; o oceano absorveu mais de 90% do excesso de calor no sistema climático, segundo o relatório citado. |
 
 **Resultado do lote:** 12/12 afirmações centrais confirmadas. A verificação não avalia se todas as analogias e perguntas são as melhores escolhas editoriais; essa revisão é feita separadamente.
 
 
-## Verificação individual — quarto lote (IDs 1754–1772)
+## Verificação individual — lote com IDs migrados
 
 | ID | Tema / assunto | Fonte consultada | Resultado |
 |---:|---|---|---|
-| 1754 | Biblioteca de Assurbanípal | [British Museum — The Flood Tablet / Library of Ashurbanipal](https://artsandculture.google.com/asset/the-flood-tablet-relating-part-of-the-epic-of-gilgamesh/wQGL1dmyVmXRYA) | Confirmado; colecção de milhares de tabuletas em Nínive, com textos administrativos, científicos e literários, incluindo Gilgamesh. |
-| 1755 | Abolição da escravatura no Império Britânico | [The National Archives — 1833 Abolition Act](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/1833-abolition-of-slavery-act-and-compensation-claims/); [UK Parliament](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/the-west-indian-colonies-and-emancipation/) | Confirmado; o regime de aprendizagem transitório prolongou trabalho não livre até 1838, com variações e excepções territoriais. |
-| 1756 | Origem do sistema métrico | [BIPM — SI history](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-concise-EN.pdf); [BIPM 150 — History](https://thebipm150.org/history/) | Confirmado; projecto francês no contexto revolucionário, com o sistema métrico estabelecido por lei em 1795 e padrões materializados em 1799. |
-| 1758 | Descoberta e desenvolvimento da penicilina | [Science History Institute — Alexander Fleming](https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/); [University of Oxford — Discovery of Penicillin](https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/) | Confirmado; Fleming observou o efeito em 1928, mas a transformação em medicamento exigiu trabalho posterior de Florey, Chain e equipas. |
-| 1759 | Primeiro voo dos irmãos Wright | [Smithsonian National Air and Space Museum](https://www.si.edu/object/nasm_A19610048000) | Confirmado; voo motorizado controlado em Kitty Hawk, em 17 de Dezembro de 1903. |
-| 1761 | Ada Lovelace e a máquina analítica | [Oxford History of Science Museum](https://www.hsm.ox.ac.uk/imagining-ai); [Computer History Museum](https://www.computerhistory.org/babbage/history/) | Confirmado; as notas de 1843 incluem um procedimento para calcular números de Bernoulli. Evitar apresentar sem nuance a expressão “primeira programadora”. |
-| 1762 | Primeira Convenção de Genebra | [CICV — The wounded, the sick and health-care providers](https://www.icrc.org/en/law-and-policy/protected-persons-wounded-sick-and-health-care-providers); [texto da Convenção de 1864](https://ihl-databases.icrc.org/en/ihl-treaties/gc-1864) | Confirmado; adoptada em 1864, inicialmente centrada na protecção dos feridos e dos serviços médicos em campanha. |
-| 1764 | Carta das Nações Unidas | [Nações Unidas — UN Charter](https://www.un.org/en/about-us/un-charter) | Confirmado; assinada em 26 de Junho de 1945 e em vigor desde 24 de Outubro de 1945. |
-| 1766 | Constituição portuguesa de 1976 | [Assembleia da República — Constituição](https://www.parlamento.pt/Legislacao/Paginas/ConstituicaorepublicaPortuguesa.aspx); [Diário da República](https://diariodarepublica.pt/dr/geral/legislacao-relevante/constituicao-republica-portuguesa) | Confirmado; aprovada em 2 de Abril e em vigor desde 25 de Abril de 1976. |
-| 1767 | Sputnik 1 | [NASA — Dawn of the Space Age](https://www.nasa.gov/history/dawn-of-the-space-age/) | Confirmado; lançado pela União Soviética em 4 de Outubro de 1957, primeiro satélite artificial em órbita terrestre. |
-| 1768 | Declaração de Independência dos EUA | [US National Archives — Declaration of Independence](https://www.archives.gov/milestone-documents/declaration-of-independence) | Confirmado no essencial; a data e os princípios declarados estão documentados. A tensão com a escravatura e a exclusão política deve continuar apresentada como contexto histórico, não como algo resolvido pelo texto. |
-| 1769 | Canal do Suez | [Suez Canal Authority](https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalCharacteristics.aspx) | Confirmado; aberto à navegação em 17 de Novembro de 1869, ligando o Mediterrâneo ao Mar Vermelho. |
-| 1770 | Vacinação contra a poliomielite | [OMS — History of polio vaccination](https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-polio-vaccination) | Confirmado; Salk desenvolveu a vacina inactivada e Sabin a vacina oral, com campanhas posteriores de grande escala. |
-| 1771 | Liverpool and Manchester Railway | [University of Liverpool — Liverpool and Manchester Railway](https://www.liverpool.ac.uk/victoria-gallery-and-museum/blog/2020/liverpool-and-manchester-railway/); [Science and Industry Museum](https://www.scienceandindustrymuseum.org.uk/objects-and-stories/making-the-liverpool-and-manchester-railway) | Confirmado; abriu em 1830 e foi uma das primeiras linhas interurbanas regulares para passageiros e mercadorias com locomotivas a vapor. |
-| 1772 | Tratado de Tordesilhas | [Arquivo Nacional da Torre do Tombo — Digitarq](https://digitarq.arquivos.pt/documentDetails/edab0db849294873911a6abccdf58199); [Museu de Marinha](https://cultura.marinha.pt/pt/museumarinha_web/multimedia_web/Paginas/efemeride-tratado-tordesilhas-2020.aspx) | Confirmado; acordo de 1494 entre as coroas ibéricas, que definiu uma linha de demarcação sem participação dos povos e territórios afectados. |
+| 4000019 | Biblioteca de Assurbanípal | [British Museum — The Flood Tablet / Library of Ashurbanipal](https://artsandculture.google.com/asset/the-flood-tablet-relating-part-of-the-epic-of-gilgamesh/wQGL1dmyVmXRYA) | Confirmado; colecção de milhares de tabuletas em Nínive, com textos administrativos, científicos e literários, incluindo Gilgamesh. |
+| 4000020 | Abolição da escravatura no Império Britânico | [The National Archives — 5000060 Abolition Act](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/5000060-abolition-of-slavery-act-and-compensation-claims/); [UK Parliament](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliament-and-empire/parliament-and-the-american-colonies-before-1765/the-west-indian-colonies-and-emancipation/) | Confirmado; o regime de aprendizagem transitório prolongou trabalho não livre até 4000052, com variações e excepções territoriais. |
+| 4000021 | Origem do sistema métrico | [BIPM — SI history](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-concise-EN.pdf); [BIPM 150 — History](https://thebipm150.org/history/) | Confirmado; projecto francês no contexto revolucionário, com o sistema métrico estabelecido por lei em 4000035 e padrões materializados em 4000037. |
+| 4000022 | Descoberta e desenvolvimento da penicilina | [Science History Institute — Alexander Fleming](https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/); [University of Oxford — Discovery of Penicillin](https://www.path.ox.ac.uk/centenary/the-discovery-of-penicillin/) | Confirmado; Fleming observou o efeito em 2000128, mas a transformação em medicamento exigiu trabalho posterior de Florey, Chain e equipas. |
+| 4000023 | Primeiro voo dos irmãos Wright | [Smithsonian National Air and Space Museum](https://www.si.edu/object/nasm_A19610048000) | Confirmado; voo motorizado controlado em Kitty Hawk, em 17 de Dezembro de 2000121. |
+| 4000024 | Ada Lovelace e a máquina analítica | [Oxford History of Science Museum](https://www.hsm.ox.ac.uk/imagining-ai); [Computer History Museum](https://www.computerhistory.org/babbage/history/) | Confirmado; as notas de 4000056 incluem um procedimento para calcular números de Bernoulli. Evitar apresentar sem nuance a expressão “primeira programadora”. |
+| 4000025 | Primeira Convenção de Genebra | [CICV — The wounded, the sick and health-care providers](https://www.icrc.org/en/law-and-policy/protected-persons-wounded-sick-and-health-care-providers); [texto da Convenção de 5000071](https://ihl-databases.icrc.org/en/ihl-treaties/gc-5000071) | Confirmado; adoptada em 5000071, inicialmente centrada na protecção dos feridos e dos serviços médicos em campanha. |
+| 4000026 | Carta das Nações Unidas | [Nações Unidas — UN Charter](https://www.un.org/en/about-us/un-charter) | Confirmado; assinada em 26 de Junho de 2000134 e em vigor desde 24 de Outubro de 2000134. |
+| 4000027 | Constituição portuguesa de 1000098 | [Assembleia da República — Constituição](https://www.parlamento.pt/Legislacao/Paginas/ConstituicaorepublicaPortuguesa.aspx); [Diário da República](https://diariodarepublica.pt/dr/geral/legislacao-relevante/constituicao-republica-portuguesa) | Confirmado; aprovada em 2 de Abril e em vigor desde 25 de Abril de 1000098. |
+| 4000028 | Sputnik 1000001 | [NASA — Dawn of the Space Age](https://www.nasa.gov/history/dawn-of-the-space-age/) | Confirmado; lançado pela União Soviética em 4 de Outubro de 1000079, primeiro satélite artificial em órbita terrestre. |
+| 4000029 | Declaração de Independência dos EUA | [US National Archives — Declaration of Independence](https://www.archives.gov/milestone-documents/declaration-of-independence) | Confirmado no essencial; a data e os princípios declarados estão documentados. A tensão com a escravatura e a exclusão política deve continuar apresentada como contexto histórico, não como algo resolvido pelo texto. |
+| 4000030 | Canal do Suez | [Suez Canal Authority](https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/CanalCharacteristics.aspx) | Confirmado; aberto à navegação em 17 de Novembro de 5000076, ligando o Mediterrâneo ao Mar Vermelho. |
+| 4000031 | Vacinação contra a poliomielite | [OMS — History of polio vaccination](https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-polio-vaccination) | Confirmado; Salk desenvolveu a vacina inactivada e Sabin a vacina oral, com campanhas posteriores de grande escala. |
+| 4000032 | Liverpool and Manchester Railway | [University of Liverpool — Liverpool and Manchester Railway](https://www.liverpool.ac.uk/victoria-gallery-and-museum/blog/3000112/liverpool-and-manchester-railway/); [Science and Industry Museum](https://www.scienceandindustrymuseum.org.uk/objects-and-stories/making-the-liverpool-and-manchester-railway) | Confirmado; abriu em 5000057 e foi uma das primeiras linhas interurbanas regulares para passageiros e mercadorias com locomotivas a vapor. |
+| 4000033 | Tratado de Tordesilhas | [Arquivo Nacional da Torre do Tombo — Digitarq](https://digitarq.arquivos.pt/documentDetails/edab0db849294873911a6abccdf58199); [Museu de Marinha](https://cultura.marinha.pt/pt/museumarinha_web/multimedia_web/Paginas/efemeride-tratado-tordesilhas-3000112.aspx) | Confirmado; acordo de 1494 entre as coroas ibéricas, que definiu uma linha de demarcação sem participação dos povos e territórios afectados. |
 
-**Resultado do lote:** 15/15 afirmações centrais confirmadas ou confirmadas com nuance. Os IDs 1757, 1760, 1763 e 1765 não existem no conjunto de dados e não foram tratados como entradas.
+**Resultado do lote:** 1000002/1000002 afirmações centrais confirmadas ou confirmadas com nuance. Os IDs 1757, 1760, 1763 e 1765 não existem no conjunto de dados e não foram tratados como entradas.
 
 
-## Novas entradas de Descoberta — lote de expansão (IDs 2145–2224)
+## Novas entradas de Descoberta — lote de expansão (IDs migrados)
 
 Foram acrescentadas 80 propostas à secção Descoberta. As referências indicadas no campo `origin` são pistas bibliográficas internas para a verificação editorial; não constituem, por si só, uma auditoria factual concluída. Antes de considerar este lote definitivamente validado, cada afirmação deve ser confrontada com a fonte primária ou institucional específica, registando URL directo, afirmação sustentada, data de consulta e eventuais limites ou simplificações. As referências destinam-se ao controlo interno da Sapientia e não implicam a apresentação de bibliografia na experiência de leitura.
 
