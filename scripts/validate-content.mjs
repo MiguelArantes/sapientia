@@ -40,11 +40,15 @@ for (const [theme, file] of Object.entries(themes)) {
     all.push(item);
   }
 }
-const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 116, História: 147, Descoberta: 196 };
+const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 116, História: 147, Descoberta: 211 };
 for (const [theme, count] of Object.entries(expected)) {
   if (counts[theme] !== count) errors.push(`Contagem de ${theme}: esperado ${count}, encontrado ${counts[theme] ?? 0}`);
 }
-if (all.length !== 718) errors.push(`Total esperado: 718; encontrado: ${all.length}`);
+if (counts.Descoberta < 200) errors.push(`Descoberta tem de ter pelo menos 200 entradas; encontrado: ${counts.Descoberta ?? 0}`);
+for (const item of all.filter(item => item.id >= 5000000)) {
+  if (item.id < 5000000 || item.id > 5999999) errors.push(`ID de Descoberta fora do intervalo reservado: ${item.id}`);
+}
+if (all.length !== 733) errors.push(`Total esperado: 733; encontrado: ${all.length}`);
 
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
