@@ -7,7 +7,7 @@ const serviceWorker = readFileSync(new URL("../service-worker.js", import.meta.u
 
 const requiredHtml = [
   ['idioma PT-PT', /<html[^>]+lang=["']pt-PT["']/i],
-  ['título com o propósito único', /<h1[^>]*>Fazer as pessoas parar para pensar\.<\/h1>/i],
+  ['título com o propósito único', /<h1[^>]*>Ajudar uma pessoa a crescer através do pensamento\.<\/h1>/i],
   ['atalho para o conteúdo', /class=["']skip-link["'][^>]*href=["']#feed["']/i],
   ['estado acessível do feed', /id=["']feedStatus["'][^>]*role=["']status["'][^>]*aria-live=["']polite["']/i],
   ['diálogo modal acessível', /role=["']dialog["'][^>]*aria-modal=["']true["']/i],
@@ -16,7 +16,7 @@ const requiredHtml = [
   ['contenção do foco no diálogo', /e\.key===['"]Tab['"]/],
   ['suporte para movimento reduzido', /prefers-reduced-motion/],
   ['registo do service worker', /serviceWorker\.register/],
-  ['descrição social alinhada', /name=["']twitter:description["'] content=["']Fazer as pessoas parar para pensar\./i]
+  ['descrição social alinhada', /name=["']twitter:description["'] content=["']Ajudar uma pessoa a crescer através do pensamento\./i]
 ];
 for (const [label, pattern] of requiredHtml) if (!pattern.test(html)) errors.push(`index.html: falta ${label}.`);
 
