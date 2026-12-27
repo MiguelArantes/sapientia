@@ -286,55 +286,55 @@ Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 
 Estas 80 mensagens já faziam parte do conjunto anterior de Descoberta. A auditoria detectou que o campo `example` repetia literalmente o `post` em todas elas. Os 80 exemplos foram reescritos individualmente com situações concretas e relacionadas com cada assunto. Esta correcção editorial não equivale a uma verificação factual integral das afirmações das 80 mensagens; essa revisão permanece pendente.
 
 
-## Novas mensagens — IDs 5000001–5000015
+## Novas mensagens — IDs 5000296–5000310
 
 As 15 novas mensagens foram verificadas individualmente contra as fontes directas indicadas abaixo.
 
-- 5000001 — NASA Exoplanet Archive; ESA: método de trânsito na detecção de exoplanetas.
-- 5000002 — USGS; Smithsonian National Museum of Natural History: evidências da deriva continental e tectónica de placas.
-- 5000003 — CERN; Fermilab: propriedades e detecção de neutrinos.
-- 5000004 — NIH; NCCIH: efeito placebo e mecanismos associados.
-- 5000005 — NOAA Ocean Exploration; Smithsonian Ocean: ecossistemas de fontes hidrotermais.
-- 5000006 — Max Planck Institute; British Trust for Ornithology: orientação e migração animal.
-- 5000007 — NIH; Human Microbiome Project: microbioma humano.
-- 5000008 — CERN; Nobel Prize: experiências de dupla fenda e interferência quântica.
-- 5000009 — Kew Gardens; Millennium Seed Bank: dormência e germinação de sementes.
-- 5000010 — Monell Chemical Senses Center; NIH: olfacto e moléculas voláteis.
-- 5000011 — MacTutor History of Mathematics; Stanford Encyclopedia of Philosophy: cardinalidade e infinitos.
-- 5000012 — National Academies; Stanford Encyclopedia of Philosophy: hipóteses e testabilidade científica.
-- 5000013 — NASA; IPCC: efeito de estufa natural e intensificação antropogénica.
-- 5000014 — NASA; ESA: tempo de viagem da luz e observação astronómica.
-- 5000015 — IPBES; Convention on Biological Diversity: biodiversidade e estabilidade dos ecossistemas.
+- 5000296 — NASA Exoplanet Archive; ESA: método de trânsito na detecção de exoplanetas.
+- 5000297 — USGS; Smithsonian National Museum of Natural History: evidências da deriva continental e tectónica de placas.
+- 5000298 — CERN; Fermilab: propriedades e detecção de neutrinos.
+- 5000299 — NIH; NCCIH: efeito placebo e mecanismos associados.
+- 5000300 — NOAA Ocean Exploration; Smithsonian Ocean: ecossistemas de fontes hidrotermais.
+- 5000301 — Max Planck Institute; British Trust for Ornithology: orientação e migração animal.
+- 5000302 — NIH; Human Microbiome Project: microbioma humano.
+- 5000303 — CERN; Nobel Prize: experiências de dupla fenda e interferência quântica.
+- 5000304 — Kew Gardens; Millennium Seed Bank: dormência e germinação de sementes.
+- 5000305 — Monell Chemical Senses Center; NIH: olfacto e moléculas voláteis.
+- 5000306 — MacTutor History of Mathematics; Stanford Encyclopedia of Philosophy: cardinalidade e infinitos.
+- 5000307 — National Academies; Stanford Encyclopedia of Philosophy: hipóteses e testabilidade científica.
+- 5000308 — NASA; IPCC: efeito de estufa natural e intensificação antropogénica.
+- 5000309 — NASA; ESA: tempo de viagem da luz e observação astronómica.
+- 5000310 — IPBES; Convention on Biological Diversity: biodiversidade e estabilidade dos ecossistemas.
 
 
-## Verificação individual — Descoberta (IDs 5000001–5000015)
+## Verificação individual — Descoberta (IDs 5000296–5000310)
 
 Consulta efectuada em 27 de Dezembro de 2026. A confirmação refere-se ao núcleo factual do texto, não a todas as interpretações ou perguntas editoriais.
 
 | ID | Afirmação verificada | Fonte directa | Resultado |
 |---:|---|---|---|
-| 5000001 | Método de trânsito: diminuição periódica do brilho estelar e inferência do período orbital | [NASA — What’s a transit?](https://science.nasa.gov/exoplanets/whats-a-transit/) | Confirmado. A dimensão orbital e a dimensão planetária são inferidas a partir de dados de trânsito e parâmetros adicionais. |
-| 5000002 | Evidências fósseis e geológicas da deriva continental | [USGS — Wegener’s Puzzling Continental Drift Evidence](https://www.usgs.gov/educational-resources/wegeners-puzzling-continental-drift-evidence) | Confirmado. O alinhamento de fósseis, rochas e margens é evidência histórica; a tectónica de placas fornece a explicação moderna. |
-| 5000003 | Neutrinos sem carga e com interacção muito rara com a matéria | [Fermilab — What’s a neutrino?](https://neutrinos.fnal.gov/whats-a-neutrino/) | Confirmado. A formulação “massa muito pequena” mantém-se correcta; evitar sugerir que todos os neutrinos têm a mesma massa. |
-| 5000004 | Expectativa e contexto podem influenciar sintomas subjectivos, especialmente dor | [NCCIH — Placebo Effect](https://www.nccih.nih.gov/health/placebo-effect); [revisão em PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7807825/) | Confirmado com ressalva. O efeito não significa que a doença seja imaginária nem substitui terapêutica eficaz. |
-| 5000005 | Comunidades em fontes hidrotermais podem depender de quimiossíntese | [NOAA — What is the difference between photosynthesis and chemosynthesis?](https://oceanexplorer.noaa.gov/ocean-fact/photochemo/) | Confirmado. A quimiossíntese sustenta comunidades sem depender directamente da luz solar. |
-| 5000006 | Animais usam pistas magnéticas, solares, estelares e visuais na orientação | [Review — The discovery of the use of magnetic navigational information](https://pmc.ncbi.nlm.nih.gov/articles/PMC8918449/) | Confirmado com ressalva. A importância relativa das pistas varia; os mecanismos continuam em investigação. |
-| 5000007 | Microbioma como comunidade de microrganismos num ambiente | [NIH — Microbiome](https://beta.nih.gov/genetics-glossary/Microbiome) | Confirmado. O termo pode incluir bactérias, fungos, vírus e as interacções com o ambiente. |
-| 5000008 | Interferência na experiência de dupla fenda e alteração do padrão com informação de percurso | [American Physical Society — What Can we Say about a Photon’s Past?](https://physics.aps.org/articles/v6/133) | Confirmado no enquadramento descrito. A formulação evita analogias clássicas literais. |
-| 5000009 | Dormência e condições ambientais necessárias à germinação | [Kew Millennium Seed Bank — Germination testing: environmental factors and dormancy](https://msbp.kew.org/Content/Projects/msbp/Files/02_Resources/02_TechnicalResources/13b-Germination-testing-dormancy.pdf) | Confirmado. Os sinais e a duração variam entre espécies. |
-| 5000010 | Moléculas odoríferas voláteis chegam aos receptores olfactivos | [NCBI Bookshelf — Physiology, Olfactory](https://www.ncbi.nlm.nih.gov/books/NBK542239/) | Confirmado. A percepção resulta de transdução sensorial e processamento cerebral. |
-| 5000011 | Os reais são não numeráveis e os naturais numeráveis | [Wolfram MathWorld — Cantor Diagonal Method](https://mathworld.wolfram.com/CantorDiagonalMethod.html) | Confirmado. A distinção de cardinalidade está correctamente descrita. |
-| 5000012 | Hipóteses científicas devem produzir previsões testáveis e susceptíveis de rejeição empírica | [National Academies — The Hypothetico-Deductive Method](https://www.nationalacademies.org/read/12692/chapter/18) | Confirmado. A formulação é uma síntese epistemológica; não deve ser apresentada como definição única de toda a prática científica. |
-| 5000013 | Gases atmosféricos absorvem e emitem infravermelho e contribuem para o efeito de estufa natural | [NASA — What is the greenhouse effect?](https://science.nasa.gov/climate%20change/faq/what%20is%20the%20greenhouse%20effect/) | Confirmado. A distinção entre efeito natural e intensificação antropogénica está preservada. |
-| 5000014 | A luz demora tempo a viajar e a observação de estrelas distantes mostra o passado | [NASA — How Does Webb See Back in Time?](https://science.nasa.gov/mission/webb/science-explainers/how-does-webb-see-back-in-time/) | Confirmado. A distância corresponde a um tempo de viagem finito da luz. |
-| 5000015 | Biodiversidade e diversidade funcional podem contribuir para estabilidade de funções ecossistémicas | [IPBES — Key Findings, Chapter 4](https://catalog.ipbes.net/system/assessment/1/references/files/420/original/Ch4Biodiversity.pdf) | Confirmado com ressalva. A relação é geral e dependente do ecossistema; biodiversidade não garante invulnerabilidade. |
+| 5000296 | Método de trânsito: diminuição periódica do brilho estelar e inferência do período orbital | [NASA — What’s a transit?](https://science.nasa.gov/exoplanets/whats-a-transit/) | Confirmado. A dimensão orbital e a dimensão planetária são inferidas a partir de dados de trânsito e parâmetros adicionais. |
+| 5000297 | Evidências fósseis e geológicas da deriva continental | [USGS — Wegener’s Puzzling Continental Drift Evidence](https://www.usgs.gov/educational-resources/wegeners-puzzling-continental-drift-evidence) | Confirmado. O alinhamento de fósseis, rochas e margens é evidência histórica; a tectónica de placas fornece a explicação moderna. |
+| 5000298 | Neutrinos sem carga e com interacção muito rara com a matéria | [Fermilab — What’s a neutrino?](https://neutrinos.fnal.gov/whats-a-neutrino/) | Confirmado. A formulação “massa muito pequena” mantém-se correcta; evitar sugerir que todos os neutrinos têm a mesma massa. |
+| 5000299 | Expectativa e contexto podem influenciar sintomas subjectivos, especialmente dor | [NCCIH — Placebo Effect](https://www.nccih.nih.gov/health/placebo-effect); [revisão em PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7807825/) | Confirmado com ressalva. O efeito não significa que a doença seja imaginária nem substitui terapêutica eficaz. |
+| 5000300 | Comunidades em fontes hidrotermais podem depender de quimiossíntese | [NOAA — What is the difference between photosynthesis and chemosynthesis?](https://oceanexplorer.noaa.gov/ocean-fact/photochemo/) | Confirmado. A quimiossíntese sustenta comunidades sem depender directamente da luz solar. |
+| 5000301 | Animais usam pistas magnéticas, solares, estelares e visuais na orientação | [Review — The discovery of the use of magnetic navigational information](https://pmc.ncbi.nlm.nih.gov/articles/PMC8918449/) | Confirmado com ressalva. A importância relativa das pistas varia; os mecanismos continuam em investigação. |
+| 5000302 | Microbioma como comunidade de microrganismos num ambiente | [NIH — Microbiome](https://beta.nih.gov/genetics-glossary/Microbiome) | Confirmado. O termo pode incluir bactérias, fungos, vírus e as interacções com o ambiente. |
+| 5000303 | Interferência na experiência de dupla fenda e alteração do padrão com informação de percurso | [American Physical Society — What Can we Say about a Photon’s Past?](https://physics.aps.org/articles/v6/133) | Confirmado no enquadramento descrito. A formulação evita analogias clássicas literais. |
+| 5000304 | Dormência e condições ambientais necessárias à germinação | [Kew Millennium Seed Bank — Germination testing: environmental factors and dormancy](https://msbp.kew.org/Content/Projects/msbp/Files/02_Resources/02_TechnicalResources/13b-Germination-testing-dormancy.pdf) | Confirmado. Os sinais e a duração variam entre espécies. |
+| 5000305 | Moléculas odoríferas voláteis chegam aos receptores olfactivos | [NCBI Bookshelf — Physiology, Olfactory](https://www.ncbi.nlm.nih.gov/books/NBK542239/) | Confirmado. A percepção resulta de transdução sensorial e processamento cerebral. |
+| 5000306 | Os reais são não numeráveis e os naturais numeráveis | [Wolfram MathWorld — Cantor Diagonal Method](https://mathworld.wolfram.com/CantorDiagonalMethod.html) | Confirmado. A distinção de cardinalidade está correctamente descrita. |
+| 5000307 | Hipóteses científicas devem produzir previsões testáveis e susceptíveis de rejeição empírica | [National Academies — The Hypothetico-Deductive Method](https://www.nationalacademies.org/read/12692/chapter/18) | Confirmado. A formulação é uma síntese epistemológica; não deve ser apresentada como definição única de toda a prática científica. |
+| 5000308 | Gases atmosféricos absorvem e emitem infravermelho e contribuem para o efeito de estufa natural | [NASA — What is the greenhouse effect?](https://science.nasa.gov/climate%20change/faq/what%20is%20the%20greenhouse%20effect/) | Confirmado. A distinção entre efeito natural e intensificação antropogénica está preservada. |
+| 5000309 | A luz demora tempo a viajar e a observação de estrelas distantes mostra o passado | [NASA — How Does Webb See Back in Time?](https://science.nasa.gov/mission/webb/science-explainers/how-does-webb-see-back-in-time/) | Confirmado. A distância corresponde a um tempo de viagem finito da luz. |
+| 5000310 | Biodiversidade e diversidade funcional podem contribuir para estabilidade de funções ecossistémicas | [IPBES — Key Findings, Chapter 4](https://catalog.ipbes.net/system/assessment/1/references/files/420/original/Ch4Biodiversity.pdf) | Confirmado com ressalva. A relação é geral e dependente do ecossistema; biodiversidade não garante invulnerabilidade. |
 
 **Resultado:** 15/15 núcleos factuais confirmados ou confirmados com ressalvas registadas. A revisão não substitui a validação de todas as mensagens preexistentes.
 
 
 ## Verificação adicional — revisão de duplicação conceptual
 
-- ID 2180 — composição do vidro soda-cal e borossilicato, e diferenças de resistência térmica: [Corning Museum of Glass — Soda-lime glass](https://allaboutglass.cmog.org/definition/soda-lime-glass); [Corning Museum of Glass — Frequently Asked Questions](https://info.cmog.org/frequently-asked-questions); [SCHOTT — Borosilicate Glass](https://www.schott.com/en-gb/expertise/materials/borosilicate-glass). Confirmado; o conteúdo foi reformulado para deixar de repetir a entrada 1788 sobre a estrutura amorfa do vidro.
+- ID 5000251 — composição do vidro soda-cal e borossilicato, e diferenças de resistência térmica: [Corning Museum of Glass — Soda-lime glass](https://allaboutglass.cmog.org/definition/soda-lime-glass); [Corning Museum of Glass — Frequently Asked Questions](https://info.cmog.org/frequently-asked-questions); [SCHOTT — Borosilicate Glass](https://www.schott.com/en-gb/expertise/materials/borosilicate-glass). Confirmado; o conteúdo foi reformulado para deixar de repetir a entrada 5000134 sobre a estrutura amorfa do vidro.
 
 
 ## Verificação adicional — revisão de sobreposições e afirmações reescritas
