@@ -342,3 +342,15 @@ As seguintes afirmações foram confrontadas com as páginas institucionais indi
 | 4000146 | O Estado Novo recorreu a censura, propaganda, polícia política e repressão da oposição. | [Debates Parlamentares — Estado Novo](https://debates.parlamento.pt/?pid=r3) | Confirmado no essencial; a reflexão resume mecanismos distintos que devem continuar contextualizados por período. |
 
 **Resultado deste lote:** oito entradas verificadas directamente ou com ressalvas explicitadas. A verificação destas oito não fecha a auditoria das restantes entradas históricas.
+
+
+## Verificação directa adicional — História, segundo lote (27 de Dezembro de 2026)
+
+| ID | Afirmação verificada | Fonte consultada | Resultado |
+|---:|---|---|---|
+| 4000063 | A ideia de que os europeus medievais acreditavam geralmente que a Terra era plana é um mito; a esfericidade era conhecida em tradições eruditas desde a Antiguidade. | [Gresham College — Empire in the Pre-Industrial World](https://www.gresham.ac.uk/watch-now/empire-pre-industrial-world) | Confirmado no essencial; a reflexão evita generalizar o conhecimento de elites letradas a toda a população medieval. |
+| 4000080 | A Peste Negra teve efeitos demográficos, laborais, económicos e sociais, para além da dimensão médica. | [OpenStax — World History, Volume 1](https://openstax.org/books/world-history-volume-1/pages/16-introduction) | Confirmado no essencial; os efeitos variaram por região e não devem ser apresentados como uniformes. |
+| 4000113 | O Império do Mali participou em redes comerciais transaarianas e em circuitos de troca de longa distância na África Ocidental. | [OpenStax — Medieval Sub-Saharan Africa](https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa) | Confirmado no essencial; a reflexão reconhece a participação de comunidades e redes para além dos governantes. |
+| 4000114 | O Grande Zimbabwe foi um centro político e comercial ligado a redes regionais e ao comércio do oceano Índico. | [OpenStax — Medieval Sub-Saharan Africa](https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa) | Confirmado no essencial; a página sustenta a centralidade comercial e a ligação às redes costeiras suaílis. |
+
+**Resultado deste lote:** quatro entradas verificadas. Total de verificações directas registadas nesta ronda: 12 entradas históricas, sem contar lotes anteriores que permanecem documentados nas secções acima.
