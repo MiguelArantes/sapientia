@@ -35,7 +35,7 @@ A versão em revisão inclui 1043 mensagens, com pelo menos 200 em cada tema:
 
 É uma aplicação estática, sem contas, servidor de utilizadores ou sincronização entre dispositivos. Os gostos e as leituras ficam guardados localmente no navegador e não acompanham o utilizador para outro dispositivo.
 
-Os conteúdos são mantidos em cinco ficheiros JSON, um por tema, dentro de `content/`. Cada tema tem um intervalo exclusivo de IDs: Sabedoria 1000001–1999999, Comunidade 2000001–2999999, Resiliência 3000001–3999999, História 4000001–4999999 e Descoberta 5000001–5999999. O contrato comum está definido em `content/schema.json`; `action`, `takeaway` e `example` são campos complementares opcionais. A aplicação carrega e agrega estes ficheiros no arranque; `content/id-migrations.json` preserva referências antigas nos gostos, leituras e ligações partilhadas sempre que existe correspondência.
+Os conteúdos são mantidos em cinco ficheiros JSON, um por tema, dentro de `content/`. Cada tema tem um intervalo exclusivo de IDs: Sabedoria 1000001–1999999, Comunidade 2000001–2999999, Resiliência 3000001–3999999, História 4000001–4999999 e Descoberta 5000001–5999999. O contrato comum está definido em `content/schema.json`; `action`, `takeaway` e `example` são campos obrigatórios, mas só devem ser preenchidos com conteúdo que acrescente valor real à reflexão. A aplicação carrega e agrega estes ficheiros no arranque; `content/id-migrations.json` preserva referências antigas nos gostos, leituras e ligações partilhadas sempre que existe correspondência.
 
 Ver:
 - [Visão](docs/vision.md)
