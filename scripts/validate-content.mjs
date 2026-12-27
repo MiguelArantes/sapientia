@@ -7,8 +7,8 @@ const themes = {
   História: { file: "história.json", min: 4000001, max: 4999999 },
   Descoberta: { file: "descoberta.json", min: 5000001, max: 5999999 }
 };
-const required = ["id", "title", "theme", "post", "question", "origin"];
-const optionalText = ["angle", "action", "takeaway", "example"];
+const required = ["id", "title", "theme", "post", "question", "origin", "action", "takeaway", "example"];
+const optionalText = ["angle"];
 const uniqueFields = ["title", "post", "question", "action", "takeaway", "example"];
 const errors = [];
 const ids = new Set();
@@ -60,17 +60,12 @@ for (const [theme, config] of Object.entries(themes)) {
     all.push(item);
   }
 }
-for (const [theme, count] of Object.entries(counts)) {
-  if (count < 200) errors.push(`${theme} tem ${count} mensagens; o mínimo editorial é 200.`);
-}
-if (all.length < 1000) errors.push(`A biblioteca tem ${all.length} mensagens; esperadas pelo menos 1000 (200 por tema).`);
-
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
   for (const error of errors) console.error(`- ${error}`);
   process.exitCode = 1;
 } else {
-  console.log(`Validação concluída: ${all.length} mensagens; IDs globais únicos e nos intervalos temáticos; sem duplicações literais nos campos editoriais; campos essenciais preenchidos; mínimo de 200 por tema.`);
+  console.log(`Validação concluída: ${all.length} mensagens; IDs globais únicos e nos intervalos temáticos; sem duplicações literais nos campos editoriais; campos obrigatórios preenchidos. A quantidade de conteúdos não é usada como critério de qualidade.`);
   console.log(Object.entries(counts).map(([theme, count]) => `${theme}: ${count}`).join(" | "));
   console.log("Origens editoriais sem fonte externa directa (não equivalem a verificação factual): " + Object.values(genericOrigins).reduce((sum, n) => sum + n, 0));
 }
