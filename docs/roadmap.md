@@ -23,7 +23,7 @@
 
 ## Auditorias ainda necessárias antes de declarar o projecto totalmente validado
 
-- [ ] Verificar individualmente as restantes 135 afirmações e fontes das entradas de História
+- [ ] Verificar individualmente as restantes 132 afirmações e fontes das entradas de História
 - [ ] Verificar individualmente todas as afirmações e fontes das 196 entradas de Descoberta
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
 - [ ] Fazer leitura editorial humana das 818 mensagens, incluindo a expansão de Sabedoria, e corrigir repetições conceptuais, moralização ou acções artificiais
