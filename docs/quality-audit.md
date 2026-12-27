@@ -21,7 +21,7 @@ Sabedoria, Comunidade, Resiliência, História e Descoberta têm uma colecção 
 
 ## Verificações automatizadas
 
-A execução anterior do GitHub Actions confirmou a estrutura editorial, os IDs globais únicos, os títulos únicos após normalização e os textos principais sem duplicação exacta. Nesta consolidação, os cinco ficheiros foram combinados preservando os conteúdos exclusivos de Sabedoria e Resiliência, integrando a expansão de Comunidade e mantendo as correcções de História e Descoberta. A validação será repetida no commit de integração.
+A execução anterior do GitHub Actions confirmou a estrutura editorial, os IDs globais únicos, os títulos únicos após normalização e os textos principais sem duplicação exacta. Nesta consolidação, os cinco ficheiros foram combinados preservando os conteúdos exclusivos de Sabedoria e Resiliência, integrando a expansão de Comunidade e mantendo as correcções de História e Descoberta. A validação automatizada é executada novamente no commit de integração actual.
 
 A colecção consolidada contém 1039 entradas. A validação automática verifica IDs globais únicos nos intervalos temáticos, títulos únicos após normalização, textos principais sem duplicação exacta e campos essenciais preenchidos.
 
