@@ -2015,7 +2015,7 @@
   },
   {
     "id": 3000145,
-    "title": "O silêncio também comunica",
+    "title": "O silêncio pode ser pausa ou fuga",
     "theme": "Resiliência",
     "angle": "Relações",
     "post": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade. Nem sempre tens de falar imediatamente, mas podes explicar quando voltarás ao assunto.",
@@ -2452,7 +2452,7 @@
     "takeaway": "Há contextos que tornam mais difícil manter escolhas importantes."
   },
   {
-    "id": 3000178,
+    "id": 3000179,
     "title": "A confiança entre pessoas precisa de tempo",
     "theme": "Resiliência",
     "angle": "Relações",
@@ -2464,7 +2464,7 @@
     "takeaway": "A confiança não regressa apenas porque alguém decidiu que quer recomeçar."
   },
   {
-    "id": 3000179,
+    "id": 3000180,
     "title": "A dor não invalida a alegria",
     "theme": "Resiliência",
     "angle": "Luto",
@@ -2476,7 +2476,7 @@
     "takeaway": "Sentir alegria depois de uma perda pode provocar culpa, como se continuar a viver fosse esquecer quem partiu."
   },
   {
-    "id": 3000180,
+    "id": 3000181,
     "title": "A diferença entre ceder e escolher",
     "theme": "Resiliência",
     "angle": "Limites",
@@ -2488,7 +2488,7 @@
     "takeaway": "Ceder pode ser uma escolha generosa."
   },
   {
-    "id": 3000181,
+    "id": 3000182,
     "title": "O que alimentas ganha força",
     "theme": "Resiliência",
     "angle": "Atenção",
@@ -2502,7 +2502,7 @@
     "example": "Depois de verificares uma informação, deixas de procurar confirmações repetidas e regressas ao que podes fazer."
   },
   {
-    "id": 3000182,
+    "id": 3000183,
     "title": "A responsabilidade começa antes do resultado",
     "theme": "Resiliência",
     "angle": "Responsabilidade",
@@ -2516,7 +2516,7 @@
     "example": "Avisas a equipa de um erro assim que o detectas e explicas o impacto e a forma de o corrigir."
   },
   {
-    "id": 3000183,
+    "id": 3000184,
     "title": "A serenidade pode incluir uma decisão firme",
     "theme": "Resiliência",
     "angle": "Equilíbrio",
@@ -2528,7 +2528,7 @@
     "takeaway": "A serenidade não exige ausência de desconforto; pode consistir em agir com respeito apesar dele."
   },
   {
-    "id": 3000184,
+    "id": 3000185,
     "title": "A vida não é uma lista de correcções",
     "theme": "Resiliência",
     "angle": "Sentido",
@@ -2540,7 +2540,7 @@
     "takeaway": "O desenvolvimento pessoal perde sentido quando transforma cada momento numa avaliação de desempenho."
   },
   {
-    "id": 3000185,
+    "id": 3000186,
     "title": "A coerência não exige rigidez",
     "theme": "Resiliência",
     "angle": "Coerência",
@@ -2554,7 +2554,7 @@
     "example": "Reconsideras uma escolha antiga à luz de novas responsabilidades, explicando o que mudou."
   },
   {
-    "id": 3000186,
+    "id": 3000187,
     "title": "O primeiro passo pode ser pedir desculpa",
     "theme": "Resiliência",
     "angle": "Reparação",
@@ -2566,7 +2566,7 @@
     "takeaway": "A reparação começa por nomear o dano sem o diminuir."
   },
   {
-    "id": 3000187,
+    "id": 3000188,
     "title": "A autonomia precisa de responsabilidade",
     "theme": "Resiliência",
     "angle": "Autonomia",
@@ -2578,7 +2578,7 @@
     "takeaway": "Escolher livremente inclui aceitar consequências e rever decisões quando afectam outras pessoas."
   },
   {
-    "id": 3000188,
+    "id": 3000189,
     "title": "A esperança pode ser partilhada",
     "theme": "Resiliência",
     "angle": "Apoio",
@@ -2592,7 +2592,7 @@
     "example": "Pedes a um amigo que te acompanhe numa tarefa difícil e explicas exactamente de que ajuda precisas."
   },
   {
-    "id": 3000189,
+    "id": 3000190,
     "title": "O teu valor não depende de estar sempre disponível",
     "theme": "Resiliência",
     "angle": "Limites",
@@ -2604,7 +2604,7 @@
     "takeaway": "Estar disponível permanentemente não é prova de amor nem de competência."
   },
   {
-    "id": 3000190,
+    "id": 3000191,
     "title": "Aprender exige tolerar a fase de principiante",
     "theme": "Resiliência",
     "angle": "Aprendizagem",
@@ -2616,7 +2616,7 @@
     "takeaway": "Se interpretas a diferença entre o que imaginas e o que consegues fazer como incapacidade, abandonas antes de aprender."
   },
   {
-    "id": 3000191,
+    "id": 3000192,
     "title": "A pausa pode evitar uma resposta injusta",
     "theme": "Resiliência",
     "angle": "Autocontrolo",
@@ -2630,7 +2630,7 @@
     "example": "Lês uma mensagem provocatória, esperas e respondes apenas ao assunto concreto."
   },
   {
-    "id": 3000192,
+    "id": 3000193,
     "title": "A mudança precisa de continuidade",
     "theme": "Resiliência",
     "angle": "Mudança",
@@ -2642,7 +2642,7 @@
     "takeaway": "Uma decisão intensa pode dar a sensação de transformação, mas a mudança torna-se real quando encontra lugar nos dias comuns."
   },
   {
-    "id": 3000193,
+    "id": 3000194,
     "title": "Nem todas as portas fechadas são um sinal",
     "theme": "Resiliência",
     "angle": "Incerteza",
@@ -2654,7 +2654,7 @@
     "takeaway": "Uma oportunidade que não aconteceu pode levar-te a procurar um significado escondido."
   },
   {
-    "id": 3000194,
+    "id": 3000195,
     "title": "A dignidade não depende da aprovação",
     "theme": "Resiliência",
     "angle": "Identidade",
@@ -2666,7 +2666,7 @@
     "takeaway": "Tentar agradar a todos pode levar-te a abandonar convicções e limites."
   },
   {
-    "id": 3000195,
+    "id": 3000196,
     "title": "O cuidado também se aprende",
     "theme": "Resiliência",
     "angle": "Cuidado",
@@ -2678,7 +2678,7 @@
     "takeaway": "Ter boas intenções não garante que saibas cuidar bem."
   },
   {
-    "id": 3000196,
+    "id": 3000197,
     "title": "A coragem de deixar espaço",
     "theme": "Resiliência",
     "angle": "Relações",
@@ -2690,7 +2690,7 @@
     "takeaway": "Querer resolver tudo pode impedir que os outros encontrem as próprias respostas."
   },
   {
-    "id": 3000197,
+    "id": 3000198,
     "title": "O suficiente pode ser difícil de reconhecer",
     "theme": "Resiliência",
     "angle": "Contentamento",
@@ -2704,7 +2704,7 @@
     "example": "Depois de terminares um projecto exigente, reconheces o trabalho feito antes de começares a planear o seguinte."
   },
   {
-    "id": 3000198,
+    "id": 3000199,
     "title": "A integridade é uma prática discreta",
     "theme": "Resiliência",
     "angle": "Integridade",
@@ -2718,7 +2718,7 @@
     "example": "Atribuis a um colega a ideia que ele trouxe para o projecto."
   },
   {
-    "id": 3000199,
+    "id": 3000200,
     "title": "A resiliência também precisa de comunidade",
     "theme": "Resiliência",
     "angle": "Comunidade",
@@ -2732,7 +2732,7 @@
     "example": "Divides uma tarefa familiar exigente e explicas claramente o que precisas de cada pessoa."
   },
   {
-    "id": 3000200,
+    "id": 3000201,
     "title": "A decisão pode começar por uma pergunta melhor",
     "theme": "Resiliência",
     "angle": "Discernimento",
@@ -2744,7 +2744,7 @@
     "takeaway": "Às vezes, ficas bloqueado porque tentas responder a uma pergunta demasiado estreita."
   },
   {
-    "id": 3000201,
+    "id": 3000202,
     "title": "A tua história continua aberta",
     "theme": "Resiliência",
     "angle": "Esperança",
@@ -2756,7 +2756,7 @@
     "takeaway": "O que viveste influencia as escolhas que fazes, mas não determina todos os capítulos seguintes."
   },
   {
-    "id": 3000202,
+    "id": 3000203,
     "title": "A coragem de reconhecer o cansaço",
     "theme": "Resiliência",
     "angle": "Recuperação",
@@ -2768,7 +2768,7 @@
     "takeaway": "Ignorar o cansaço não te torna mais responsável; pode diminuir a qualidade das tuas decisões."
   },
   {
-    "id": 3000203,
+    "id": 3000204,
     "title": "A vida comum também merece atenção",
     "theme": "Resiliência",
     "angle": "Presença",
@@ -2782,7 +2782,7 @@
     "example": "No caminho habitual para casa, reparas numa mudança da estação ou numa pessoa que encontras frequentemente e a quem nunca prestaste atenção."
   },
   {
-    "id": 3000204,
+    "id": 3000205,
     "title": "O limite pode ser uma forma de honestidade",
     "theme": "Resiliência",
     "angle": "Limites",
@@ -2794,7 +2794,7 @@
     "takeaway": "Quando aceitas algo que sabes não conseguir cumprir, ofereces uma resposta agradável no presente e uma provável desilusão no futuro."
   },
   {
-    "id": 3000205,
+    "id": 3000206,
     "title": "A aprendizagem começa quando a defesa abranda",
     "theme": "Resiliência",
     "angle": "Aprendizagem",
@@ -2806,7 +2806,7 @@
     "takeaway": "Quando recebes feedback, podes ouvir apenas a ameaça à tua imagem e perder a informação que te poderia ajudar."
   },
   {
-    "id": 3000206,
+    "id": 3000207,
     "title": "A escolha de hoje não precisa de resolver a vida",
     "theme": "Resiliência",
     "angle": "Acção",
@@ -2820,7 +2820,7 @@
     "example": "Experimentas uma nova rotina durante duas semanas antes de decidires se a manténs."
   },
   {
-    "id": 3000207,
+    "id": 3000208,
     "title": "A paz começa por não alimentar a ofensa",
     "theme": "Resiliência",
     "angle": "Autocontrolo",
@@ -2832,7 +2832,7 @@
     "takeaway": "Quando repetes mentalmente uma ofensa, podes continuar a entregar-lhe atenção muito depois de a situação terminar."
   },
   {
-    "id": 3000208,
+    "id": 3000209,
     "title": "O crescimento não tem de ser solitário",
     "theme": "Resiliência",
     "angle": "Comunidade",
@@ -2844,7 +2844,7 @@
     "takeaway": "Ter pessoas com quem partilhar dúvidas e progresso ajuda a sustentar escolhas sem transformar o percurso numa competição."
   },
   {
-    "id": 3000209,
+    "id": 3000210,
     "title": "A coragem de aceitar uma resposta",
     "theme": "Resiliência",
     "angle": "Aceitação",
@@ -2858,7 +2858,7 @@
     "example": "Depois de perderes uma oportunidade, reorganizas os próximos passos sem negar a desilusão."
   },
   {
-    "id": 3000210,
+    "id": 3000211,
     "title": "A responsabilidade também é dizer quando falhas",
     "theme": "Resiliência",
     "angle": "Responsabilidade",
@@ -2870,7 +2870,7 @@
     "takeaway": "Esconder uma falha pode parecer uma forma de proteger a equipa, mas retira aos outros a possibilidade de reagir a tempo."
   },
   {
-    "id": 3000211,
+    "id": 3000212,
     "title": "A vida pede escolhas, não apenas intenções",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -2884,7 +2884,7 @@
     "example": "Dizes que a família é prioridade e reservas um momento concreto para estar com ela."
   },
   {
-    "id": 3000212,
+    "id": 3000213,
     "title": "A serenidade começa por aceitar limites",
     "theme": "Resiliência",
     "angle": "Aceitação",
@@ -2898,7 +2898,7 @@
     "example": "Não podes controlar a decisão de uma entidade, mas podes pedir esclarecimentos, preparar uma alternativa e decidir quando voltar a tentar."
   },
   {
-    "id": 3000213,
+    "id": 3000214,
     "title": "A esperança não substitui a preparação",
     "theme": "Resiliência",
     "angle": "Esperança",
@@ -2910,7 +2910,7 @@
     "takeaway": "Um plano de contingência não é pessimismo; é uma forma de proteger o que importa caso as circunstâncias mudem."
   },
   {
-    "id": 3000214,
+    "id": 3000215,
     "title": "A mudança começa quando deixas de negociar com o óbvio",
     "theme": "Resiliência",
     "angle": "Autoconhecimento",
