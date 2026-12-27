@@ -24,16 +24,18 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 638 conteúdos distribuídos por cinco temas:
+A versão em revisão inclui 718 conteúdos distribuídos por cinco temas:
 - Sabedoria (116)
 - Comunidade (143)
 - Resiliência (116)
 - História (147)
-- Descoberta (116)
+- Descoberta (196)
 
 ## Desenvolvimento
 
-É uma aplicação estática, sem contas, servidor de utilizadores ou sincronização entre dispositivos. Os gostos e as leituras ficam guardados localmente no navegador e não acompanham o utilizador para outro dispositivo. O conteúdo e a interface estão em `index.html`; o manifesto e o service worker asseguram a experiência PWA.
+É uma aplicação estática, sem contas, servidor de utilizadores ou sincronização entre dispositivos. Os gostos e as leituras ficam guardados localmente no navegador e não acompanham o utilizador para outro dispositivo.
+
+Os conteúdos são mantidos em cinco ficheiros JSON, um por tema, dentro de `content/`. O contrato comum está definido em `content/schema.json`. A aplicação carrega e agrega estes ficheiros no arranque; a validação estrutural é executada por `scripts/validate-content.mjs`.
 
 Ver:
 - [Visão](docs/vision.md)
