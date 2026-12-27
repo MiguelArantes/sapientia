@@ -56,6 +56,13 @@ Todos os temas ultrapassam o mínimo de 200 mensagens. Os IDs são únicos e usa
 
 A biblioteca anterior tinha 885 entradas. O mapa de migração cobre 575 identificadores. Vinte e sete mensagens antigas de Comunidade foram substituídas por conteúdos editorialmente diferentes e uma mensagem de Resiliência foi retirada por duplicação conceptual; esses 28 identificadores não têm correspondência automática. Os restantes gostos, leituras e links antigos são migrados para os novos IDs.
 
+## Verificação factual documentada
+
+- **História:** 48 entradas verificadas directamente, de um total de 200; permanecem 152 por confrontar individualmente.
+- **Descoberta:** 35 entradas verificadas directamente, de um total de 211; permanecem 176 por confrontar individualmente.
+
+As afirmações verificadas, as fontes consultadas e as respectivas ressalvas estão registadas em `docs/content-sources.md`.
+
 ## Limites que permanecem
 
 A auditoria não é uma verificação factual individual das 1043 mensagens. Existem 390 registos cuja origem é uma nota editorial interna do tipo «Prática Sapientia», sem uma fonte externa directa identificada: Sabedoria 53, Comunidade 100, Resiliência 154 e História 83. Esses registos não devem ser considerados factualmente verificados apenas por terem um campo `origin`.
