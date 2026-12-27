@@ -1,6 +1,6 @@
 # Auditoria de qualidade — Sapientia
 
-**Estado:** primeira passagem concluída; auditorias de conteúdo, dispositivos e utilização real continuam abertas.
+**Estado:** revisão editorial do tema Resiliência concluída em branch de trabalho; auditorias factuais, dos restantes temas, dispositivos e utilização real continuam abertas.
 
 ## Âmbito verificado
 
@@ -10,10 +10,10 @@ Foi inspeccionado o conteúdo de `index.html` na branch `main`, bem como o manif
 |---|---:|
 | Sabedoria | 116 |
 | Comunidade | 143 |
-| Resiliência | 116 |
+| Resiliência | 215 |
 | História | 147 |
 | Descoberta | 116 |
-| **Total** | **638** |
+| **Total** | **817** |
 
 A validação estrutural confirmou 638 entradas, IDs únicos e presença dos campos essenciais: título, tema, texto, pergunta, acção, síntese, exemplo e origem.
 
@@ -94,3 +94,14 @@ Foi acrescentada uma regra CSS para respeitar `prefers-reduced-motion`.
 ## Regra de comunicação
 
 A Sapientia só deve ser descrita como factualmente auditada quando as afirmações e as fontes das entradas relevantes tiverem sido verificadas individualmente. A validação estrutural e a revisão editorial são etapas necessárias, mas diferentes.
+
+
+## Revisão editorial de Resiliência — 27 de Dezembro de 2026
+
+A revisão do tema Resiliência expandiu o conjunto de 116 para 215 entradas. A auditoria detectou um problema concreto nas 99 entradas acrescentadas: a pergunta de reflexão repetia uma fórmula genérica, sem partir suficientemente da tensão específica de cada mensagem. As 99 perguntas foram reescritas individualmente para abrir uma questão ligada à ideia de cada texto.
+
+Foram ainda corrigidos 12 pares de acção/exemplo que estavam repetidos ou insuficientemente alinhados com a reflexão, incluindo comparação, limites de responsabilidade, medo, silêncio, respeito, compromissos, atenção e passagem da reflexão à acção.
+
+A validação automática foi actualizada para a nova distribuição (817 entradas; Resiliência 215), para verificar o intervalo de IDs reservado a Resiliência e para rejeitar perguntas duplicadas. Esta validação continua a ser estrutural: não certifica, por si só, a qualidade semântica integral nem a correspondência factual de cada origem.
+
+**Limite da auditoria:** a revisão editorial incidiu sobre Resiliência. Os restantes quatro temas não foram alterados nesta etapa. As verificações factuais e os testes em dispositivos reais permanecem em aberto, conforme os limites já descritos neste documento.
