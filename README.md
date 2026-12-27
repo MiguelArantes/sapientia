@@ -24,12 +24,12 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão actual inclui **943 mensagens** distribuídas por cinco temas:
+A versão actual inclui **938 mensagens** distribuídas por cinco temas:
 - Sabedoria (116)
 - Comunidade (202)
 - Resiliência (214)
 - História (200)
-- Descoberta (211)
+- Descoberta (206)
 
 ## Desenvolvimento
 
