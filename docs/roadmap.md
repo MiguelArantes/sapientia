@@ -49,6 +49,6 @@
 
 A biblioteca tem agora 1043 mensagens: Sabedoria 216, Comunidade 202, Resiliência 214, História 200 e Descoberta 211. Os IDs estão separados por intervalos temáticos. A interface e a documentação distinguem o objectivo único — fazer parar para pensar — do propósito — ajudar a crescer através do pensamento.
 
-Os campos `action`, `takeaway` e `example` são opcionais. A migração de IDs preserva 857 referências antigas; 28 entradas antigas foram substituídas ou retiradas sem correspondência directa. A validação estrutural foi alargada a todos os temas e à aplicação.
+Os campos `action`, `takeaway` e `example` são opcionais. A migração de IDs preserva 575 referências antigas; 28 entradas antigas foram substituídas ou retiradas sem correspondência directa. A validação estrutural foi alargada a todos os temas e à aplicação.
 
 A auditoria factual individual e os testes em dispositivos reais continuam explicitamente pendentes. Não devem ser marcados como concluídos por a validação estrutural passar.
