@@ -1429,311 +1429,355 @@
   },
   {
     "id": 2000103,
-    "title": "A conversa de café começa melhor com uma observação",
+    "title": [
+      "Uma conversa não é uma técnica de desempenho",
+      "Comunicação e presença",
+      "Transformar cada conversa num exercício de causar boa impressão pode fazer-nos esquecer a pessoa que está à nossa frente. Uma observação simples pode abrir diálogo, mas nenhuma fórmula substitui a curiosidade genuína. Quando a conversa se torna uma performance, o outro passa de interlocutor a audiência.",
+      "Estás interessado em conhecer a pessoa ou preocupado em parecer interessante?",
+      "Repara numa conversa em que estejas a tentar controlar a impressão que causas e devolve a atenção ao que a outra pessoa realmente partilha.",
+      "A conversa perde autenticidade quando o objectivo passa a ser representar um papel.",
+      "Num encontro, alguém prepara frases para parecer descontraído e deixa de acompanhar o que os outros dizem."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "O small talk não precisa de uma frase brilhante. Uma observação simples sobre o contexto — o café, o tempo, o espaço ou algo que acabou de acontecer — cria uma entrada natural e dá à outra pessoa algo fácil a que responder.",
-    "example": "Ao chegar a uma reunião, podes comentar que a sala está cheia ou perguntar se a pessoa já conhece aquele espaço, em vez de começares com uma pergunta demasiado pessoal.",
-    "question": "Estou à espera de uma frase perfeita para iniciar conversas e, por isso, acabo por não dizer nada?",
-    "action": "Na próxima pausa para café, faz uma observação genuína sobre o contexto e deixa a conversa seguir a partir da resposta.",
-    "origin": "Prática Sapientia — comunicação quotidiana",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Uma conversa começa melhor quando procuramos ligação, não uma frase que nos faça parecer interessantes."
+    "likes": 0
   },
   {
     "id": 2000104,
-    "title": "Faz perguntas abertas, mas fáceis de responder",
+    "title": [
+      "Uma pergunta aberta também pode ser uma forma de pressão",
+      "Perguntas e limites",
+      "Perguntas abertas podem convidar à partilha, mas não garantem uma conversa respeitosa. A curiosidade pode tornar-se intrusão quando insistimos depois de alguém responder pouco ou mostrar que não quer aprofundar. O direito de perguntar não cria uma obrigação de revelar.",
+      "A tua pergunta dá liberdade para responder ou cria pressão para partilhar?",
+      "Quando alguém responde de forma breve, aceita esse limite em vez de procurar arrancar mais informação.",
+      "A curiosidade só aproxima quando respeita a liberdade de não responder.",
+      "Num convívio, alguém insiste em perguntar sobre uma relação pessoal apesar das respostas evasivas."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "Perguntas abertas convidam a desenvolver uma resposta, ao contrário de perguntas que terminam rapidamente num sim ou não. Não precisam de ser profundas: basta darem espaço à outra pessoa para escolher o que quer partilhar.",
-    "example": "Em vez de perguntares «Gostaste do fim-de-semana?», experimenta «O que fizeste de bom no fim-de-semana?».",
-    "question": "As minhas perguntas mostram curiosidade ou parecem apenas uma lista de verificação?",
-    "action": "Troca uma pergunta fechada por uma aberta numa conversa de hoje. Se a pessoa responder pouco, não forces a continuação.",
-    "origin": "Prática Sapientia — perguntas e diálogo",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Uma boa pergunta abre espaço à outra pessoa sem a obrigar a revelar mais do que deseja."
+    "likes": 0
   },
   {
     "id": 2000105,
-    "title": "Escuta para compreender, não apenas para responder",
+    "title": [
+      "Ouvir pode ser uma forma de deixar de ocupar o centro",
+      "Escuta",
+      "Enquanto preparamos a resposta, podemos transformar a conversa numa espera pela nossa vez. Escutar exige suspender temporariamente a própria história e permitir que a experiência do outro tenha espaço, mesmo quando não temos uma solução.",
+      "Consegues ouvir uma experiência sem a converter imediatamente numa história tua?",
+      "Numa conversa importante, identifica o que ainda não compreendeste antes de acrescentares a tua opinião.",
+      "Escutar é mais do que esperar pela vez de falar.",
+      "Alguém partilha uma perda e recebe de imediato uma história semelhante que desloca a atenção para quem responde."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "Quando estamos a preparar mentalmente a nossa próxima frase, podemos deixar escapar o sentido do que a outra pessoa está a dizer. Escutar bem implica prestar atenção, tolerar pequenas pausas e confirmar o que entendemos.",
-    "example": "Um colega explica uma dificuldade. Em vez de começares logo a contar uma situação tua, resume primeiro o que percebeste: «Portanto, o mais difícil tem sido…».",
-    "question": "Estou realmente a ouvir ou estou só à espera da minha vez de falar?",
-    "action": "Numa conversa, espera dois segundos depois de a outra pessoa terminar e resume mentalmente a ideia principal antes de responder.",
-    "origin": "Prática Sapientia — escuta activa",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Escutar é dar atenção à ideia do outro antes de decidir o que vais responder."
+    "likes": 0
   },
   {
     "id": 2000106,
-    "title": "Usa o nome da pessoa com naturalidade",
+    "title": [
+      "Lembrar um nome não é o mesmo que reconhecer alguém",
+      "Reconhecimento",
+      "Usar o nome de uma pessoa pode transmitir atenção, mas não garante que a estejamos a reconhecer. É possível lembrar nomes e continuar a ignorar necessidades, ideias ou limites. A consideração revela-se na forma como tratamos a pessoa depois da apresentação.",
+      "Que pessoa conheces pelo nome, mas continuas a tratar como parte do cenário?",
+      "Observa se dás atenção às contribuições e preferências da pessoa, não apenas aos seus dados pessoais.",
+      "Reconhecer alguém exige mais do que saber como se chama.",
+      "Numa equipa, todos sabem o nome do funcionário da limpeza, mas poucos o cumprimentam ou consideram o seu trabalho."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "Usar o nome de alguém pode tornar uma conversa mais pessoal e ajudar a fixar a relação. Mas a repetição artificial soa forçada; o nome deve surgir apenas quando fizer sentido.",
-    "example": "Depois de uma apresentação, podes dizer «Prazer em conhecer-te, Ana» e voltar a usar o nome naturalmente ao despedires-te.",
-    "question": "Lembro-me das pessoas como indivíduos ou trato cada encontro como algo descartável?",
-    "action": "Quando conheceres alguém, repete o nome uma vez durante a apresentação e associa-o a um detalhe da conversa.",
-    "origin": "Prática Sapientia — atenção interpessoal",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A atenção aos detalhes pessoais pode tornar um encontro menos impessoal, desde que não pareça uma técnica."
+    "likes": 0
   },
   {
     "id": 2000107,
-    "title": "Partilha um pouco de ti sem monopolizar a conversa",
+    "title": [
+      "Partilhar também pode ser uma forma de ocupar espaço",
+      "Reciprocidade",
+      "A partilha pessoal pode criar proximidade, mas também pode dominar a conversa quando cada experiência do outro é usada como oportunidade para falar de nós. A reciprocidade não se mede por turnos iguais; mede-se pela liberdade que ambos têm para existir na conversa.",
+      "Quando partilhas algo teu, deixas espaço real para a experiência do outro?",
+      "Repara se costumas interromper relatos alheios para contar uma experiência própria e experimenta permanecer mais tempo na escuta.",
+      "Partilhar aproxima quando não transforma o diálogo num monólogo alternado.",
+      "Uma pessoa responde a cada dificuldade do amigo com um problema seu, até o amigo deixar de contar o que sente."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "Uma conversa equilibrada não é um interrogatório nem um monólogo. Partilhar uma experiência breve dá à outra pessoa uma oportunidade de se relacionar contigo, desde que também lhe deixes espaço.",
-    "example": "Se alguém fala de uma caminhada, podes contar em duas frases um passeio de que gostaste e depois perguntar que percurso costuma fazer.",
-    "question": "Estou a partilhar para criar ligação ou para trazer sempre o assunto de volta a mim?",
-    "action": "Experimenta a regra informal: partilha uma experiência curta e devolve a conversa com uma pergunta relacionada.",
-    "origin": "Prática Sapientia — reciprocidade na conversa",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A ligação cresce quando existe espaço para ambos partilharem, em vez de um só conduzir a conversa."
+    "likes": 0
   },
   {
     "id": 2000108,
-    "title": "Aprende a fazer perguntas de seguimento",
+    "title": [
+      "Uma pergunta de seguimento revela o que valorizaste",
+      "Atenção",
+      "Perguntar mais sobre um detalhe pode mostrar atenção, mas também pode conduzir a conversa para o que nos interessa. A diferença está em acompanhar o caminho escolhido pela outra pessoa, em vez de usar a resposta como pretexto para mudar de assunto.",
+      "Que detalhe da conversa escolheste ignorar porque não era o tema que querias abordar?",
+      "Retoma um ponto que a outra pessoa considerou importante, sem transformar a curiosidade num interrogatório.",
+      "A atenção aparece no que decidimos acompanhar.",
+      "Um colega fala de uma preocupação familiar e a conversa é desviada para o assunto profissional que interessa ao grupo."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "Uma pergunta de seguimento mostra que prestaste atenção a um detalhe e queres compreender melhor. É mais natural do que mudar de assunto a cada resposta.",
-    "example": "Se alguém disser que começou a aprender fotografia, pergunta «O que te despertou esse interesse?» ou «Que tipo de fotografias gostas mais de fazer?».",
-    "question": "Que detalhe na resposta da outra pessoa merece ser explorado em vez de eu mudar logo de tema?",
-    "action": "Escolhe uma palavra ou ideia da resposta de alguém e faz uma pergunta simples sobre esse ponto.",
-    "origin": "Prática Sapientia — curiosidade e diálogo",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A curiosidade torna-se visível quando acompanhamos o que a outra pessoa escolheu partilhar."
+    "likes": 0
   },
   {
     "id": 2000109,
-    "title": "Não tenhas medo de uma pausa",
+    "title": [
+      "O silêncio não precisa de ser preenchido",
+      "Silêncio e presença",
+      "O silêncio é frequentemente tratado como falha social, embora possa ser pausa, reflexão, desconforto ou simplesmente ausência de necessidade de falar. Preenchê-lo por ansiedade pode impedir que a outra pessoa pense ou escolha se quer continuar.",
+      "O que te incomoda mais: o silêncio ou não saber o que a outra pessoa está a pensar?",
+      "Quando surgir uma pausa, observa a tua vontade de a preencher e permite alguns instantes sem pressão.",
+      "Nem todo o silêncio pede uma resposta.",
+      "Duas pessoas estão tranquilas em silêncio, mas uma sente que tem de inventar assunto para provar que a relação está bem."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "O silêncio de alguns segundos não significa que a conversa falhou. Pode dar tempo para pensar, observar o contexto ou escolher um tema novo sem transformar o encontro numa corrida para preencher todos os espaços.",
-    "example": "Numa pausa para café, depois de um assunto terminar, podes beber um gole, sorrir e deixar que surja naturalmente outro tema.",
-    "question": "Tento preencher todos os silêncios por receio de parecer pouco interessante?",
-    "action": "Hoje, deixa existir uma pequena pausa numa conversa sem pegares imediatamente no telemóvel ou inventares um assunto.",
-    "origin": "Prática Sapientia — presença e conforto social",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Nem todo o silêncio é um problema; por vezes, é o espaço necessário para a conversa respirar."
+    "likes": 0
   },
   {
     "id": 2000110,
-    "title": "Tem três temas leves preparados, mas não um guião",
+    "title": [
+      "Preparar uma conversa pode impedir que a escutemos",
+      "Espontaneidade e controlo",
+      "Preparar temas pode reduzir a insegurança, mas um guião rígido faz-nos procurar oportunidades para o usar em vez de responder ao que acontece. Uma conversa não é uma sequência a executar; é uma construção entre pessoas que podem surpreender-nos.",
+      "Estás a acompanhar a conversa ou à espera da oportunidade para usar o próximo tema?",
+      "Repara quando um assunto preparado deixa de fazer sentido e permite que a conversa siga noutra direcção.",
+      "A preparação ajuda até ao momento em que começa a substituir a atenção.",
+      "Alguém muda abruptamente de assunto para falar do tema que tinha preparado, ignorando a preocupação partilhada pelo interlocutor."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "Ter alguns temas acessíveis pode reduzir a ansiedade de iniciar uma conversa. O objectivo não é decorar perguntas, mas ter pontos de partida adaptáveis ao contexto e à pessoa.",
-    "example": "Podes falar de algo que aprendeste recentemente, de um sítio que visitaste ou de uma actividade cultural que esteja a acontecer na cidade.",
-    "question": "Preparo-me para conversar ou tento controlar antecipadamente cada frase?",
-    "action": "Antes de um encontro, pensa em três temas leves e deixa o outro escolher naturalmente por onde a conversa segue.",
-    "origin": "Prática Sapientia — preparação social",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Preparar pontos de partida pode ajudar, desde que a conversa continue a responder à pessoa e ao momento."
+    "likes": 0
   },
   {
     "id": 2000111,
-    "title": "Aprende a sair de uma conversa com elegância",
+    "title": [
+      "Sair de uma conversa também comunica",
+      "Limites e consideração",
+      "Terminar uma conversa é legítimo, mas desaparecer sem contexto pode deixar a outra pessoa a interpretar a saída como rejeição. A clareza não exige justificações elaboradas; exige reconhecer que o outro também está a viver aquele encontro.",
+      "Quando te afastas, estás a proteger um limite ou a deixar a outra pessoa sem qualquer contexto?",
+      "Se precisares de terminar uma conversa, comunica a saída com clareza e sem inventar desculpas.",
+      "Um limite pode ser claro sem ser indiferente.",
+      "Num convívio, alguém abandona repetidamente conversas sem se despedir e os outros deixam de saber se fez algo errado."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "Terminar uma conversa com simpatia é uma competência tão importante como iniciá-la. Uma despedida breve e clara evita que a pessoa sinta que foi abandonada ou que estás preso ao encontro.",
-    "example": "«Gostei de falar contigo. Vou buscar um café antes de voltar, mas depois continuamos.» A frase reconhece a conversa e explica a saída sem inventar desculpas elaboradas.",
-    "question": "Fico numa conversa por obrigação ou desapareço sem dar contexto?",
-    "action": "Na próxima vez que precisares de sair, agradece o momento e indica de forma simples que vais seguir para outra tarefa.",
-    "origin": "Prática Sapientia — comunicação e limites",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Sair de uma conversa com clareza e respeito também é uma forma de cuidar da relação."
+    "likes": 0
   },
   {
     "id": 2000112,
-    "title": "Recorda um detalhe e retoma-o mais tarde",
+    "title": [
+      "Lembrar um detalhe pode ser cuidado ou vigilância",
+      "Memória e relações",
+      "Recordar algo que alguém partilhou pode mostrar que foi ouvido. Mas a memória também pode ser usada para cobrar, controlar ou demonstrar superioridade. O valor do detalhe depende da intenção e da forma como é retomado.",
+      "A tua memória de um detalhe serve para cuidar da relação ou para cobrar algo à pessoa?",
+      "Retoma uma informação pessoal apenas quando for relevante e respeita se a pessoa não quiser falar dela.",
+      "A atenção não dá direito a usar a memória como instrumento de controlo.",
+      "Alguém pergunta repetidamente por um assunto sensível que o outro já mostrou não querer discutir."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e relações",
-    "post": "Lembrar um pormenor que alguém partilhou mostra atenção e cria continuidade entre conversas. Não é necessário memorizar tudo; basta guardar algo que a pessoa considere importante.",
-    "example": "Se um colega disser que tem uma apresentação na sexta-feira, podes perguntar na semana seguinte como correu, sem transformar isso numa obrigação de acompanhamento.",
-    "question": "Que pequenas coisas importantes para os outros passam por mim sem eu as registar?",
-    "action": "Escolhe um detalhe relevante de uma conversa de hoje e pergunta por ele quando voltares a encontrar a pessoa.",
-    "origin": "Prática Sapientia — memória relacional",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Lembrar o que alguém partilhou mostra continuidade e atenção, não apenas boa memória."
+    "likes": 0
   },
   {
     "id": 2000113,
-    "title": "Dá elogios específicos e verdadeiros",
+    "title": [
+      "O elogio pode reconhecer ou tentar comprar aprovação",
+      "Reconhecimento",
+      "Um elogio específico pode tornar visível uma contribuição que passaria despercebida. Mas também pode ser usado para obter simpatia, influenciar uma decisão ou criar uma dívida emocional. O reconhecimento perde autenticidade quando a pessoa elogiada sente que tem de retribuir.",
+      "O que esperas receber depois de fazeres um elogio?",
+      "Distingue o reconhecimento genuíno de um elogio usado para obter uma resposta ou vantagem.",
+      "O elogio deixa de ser livre quando traz uma factura escondida.",
+      "Um responsável elogia repetidamente um colega antes de lhe pedir que aceite mais trabalho."
+    ],
     "theme": "Comunidade",
-    "angle": "Hábitos e desenvolvimento",
-    "post": "Um elogio específico é mais credível do que uma fórmula genérica porque identifica o comportamento ou a qualidade que apreciaste. Deve ser sincero e não exigir uma resposta em troca.",
-    "example": "Em vez de «És espectacular», podes dizer «Gostei da forma como explicaste aquele assunto; ficou muito claro».",
-    "question": "Os meus elogios são observações genuínas ou tentativas de obter aprovação?",
-    "action": "Faz hoje um elogio concreto sobre uma acção, esforço ou qualidade que realmente tenhas observado.",
-    "origin": "Prática Sapientia — reconhecimento positivo",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "O reconhecimento é mais credível quando descreve algo real, em vez de distribuir elogios automáticos."
+    "likes": 0
   },
   {
     "id": 2000114,
-    "title": "Discorda sem transformar a conversa num combate",
+    "title": [
+      "Discordar não é uma prova de deslealdade",
+      "Discordância",
+      "Em alguns grupos, a discordância é interpretada como ataque à relação ou à autoridade. Isso empobrece as decisões: as pessoas passam a medir as palavras para proteger a pertença, não para examinar as ideias. Uma relação que só suporta concordância tem pouca margem para a verdade.",
+      "Que relação te faz sentir que discordar pode pôr em risco a tua pertença?",
+      "Identifica uma divergência que ficou por expressar e avalia se o silêncio protege a relação ou apenas evita desconforto.",
+      "Uma relação segura não exige que as pessoas pensem da mesma maneira.",
+      "Numa equipa, ninguém questiona a chefia porque a discordância é tratada como falta de compromisso."
+    ],
     "theme": "Comunidade",
-    "angle": "Hábitos e desenvolvimento",
-    "post": "É possível discordar de uma ideia sem diminuir quem a expressa. Explicar o ponto de divergência e reconhecer o que faz sentido na posição do outro mantém o diálogo aberto.",
-    "example": "Numa conversa sobre um filme, podes dizer «Percebo porque gostaste do ritmo; para mim, a história perdeu força a meio».",
-    "question": "Quando discordo, procuro compreender ou tento apenas vencer a discussão?",
-    "action": "Experimenta começar uma discordância por aquilo que compreendeste na posição da outra pessoa e depois explica o teu ponto.",
-    "origin": "Prática Sapientia — diálogo construtivo",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Discordar de uma ideia não exige atacar a pessoa que a apresentou."
+    "likes": 0
   },
   {
     "id": 2000115,
-    "title": "Pede esclarecimentos antes de tirares conclusões",
+    "title": [
+      "Uma interpretação pode transformar-se numa acusação",
+      "Ambiguidade e julgamento",
+      "Uma frase ambígua deixa espaço para várias interpretações. Quando escolhemos a mais hostil sem verificar, reagimos não ao que foi dito, mas à história que construímos sobre a intenção do outro. Perguntar pode esclarecer; também pode revelar que estávamos demasiado certos da nossa leitura.",
+      "Que intenção atribuída a alguém estás a tratar como facto?",
+      "Separa a frase que ouviste da interpretação que fizeste antes de responder.",
+      "A interpretação não é prova da intenção.",
+      "Uma mensagem curta é tomada como desprezo, embora a pessoa estivesse apenas com pressa."
+    ],
     "theme": "Comunidade",
-    "angle": "Hábitos e desenvolvimento",
-    "post": "Uma frase ambígua pode ter várias interpretações. Perguntar o que alguém quis dizer evita conflitos desnecessários e demonstra que não estás a assumir intenções sem confirmação.",
-    "example": "Se uma mensagem parecer brusca, pergunta «Quando dizes que isto tem de mudar, estás a referir-te ao prazo ou à forma como foi feito?».",
-    "question": "Quantas vezes respondo à interpretação que fiz em vez de confirmar o que foi realmente dito?",
-    "action": "Antes de reagires a uma frase que te incomodou, faz uma pergunta neutra para confirmar o significado.",
-    "origin": "Prática Sapientia — comunicação clara",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Confirmar o significado de uma frase é mais justo do que reagir a uma intenção que imaginámos."
+    "likes": 0
   },
   {
     "id": 2000116,
-    "title": "Cumpre pequenas promessas",
+    "title": [
+      "As pequenas promessas revelam o peso que damos ao tempo alheio",
+      "Confiança e compromisso",
+      "Uma promessa pequena pode parecer irrelevante para quem a faz e importante para quem depende dela. Quando os compromissos falham repetidamente, o problema deixa de ser o atraso isolado e passa a ser a falta de consideração pelas expectativas criadas.",
+      "Que compromisso pequeno estás a tratar como insignificante porque o custo da falha recai sobre outra pessoa?",
+      "Revê um compromisso pendente e comunica honestamente se o vais cumprir ou renegociar.",
+      "A dimensão de uma promessa não mede o impacto que a sua quebra pode ter.",
+      "Uma pessoa atrasa repetidamente o envio de informação que bloqueia o trabalho de toda a equipa."
+    ],
     "theme": "Comunidade",
-    "angle": "Hábitos e desenvolvimento",
-    "post": "A confiança constrói-se também através de compromissos modestos cumpridos de forma consistente. Se não consegues fazer algo, avisar atempadamente é mais respeitador do que deixar a outra pessoa à espera.",
-    "example": "Se disseres que vais enviar um documento ao fim do dia, envia-o ou comunica antes do prazo que precisas de mais tempo.",
-    "question": "As pessoas podem confiar no que digo, mesmo quando o compromisso parece pequeno?",
-    "action": "Escolhe uma promessa simples que tenhas feito e cumpre-a hoje; se não for possível, comunica claramente a alteração.",
-    "origin": "Prática Sapientia — fiabilidade",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A confiança quotidiana depende de promessas proporcionais àquilo que realmente conseguimos cumprir."
+    "likes": 0
   },
   {
     "id": 2000117,
-    "title": "Faz uma pergunta antes de oferecer um conselho",
+    "title": [
+      "Nem todo o problema pede um conselho",
+      "Escuta e autonomia",
+      "Dar conselhos pode aliviar a nossa impotência perante o problema de alguém, mas pode também deslocar a conversa para a solução que nós preferimos. A pessoa que fala pode precisar de companhia, reconhecimento ou tempo para pensar — não de mais uma instrução.",
+      "Estás a aconselhar para ajudar a pessoa ou para deixares de sentir desconforto perante o problema?",
+      "Antes de responder, procura perceber se a pessoa pediu conselho ou apenas partilhou o que está a viver.",
+      "A necessidade de resolver nem sempre é a necessidade de quem fala.",
+      "Um amigo relata uma decisão difícil e recebe ordens sobre o que deve fazer antes de conseguir explicar os seus motivos."
+    ],
     "theme": "Comunidade",
-    "angle": "Hábitos e desenvolvimento",
-    "post": "Quando alguém partilha um problema, pode querer ser ouvido, não receber imediatamente uma solução. Perguntar que tipo de ajuda procura evita transformar apoio numa tentativa de controlar a situação.",
-    "example": "Um amigo conta que teve um dia difícil. Podes perguntar «Queres que pensemos numa solução ou preferes só desabafar um pouco?».",
-    "question": "Dou conselhos porque a pessoa precisa deles ou porque me custa vê-la desconfortável?",
-    "action": "Antes de aconselhares alguém, pergunta que tipo de apoio seria mais útil naquele momento.",
-    "origin": "Prática Sapientia — empatia prática",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Antes de oferecer uma solução, percebe se a pessoa procura conselho, companhia ou ajuda prática."
+    "likes": 0
   },
   {
     "id": 2000118,
-    "title": "Treina a atenção aos pequenos sinais de inclusão",
+    "title": [
+      "A inclusão não se faz à custa de expor alguém",
+      "Inclusão e dignidade",
+      "Convidar alguém a participar pode abrir uma porta, mas destacar a pessoa como caso especial pode aumentar o desconforto. A inclusão real não transforma ninguém num projecto do grupo; cria condições para que possa escolher como participar.",
+      "Estás a abrir espaço para alguém ou a colocá-lo sob os olhares do grupo?",
+      "Pensa numa forma de participação que não obrigue a pessoa a explicar a sua diferença nem a falar antes de estar preparada.",
+      "Incluir não é colocar alguém no centro; é permitir que encontre o seu lugar.",
+      "Numa reunião, alguém anuncia que um colega tímido deve falar para todos o conhecerem, expondo-o contra a vontade."
+    ],
     "theme": "Comunidade",
-    "angle": "Hábitos e desenvolvimento",
-    "post": "Em grupos, há pessoas que falam pouco, chegam mais tarde ou não conhecem os restantes participantes. Um gesto simples de inclusão pode tornar a conversa mais acessível sem colocar ninguém sob pressão.",
-    "example": "Numa pausa de equipa, podes apresentar duas pessoas que ainda não se conhecem ou fazer uma pergunta que permita a alguém entrar no tema.",
-    "question": "Quem está presente mas ainda não encontrou espaço para participar?",
-    "action": "Num encontro de grupo, cria uma oportunidade natural para incluir alguém sem o expor ou obrigar a falar.",
-    "origin": "Prática Sapientia — inclusão quotidiana",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A inclusão acontece quando alguém encontra uma forma real de participar, não apenas quando recebe um convite."
+    "likes": 0
   },
   {
     "id": 2000119,
-    "title": "Aprende a dizer não sem inventar desculpas",
+    "title": [
+      "Dizer não também revela como vemos os limites dos outros",
+      "Limites e reciprocidade",
+      "Um não claro pode ser mais respeitador do que um sim dado por culpa e depois incumprido. Mas a forma como recebemos o não dos outros também revela se reconhecemos a sua autonomia ou se tratamos a disponibilidade como obrigação.",
+      "Aceitas o não dos outros com a mesma facilidade com que esperas que aceitem o teu?",
+      "Recorda uma recusa que recebeste e verifica se respeitaste a decisão sem exigir justificações adicionais.",
+      "Os limites só são recíprocos quando respeitamos também os dos outros.",
+      "Um amigo aceita a própria indisponibilidade, mas insiste e se zanga quando outra pessoa recusa um pedido."
+    ],
     "theme": "Comunidade",
-    "angle": "Limites e assertividade",
-    "post": "Aceitar tudo pode parecer simpático no momento, mas cria compromissos que talvez não consigas cumprir. Um não claro, respeitador e atempado protege o teu tempo e permite que os outros façam planos realistas.",
-    "question": "Em que situação aceitaste algo quando já sabias que não tinhas disponibilidade?",
-    "action": "Experimenta: «Obrigado por te lembrares de mim, mas não consigo assumir isso agora».",
-    "origin": "Prática Sapientia — Limites e assertividade",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Um não honesto permite que os outros decidam com informação real; um sim impossível apenas adia a desilusão.",
-    "example": "Pedem-te para participar num projecto extra. Explicas que não tens disponibilidade sem inventar uma justificação elaborada."
+    "likes": 0
   },
   {
     "id": 2000120,
-    "title": "Critica a ideia sem diminuir a pessoa",
+    "title": [
+      "Uma crítica pode discutir a ideia e esconder um ataque pessoal",
+      "Crítica e dignidade",
+      "É possível usar palavras aparentemente técnicas para diminuir quem apresentou uma ideia. A crítica deixa de examinar o argumento quando se concentra na competência, no estatuto ou na personalidade de quem fala. A exigência intelectual não precisa de humilhação.",
+      "A tua crítica seria a mesma se a ideia tivesse sido apresentada por alguém que admiras?",
+      "Revê uma crítica recente e identifica se apontaste evidências e consequências ou se fizeste juízos sobre a pessoa.",
+      "A qualidade de uma ideia não depende do estatuto de quem a apresenta.",
+      "Uma proposta é rejeitada como ingénua até ser repetida por alguém com mais autoridade."
+    ],
     "theme": "Comunidade",
-    "angle": "Conflito e respeito",
-    "post": "Uma discordância pode ser firme sem se tornar pessoal. Quando atacas a pessoa, a conversa passa a ser sobre defesa e estatuto; quando explicas o problema da ideia, manténs espaço para a colaboração.",
-    "question": "Quando discordas, falas do argumento ou acabas por avaliar quem o apresentou?",
-    "action": "Troca «isso é absurdo» por «não vejo como essa conclusão decorre destes dados; podemos rever esta parte?».",
-    "origin": "Prática Sapientia — Conflito e respeito",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Uma crítica pode ser firme e exigente sem transformar a pessoa no problema.",
-    "example": "Numa reunião, questionas a estimativa apresentada e mostras o pressuposto que te parece pouco sustentado, sem ridicularizar o colega."
+    "likes": 0
   },
   {
     "id": 2000121,
-    "title": "Confirma se foste compreendido",
+    "title": [
+      "Ser compreendido não é o mesmo que ter sido ouvido",
+      "Comunicação e poder",
+      "Uma pessoa pode ouvir as palavras e continuar sem compreender o que está em causa. Mas pedir ao outro que repita a mensagem também pode transferir-lhe toda a responsabilidade por uma comunicação confusa. Compreender exige esforço dos dois lados e atenção ao contexto.",
+      "Que parte da mensagem estás a a assumir que foi compreendida sem verificar?",
+      "Numa conversa importante, confirma o entendimento do ponto essencial sem transformar a verificação num teste à outra pessoa.",
+      "Comunicar é construir entendimento, não apenas emitir palavras.",
+      "Uma equipa executa uma instrução de forma diferente porque cada membro interpretou de modo distinto o que ficou combinado."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação clara",
-    "post": "Explicar uma coisa não garante que a outra pessoa a tenha entendido como pretendias. Uma confirmação breve permite detectar ambiguidades antes de se transformarem em erros ou frustrações.",
-    "question": "Costumas verificar o entendimento ou assumes que a mensagem ficou clara?",
-    "action": "No fim de uma explicação importante, pergunta: «Faz sentido? O que ficou combinado do teu lado?».",
-    "origin": "Prática Sapientia — Comunicação clara",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Comunicar exige verificar o entendimento, não apenas transmitir uma mensagem.",
-    "example": "Depois de distribuir tarefas, pedes a cada pessoa que resuma o próximo passo e o prazo."
+    "likes": 0
   },
   {
     "id": 2000122,
-    "title": "Escuta também o que não está a ser dito",
+    "title": [
+      "O silêncio dos outros não é uma janela transparente",
+      "Escuta e interpretação",
+      "Hesitações, expressões e silêncios podem indicar desconforto, mas não revelam automaticamente o que alguém sente. Interpretá-los como prova pode substituir a voz da pessoa pela nossa suposição. A atenção é útil quando nos leva a perguntar, não quando nos autoriza a concluir.",
+      "Que sentimento atribuíste a alguém sem lhe dares oportunidade de o nomear?",
+      "Quando notares uma mudança, descreve o que observaste e pergunta se a pessoa quer falar, sem sugerir a resposta.",
+      "Observar não é saber o que o outro sente.",
+      "Um colega fica calado numa reunião e os restantes concluem que está zangado, sem lhe perguntarem."
+    ],
     "theme": "Comunidade",
-    "angle": "Empatia",
-    "post": "As palavras são apenas uma parte da comunicação. Hesitações, mudanças de tom e silêncio podem indicar que há algo por esclarecer, embora não provem por si só o que a pessoa sente. A curiosidade respeitosa é melhor do que adivinhar.",
-    "question": "Já interpretaste o silêncio de alguém sem lhe dares oportunidade de explicar?",
-    "action": "Se notares hesitação, pergunta com cuidado: «Queres acrescentar alguma coisa ou preferes pensar mais um pouco?».",
-    "origin": "Prática Sapientia — Empatia",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Os sinais podem convidar a perguntar, mas não autorizam a presumir o que alguém sente.",
-    "example": "Numa conversa de equipa, alguém fica calado após uma decisão. Perguntas em privado se tem alguma preocupação que ainda não partilhou."
+    "likes": 0
   },
   {
     "id": 2000123,
-    "title": "Pede ajuda antes de chegares ao limite",
+    "title": [
+      "Pedir ajuda não diminui a responsabilidade",
+      "Cooperação e confiança",
+      "Tentar resolver tudo sozinho pode parecer sinal de competência, mas também pode atrasar uma solução e transferir custos para quem depende do resultado. Pedir ajuda a tempo não elimina a responsabilidade: reconhece os limites da nossa capacidade e torna o problema partilhável.",
+      "A tua insistência em resolver sozinho está a proteger a tua autonomia ou a atrasar quem depende de ti?",
+      "Identifica uma dificuldade em que a colaboração possa evitar que outras pessoas suportem as consequências do atraso.",
+      "A autonomia não exige isolamento.",
+      "Um responsável esconde que está bloqueado num projecto e a equipa descobre tarde que o prazo está comprometido."
+    ],
     "theme": "Comunidade",
-    "angle": "Cooperação e confiança",
-    "post": "Pedir ajuda não apaga a responsabilidade; pode ser a forma mais responsável de evitar que um problema cresça. Um pedido específico facilita a resposta e mostra exactamente onde precisas de apoio.",
-    "question": "Que tarefa estás a tentar resolver sozinho há demasiado tempo?",
-    "action": "Identifica uma dificuldade e faz um pedido concreto: «Podes rever estes dois pontos comigo durante dez minutos?».",
-    "origin": "Prática Sapientia — Cooperação e confiança",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Pedir ajuda antes do limite pode evitar que uma dificuldade se transforme num problema maior.",
-    "example": "Estás bloqueado num relatório e pedes a um colega que valide a estrutura antes de continuares a investir horas na direcção errada."
+    "likes": 0
   },
   {
     "id": 2000124,
-    "title": "Dá feedback com um exemplo concreto",
+    "title": [
+      "O feedback também revela a relação de poder",
+      "Feedback e responsabilidade",
+      "O feedback pode ajudar a corrigir um problema, mas a sua qualidade depende também de quem o dá, de quem o recebe e das consequências de discordar. Uma observação concreta não é automaticamente justa se a pessoa não puder responder ou se os critérios forem inconsistentes.",
+      "Quem pode dar feedback nesta relação e quem tem liberdade para contestá-lo?",
+      "Antes de avaliar alguém, explicita os critérios e cria espaço para a pessoa apresentar contexto e discordar.",
+      "Feedback sem possibilidade de resposta pode tornar-se apenas imposição.",
+      "Um responsável avalia um colaborador por um atraso sem considerar alterações de prioridade que ele próprio decidiu."
+    ],
     "theme": "Comunidade",
-    "angle": "Comunicação e confiança",
-    "post": "O feedback é mais útil quando descreve um comportamento observável e o seu efeito. Rótulos como «és desorganizado» provocam defesa; exemplos específicos permitem perceber o que pode mudar.",
-    "question": "Quando dás feedback, consegues indicar uma situação concreta?",
-    "action": "Usa esta estrutura: «Quando aconteceu X, teve o efeito Y. Da próxima vez, seria útil Z».",
-    "origin": "Prática Sapientia — Comunicação e confiança",
+    "origin": "Prática Sapientia — undefined",
     "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "O feedback torna-se accionável quando descreve algo que aconteceu e o que pode mudar.",
-    "example": "Em vez de dizeres «nunca comunicas», explicas que a alteração do horário não foi partilhada e dificultou a preparação da equipa."
+    "likes": 0
   },
   {
     "id": 2000125,
