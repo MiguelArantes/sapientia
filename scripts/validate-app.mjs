@@ -53,9 +53,11 @@ if (!existsSync(migrationPath)) errors.push("Falta content/id-migrations.json.")
 else {
   const migrations = JSON.parse(readFileSync(migrationPath, "utf8"));
   const validIds = new Set(all.map(item => item.id));
+  const legacyIds = new Set(Object.keys(migrations));
   for (const [oldId, newId] of Object.entries(migrations)) {
     if (!/^\d+$/.test(oldId)) errors.push(`ID antigo inválido no mapa de migração: ${oldId}`);
     if (!Number.isInteger(newId) || !validIds.has(newId)) errors.push(`Migração ${oldId} aponta para um ID inexistente: ${newId}`);
+    if (legacyIds.has(String(newId))) errors.push(`Migração não idempotente: o novo ID ${newId} também é uma chave antiga.`);
   }
 }
 if (!html.includes(`>${all.length}<`)) errors.push(`index.html: contador apresentado não corresponde ao total de ${all.length} reflexões.`);
