@@ -1938,12 +1938,10 @@
     "angle": "Relações",
     "post": "Um desacordo pode mostrar que duas pessoas valorizam coisas diferentes, não necessariamente que uma delas está contra a outra.",
     "question": "Que necessidade diferente pode estar por trás do desacordo que estás a interpretar como oposição?",
-    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Um desacordo pode mostrar que duas pessoas valorizam coisas diferentes, não necessariamente que uma delas está contra a outra.",
-    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
+    "takeaway": "Um desacordo pode mostrar que duas pessoas valorizam coisas diferentes, não necessariamente que uma delas está contra a outra."
   },
   {
     "id": 3000140,
@@ -2017,7 +2015,7 @@
   },
   {
     "id": 3000145,
-    "title": "O silêncio pode proteger ou adiar",
+    "title": "O silêncio pode ser pausa ou fuga",
     "theme": "Resiliência",
     "angle": "Relações",
     "post": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade. Nem sempre tens de falar imediatamente, mas podes explicar quando voltarás ao assunto.",
@@ -2036,12 +2034,10 @@
     "angle": "Autonomia",
     "post": "Saber quando procurar orientação é uma competência: permite reconhecer limites e decidir com mais informação sem entregar a responsabilidade final.",
     "question": "Que orientação te falta para decidires com mais clareza sem abdicares da responsabilidade final?",
-    "action": "Pede a orientação de que precisas e explicita qual decisão continua a ser tua.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Saber quando procurar orientação é uma competência: permite reconhecer limites e decidir com mais informação sem entregar a responsabilidade final.",
-    "example": "Pedes a um colega que reveja o teu plano, mas manténs contigo a decisão final."
+    "takeaway": "Saber quando procurar orientação é uma competência: permite reconhecer limites e decidir com mais informação sem entregar a responsabilidade final."
   },
   {
     "id": 3000147,
@@ -2064,12 +2060,10 @@
     "angle": "Reparação",
     "post": "Quando alguém te diz que foi magoado, a vontade de explicar a tua intenção pode surgir antes de ouvires o impacto. Intenção e consequência não são iguais.",
     "question": "Consegues ouvir o impacto das tuas palavras antes de explicares aquilo que pretendias dizer?",
-    "action": "Reconhece o impacto antes de explicares a intenção e pergunta o que pode ser reparado.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quando alguém te diz que foi magoado, a vontade de explicar a tua intenção pode surgir antes de ouvires o impacto.",
-    "example": "Reconheces que uma piada magoou alguém e escutas o impacto antes de explicares a intenção."
+    "takeaway": "Quando alguém te diz que foi magoado, a vontade de explicar a tua intenção pode surgir antes de ouvires o impacto."
   },
   {
     "id": 3000149,
@@ -2176,12 +2170,10 @@
     "angle": "Decisão",
     "post": "Evitar uma decisão difícil pode parecer uma forma de proteger todos, mas a indefinição também tem consequências. Ser cuidadoso é considerar quem será afectado e agir com clareza.",
     "question": "Quem será afectado pela decisão que estás a adiar, e o que lhes deves comunicar com clareza?",
-    "action": "Identifica a informação essencial em falta e define quando vais decidir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Evitar uma decisão difícil pode parecer uma forma de proteger todos, mas a indefinição também tem consequências.",
-    "example": "Antes de aceitares uma proposta, esclareces as condições que ainda não conheces."
+    "takeaway": "Evitar uma decisão difícil pode parecer uma forma de proteger todos, mas a indefinição também tem consequências."
   },
   {
     "id": 3000157,
@@ -2204,12 +2196,10 @@
     "angle": "Relações",
     "post": "Uma ligação em que só uma pessoa escuta, cede e repara pode tornar-se insustentável. A reciprocidade vê-se na disponibilidade ao longo do tempo.",
     "question": "Que relação se tornou desequilibrada porque a disponibilidade e o esforço deixaram de ser recíprocos?",
-    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma ligação em que só uma pessoa escuta, cede e repara pode tornar-se insustentável.",
-    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
+    "takeaway": "Uma ligação em que só uma pessoa escuta, cede e repara pode tornar-se insustentável."
   },
   {
     "id": 3000159,
@@ -2218,12 +2208,10 @@
     "angle": "Aprendizagem",
     "post": "Fingir certeza fecha a porta à aprendizagem e pode levar outros a confiar em informação errada. A credibilidade cresce quando distingues conhecimento de hipótese.",
     "question": "Em que assunto seria mais honesto dizer «não sei» do que apresentar uma certeza que não tens?",
-    "action": "Escolhe uma observação concreta da experiência e testa uma alteração na próxima tentativa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Fingir certeza fecha a porta à aprendizagem e pode levar outros a confiar em informação errada.",
-    "example": "Depois de receberes feedback, escolhes uma observação verificável para testar na próxima versão do trabalho."
+    "takeaway": "Fingir certeza fecha a porta à aprendizagem e pode levar outros a confiar em informação errada."
   },
   {
     "id": 3000160,
@@ -2232,12 +2220,10 @@
     "angle": "Constância",
     "post": "Continuar só porque já investiste muito pode transformar dedicação em aprisionamento. Parar, avaliar e redireccionar pode ser a forma mais fiel de continuar a cuidar do que importa.",
     "question": "Que investimento passado te está a impedir de reconhecer que chegou o momento de parar ou mudar de direcção?",
-    "action": "Define uma versão mínima do compromisso que consigas cumprir num dia difícil.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Continuar só porque já investiste muito pode transformar dedicação em aprisionamento.",
-    "example": "Depois de interromperes o estudo durante alguns dias, regressas com uma sessão curta em vez de desistires do plano."
+    "takeaway": "Continuar só porque já investiste muito pode transformar dedicação em aprisionamento."
   },
   {
     "id": 3000161,
@@ -2246,12 +2232,10 @@
     "angle": "Identidade",
     "post": "Um resultado pode mostrar a qualidade de uma decisão num momento, mas não consegue resumir toda a tua história. Quando fazes da conquista a tua identidade, cada falha ameaça o teu valor inteiro.",
     "question": "Que resultado recente estás a usar para avaliar toda a tua identidade, quando ele apenas descreve uma situação?",
-    "action": "Separa o resultado da tua avaliação global sobre ti e identifica o que o episódio realmente informa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Um resultado pode mostrar a qualidade de uma decisão num momento, mas não consegue resumir toda a tua história.",
-    "example": "Uma candidatura é recusada e revês a preparação sem transformar a resposta numa sentença sobre o teu valor."
+    "takeaway": "Um resultado pode mostrar a qualidade de uma decisão num momento, mas não consegue resumir toda a tua história."
   },
   {
     "id": 3000162,
@@ -2330,12 +2314,10 @@
     "angle": "Limites",
     "post": "Podes explicar o impacto de um comportamento e definir limites. Não podes garantir que a outra pessoa queira mudar. Aceitar esta fronteira impede que a tua vida fique suspensa.",
     "question": "Que mudança continuas a tentar provocar noutra pessoa, apesar de não poderes decidir por ela?",
-    "action": "Comunica o que consegues assumir e o que terá de ficar de fora, sem te justificares em excesso.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Podes explicar o impacto de um comportamento e definir limites.",
-    "example": "Um colega pede-te que assumas mais uma tarefa quando já tens compromissos acordados; explicas o que consegues fazer sem comprometer o resto."
+    "takeaway": "Podes explicar o impacto de um comportamento e definir limites."
   },
   {
     "id": 3000168,
@@ -2344,12 +2326,10 @@
     "angle": "Presença",
     "post": "Tentar obrigar a mente a ficar tranquila pode aumentar a frustração. A presença não exige ausência de ruído; exige notar onde está a atenção e regressar ao que estás a fazer.",
     "question": "Quando tentas esvaziar a mente à força, que acontece à tua atenção e ao teu desconforto?",
-    "action": "Escolhe um momento diário para dar atenção inteira a uma pessoa ou actividade.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Tentar obrigar a mente a ficar tranquila pode aumentar a frustração.",
-    "example": "Durante uma refeição, pousas o telemóvel e escutas a pessoa que está contigo."
+    "takeaway": "Tentar obrigar a mente a ficar tranquila pode aumentar a frustração."
   },
   {
     "id": 3000169,
@@ -2358,12 +2338,10 @@
     "angle": "Reparação",
     "post": "Nem todo o dano pode ser desfeito. Ainda assim, reconhecer, compensar quando possível e mudar o comportamento continua a ter valor, mesmo sem a recompensa do perdão.",
     "question": "Que reparação continua a ser possível mesmo que a relação não volte a ser como era?",
-    "action": "Reconhece o impacto antes de explicares a intenção e pergunta o que pode ser reparado.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Nem todo o dano pode ser desfeito.",
-    "example": "Reconheces que uma piada magoou alguém e escutas o impacto antes de explicares a intenção."
+    "takeaway": "Nem todo o dano pode ser desfeito."
   },
   {
     "id": 3000170,
@@ -2442,12 +2420,10 @@
     "angle": "Autoconhecimento",
     "post": "Reconhecer o que queres pode obrigar-te a alterar acordos ou desapontar expectativas. A honestidade interior impede que continues a construir escolhas sobre uma resposta que não é verdadeira.",
     "question": "Que desejo teu tens dificuldade em admitir porque sabes que poderá obrigar-te a rever um acordo?",
-    "action": "Nomeia a tua participação no problema sem acrescentar uma justificação automática.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Reconhecer o que queres pode obrigar-te a alterar acordos ou desapontar expectativas.",
-    "example": "Reconheces que evitaste uma conversa por receio e marcas um momento concreto para a iniciar."
+    "takeaway": "Reconhecer o que queres pode obrigar-te a alterar acordos ou desapontar expectativas."
   },
   {
     "id": 3000176,
@@ -2470,26 +2446,10 @@
     "angle": "Adaptação",
     "post": "Há contextos que tornam mais difícil manter escolhas importantes. Por vezes, a solução não está em exigir mais força de vontade, mas em alterar o ambiente.",
     "question": "Que condição do teu ambiente torna uma escolha mais difícil do que precisaria de ser?",
-    "action": "Altera uma condição do ambiente ou do método antes de te exigires simplesmente mais esforço.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Há contextos que tornam mais difícil manter escolhas importantes.",
-    "example": "Um curso parece impossível em sessões longas, por isso organizas o estudo em blocos menores."
-  },
-  {
-    "id": 3000178,
-    "title": "Quando a urgência ocupa o lugar do essencial",
-    "theme": "Resiliência",
-    "angle": "Prioridades",
-    "post": "O que faz mais ruído tende a ocupar o teu dia, mas nem sempre é o que merece mais cuidado. Se respondes apenas ao que chega primeiro, podes deixar para trás o que importa.",
-    "question": "Que tarefa importante está a ser adiada porque as urgências dos outros ocupam todo o teu tempo?",
-    "action": "Reserva tempo para uma prioridade importante antes de ela se tornar urgente.",
-    "origin": "Prática Sapientia — Resiliência",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "O que faz mais ruído tende a ocupar o teu dia, mas nem sempre é o que merece mais cuidado.",
-    "example": "Reservas tempo para uma tarefa preventiva antes de ela se transformar numa urgência."
+    "takeaway": "Há contextos que tornam mais difícil manter escolhas importantes."
   },
   {
     "id": 3000179,
@@ -2498,12 +2458,10 @@
     "angle": "Relações",
     "post": "A confiança não regressa apenas porque alguém decidiu que quer recomeçar. É construída através de comportamentos repetidos, previsíveis e coerentes.",
     "question": "Que comportamentos concretos poderiam começar a reconstruir a confiança depois de ela ter sido quebrada?",
-    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A confiança não regressa apenas porque alguém decidiu que quer recomeçar.",
-    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
+    "takeaway": "A confiança não regressa apenas porque alguém decidiu que quer recomeçar."
   },
   {
     "id": 3000180,
@@ -2512,12 +2470,10 @@
     "angle": "Luto",
     "post": "Sentir alegria depois de uma perda pode provocar culpa, como se continuar a viver fosse esquecer quem partiu. Mas a saudade e a alegria podem coexistir.",
     "question": "Consegues permitir-te sentir alegria sem interpretar esse momento como uma traição àquilo ou a quem perdeste?",
-    "action": "Dá espaço à emoção sem te obrigares a encontrar já uma explicação ou uma lição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Sentir alegria depois de uma perda pode provocar culpa, como se continuar a viver fosse esquecer quem partiu.",
-    "example": "Recordas uma pessoa importante numa data especial e permites que a saudade exista sem te obrigares a parecer forte."
+    "takeaway": "Sentir alegria depois de uma perda pode provocar culpa, como se continuar a viver fosse esquecer quem partiu."
   },
   {
     "id": 3000181,
@@ -2526,12 +2482,10 @@
     "angle": "Limites",
     "post": "Ceder pode ser uma escolha generosa. Mas se cedes por medo de desagradar, podes acumular ressentimento e perder clareza sobre o que realmente aceitas.",
     "question": "Quando cedes, estás a escolher livremente ou a tentar evitar a desaprovação de alguém?",
-    "action": "Comunica o que consegues assumir e o que terá de ficar de fora, sem te justificares em excesso.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Ceder pode ser uma escolha generosa.",
-    "example": "Um colega pede-te que assumas mais uma tarefa quando já tens compromissos acordados; explicas o que consegues fazer sem comprometer o resto."
+    "takeaway": "Ceder pode ser uma escolha generosa."
   },
   {
     "id": 3000182,
@@ -2568,12 +2522,10 @@
     "angle": "Equilíbrio",
     "post": "A serenidade não exige ausência de desconforto; pode consistir em agir com respeito apesar dele. Nem sempre vais sentir-te pronto para fazer o que consideras necessário.",
     "question": "Que decisão necessária estás a adiar por esperares sentir-te completamente tranquilo?",
-    "action": "Escolhe uma resposta que respeite a importância do assunto e os teus limites de energia.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A serenidade não exige ausência de desconforto; pode consistir em agir com respeito apesar dele.",
-    "example": "Abordas um problema importante depois de te preparares, sem fingir que ele não te afectou."
+    "takeaway": "A serenidade não exige ausência de desconforto; pode consistir em agir com respeito apesar dele."
   },
   {
     "id": 3000185,
@@ -2582,12 +2534,10 @@
     "angle": "Sentido",
     "post": "O desenvolvimento pessoal perde sentido quando transforma cada momento numa avaliação de desempenho. A vida também inclui contemplar, brincar, criar e estar com os outros.",
     "question": "Que actividade ou relação merece espaço na tua vida sem ter de justificar a sua utilidade ou produtividade?",
-    "action": "Compara o objectivo com os valores que queres proteger e considera também o custo de o alcançar.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "O desenvolvimento pessoal perde sentido quando transforma cada momento numa avaliação de desempenho.",
-    "example": "Uma promoção parece desejável, mas ponderas se o custo no tempo familiar corresponde ao que realmente valorizas."
+    "takeaway": "O desenvolvimento pessoal perde sentido quando transforma cada momento numa avaliação de desempenho."
   },
   {
     "id": 3000186,
@@ -2610,12 +2560,10 @@
     "angle": "Reparação",
     "post": "A reparação começa por nomear o dano sem o diminuir. Um pedido de desculpa não resolve tudo, mas pode abrir espaço para uma resposta mais honesta.",
     "question": "Que impacto de uma atitude tua ainda não escutaste porque estás concentrado em explicar a tua intenção?",
-    "action": "Reconhece o impacto antes de explicares a intenção e pergunta o que pode ser reparado.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A reparação começa por nomear o dano sem o diminuir.",
-    "example": "Reconheces que uma piada magoou alguém e escutas o impacto antes de explicares a intenção."
+    "takeaway": "A reparação começa por nomear o dano sem o diminuir."
   },
   {
     "id": 3000188,
@@ -2624,12 +2572,10 @@
     "angle": "Autonomia",
     "post": "Escolher livremente inclui aceitar consequências e rever decisões quando afectam outras pessoas. A liberdade não é transferir sistematicamente o custo para os outros.",
     "question": "Que responsabilidade estás a transferir para os outros quando não assumes as consequências das tuas escolhas?",
-    "action": "Pede a orientação de que precisas e explicita qual decisão continua a ser tua.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Escolher livremente inclui aceitar consequências e rever decisões quando afectam outras pessoas.",
-    "example": "Pedes a um colega que reveja o teu plano, mas manténs contigo a decisão final."
+    "takeaway": "Escolher livremente inclui aceitar consequências e rever decisões quando afectam outras pessoas."
   },
   {
     "id": 3000189,
@@ -2652,12 +2598,10 @@
     "angle": "Limites",
     "post": "Estar disponível permanentemente não é prova de amor nem de competência. Se nunca podes dizer que não, os teus compromissos deixam de ser escolhas.",
     "question": "Que compromisso precisas de recusar para não falhares com aquilo que já assumiste?",
-    "action": "Comunica o que consegues assumir e o que terá de ficar de fora, sem te justificares em excesso.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Estar disponível permanentemente não é prova de amor nem de competência.",
-    "example": "Um colega pede-te que assumas mais uma tarefa quando já tens compromissos acordados; explicas o que consegues fazer sem comprometer o resto."
+    "takeaway": "Estar disponível permanentemente não é prova de amor nem de competência."
   },
   {
     "id": 3000191,
@@ -2666,12 +2610,10 @@
     "angle": "Aprendizagem",
     "post": "Se interpretas a diferença entre o que imaginas e o que consegues fazer como incapacidade, abandonas antes de aprender. Ser principiante é uma fase, não uma identidade.",
     "question": "Que erro de principiante estás a interpretar como prova de incapacidade, em vez de parte do processo de aprender?",
-    "action": "Escolhe uma observação concreta da experiência e testa uma alteração na próxima tentativa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Se interpretas a diferença entre o que imaginas e o que consegues fazer como incapacidade, abandonas antes de aprender.",
-    "example": "Depois de receberes feedback, escolhes uma observação verificável para testar na próxima versão do trabalho."
+    "takeaway": "Se interpretas a diferença entre o que imaginas e o que consegues fazer como incapacidade, abandonas antes de aprender."
   },
   {
     "id": 3000192,
@@ -2694,12 +2636,10 @@
     "angle": "Mudança",
     "post": "Uma decisão intensa pode dar a sensação de transformação, mas a mudança torna-se real quando encontra lugar nos dias comuns.",
     "question": "Que mudança pequena consegues manter nos dias comuns, quando já passou o entusiasmo inicial?",
-    "action": "Identifica o princípio que queres preservar e revê o método à luz da informação nova.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma decisão intensa pode dar a sensação de transformação, mas a mudança torna-se real quando encontra lugar nos dias comuns.",
-    "example": "Um plano deixa de funcionar depois de uma mudança de contexto; alteras o método sem abandonar o objectivo."
+    "takeaway": "Uma decisão intensa pode dar a sensação de transformação, mas a mudança torna-se real quando encontra lugar nos dias comuns."
   },
   {
     "id": 3000194,
@@ -2708,12 +2648,10 @@
     "angle": "Incerteza",
     "post": "Uma oportunidade que não aconteceu pode levar-te a procurar um significado escondido. Mas nem tudo é mensagem ou avaliação do teu valor.",
     "question": "Que significado estás a atribuir a uma oportunidade perdida sem teres evidência para essa interpretação?",
-    "action": "Distingue o que podes influenciar do que depende de terceiros e prepara apenas o próximo passo.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma oportunidade que não aconteceu pode levar-te a procurar um significado escondido.",
-    "example": "Preparas uma entrevista e aceitas que a decisão final depende também de outras pessoas."
+    "takeaway": "Uma oportunidade que não aconteceu pode levar-te a procurar um significado escondido."
   },
   {
     "id": 3000195,
@@ -2722,12 +2660,10 @@
     "angle": "Identidade",
     "post": "Tentar agradar a todos pode levar-te a abandonar convicções e limites. A aprovação não deve ser o único critério para escolheres como agir.",
     "question": "Que escolha tua mudaria se deixasses de procurar aprovação de todas as pessoas envolvidas?",
-    "action": "Separa o resultado da tua avaliação global sobre ti e identifica o que o episódio realmente informa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Tentar agradar a todos pode levar-te a abandonar convicções e limites.",
-    "example": "Uma candidatura é recusada e revês a preparação sem transformar a resposta numa sentença sobre o teu valor."
+    "takeaway": "Tentar agradar a todos pode levar-te a abandonar convicções e limites."
   },
   {
     "id": 3000196,
@@ -2736,12 +2672,10 @@
     "angle": "Cuidado",
     "post": "Ter boas intenções não garante que saibas cuidar bem. É preciso observar necessidades, reconhecer limites e aceitar feedback de quem recebe o cuidado.",
     "question": "Que feedback de quem recebe o teu cuidado poderia mostrar-te uma forma melhor de apoiar?",
-    "action": "Pergunta à pessoa de que apoio precisa antes de ofereceres uma solução; confirma se a ajuda respeita a sua autonomia.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Ter boas intenções não garante que saibas cuidar bem.",
-    "example": "Um amigo está preocupado; em vez de lhe dares logo conselhos, perguntas se quer ser ouvido ou pensar em soluções."
+    "takeaway": "Ter boas intenções não garante que saibas cuidar bem."
   },
   {
     "id": 3000197,
@@ -2750,12 +2684,10 @@
     "angle": "Relações",
     "post": "Querer resolver tudo pode impedir que os outros encontrem as próprias respostas. Dar espaço é reconhecer que cada pessoa precisa de participar na sua mudança.",
     "question": "Quem estás a impedir de aprender por tentares resolver o problema antes de essa pessoa poder participar?",
-    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Querer resolver tudo pode impedir que os outros encontrem as próprias respostas.",
-    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
+    "takeaway": "Querer resolver tudo pode impedir que os outros encontrem as próprias respostas."
   },
   {
     "id": 3000198,
@@ -2806,12 +2738,10 @@
     "angle": "Discernimento",
     "post": "Às vezes, ficas bloqueado porque tentas responder a uma pergunta demasiado estreita. Uma pergunta melhor pode abrir alternativas que a pressa escondia.",
     "question": "Que pergunta diferente abriria uma alternativa que a tua formulação actual não permite considerar?",
-    "action": "Separa factos, interpretações e preferências antes de decidires se a crítica merece ser seguida.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Às vezes, ficas bloqueado porque tentas responder a uma pergunta demasiado estreita.",
-    "example": "Recebes uma crítica sobre um relatório: separas o erro verificável da opinião sobre a tua capacidade."
+    "takeaway": "Às vezes, ficas bloqueado porque tentas responder a uma pergunta demasiado estreita."
   },
   {
     "id": 3000202,
@@ -2820,12 +2750,10 @@
     "angle": "Esperança",
     "post": "O que viveste influencia as escolhas que fazes, mas não determina todos os capítulos seguintes. Reconhecer padrões não obriga a repetir o papel que desempenhaste até agora.",
     "question": "Que padrão do teu passado estás a repetir por hábito, embora hoje tenhas condições para escolher de outra forma?",
-    "action": "Mantém uma possibilidade aberta e prepara uma alternativa realista para o obstáculo mais provável.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "O que viveste influencia as escolhas que fazes, mas não determina todos os capítulos seguintes.",
-    "example": "Continuas a preparar alternativas enquanto aguardas uma resposta positiva a uma candidatura."
+    "takeaway": "O que viveste influencia as escolhas que fazes, mas não determina todos os capítulos seguintes."
   },
   {
     "id": 3000203,
@@ -2834,12 +2762,10 @@
     "angle": "Recuperação",
     "post": "Ignorar o cansaço não te torna mais responsável; pode diminuir a qualidade das tuas decisões. Reconhecer que precisas de recuperar é levar a sério o impacto que tens nos outros.",
     "question": "Que decisão piora quando ignoras o cansaço, e o que mudaria se reconhecesses esse limite mais cedo?",
-    "action": "Reserva um período realista de descanso antes de chegares ao limite.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Ignorar o cansaço não te torna mais responsável; pode diminuir a qualidade das tuas decisões.",
-    "example": "Depois de vários dias exigentes, proteges uma noite de descanso em vez de acrescentares mais uma tarefa."
+    "takeaway": "Ignorar o cansaço não te torna mais responsável; pode diminuir a qualidade das tuas decisões."
   },
   {
     "id": 3000204,
@@ -2862,12 +2788,10 @@
     "angle": "Limites",
     "post": "Quando aceitas algo que sabes não conseguir cumprir, ofereces uma resposta agradável no presente e uma provável desilusão no futuro.",
     "question": "Que promessa estás prestes a fazer apenas para agradar, sem teres a certeza de que a consegues cumprir?",
-    "action": "Comunica o que consegues assumir e o que terá de ficar de fora, sem te justificares em excesso.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quando aceitas algo que sabes não conseguir cumprir, ofereces uma resposta agradável no presente e uma provável desilusão no futuro.",
-    "example": "Um colega pede-te que assumas mais uma tarefa quando já tens compromissos acordados; explicas o que consegues fazer sem comprometer o resto."
+    "takeaway": "Quando aceitas algo que sabes não conseguir cumprir, ofereces uma resposta agradável no presente e uma provável desilusão no futuro."
   },
   {
     "id": 3000206,
@@ -2876,12 +2800,10 @@
     "angle": "Aprendizagem",
     "post": "Quando recebes feedback, podes ouvir apenas a ameaça à tua imagem e perder a informação que te poderia ajudar.",
     "question": "Que parte de uma crítica ameaça a tua imagem e que parte contém informação que podes aproveitar?",
-    "action": "Escolhe uma observação concreta da experiência e testa uma alteração na próxima tentativa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quando recebes feedback, podes ouvir apenas a ameaça à tua imagem e perder a informação que te poderia ajudar.",
-    "example": "Depois de receberes feedback, escolhes uma observação verificável para testar na próxima versão do trabalho."
+    "takeaway": "Quando recebes feedback, podes ouvir apenas a ameaça à tua imagem e perder a informação que te poderia ajudar."
   },
   {
     "id": 3000207,
@@ -2904,12 +2826,10 @@
     "angle": "Autocontrolo",
     "post": "Quando repetes mentalmente uma ofensa, podes continuar a entregar-lhe atenção muito depois de a situação terminar. Não responder pode ser escolher onde não investir energia.",
     "question": "Que ofensa continua a ocupar a tua atenção, e o que ganharias ao deixar de a alimentar?",
-    "action": "Faz uma pausa e responde ao problema real, não à provocação que o acompanha.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quando repetes mentalmente uma ofensa, podes continuar a entregar-lhe atenção muito depois de a situação terminar.",
-    "example": "Lês uma mensagem provocatória, esperas e respondes apenas ao assunto concreto."
+    "takeaway": "Quando repetes mentalmente uma ofensa, podes continuar a entregar-lhe atenção muito depois de a situação terminar."
   },
   {
     "id": 3000209,
@@ -2918,12 +2838,10 @@
     "angle": "Comunidade",
     "post": "Ter pessoas com quem partilhar dúvidas e progresso ajuda a sustentar escolhas sem transformar o percurso numa competição.",
     "question": "Com quem poderias partilhar uma dúvida ou um esforço sem transformar o apoio numa comparação?",
-    "action": "Partilha uma responsabilidade ou um progresso com alguém, sem transformar a relação numa competição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Ter pessoas com quem partilhar dúvidas e progresso ajuda a sustentar escolhas sem transformar o percurso numa competição.",
-    "example": "Divides uma tarefa familiar exigente e explicas claramente o que precisas de cada pessoa."
+    "takeaway": "Ter pessoas com quem partilhar dúvidas e progresso ajuda a sustentar escolhas sem transformar o percurso numa competição."
   },
   {
     "id": 3000210,
@@ -2946,12 +2864,10 @@
     "angle": "Responsabilidade",
     "post": "Esconder uma falha pode parecer uma forma de proteger a equipa, mas retira aos outros a possibilidade de reagir a tempo. Comunicar cedo permite reduzir danos.",
     "question": "Que falha deve ser comunicada agora para que os outros ainda possam reduzir o seu impacto?",
-    "action": "Comunica a tua parte, o impacto conhecido e o passo concreto que propões para corrigir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Esconder uma falha pode parecer uma forma de proteger a equipa, mas retira aos outros a possibilidade de reagir a tempo.",
-    "example": "Avisas a equipa de um erro assim que o detectas e explicas o impacto e a forma de o corrigir."
+    "takeaway": "Esconder uma falha pode parecer uma forma de proteger a equipa, mas retira aos outros a possibilidade de reagir a tempo."
   },
   {
     "id": 3000212,
@@ -2988,12 +2904,10 @@
     "angle": "Esperança",
     "post": "Um plano de contingência não é pessimismo; é uma forma de proteger o que importa caso as circunstâncias mudem.",
     "question": "Que cenário provável merece um plano alternativo, mesmo que continues a trabalhar pelo resultado que esperas?",
-    "action": "Mantém uma possibilidade aberta e prepara uma alternativa realista para o obstáculo mais provável.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Um plano de contingência não é pessimismo; é uma forma de proteger o que importa caso as circunstâncias mudem.",
-    "example": "Continuas a preparar alternativas enquanto aguardas uma resposta positiva a uma candidatura."
+    "takeaway": "Um plano de contingência não é pessimismo; é uma forma de proteger o que importa caso as circunstâncias mudem."
   },
   {
     "id": 3000215,
