@@ -4,7 +4,7 @@ Este documento distingue **fontes directamente consultadas** de **pistas bibliog
 
 ## Verificações directas — História
 
-**48 das 200 entradas verificadas.** Os primeiros 33 registos foram recuperados do registo de auditoria anterior; os 15 seguintes foram verificados nesta ronda. As ressalvas fazem parte do resultado: uma fonte pode confirmar o núcleo factual sem sustentar todas as interpretações da reflexão.
+**Registo histórico: 48 linhas (47 IDs únicos), das quais 22 correspondem a mensagens ainda presentes na biblioteca actual de 170 entradas.** As restantes 25 referências únicas dizem respeito a IDs retirados na revisão editorial de 27 de Dezembro. As ressalvas fazem parte do resultado: uma fonte pode confirmar o núcleo factual sem sustentar todas as interpretações da reflexão.
 
 | ID actual | Título | Afirmação verificada | Fonte directa | Resultado |
 |---:|---|---|---|---|
@@ -101,15 +101,15 @@ Este documento distingue **fontes directamente consultadas** de **pistas bibliog
 
 ## Pistas bibliográficas ainda por verificar
 
-- **História:** 152 entradas continuam por confrontar individualmente. As referências em `origin` são pistas de pesquisa, não prova.
-- **Descoberta:** 176 entradas continuam por confrontar individualmente. As referências em `origin` são pistas de pesquisa, não prova.
+- **História:** 148 das 170 mensagens actuais não têm verificação directa documentada neste registo. As referências em `origin` são pistas de pesquisa, não prova.
+- **Descoberta:** 37 das 54 mensagens actuais não têm verificação directa documentada neste registo. As referências em `origin` são pistas de pesquisa, não prova.
 - **Novo Testamento:** 225 reflexões estão identificadas como derivadas do Novo Testamento. A correspondência entre cada reflexão e a passagem indicada ainda precisa de verificação individual.
 
 ## Correcções editoriais associadas
 
-- As 80 entradas preexistentes de Descoberta que tinham exemplos repetidos literalmente do texto principal receberam exemplos distintos e acções revistas.
-- Foram integradas 15 novas mensagens de Descoberta, com fontes directas e ressalvas documentadas.
-- As entradas históricas 4000063–4000146 que tinham origem genérica passaram a ter pistas bibliográficas específicas; 15 dessas 84 entradas foram verificadas directamente nesta ronda; no total, o registo contém 48 verificações directas de História.
+- As correcções e verificações descritas nesta secção pertencem à biblioteca anterior à revisão editorial de 27 de Dezembro. Os respectivos registos foram preservados para rastreabilidade, mas algumas mensagens foram entretanto retiradas.
+- Antes de reutilizar uma referência histórica, confirmar sempre se o ID continua presente no ficheiro temático actual.
+- As contagens de 80 exemplos revistos, 15 mensagens novas de Descoberta e 48 registos históricos de História descrevem o trabalho na versão anterior; não devem ser interpretadas como contagens de conteúdos activos.
 
 ## Regra de rastreabilidade
 
