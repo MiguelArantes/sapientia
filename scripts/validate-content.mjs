@@ -5,7 +5,7 @@ const themes = {
   Comunidade: { file: "comunidade.json", min: 2000000, max: 2999999, expected: 202 },
   Resiliência: { file: "resiliência.json", min: 3000000, max: 3999999, expected: 214 },
   História: { file: "história.json", min: 4000000, max: 4999999, expected: 200 },
-  Descoberta: { file: "descoberta.json", min: 5000000, max: 5999999, expected: 211 }
+  Descoberta: { file: "descoberta.json", min: 5000000, max: 5999999, expected: 206 }
 };
 const required = ["id", "title", "theme", "post", "question", "origin"];
 const optionalText = ["action", "takeaway", "example"];
@@ -62,7 +62,7 @@ for (const [theme, config] of Object.entries(themes)) {
   }
 }
 
-if (total !== 943) errors.push(`Total esperado: 943; encontrado: ${total}`);
+if (total !== 938) errors.push(`Total esperado: 938; encontrado: ${total}`);
 
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
