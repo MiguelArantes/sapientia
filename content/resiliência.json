@@ -2014,20 +2014,6 @@
     "example": "Depois de receberes feedback, escolhes uma observação verificável para testar na próxima versão do trabalho."
   },
   {
-    "id": 3000145,
-    "title": "O silêncio também comunica",
-    "theme": "Resiliência",
-    "angle": "Relações",
-    "post": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade. Nem sempre tens de falar imediatamente, mas podes explicar quando voltarás ao assunto.",
-    "question": "Quando o teu silêncio é uma pausa legítima e quando se torna uma forma de evitar uma conversa necessária?",
-    "action": "Se precisares de tempo, diz que não consegues responder já e combina quando retomarás a conversa.",
-    "origin": "Prática Sapientia — Resiliência",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade.",
-    "example": "Depois de receberes uma mensagem difícil, explicas que precisas de pensar e que voltarás ao assunto no dia seguinte."
-  },
-  {
     "id": 3000146,
     "title": "A autonomia inclui pedir orientação",
     "theme": "Resiliência",
@@ -2922,5 +2908,33 @@
     "likes": 0,
     "takeaway": "A reflexão é útil enquanto clarifica; torna-se adiamento quando apenas repete o que já está claro.",
     "example": "Depois de reconheceres que estás a evitar uma conversa, envias uma mensagem a pedir quinze minutos para a iniciar."
+  },
+  {
+    "id": 3000145,
+    "title": "Quando o silêncio é uma pausa",
+    "theme": "Resiliência",
+    "angle": "Relações",
+    "post": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade. Nem sempre tens de falar imediatamente, mas podes explicar quando voltarás ao assunto.",
+    "question": "Quando o teu silêncio é uma pausa legítima e quando se torna uma forma de evitar uma conversa necessária?",
+    "action": "Se precisares de tempo, diz que não consegues responder já e combina quando retomarás a conversa.",
+    "origin": "Prática Sapientia — Resiliência",
+    "source_testament": "Não aplicável",
+    "likes": 0,
+    "takeaway": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade.",
+    "example": "Depois de receberes uma mensagem difícil, explicas que precisas de pensar e que voltarás ao assunto no dia seguinte."
+  },
+  {
+    "id": 3000216,
+    "title": "A persistência também precisa de limites",
+    "theme": "Resiliência",
+    "angle": "Prioridades",
+    "post": "Persistir não é repetir indefinidamente a mesma resposta. Quando uma estratégia deixa de funcionar, insistir nela pode transformar esforço em desgaste. Adaptar-se exige reconhecer o que mudou e admitir que outro caminho pode servir melhor.",
+    "question": "Que resposta continuas a repetir, apesar de já não estar a resolver o problema?",
+    "action": "Escolhe uma situação em que a tua abordagem deixou de resultar e identifica uma condição que teria de mudar para tentares outra.",
+    "origin": "Prática Sapientia — Resiliência",
+    "source_testament": "Não aplicável",
+    "likes": 0,
+    "takeaway": "A persistência também se mede pela capacidade de mudar de estratégia.",
+    "example": "Depois de várias tentativas de estudar da mesma forma sem progresso, experimentas outra abordagem em vez de concluir que não és capaz."
   }
 ]

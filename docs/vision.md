@@ -1,15 +1,19 @@
 # Visão
 
-A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**.
+**A SAPIENTIA existe para ajudar uma pessoa a crescer através do pensamento.**
 
-O seu propósito é ajudar cada pessoa a crescer através do pensamento. Esse crescimento não é imposto nem entregue sob a forma de lições: pode surgir quando o leitor questiona ideias, confronta perspectivas, relaciona o que lê com a experiência e chega às suas próprias conclusões.
+O pensamento é o caminho: a aplicação cria momentos de pausa, reflexão e questionamento que permitem ao leitor reconsiderar ideias, reconhecer tensões, explorar perspectivas e formar o seu próprio entendimento. Crescer não significa receber lições, obedecer a instruções ou adoptar uma resposta predefinida. Significa que a reflexão pode transformar a forma como uma pessoa pensa, escolhe e se relaciona.
 
-É uma experiência digital de leitura de pequenas mensagens, organizada num feed simples e contínuo. Cada conteúdo deve criar uma oportunidade genuína de reflexão, sem impor respostas, lições ou acções. Nenhuma mensagem tem de produzir uma mudança ou uma conclusão positiva; o conjunto da experiência deve, porém, criar espaço para o desenvolvimento intelectual e humano.
+## Princípios de produto
 
-## Princípios
-
+- O único propósito é ajudar uma pessoa a crescer através do pensamento.
 - A experiência pública é secular, neutra e acessível a adolescentes e adultos.
 - A linguagem é contemporânea, clara e acessível.
-- Cada mensagem deve fazer sentido por si só, sem exigir conhecimento prévio de uma fonte.
-- A informação, a história, a ciência e as experiências humanas são matérias para reflexão, não objectivos independentes.
+- A informação, a história, a ciência e as experiências humanas são matérias para pensar; não são objectivos independentes.
+- Cada reflexão deve fazer sentido por si só, sem exigir conhecimento prévio de uma fonte.
+- Os cinco temas organizam conteúdos; não representam objectivos diferentes.
+- Não impor respostas, moralizar, dar sermões ou transformar cada mensagem numa tarefa.
+- Não transformar a experiência numa aplicação de produtividade, auto-ajuda ou optimismo obrigatório.
 - O produto deve ser simples de abrir, ler e instalar.
+
+Toda a decisão de produto e conteúdo deve respeitar este princípio: **ajudar uma pessoa a crescer através do pensamento**.

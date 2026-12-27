@@ -337,3 +337,10 @@ Consulta efectuada em 27 de Dezembro de 2026. A confirmação refere-se ao núcl
 ## Verificação adicional — revisão de duplicação conceptual
 
 - ID 2180 — composição do vidro soda-cal e borossilicato, e diferenças de resistência térmica: [Corning Museum of Glass — Soda-lime glass](https://allaboutglass.cmog.org/definition/soda-lime-glass); [Corning Museum of Glass — Frequently Asked Questions](https://info.cmog.org/frequently-asked-questions); [SCHOTT — Borosilicate Glass](https://www.schott.com/en-gb/expertise/materials/borosilicate-glass). Confirmado; o conteúdo foi reformulado para deixar de repetir a entrada 1788 sobre a estrutura amorfa do vidro.
+
+
+## Cobertura factual actualizada após consolidação
+
+A versão consolidada contém 200 entradas de História e 206 de Descoberta. As tabelas de verificação individual documentam 33 verificações de História e 35 de Descoberta. Permanecem por verificar individualmente 167 entradas de História e 171 de Descoberta. As 225 reflexões identificadas como derivadas do Novo Testamento também carecem de confirmação individual da passagem e da fidelidade ao contexto.
+
+Uma fonte indicada no campo interno `origin` não deve ser interpretada como prova de verificação individual. A revisão editorial integral e a confirmação factual das restantes entradas continuam pendentes.

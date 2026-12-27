@@ -1,8 +1,8 @@
 # Sapientia
 
-**Ideias para pensar melhor.**
+**Ajudar uma pessoa a crescer através do pensamento.**
 
-A SAPIENTIA é uma aplicação de leitura de pequenas mensagens. Tem um único objectivo: fazer as pessoas parar para pensar. O seu propósito é ajudar cada pessoa a crescer através do pensamento. A experiência pública é secular e acessível; as referências de origem são mantidas internamente para verificação. Não pretende dar lições, impor respostas ou exigir uma acção: cria espaço para a reflexão e para que cada leitor chegue às suas próprias conclusões.
+A SAPIENTIA é uma aplicação de reflexões breves, organizada num feed contínuo. Tem um único propósito: **ajudar uma pessoa a crescer através do pensamento**. Cada mensagem deve criar uma oportunidade genuína de reflexão, sem impor respostas, lições ou acções. A experiência pública é secular e acessível; as referências de origem são mantidas apenas para verificação editorial interna. A aplicação não dá lições nem impõe respostas.
 
 ## Experimentar
 
@@ -12,7 +12,7 @@ https://miguelarantes.github.io/sapientia/
 
 ## Identidade visual
 
-A identidade visual usa um símbolo de livro aberto e crescimento, em tons de índigo, dourado e verde. O ícone é disponibilizado em SVG escalável para os diferentes tamanhos da aplicação e instalação PWA.
+A identidade visual usa um símbolo de livro aberto, em tons de índigo, dourado e verde. O ícone é disponibilizado em SVG escalável para os diferentes tamanhos da aplicação e instalação PWA.
 
 ## Instalar
 
@@ -24,10 +24,10 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão actual inclui **938 mensagens** distribuídas por cinco temas:
-- Sabedoria (116)
+A versão actual inclui 1039 mensagens distribuídos por cinco temas:
+- Sabedoria (216)
 - Comunidade (202)
-- Resiliência (214)
+- Resiliência (215)
 - História (200)
 - Descoberta (206)
 
@@ -57,6 +57,7 @@ Executar localmente a validação estrutural dos conteúdos:
 
 ```bash
 node scripts/validate-content.mjs
+node scripts/validate-app.mjs
 ```
 
-O GitHub Actions executa esta validação em cada push para `main` e em pull requests. O teste confirma estrutura, campos obrigatórios, IDs e distribuição por tema; não substitui a verificação factual das fontes nem os testes em dispositivos reais.
+O GitHub Actions executa ambas as validações em cada push para `main` e em pull requests. O teste confirma estrutura, campos obrigatórios, IDs e distribuição por tema; não substitui a verificação factual das fontes nem os testes em dispositivos reais.

@@ -1,43 +1,41 @@
 # Roteiro
 
-## Estado actual
-- [x] Feed contínuo com leitura detalhada das reflexões
-- [x] Ideia do Dia, estável durante cada data local
-- [x] Pesquisa por título, texto, tema, pergunta, exemplo, acção e síntese
-- [x] Filtros para os cinco temas
+## Estado implementado
+
+- [x] Feed contínuo e leitura detalhada das reflexões
+- [x] Ideia do Dia estável durante cada data local
+- [x] Pesquisa e filtros dos cinco temas
 - [x] Filtros locais para gostos, leituras e conteúdos por ler
-- [x] Partilha de uma reflexão através de ligação directa
-- [x] Interface responsiva para computador e dispositivos móveis
+- [x] Partilha por ligação directa
+- [x] Interface responsiva
 - [x] Manifesto PWA, ícones e service worker
-- [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] 938 mensagens distribuídas por cinco temas
-- [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
-- [x] IDs globais migrados para intervalos exclusivos por tema
-- [x] Validação estrutural de IDs, campos e duplicações literais nos campos editoriais
-- [x] Sabedoria: 116; Comunidade: 202; Resiliência: 214; História: 200; Descoberta: 206
-- [x] Remoção de duplicações literais de acções e exemplos detectadas na revisão transversal
-- [x] Remoção de cinco entradas de Descoberta que repetiam factos já apresentados
+- [x] Cache essencial e fallback offline após a primeira visita online
+- [x] 1039 conteúdos distribuídos pelos cinco temas
+- [x] Sabedoria 216, Comunidade 202, Resiliência 215, História 200 e Descoberta 206
+- [x] IDs globais em intervalos exclusivos por tema
+- [x] Validação automatizada de IDs, títulos, textos principais e campos essenciais
+- [x] Mínimo de 200 entradas em Sabedoria e Descoberta; Comunidade e História também chegaram a 200
+- [x] Fontes e verificações factuais documentadas para 33 entradas de História e 35 de Descoberta
+- [x] Campos de acção, síntese e exemplo opcionais quando não acrescentam valor
+- [x] Filosofia editorial alinhada: ajudar uma pessoa a crescer através do pensamento
 
-## Auditorias e validação pendentes
-- [ ] Rever semanticamente todas as 938 mensagens à luz da filosofia: ajudar uma pessoa a crescer através do pensamento
-- [ ] Verificar individualmente as afirmações e fontes das 200 mensagens de História
-- [ ] Verificar individualmente as afirmações e fontes das 206 mensagens de Descoberta (15 mensagens novas já verificadas)
-- [ ] Confirmar a correspondência entre as reflexões identificadas como Novo Testamento e as respectivas passagens
-- [ ] Rever sobreposições conceptuais entre os cinco temas, para além de duplicações literais
-- [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
-- [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas
-- [ ] Testar pesquisa, filtros, partilha, leitura e selecção da Ideia do Dia em navegadores reais
-- [ ] Rever a apresentação pública e onboarding
-- [ ] Substituir a imagem de partilha SVG por PNG/JPEG e testar pré-visualizações em redes sociais e mensagens
+## Auditorias ainda necessárias
 
-## Evolução técnica
-- [ ] Separar progressivamente conteúdo, interface e lógica para facilitar manutenção e testes
-- [ ] Expandir testes automáticos para os fluxos funcionais e regressões visuais
-- [ ] Avaliar melhorias de persistência apenas se existir uma necessidade clara
+- [ ] Verificar individualmente as restantes 167 afirmações e fontes de História
+- [ ] Verificar individualmente as restantes 171 afirmações e fontes de Descoberta
+- [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
+- [ ] Fazer leitura editorial humana das 1039 mensagens, incluindo repetições conceptuais, moralização e campos artificiais
+- [ ] Rever sobreposições e equilíbrio entre os cinco temas
+- [ ] Executar testes de navegador para pesquisa, filtros, gostos, leituras, partilha e ligações directas
+- [ ] Testar instalação, actualização e modo offline em Android, iOS e desktop reais
+- [ ] Testar acessibilidade com leitores de ecrã, teclado e ferramentas automáticas
+- [ ] Validar pré-visualizações de partilha em redes sociais e aplicações de mensagens
 
 ## Princípios de evolução
-- Preservar a experiência pública secular, simples e acessível a adolescentes e adultos.
-- A SAPIENTIA tem um único objectivo: fazer as pessoas parar para pensar. O seu propósito é ajudar cada pessoa a crescer através do pensamento.
-- Não introduzir contas, sincronização ou notificações sem uma necessidade clara.
-- Manter as preferências locais transparentes: gostos e leituras ficam guardados neste dispositivo e navegador.
-- Não declarar uma auditoria factual ou editorial concluída apenas porque a estrutura dos conteúdos passou nos testes.
+
+- A SAPIENTIA tem um único propósito: **ajudar uma pessoa a crescer através do pensamento**.
+- Os cinco temas são áreas de organização editorial, não objectivos independentes.
+- Não transformar a aplicação numa ferramenta de produtividade, auto-ajuda ou notificações.
+- Não acrescentar contas, sincronização ou notificações sem necessidade demonstrada.
+- Manter explícito que gostos e leituras são guardados localmente neste dispositivo e navegador.
+- Não declarar a auditoria factual ou editorial concluída apenas porque a validação estrutural passou.
