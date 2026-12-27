@@ -156,7 +156,7 @@ footer{padding:25px 20px}
 <footer id="sobre">SAPIENTIA · Fazer as pessoas parar para pensar.</footer>
 </main>
 <aside class="right">
-<div class="widget"><h3>O universo Sapientia</h3><div class="big">818</div><div class="muted">reflexões disponíveis</div></div>
+<div class="widget"><h3>O universo Sapientia</h3><div class="big">833</div><div class="muted">reflexões disponíveis</div></div>
 <div class="widget"><h3>Explora os temas</h3><button class="topic" type="button" data-topic="Sabedoria">✦ Sabedoria</button><button class="topic" type="button" data-topic="Comunidade">♡ Comunidade</button><button class="topic" type="button" data-topic="Resiliência">↗ Resiliência</button><button class="topic" type="button" data-topic="História">▤ História</button><button class="topic" type="button" data-topic="Descoberta">⌕ Descoberta</button></div>
 <div class="widget"><h3>✨ Pausa para pensar</h3><p class="muted" id="dailyText">Uma pergunta pode abrir outra perspectiva.</p><button class="action" id="surprise">Outra ideia ↗</button></div>
 <div class="widget"><h3>Uma pausa no feed</h3><p class="muted">Uma reflexão de cada vez. Sem pressa e sem respostas impostas.</p></div>
@@ -174,7 +174,7 @@ footer{padding:25px 20px}
   <button class="mobile-filter" type="button" data-read-filter aria-label="Mostrar reflexões lidas" title="Lidas"><b>✓</b><span>Lidas</span></button>
   <button class="mobile-filter" type="button" data-unread-filter aria-label="Mostrar reflexões não lidas" title="Não lidas"><b>◷</b><span>Não lidas</span></button>
 </nav>
-<div class="modal-bg" id="modalBg" aria-hidden="true"><article class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1"><button class="close" id="close" type="button" aria-label="Fechar reflexão">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action"><div class="detail-label">EXEMPLO</div><p id="mExample"></p></div><div class="detail-action"><div class="detail-label">IDEIA A RETER</div><p id="mTakeaway"></p></div><div class="detail-action" id="mActionWrap"><div class="detail-label">EXPERIMENTA, SE FIZER SENTIDO</div><p id="mAction"></p></div><div class="detail-controls">
+<div class="modal-bg" id="modalBg" aria-hidden="true"><article class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1"><button class="close" id="close" type="button" aria-label="Fechar reflexão">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question" id="mQuestionBlock"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action" id="mExampleBlock"><div class="detail-label">EXEMPLO</div><p id="mExample"></p></div><div class="detail-action" id="mTakeawayWrap"><div class="detail-label">IDEIA A RETER</div><p id="mTakeaway"></p></div><div class="detail-action" id="mActionWrap"><div class="detail-label">EXPERIMENTA, SE FIZER SENTIDO</div><p id="mAction"></p></div><div class="detail-controls">
 <button class="stash-like" id="mLike" type="button" aria-label="Gosto" aria-pressed="false" title="Gosto">♡ Gosto</button>
 <button class="detail-share" id="mShare" type="button" aria-label="Partilhar reflexão" title="Partilhar">↗ Partilhar</button>
 </div></article></div>
@@ -224,8 +224,10 @@ function renderDailyIdea(){
  $('#dailyDate').textContent=dateLabel;
  $('#dailyTitle').textContent=x.title;
  $('#dailyPost').textContent=x.post;
- $('#dailyQuestion').textContent=x.question;
- $('#dailyText').textContent=x.takeaway;
+ $('#dailyQuestion').textContent=x.question||'';
+ $('#dailyQuestion').hidden=!x.question;
+ $('#dailyText').textContent=x.takeaway||'';
+ $('#dailyText').hidden=!x.takeaway;
  $('#dailyOpen').dataset.id=String(x.id);
 }
 function postHTML(x){
@@ -281,9 +283,12 @@ function open(id){
  likeButton.classList.toggle('liked',liked);likeButton.setAttribute('aria-pressed',String(liked));likeButton.textContent=liked?'♥ Gostei':'♡ Gosto';likeButton.dataset.id=String(currentMessageId);
  $('#mTitle').textContent=x.title;
  $('#mBody').textContent=x.post;
- $('#mQuestion').textContent=x.question;
- $('#mExample').textContent=x.example;
- $('#mTakeaway').textContent=x.takeaway;
+ $('#mQuestion').textContent=x.question||'';
+ $('#mQuestionBlock').hidden=!x.question;
+ $('#mExample').textContent=x.example||'';
+ $('#mExampleBlock').hidden=!x.example;
+ $('#mTakeaway').textContent=x.takeaway||'';
+ $('#mTakeawayWrap').hidden=!x.takeaway;
  $('#mAction').textContent=x.action||'';
  $('#mActionWrap').hidden=!x.action?.trim();
  $('#modalBg').style.display='flex';
