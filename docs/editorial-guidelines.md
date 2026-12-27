@@ -4,7 +4,7 @@
 
 A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**.
 
-É um projecto de reflexão apresentado através de pequenas mensagens. Cada conteúdo deve criar uma oportunidade genuína de reflexão. Não existe a obrigação de ensinar uma lição, promover crescimento pessoal, sugerir uma acção ou chegar a uma conclusão positiva.
+É um projecto de reflexão apresentado através de pequenas mensagens. O seu propósito é ajudar cada pessoa a crescer através do pensamento. Cada conteúdo deve criar uma oportunidade genuína de reflexão, mas não tem de ensinar uma lição, promover uma mudança pessoal imediata, sugerir uma acção ou chegar a uma conclusão positiva. O crescimento é o propósito global da experiência, não uma obrigação artificial imposta a cada mensagem.
 
 ## O que uma mensagem deve fazer
 
@@ -46,7 +46,7 @@ Os campos devem servir a reflexão, não funcionar como uma fórmula mecânica. 
 - **História:** acontecimentos, escolhas e transformações do passado.
 - **Descoberta:** fenómenos, ideias e conhecimentos que convidam a questionar o que julgávamos saber.
 
-Os temas não são objectivos diferentes. São territórios diferentes ao serviço do mesmo objectivo: fazer parar para pensar.
+Os temas não são objectivos diferentes. São territórios diferentes ao serviço do mesmo objectivo: fazer parar para pensar. A reflexão é o meio; o crescimento intelectual e humano é o propósito que a SAPIENTIA procura tornar possível, sem prescrever ao leitor o que deve concluir.
 
 ## Rigor factual
 
