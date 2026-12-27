@@ -97,3 +97,13 @@ Foram acrescentadas dez mensagens originais ao catálogo após comparação com 
 - **Resiliência:** 3000215 (emoções simultâneas), 3000216 (sofrimento sem competição), 3000217 (descanso antes do limite), 3000218 (correcção sem crueldade) e 3000219 (pedir companhia sem explicação completa).
 
 As mensagens foram escritas de raiz. As obras indicadas nos campos `origin` funcionaram como referências metodológicas, não como fontes de texto para reprodução. A revisão verificou relevância humana, especificidade, autonomia, proporcionalidade, coerência entre campos e distinção face às mensagens existentes. A validação estrutural confirmou campos obrigatórios, IDs únicos, ausência de duplicações literais e exemplos distintos do texto principal.
+
+
+## Segunda integração e controlo de qualidade
+
+O segundo lote foi composto por dez candidatos. Após comparação semântica com o catálogo, foram mantidos cinco:
+
+- **Sabedoria:** 1000219 (aceitar reconhecimento justo), 1000220 (admiração como pista sobre valores) e 1000221 (identidade em desenvolvimento).
+- **Resiliência:** 3000222 (distinguir vergonha de responsabilidade) e 3000223 (rever a comparação com uma versão idealizada de si próprio).
+
+Foram removidos cinco candidatos por repetirem demasiado conteúdos já existentes: 2000206 (privacidade e confidências), 2000207 (escolha da participação), 3000220 (confiança através da experiência), 3000221 (rejeição e valor pessoal) e 3000224 (reconhecimento de necessidades). A remoção foi feita antes de fechar a validação do lote. Esta decisão confirma que a meta é acrescentar valor, não atingir um número de entradas.
