@@ -23,7 +23,7 @@
 
 ## Auditorias e validação pendentes
 - [ ] Verificar individualmente as afirmações e fontes das 147 entradas de História
-- [ ] Verificar individualmente as afirmações e fontes das 211 entradas de Descoberta
+- [ ] Verificar individualmente as afirmações e fontes das 196 entradas preexistentes de Descoberta (15 novas já verificadas)
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
 - [ ] Rever as 150 entradas de prática e crescimento pessoal quanto a clareza, utilidade e ausência de promessas universais
 - [ ] Rever sobreposições temáticas, repetições de ideias e equilíbrio entre os cinco temas
