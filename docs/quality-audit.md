@@ -32,7 +32,7 @@ O schema e o validador verificam os intervalos temáticos. O validador também v
 
 ## Correcções resultantes da revisão transversal
 
-Na biblioteca de Resiliência foram removidas 36 repetições literais de acções e 36 de exemplos, preservando a primeira ocorrência de cada formulação. Como estes campos são opcionais, as repetições foram removidas em vez de manter texto genérico apenas para preencher a estrutura. Foi também removida uma reflexão redundante sobre fazer uma pausa antes de responder, e o título de outra entrada foi reformulado para se distinguir de uma mensagem de Sabedoria. Resiliência ficou com 213 mensagens.
+Na biblioteca de Resiliência foram removidas 36 repetições literais de acções e 36 de exemplos, preservando a primeira ocorrência de cada formulação. Como estes campos são opcionais, as repetições foram removidas em vez de manter texto genérico apenas para preencher a estrutura. Foram também removidas uma reflexão redundante sobre fazer uma pausa antes de responder e outra sobre dizer não a novos compromissos; o título de uma terceira entrada foi reformulado para se distinguir de uma mensagem de Sabedoria. Resiliência ficou com 213 mensagens.
 
 Em Descoberta foram removidas seis entradas que repetiam factos já apresentados: Antártida como deserto, movimento das placas tectónicas, depressão do ponto de congelação da água com sal, petricor, ponto triplo da água e tamanhos diferentes do infinito. Descoberta ficou com 205 mensagens.
 
