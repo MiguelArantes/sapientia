@@ -129,3 +129,15 @@ Para cada nova verificação, registar o ID actual, URL directo, passagem que su
 - **4000028 — A navegação polinésia continua a ser transmitida e praticada:** Hōkūleʻa, [Polynesian Wayfinding](https://worldwidevoyage.hokulea.com/education-at-sea/polynesian-navigation/polynesian-non-instrument-wayfinding/). A fonte descreve a navegação sem instrumentos e a transmissão contemporânea destas técnicas.
 - **5000202 — As faixas magnéticas do fundo oceânico revelam a expansão dos mares:** U.S. Geological Survey, [This Dynamic Earth — Developing the theory](https://pubs.usgs.gov/gip/dynamic/developing.html). A fonte explica o alinhamento dos minerais magnéticos durante o arrefecimento do basalto e o padrão simétrico das faixas no fundo oceânico.
 - **5000204 — A Lua roda enquanto mantém quase sempre a mesma face voltada para a Terra:** NASA Scientific Visualization Studio, [The Moon's Rotation](https://svs.gsfc.nasa.gov/4709/). A fonte explica a rotação síncrona e o bloqueio de marés.
+
+## Inspiração metodológica — exercícios de reflexão
+
+As seguintes revisões integram práticas editoriais originais inspiradas, em termos gerais, em abordagens de literacia emocional, autocompaixão e reflexão guiada. Não reproduzem exercícios, textos ou sequências dos livros referenciados. As obras são pistas metodológicas; não são fontes de afirmações factuais dos conteúdos.
+
+- **1000213 — Uma dificuldade não é uma definição de quem és:** exercício de duas colunas para distinguir o acontecimento da conclusão pessoal.
+- **2000167 — A pertença não se mede pela quantidade de contactos:** mapa privado de apoio, distinguindo escuta, ajuda prática e recursos profissionais.
+- **3000016 — Uma falha merece análise, não uma sentença:** revisão de uma falha que separa factores controláveis, factores externos e uma experiência futura, sem auto-agressão nem desculpabilização.
+- **3000065 — Dá um nome ao que estás a sentir:** frase guiada para identificar emoção, acontecimento, sinal corporal e necessidade possível.
+
+A documentação de apoio está em [Leituras de referência](reading-inspirations.md) e [Exercícios editoriais](editorial-exercises.md). Estas propostas não são instrumentos de diagnóstico ou tratamento e devem continuar opcionais, proporcionais e adequadas ao contexto do leitor.
+
