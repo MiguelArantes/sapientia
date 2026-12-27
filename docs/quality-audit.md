@@ -1,32 +1,33 @@
 # Auditoria de qualidade — Sapientia
 
-**Estado desta revisão:** alterações preparadas na branch `audit/descoberta-210`; a integração na `main` depende de revisão e merge do pull request.
+**Estado:** revisão editorial aplicada na branch `audit/descoberta-210`; aguarda integração na `main` e execução dos testes no repositório.
 
-## Descoberta
+## Descoberta — estado quantitativo e estrutural
 
-- Conteúdos existentes antes da revisão: 196.
-- Novas entradas propostas: 15.
-- Total na branch: 211.
-- IDs antigos preservados; novas entradas usam o intervalo reservado 5000000–5999999.
-- As 80 acções que repetiam exactamente a mesma fórmula foram substituídas por convites de investigação e observação variados.
-- A validação estrutural foi actualizada para exigir pelo menos 200 entradas em Descoberta.
+- Conteúdos anteriores à revisão: 196.
+- Novas mensagens: 15.
+- Total actual na branch: **211**.
+- Total dos cinco temas: **733**.
+- As 80 entradas cujo `example` repetia o `post` foram corrigidas individualmente com exemplos distintos.
+- As 80 acções repetitivas foram substituídas por convites variados de observação, comparação ou investigação.
+- Os IDs existentes foram preservados; as 15 novas mensagens usam o intervalo reservado 5000000–5999999.
+- A validação estrutural exige pelo menos 200 mensagens em Descoberta e verifica campos, IDs e contagens.
 
-## Achados e limites
+## Verificação factual
 
-A auditoria automática identificou 80 entradas cujo campo `example` repetia literalmente o `post`. Esta revisão não declara esses exemplos resolvidos: devem ser reescritos individualmente com situações concretas, e não com paráfrases automáticas.
+As 15 mensagens novas (5000001–5000015) foram confrontadas com fontes institucionais ou académicas específicas. O registo de fontes inclui URLs directos e o âmbito da confirmação. O núcleo factual foi confirmado; foram mantidas ressalvas quando os mecanismos ou efeitos dependem do contexto.
 
-Também não se declara verificação factual integral das 211 entradas. Os campos `origin` existentes identificam fontes ou instituições, mas a presença de um nome institucional não prova que cada frase esteja sustentada por uma página específica. As 15 novas entradas incluem referências institucionais adequadas como ponto de partida, mas carecem de verificação individual da fonte e da formulação.
+**Limite importante:** esta verificação não cobre ainda, individualmente, as restantes 196 mensagens que já existiam. A lista de instituições no campo `origin` não equivale a uma auditoria. Também não foi executada a validação Node nem a bateria de testes da aplicação nesta sessão; é necessário confirmar os checks no GitHub antes do merge.
 
 ## Filosofia editorial
 
-A documentação anterior incluía objectivos secundários como crescimento pessoal e mudança de perspectiva. As orientações editoriais foram simplificadas: a SAPIENTIA tem um único objectivo — fazer as pessoas parar para pensar. A acção e a síntese são elementos opcionais, não obrigações.
+A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. Os temas são territórios editoriais diferentes ao serviço desse mesmo objectivo. Crescimento pessoal, mudança de perspectiva, acção e conclusões positivas não são objectivos adicionais nem requisitos de cada mensagem.
 
-## Critérios para aprovação integral
+## Critérios ainda por concluir
 
-1. Confirmar cada afirmação factual na fonte indicada.
-2. Rever individualmente todos os exemplos que repetem o texto principal.
-3. Ler cada pergunta para confirmar que nasce da mensagem e abre reflexão.
-4. Procurar duplicações conceptuais entre as 211 entradas.
-5. Testar a aplicação e a validação automática após integração.
+1. Verificação factual individual das 196 mensagens preexistentes de Descoberta.
+2. Verificação factual individual das mensagens de História e restantes temas.
+3. Revisão semântica de duplicações conceptuais entre os cinco temas.
+4. Testes automáticos e funcionais da aplicação em navegadores e dispositivos reais.
 
-A contagem superior a 200 é um requisito quantitativo, não uma prova de qualidade editorial.
+A meta de 200 mensagens foi atingida e a duplicação literal dos exemplos foi corrigida. Isso não significa que toda a biblioteca editorial esteja auditada ou pronta para publicação definitiva.
