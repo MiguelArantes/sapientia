@@ -21,6 +21,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 .layout{max-width:1120px;margin:auto;display:grid;grid-template-columns:230px minmax(0,620px) 250px;gap:24px;padding:0 18px}
 .left{height:100vh;position:sticky;top:0;padding:28px 8px;border-right:1px solid var(--line)}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 14px;border-radius:10px;background:#c8ff63;color:#171526;font-weight:800}.skip-link:focus{top:12px}
 .brand{font-size:21px;font-weight:950;letter-spacing:.14em;margin:4px 0 30px}.brand span{color:var(--accent)}
 .nav a{display:flex;gap:14px;align-items:center;padding:13px 12px;margin:4px 0;border-radius:13px;color:var(--muted);text-decoration:none;font-weight:650}.nav a:hover,.nav a.active{background:var(--panel2);color:var(--ink)}.nav b{font-size:19px;width:24px;text-align:center}
 .left-note{position:absolute;bottom:24px;left:8px;right:18px;color:var(--muted);font-size:11px;line-height:1.5}
@@ -128,6 +129,7 @@ footer{padding:25px 20px}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style></head><body>
+<a class="skip-link" href="#feed">Saltar para as reflexões</a>
 <div class="layout">
 <aside class="left"><div class="brand"><img class="brand-icon" src="./assets/icons/icon-192.svg" alt="">Sapientia<span>.</span></div><nav class="nav">
 <a class="active" href="#inicio"><b>⌂</b><span class="navtext">Início</span></a>
@@ -148,7 +150,7 @@ footer{padding:25px 20px}
   <div class="daily-orbit" aria-hidden="true"><span>✦</span></div>
 </section>
 <div class="feed-tools" id="feed"><input id="search" type="search" aria-label="Pesquisar reflexões" placeholder="Pesquisar no feed…"></div>
-<div id="posts"></div>
+<div id="posts" aria-live="polite" aria-relevant="additions text" aria-label="Reflexões"></div>
 <footer id="sobre">SAPIENTIA · Fazer as pessoas parar para pensar.</footer>
 </main>
 <aside class="right">
