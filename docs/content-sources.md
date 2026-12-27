@@ -335,3 +335,24 @@ Consulta efectuada em 27 de Dezembro de 2026. A confirmação refere-se ao núcl
 ## Verificação adicional — revisão de duplicação conceptual
 
 - ID 2180 — composição do vidro soda-cal e borossilicato, e diferenças de resistência térmica: [Corning Museum of Glass — Soda-lime glass](https://allaboutglass.cmog.org/definition/soda-lime-glass); [Corning Museum of Glass — Frequently Asked Questions](https://info.cmog.org/frequently-asked-questions); [SCHOTT — Borosilicate Glass](https://www.schott.com/en-gb/expertise/materials/borosilicate-glass). Confirmado; o conteúdo foi reformulado para deixar de repetir a entrada 1788 sobre a estrutura amorfa do vidro.
+
+
+## Verificação adicional — revisão de sobreposições e afirmações reescritas
+
+As seguintes entradas foram reescritas para substituir conceitos repetidos por perspectivas distintas. As fontes abaixo sustentam as afirmações factuais centrais; não constituem uma verificação de todas as mensagens da biblioteca.
+
+### Descoberta
+- Água e densidade máxima perto de 4 °C — U.S. Geological Survey, [Water Density](https://www.usgs.gov/water-science-school/science/water-density).
+- Memórias autobiográficas evocadas por odores — Lopis, Valentin & Manetta (2023), *Odor-evoked memories: The importance of choosing the right odor*, Acta Psychologica 236, [doi:10.1016/j.actpsy.2023.103932](https://doi.org/10.1016/j.actpsy.2023.103932). A formulação assinala que o efeito depende do odor e não é universal.
+- Núcleos de gelo e reconstrução da atmosfera passada — British Antarctic Survey, [History of the atmosphere from ice cores](https://www.bas.ac.uk/data/our-data/publication/history-of-the-atmosphere-from-ice-cores/).
+- Magnetização remanescente e inversões do campo geomagnético — U.S. Geological Survey, [Geophysics: A reversal of geomagnetic polarity](https://www.usgs.gov/publications/geophysics-a-reversal-geomagnetic-polarity).
+- Prova da infinitude dos números primos — Euclides, *Elementos*, Livro IX, Proposição 20, [texto e explicação](https://www.euclids-elements.org/elements/books/bookIX/propositions/propIX20/).
+- Densidade da água do mar e influência dos sais dissolvidos — U.S. Geological Survey, [Water Density](https://www.usgs.gov/water-science-school/science/water-density).
+
+### História
+- Ostracismo ateniense — Thomas R. Martin, *An Overview of Classical Greek History*, [Perseus Digital Library](https://beta.perseus.tufts.edu/urn:cts:greekLit:viaf108815313.viaf001.perseus-eng1:9/); Smithsonian Magazine, [Ancient Greeks Voted to Kick Politicians Out of Athens](https://www.smithsonianmag.com/history/ancient-athenians-voted-kick-politicians-out-if-enough-people-didnt-them-180976138/).
+- Reconstrução e validação independente da imagem de M87 — Event Horizon Telescope Collaboration, [Imaging Reanalyses of EHT Data](https://eventhorizontelescope.org/blog/imaging-reanalyses-eht-data); Medeiros et al. (2023), [The Image of the M87 Black Hole Reconstructed with PRIMO](https://iopscience.iop.org/article/10.3847/2041-8213/acc32d).
+- Consequências de longo prazo do desastre de Bhopal — Broughton (2005), *The Bhopal disaster and its aftermath*; BMJ Open (2023), [Long-term health and human capital effects of in utero exposure to an industrial disaster](https://bmjopen.bmj.com/content/13/6/e066733.long).
+
+### Nota sobre origens internas
+«Prática Sapientia» identifica uma origem editorial interna, não uma fonte externa nem uma verificação factual. Quando uma mensagem contém afirmações históricas ou científicas, a referência deve ser substituída ou complementada por uma fonte verificável antes de ser considerada factualmente auditada.
