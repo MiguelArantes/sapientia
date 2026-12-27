@@ -8,7 +8,8 @@ const themes = {
   História: "história.json",
   Descoberta: "descoberta.json"
 };
-const required = ["id", "title", "theme", "post", "question", "action", "takeaway", "example", "origin"];
+const required = ["id", "title", "theme", "post", "question", "origin"];
+const optionalText = ["action", "takeaway", "example"];
 const errors = [];
 const ids = new Set();
 const counts = {};
@@ -38,13 +39,16 @@ for (const [theme, file] of Object.entries(themes)) {
     if (ids.has(item.id)) errors.push(`ID duplicado: ${item.id}`);
     ids.add(item.id);
     if (item.theme !== theme) errors.push(`${file}, entrada ${item.id}: tema esperado "${theme}", encontrado "${item.theme}".`);
-    if (item.example === item.post) errors.push(`${file}, entrada ${item.id}: example repete literalmente o post.`);
+    for (const field of optionalText) {
+      if (item[field] !== undefined && item[field] !== null && typeof item[field] !== "string") errors.push(`${file}, entrada ${item.id}: ${field} tem de ser texto quando existe.`);
+    }
+    if (item.example && item.example === item.post) errors.push(`${file}, entrada ${item.id}: example repete literalmente o post.`);
     if (item.id >= 5000000 && (theme !== "Descoberta" || item.id > 5999999)) errors.push(`${file}, entrada ${item.id}: ID fora do intervalo reservado para Descoberta.`);
     if (theme === "Descoberta") {
       for (const field of Object.keys(descobertaText)) {
         const value = String(item[field] ?? "").trim().toLocaleLowerCase("pt-PT");
-        if (descobertaText[field].has(value)) errors.push(`${file}, entrada ${item.id}: valor repetido no campo ${field}.`);
-        descobertaText[field].add(value);
+        if (value && descobertaText[field].has(value)) errors.push(`${file}, entrada ${item.id}: valor repetido no campo ${field}.`);
+        if (value) descobertaText[field].add(value);
       }
     }
     all.push(item);
