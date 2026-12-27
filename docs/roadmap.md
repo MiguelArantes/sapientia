@@ -13,7 +13,8 @@
 - [x] 777 conteúdos distribuídos por cinco temas
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
 - [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
-- [x] Validação estrutural automatizada dos conteúdos JSON\n- [x] IDs globais migrados para intervalos exclusivos por tema
+- [x] Validação estrutural automatizada dos conteúdos JSON
+- [x] IDs globais migrados para intervalos exclusivos por tema
 - [x] Correcção de uma entrada com pergunta, acção e exemplo desalinhados
 - [x] Respeito pela preferência do sistema por movimento reduzido
 - [x] Ícone PNG dedicado para ecrã inicial iOS e incluído na cache PWA
