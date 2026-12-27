@@ -2815,20 +2815,6 @@
   },
   {
     "id": 5000202,
-    "title": "Há infinitos de tamanhos diferentes",
-    "theme": "Descoberta",
-    "angle": "Matemática",
-    "post": "Na teoria dos conjuntos, alguns conjuntos infinitos podem ser colocados em correspondência um a um, enquanto outros não. Os números reais, por exemplo, formam um conjunto não numerável, ao contrário dos números naturais.",
-    "question": "Como pode uma quantidade sem fim ser maior do que outra quantidade sem fim?",
-    "action": "Procura compreender a diferença entre infinito numerável e não numerável através de um exemplo simples.",
-    "takeaway": "Nem todos os conceitos que parecem ilimitados são equivalentes entre si.",
-    "example": "É possível enumerar os números naturais, mas não construir uma lista completa dos números reais entre zero e um.",
-    "origin": "MacTutor History of Mathematics; Stanford Encyclopedia of Philosophy",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 5000203,
     "title": "Uma hipótese científica tem de poder ser posta à prova",
     "theme": "Descoberta",
     "angle": "Ciência e método",
@@ -2842,7 +2828,7 @@
     "likes": 0
   },
   {
-    "id": 5000204,
+    "id": 5000203,
     "title": "O efeito de estufa natural torna a Terra habitável",
     "theme": "Descoberta",
     "angle": "Clima",
@@ -2856,7 +2842,7 @@
     "likes": 0
   },
   {
-    "id": 5000205,
+    "id": 5000204,
     "title": "As estrelas que vemos podem já ter mudado",
     "theme": "Descoberta",
     "angle": "Astronomia",
@@ -2870,7 +2856,7 @@
     "likes": 0
   },
   {
-    "id": 5000206,
+    "id": 5000205,
     "title": "A biodiversidade pode proteger um ecossistema contra perturbações",
     "theme": "Descoberta",
     "angle": "Ecologia",
