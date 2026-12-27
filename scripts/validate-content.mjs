@@ -16,7 +16,7 @@ const expected = {
   Comunidade: 143,
   Resiliência: 116,
   História: 147,
-  Descoberta: 116
+  Descoberta: 196
 };
 const required = ["id", "title", "theme", "post", "question", "action", "takeaway", "example", "origin"];
 const errors = [];
@@ -41,7 +41,7 @@ for (const [theme, expectedCount] of Object.entries(expected)) {
     errors.push(`Contagem de ${theme}: esperado ${expectedCount}, encontrado ${counts[theme]}`);
   }
 }
-if (messages.length !== 638) errors.push(`Total esperado: 638; encontrado: ${messages.length}`);
+if (messages.length !== 718) errors.push(`Total esperado: 718; encontrado: ${messages.length}`);
 
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
