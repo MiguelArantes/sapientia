@@ -532,20 +532,6 @@
     "example": "Dois colegas podem ter competências diferentes e aprender um com o outro sem precisar de decidir quem é globalmente melhor."
   },
   {
-    "id": 2000039,
-    "title": "Não desistir de quem se afastou",
-    "theme": "Comunidade",
-    "angle": "Procura",
-    "post": "Numa equipa, uma pessoa deixa de aparecer e começa a falhar compromissos. É fácil concluir que já não quer fazer parte do grupo. Uma coordenadora decide procurá-la, perceber o que aconteceu e mostrar que existe espaço para regressar, sem esconder os problemas nem ignorar os limites necessários. O afastamento não transforma alguém em descartável. O cuidado também se revela na atenção a quem deixou de estar presente.",
-    "question": "Há alguém que se afastou e que estás a considerar perdido para o grupo sem tentares perceber o que aconteceu?",
-    "action": "Procura essa pessoa com respeito, sem pressão, e mostra disponibilidade para ouvir.",
-    "origin": "Lucas 15:3–7",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Manter uma porta aberta não significa ignorar problemas; significa não reduzir alguém ao seu afastamento.",
-    "example": "Um jovem que deixou de participar numa associação pode estar a enfrentar dificuldades que ninguém conhece; um contacto atento pode abrir caminho ao regresso."
-  },
-  {
     "id": 2000040,
     "title": "Não confundas a pessoa com o rótulo",
     "theme": "Comunidade",
@@ -558,20 +544,6 @@
     "likes": 0,
     "takeaway": "Conhecer a história de alguém não obriga a concordar com tudo, mas impede que um rótulo substitua a compreensão.",
     "example": "Uma criança com dificuldades escolares pode ser chamada de preguiçosa quando existem problemas de aprendizagem ou circunstâncias que ninguém procurou compreender."
-  },
-  {
-    "id": 2000041,
-    "title": "Reconhecer quem contribuiu para o nosso bem",
-    "theme": "Comunidade",
-    "angle": "Reconhecimento",
-    "post": "Depois de um período difícil, uma pessoa recebe ajuda de vários colegas. Quando a situação melhora, agradece apenas de forma apressada e segue em frente. Outra pessoa faz questão de reconhecer quem esteve presente e o que cada gesto tornou possível. A diferença não está na educação formal, mas na capacidade de não tratar o cuidado recebido como algo automático. A gratidão reconhece a relação e não apenas o benefício.",
-    "question": "Quando as coisas correm melhor, lembras-te de reconhecer quem te ajudou a chegar até aí?",
-    "action": "Agradece a alguém que te apoiou, mencionando o gesto concreto e o impacto que teve.",
-    "origin": "Lucas 17:11–19",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Reconhecer a ajuda recebida impede que o cuidado dos outros se torne invisível ou garantido.",
-    "example": "Depois de recuperar de uma doença, alguém pode agradecer à pessoa que acompanhou consultas e tarefas quotidianas, em vez de tratar esse apoio como garantido."
   },
   {
     "id": 2000042,
@@ -616,90 +588,6 @@
     "example": "Um responsável de loja que ajuda a repor produtos numa hora de maior movimento mostra que a equipa está acima do estatuto individual."
   },
   {
-    "id": 2000045,
-    "title": "Uma ligação que permite crescer",
-    "theme": "Comunidade",
-    "angle": "Liberdade",
-    "post": "Uma planta precisa de estar ligada às raízes e receber alimento para continuar a crescer e dar fruto. Nas relações humanas, também precisamos de vínculos que nos sustentem: pessoas, valores e compromissos que alimentam aquilo que somos. Mas uma ligação saudável não é posse nem controlo. A proximidade deve ajudar cada pessoa a crescer e a produzir algo de bom, não retirar-lhe liberdade ou identidade.",
-    "question": "Que relações ou compromissos te ajudam realmente a crescer, em vez de te prenderem?",
-    "action": "Investe tempo numa relação que te fortalece e conversa sobre um limite que proteja a autonomia de ambos.",
-    "origin": "João 15:1–8",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Uma relação saudável sustenta o crescimento sem transformar proximidade em posse.",
-    "example": "Uma amizade sólida apoia decisões difíceis e mudanças pessoais, mesmo quando isso significa aceitar que o outro siga um caminho diferente."
-  },
-  {
-    "id": 2000046,
-    "title": "A amizade que aceita dizer a verdade",
-    "theme": "Comunidade",
-    "angle": "Honestidade",
-    "post": "Uma amizade sólida não depende de concordância permanente nem de evitar todos os assuntos difíceis. A proximidade permite falar com honestidade sobre aquilo que importa, desde que a verdade não seja usada como desculpa para humilhar. Dizer algo difícil pode ser um gesto de cuidado quando existe respeito, intenção construtiva e disponibilidade para também ouvir a resposta.",
-    "question": "Que verdade importante tens evitado partilhar com um amigo por receio de perturbar a relação?",
-    "action": "Se for seguro e oportuno, prepara uma conversa honesta, descrevendo factos e sentimentos sem acusações globais.",
-    "origin": "João 15:12–15",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A sinceridade fortalece uma amizade quando vem acompanhada de respeito e disponibilidade para ouvir.",
-    "example": "Dizer a um amigo que uma decisão o está a prejudicar pode ser um ato de cuidado, se for feito com respeito e abertura para o ouvir."
-  },
-  {
-    "id": 2000047,
-    "title": "A dignidade de quem é interrompido",
-    "theme": "Comunidade",
-    "angle": "Atenção",
-    "post": "É frequente dar prioridade a quem tem estatuto, influência ou capacidade de retribuir. Mas a dignidade de uma pessoa não depende da utilidade que tem para o grupo. Dar espaço a quem costuma ser interrompido ou ignorado exige contrariar hábitos e hierarquias informais. Uma comunidade revela os seus valores na atenção que concede a quem tem menos poder para exigir lugar.",
-    "question": "Quem tem menos poder no teu grupo é frequentemente interrompido, ignorado ou deixado para o fim?",
-    "action": "Numa conversa ou reunião, garante deliberadamente espaço para alguém que costuma falar menos.",
-    "origin": "Marcos 10:13–16",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Uma comunidade revela os seus valores no espaço que dá a quem tem menos poder para o exigir.",
-    "example": "Numa reunião, um estagiário pode ter uma observação importante, mas não a apresenta se todos os mais experientes dominarem a conversa."
-  },
-  {
-    "id": 2000048,
-    "title": "A palavra dada tem peso",
-    "theme": "Comunidade",
-    "angle": "Confiança",
-    "post": "A instrução para que o sim seja sim e o não seja não aponta para uma comunicação que não precise de manipulação constante. Promessas exageradas, ambiguidades calculadas e garantias que sabemos não poder cumprir desgastam a confiança. Ser claro não significa ser inflexível: podemos renegociar quando as circunstâncias mudam, desde que o façamos com honestidade. A fiabilidade nasce quando os outros conseguem perceber o que podem realmente esperar de nós.",
-    "question": "Tens dito «sim» para evitar desconforto, sabendo que provavelmente não vais cumprir?",
-    "action": "Na próxima vez que não puderes assumir algo, responde com clareza em vez de prometer para adiar o problema.",
-    "origin": "Mateus 5:33–37",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A confiança depende de palavras claras e da honestidade de renegociar quando não conseguimos cumprir.",
-    "example": "Um colega que não consegue terminar uma tarefa deve comunicar cedo a dificuldade, em vez de garantir repetidamente que estará pronta."
-  },
-  {
-    "id": 2000049,
-    "title": "A reconciliação antes da vitória na discussão",
-    "theme": "Comunidade",
-    "angle": "Conflito",
-    "post": "Não basta cumprir a rotina e manter uma aparência de normalidade enquanto evitamos um conflito que ajudámos a criar. Quando temos responsabilidade numa rutura, devemos procurar esclarecer o que aconteceu e reconhecer a nossa parte. Nem sempre a reconciliação depende apenas de nós, e há situações em que a distância é necessária para proteção. Mas, quando existe segurança para conversar, vencer a discussão não deve ser mais importante do que reparar a relação.",
-    "question": "Há uma relação em que continuas a agir como se estivesse tudo normal, embora exista algo por resolver?",
-    "action": "Se não houver risco para ti ou para a outra pessoa, toma a iniciativa de reconhecer a tua parte no conflito.",
-    "origin": "Mateus 5:23–24",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Reparar uma relação pode exigir iniciativa, mas nunca deve exigir que alguém permaneça numa situação insegura.",
-    "example": "Dois colegas podem continuar a trocar mensagens profissionais enquanto evitam reconhecer uma ofensa que prejudica a colaboração."
-  },
-  {
-    "id": 2000050,
-    "title": "A generosidade sem cálculo de retorno",
-    "theme": "Comunidade",
-    "angle": "Generosidade",
-    "post": "A proposta de dar sem organizar tudo em função da reciprocidade desafia a lógica de fazer o bem apenas quando podemos receber algo equivalente. Isto não significa permitir abusos nem ignorar as próprias necessidades. Significa reconhecer que há gestos cujo valor não depende de uma recompensa futura. A generosidade deixa de ser generosidade quando é usada como crédito moral para exigir obediência ou gratidão permanente.",
-    "question": "Que gesto teu vem acompanhado de uma expectativa escondida de receber algo em troca?",
-    "action": "Oferece uma ajuda possível sem a transformar numa dívida que a outra pessoa tenha de pagar.",
-    "origin": "Lucas 6:32–36",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A generosidade deixa de ser livre quando é usada para criar uma dívida de gratidão.",
-    "example": "Ajudar um colega a preparar-se para uma entrevista pode ser valioso mesmo que ele nunca venha a poder retribuir."
-  },
-  {
     "id": 2000051,
     "title": "A medida que usamos regressa às relações",
     "theme": "Comunidade",
@@ -712,20 +600,6 @@
     "likes": 0,
     "takeaway": "A justiça exige critérios coerentes, sem ignorar o contexto nem reservar privilégios para nós próprios.",
     "example": "Um pai que exige que os filhos admitam erros deve também ser capaz de reconhecer quando se enganou."
-  },
-  {
-    "id": 2000052,
-    "title": "O que sai da boca revela o que cultivamos",
-    "theme": "Comunidade",
-    "angle": "Comunicação",
-    "post": "A imagem da árvore e dos frutos liga as palavras ao que ocupa o interior. Uma frase isolada não explica toda uma pessoa, mas padrões de linguagem podem revelar ressentimento, desprezo, gratidão ou cuidado que se foram acumulando. Mudar apenas o tom durante alguns minutos não resolve aquilo que alimenta continuamente a hostilidade. A comunicação melhora de forma mais profunda quando examinamos também as disposições que levamos para cada conversa.",
-    "question": "Que padrão das tuas palavras revela algo que talvez não queiras reconhecer sobre o que estás a alimentar?",
-    "action": "Durante um dia, repara nas ocasiões em que falas de alguém com desprezo e identifica o que desencadeia essa reação.",
-    "origin": "Lucas 6:43–45",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "As palavras repetidas podem revelar e alimentar disposições que uma frase isolada não mostra.",
-    "example": "Quem ridiculariza frequentemente os colegas pode descobrir que a linguagem está a expressar uma competição ou ressentimento que nunca enfrentou."
   },
   {
     "id": 2000053,
@@ -742,118 +616,6 @@
     "example": "Uma equipa precisa tanto de quem comunica bem com clientes como de quem deteta erros técnicos que passam despercebidos aos outros."
   },
   {
-    "id": 2000054,
-    "title": "A reconciliação começa por uma iniciativa",
-    "theme": "Comunidade",
-    "angle": "Paz",
-    "post": "A reconciliação é uma tarefa que exige mais do que um sentimento agradável. Construir paz exige iniciativa, linguagem e decisões que reduzam a hostilidade. Não significa chamar paz ao silêncio imposto ou pedir a quem sofreu que ignore a injustiça. Uma reconciliação séria precisa de verdade e responsabilidade; sem isso, a aparente tranquilidade pode apenas esconder o conflito.",
-    "question": "Estás a procurar paz verdadeira ou apenas o silêncio de quem deixou de contestar?",
-    "action": "Numa situação de conflito, identifica uma ação que promova verdade e entendimento sem apagar a responsabilidade de ninguém.",
-    "origin": "2 Coríntios 5:18–20",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A paz verdadeira enfrenta o conflito com responsabilidade, em vez de exigir apenas que deixe de ser mencionado.",
-    "example": "Uma equipa pode evitar discutir um erro para manter o ambiente calmo, mas o problema continuará a afetar o trabalho até ser enfrentado."
-  },
-  {
-    "id": 2000055,
-    "title": "A paciência é uma forma ativa de amor",
-    "theme": "Comunidade",
-    "angle": "Paciência",
-    "post": "A paciência e a bondade não são apenas emoções agradáveis. Revelam-se na forma como tratamos alguém quando está cansado, erra ou não corresponde às nossas expectativas. Ser paciente não é aceitar qualquer comportamento nem permanecer numa situação perigosa. É resistir à vontade de diminuir o outro por causa de uma falha e, ao mesmo tempo, manter clareza sobre o que precisa de mudar.",
-    "question": "Com quem perdes a paciência mais depressa, e que expectativa tua pode estar por trás disso?",
-    "action": "Numa conversa difícil, deixa a outra pessoa terminar e confirma o que compreendeste antes de responder.",
-    "origin": "1 Coríntios 13:4–7",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A paciência dá espaço para corrigir sem humilhar; não exige aceitar tudo nem abandonar limites.",
-    "example": "Um professor pode corrigir repetidamente o mesmo erro de um aluno sem o rotular como incapaz."
-  },
-  {
-    "id": 2000056,
-    "title": "A palavra certa no momento certo",
-    "theme": "Comunidade",
-    "angle": "Edificação",
-    "post": "A fala deve contribuir para quem a ouve, não apenas impressionar. A comunicação não deve ser medida apenas pela inteligência, rapidez ou força de uma resposta. Também importa o efeito que produz: esclarece, humilha, confunde ou ajuda alguém a crescer? Isto não significa evitar conversas exigentes; significa escolher palavras que sirvam a verdade e a construção da relação, em vez de servirem apenas o ego de quem fala.",
-    "question": "As tuas palavras recentes ajudaram alguém a compreender melhor ou serviram sobretudo para mostrar que tinhas razão?",
-    "action": "Antes de dares uma resposta difícil, pergunta-te qual é o resultado útil que queres alcançar com ela.",
-    "origin": "Efésios 4:29",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A comunicação responsável procura que a verdade seja compreendida, não que quem fala pareça superior.",
-    "example": "Ao corrigir um erro, explicar como o resolver é mais construtivo do que fazer um comentário sarcástico sobre quem o cometeu."
-  },
-  {
-    "id": 2000057,
-    "title": "A bondade não é ingenuidade",
-    "theme": "Comunidade",
-    "angle": "Caráter",
-    "post": "A bondade deve produzir frutos, não ser confundida com ausência de discernimento. Ser bom não obriga a concordar com todos, ceder sempre ou ignorar comportamentos prejudiciais. A bondade pode exigir firmeza, especialmente quando é necessário proteger alguém ou impedir uma injustiça. O ponto decisivo é não deixar que a firmeza se transforme em crueldade nem que a gentileza se torne cumplicidade.",
-    "question": "Em que situação confundes ser uma boa pessoa com não estabelecer limites?",
-    "action": "Define um limite claro numa relação, comunicando-o sem insultar nem ameaçar a outra pessoa.",
-    "origin": "Gálatas 5:22–23",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A bondade pode ser firme: proteger alguém e estabelecer limites também são formas de cuidado.",
-    "example": "Um responsável pode recusar uma prática injusta de um colega sem o humilhar publicamente."
-  },
-  {
-    "id": 2000058,
-    "title": "A unidade exige esforço de todos",
-    "theme": "Comunidade",
-    "angle": "Cooperação",
-    "post": "A exortação à humildade, mansidão e paciência coloca a unidade como algo que precisa de ser preservado. Não é um estado automático nem uma obrigação de concordar em tudo. Exige esforço para não transformar diferenças em rivalidade e para distinguir o essencial do orgulho pessoal. Uma comunidade pode ter objetivos comuns e desacordos reais; o desafio é impedir que cada divergência destrua a capacidade de trabalhar em conjunto.",
-    "question": "Que conflito atual está a crescer porque cada lado prefere vencer a discussão a resolver o problema?",
-    "action": "Identifica um ponto de acordo real e usa-o como início de uma conversa sobre o desacordo.",
-    "origin": "Efésios 4:1–6",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A unidade não exige concordância total; exige que as diferenças não destruam a capacidade de cooperar.",
-    "example": "Duas equipas podem discordar sobre métodos e ainda cooperar se mantiverem claro o objetivo comum."
-  },
-  {
-    "id": 2000059,
-    "title": "A responsabilidade de carregar pesos em conjunto",
-    "theme": "Comunidade",
-    "angle": "Apoio",
-    "post": "A instrução para levar os fardos uns dos outros reconhece que há dificuldades que se tornam mais suportáveis quando não são enfrentadas isoladamente. Ao mesmo tempo, o texto lembra que cada pessoa tem a sua própria responsabilidade. Ajudar não é retirar toda a agência ao outro; é oferecer apoio sem o tratar como incapaz. A solidariedade equilibrada distingue aquilo que podemos carregar em conjunto daquilo que ninguém pode decidir pelo outro.",
-    "question": "Estás a ajudar alguém a recuperar capacidade ou estás a assumir tudo por essa pessoa?",
-    "action": "Oferece ajuda numa tarefa concreta, combinando claramente o que farás e o que continuará a caber à outra pessoa.",
-    "origin": "Gálatas 6:2–5",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A solidariedade oferece apoio sem retirar à outra pessoa a responsabilidade e a capacidade de agir.",
-    "example": "Ajudar um colega a organizar o trabalho pode ser mais útil do que fazer todas as tarefas por ele."
-  },
-  {
-    "id": 2000060,
-    "title": "A generosidade começa na atenção",
-    "theme": "Comunidade",
-    "angle": "Partilha",
-    "post": "A partilha deve ser decidida sem constrangimento e não ser uma contribuição arrancada por pressão. A generosidade não se mede apenas pelo valor entregue, mas pela liberdade e intenção com que se oferece. Também exige atenção às necessidades reais: dar aquilo de que o outro precisa pode ser mais importante do que oferecer aquilo que nos é mais fácil dispensar.",
-    "question": "Quando ajudas, procuras responder à necessidade do outro ou dar aquilo de que te queres livrar?",
-    "action": "Pergunta a alguém ou a uma organização de confiança de que tipo de ajuda realmente precisa antes de ofereceres algo.",
-    "origin": "2 Coríntios 9:6–8",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Dar com liberdade e atenção à necessidade é mais importante do que simplesmente entregar o que sobra.",
-    "example": "Doar roupa em bom estado e adequada às necessidades é mais útil do que entregar objetos inutilizáveis só para esvaziar armários."
-  },
-  {
-    "id": 2000061,
-    "title": "O amor não transforma o outro num projeto",
-    "theme": "Comunidade",
-    "angle": "Aceitação",
-    "post": "O amor não procura apenas o próprio interesse. Esta orientação questiona a tendência para nos relacionarmos com a versão que queremos que o outro se torne. Cuidar pode incluir encorajar mudança e dizer verdades difíceis, mas não significa controlar a pessoa para que corresponda ao nosso ideal. O outro continua a ser alguém com liberdade, história e responsabilidade próprias.",
-    "question": "Estás a apoiar o crescimento de alguém ou a tentar moldá-lo à pessoa que preferias que fosse?",
-    "action": "Numa relação importante, pergunta à outra pessoa que mudança deseja para si, em vez de lhe dizeres o que deve querer.",
-    "origin": "1 Coríntios 13:5",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Cuidar de alguém é apoiar o seu crescimento sem tentar escrever por essa pessoa o caminho que deve seguir.",
-    "example": "Um pai pode apoiar o filho na escolha de um percurso próprio sem transformar as expectativas parentais numa obrigação."
-  },
-  {
     "id": 2000062,
     "title": "A alegria não precisa de diminuir ninguém",
     "theme": "Comunidade",
@@ -866,62 +628,6 @@
     "likes": 0,
     "takeaway": "A empatia dá espaço à experiência do outro sem a transformar numa comparação com a nossa.",
     "example": "Quando alguém anuncia uma conquista, evita responder imediatamente com uma comparação sobre o que tu ainda não alcançaste."
-  },
-  {
-    "id": 2000063,
-    "title": "A paz não é fugir ao conflito",
-    "theme": "Comunidade",
-    "angle": "Conflito",
-    "post": "Procurar a paz não significa que uma pessoa consiga resolver sozinha qualquer conflito. Há uma parte que depende de nós: reconhecer o que fizemos, falar com respeito e procurar uma solução justa. Há outra que não controlamos: a disponibilidade da outra pessoa para conversar ou reconciliar-se. Esta distinção ajuda a evitar dois extremos — desistir sem tentar ou assumir culpa por tudo o que não conseguimos resolver.",
-    "question": "Estás a assumir responsabilidade pela tua parte ou a tentar controlar também a reação da outra pessoa?",
-    "action": "Faz o que está ao teu alcance para resolver o conflito e define o limite do que não depende de ti.",
-    "origin": "Romanos 12:18",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Faz a tua parte para resolver o conflito, mas não confundas responsabilidade com controlo sobre a resposta do outro.",
-    "example": "Uma pessoa pode pedir desculpa e propor uma conversa, mas não pode obrigar a outra a retomar a relação."
-  },
-  {
-    "id": 2000064,
-    "title": "A responsabilidade de acolher sem favoritismo",
-    "theme": "Comunidade",
-    "angle": "Igualdade",
-    "post": "É fácil dar mais atenção a quem tem estatuto, influência ou capacidade de nos oferecer alguma vantagem. Mas o respeito não deve depender da riqueza ou da imagem que alguém projecta. Uma comunidade justa reconhece necessidades diferentes sem transformar prestígio numa medida de dignidade. A forma como recebemos quem tem menos poder revela os critérios que realmente usamos.",
-    "question": "Tratas com a mesma consideração alguém que não te pode oferecer qualquer vantagem?",
-    "action": "Observa como distribuis atenção num grupo e corrige um gesto de favoritismo que possas estar a praticar.",
-    "origin": "Tiago 2:1–9",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "O respeito não deve variar com a riqueza, o estatuto ou a utilidade que alguém parece ter.",
-    "example": "Num evento profissional, dar atenção apenas aos participantes mais influentes deixa de fora pessoas que podem ter contributos importantes."
-  },
-  {
-    "id": 2000065,
-    "title": "A escuta antes da resposta",
-    "theme": "Comunidade",
-    "angle": "Diálogo",
-    "post": "É importante ser rápido a ouvir e lento a falar e a irritar-se. A sequência é importante: muitas discussões agravam-se porque respondemos antes de compreender o que foi dito. Escutar não significa concordar nem adiar indefinidamente uma posição. Significa dar à outra pessoa a oportunidade de ser entendida e verificar se estamos a responder ao que ela realmente disse, em vez de combater uma interpretação apressada.",
-    "question": "Em que conversa recente respondeste antes de compreenderes o que a outra pessoa queria dizer?",
-    "action": "Numa próxima divergência, resume primeiro a posição do outro e pergunta se a compreendeste corretamente.",
-    "origin": "Tiago 1:19–20",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Ouvir até compreender é diferente de esperar em silêncio pela oportunidade de responder.",
-    "example": "Num desacordo familiar, repetir com as próprias palavras a preocupação do outro pode evitar uma discussão baseada em mal-entendidos."
-  },
-  {
-    "id": 2000066,
-    "title": "A verdade não precisa de agressividade",
-    "theme": "Comunidade",
-    "angle": "Firmeza",
-    "post": "Ser verdadeiro não exige falar com dureza, humilhar ou usar a sinceridade como desculpa para descarregar irritação. A clareza pode ser firme e respeitosa ao mesmo tempo. Quando a verdade é apresentada como arma, a conversa deixa de procurar compreensão e passa a procurar submissão. A forma como dizemos algo não altera os factos, mas pode determinar se o outro consegue ouvi-los.",
-    "question": "Usas por vezes a expressão «sou apenas sincero» para justificar uma forma desnecessariamente agressiva de falar?",
-    "action": "Reformula uma crítica recente, mantendo a verdade dos factos e retirando o ataque à pessoa.",
-    "origin": "Efésios 4:15; Tiago 3:9–10",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A verdade não precisa de agressividade para ser firme.",
-    "example": "É possível dizer a um colega que o trabalho não cumpre os requisitos sem o chamar incompetente."
   },
   {
     "id": 2000067,
@@ -938,20 +644,6 @@
     "example": "Dois colegas que escondem soluções para parecerem indispensáveis prejudicam a equipa e a qualidade do resultado."
   },
   {
-    "id": 2000068,
-    "title": "A responsabilidade de reconhecer o próprio erro",
-    "theme": "Comunidade",
-    "angle": "Integridade",
-    "post": "Reconhecer um erro perante alguém pode ser difícil porque nos torna vulneráveis, mas também permite interromper ciclos de negação e ressentimento. Nem toda a informação deve ser partilhada indiscriminadamente; a confiança e a segurança importam. O essencial é não usar o silêncio para fugir à responsabilidade perante quem foi afectado. Uma explicação honesta pode ser o início da reparação.",
-    "question": "A quem deves uma explicação honesta que tens adiado para proteger a tua imagem?",
-    "action": "Reconhece diretamente um erro a quem foi afetado, sem acrescentar justificações destinadas a retirar-lhe importância.",
-    "origin": "Tiago 5:16",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A honestidade perante quem foi afectado vale mais do que proteger uma reputação à custa do silêncio.",
-    "example": "Um gestor que tomou uma decisão injusta pode reconhecer o erro perante a equipa e explicar como vai corrigir as consequências."
-  },
-  {
     "id": 2000069,
     "title": "O cuidado com quem não tem voz",
     "theme": "Comunidade",
@@ -966,20 +658,6 @@
     "example": "Uma comunidade pode assegurar que pessoas isoladas ou com mobilidade reduzida conseguem participar nas suas atividades."
   },
   {
-    "id": 2000070,
-    "title": "A coragem de não devolver o mal",
-    "theme": "Comunidade",
-    "angle": "Resposta à injustiça",
-    "post": "A orientação para não responder ao mal com mal interrompe a lógica de retaliação. Não significa permanecer passivo perante violência ou injustiça, nem dispensar proteção e consequências. Significa recusar que a conduta de quem nos prejudicou determine automaticamente a nossa. Podemos denunciar, estabelecer limites e procurar justiça sem adotar a mesma crueldade. A resposta deixa de ser uma cópia do dano recebido.",
-    "question": "Que reação estás a preparar apenas para fazer o outro sentir o que te fez sentir?",
-    "action": "Escolhe uma resposta que proteja os teus limites sem procurar humilhar ou ferir por vingança.",
-    "origin": "Romanos 12:17–21",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Podes procurar justiça e proteger os teus limites sem copiar a crueldade de quem te prejudicou.",
-    "example": "Depois de receber uma mensagem ofensiva, alguém pode responder com firmeza e encerrar a conversa, em vez de publicar insultos sobre a outra pessoa."
-  },
-  {
     "id": 2000071,
     "title": "Nem toda a diferença precisa de ser resolvida",
     "theme": "Comunidade",
@@ -992,20 +670,6 @@
     "likes": 0,
     "takeaway": "A unidade pode sobreviver a diferenças que não precisam de ser eliminadas.",
     "example": "Dois membros de uma associação discordam sobre hábitos pessoais, mas conseguem cooperar no projecto comum sem tentar impor a preferência de um ao outro."
-  },
-  {
-    "id": 2000072,
-    "title": "A força de uma comunidade que encoraja",
-    "theme": "Comunidade",
-    "angle": "Encorajamento",
-    "post": "A recomendação de encorajar e edificar uns aos outros descreve uma responsabilidade partilhada. O encorajamento não é elogiar tudo nem esconder problemas; é ajudar alguém a reconhecer possibilidades e a continuar a agir com lucidez. Uma comunidade que só aponta falhas pode produzir medo, enquanto uma que apenas elogia impede a aprendizagem. O equilíbrio está em dizer a verdade de modo que a pessoa possa crescer.",
-    "question": "As tuas conversas ajudam as pessoas a melhorar ou deixam-nas apenas conscientes de que falharam?",
-    "action": "Dá a alguém um feedback que inclua um ponto forte concreto e uma sugestão específica de melhoria.",
-    "origin": "1 Tessalonicenses 5:11",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "O encorajamento útil combina reconhecimento verdadeiro com indicações que permitem melhorar.",
-    "example": "Depois de uma apresentação, reconhecer uma ideia bem explicada e sugerir uma forma de melhorar a estrutura é mais útil do que dizer apenas «foi mau»."
   },
   {
     "id": 2000073,
@@ -1034,48 +698,6 @@
     "likes": 0,
     "takeaway": "A influência torna-se credível quando quem a exerce aceita ser avaliado pelos mesmos princípios que exige.",
     "example": "Um treinador que exige pontualidade deve chegar preparado e respeitar o tempo dos atletas."
-  },
-  {
-    "id": 2000075,
-    "title": "O cuidado que começa por prestar atenção",
-    "theme": "Comunidade",
-    "angle": "Vigilância",
-    "post": "A imagem de estar atento e vigilante reconhece que nem todos os perigos chegam de forma evidente. Em relações e comunidades, a indiferença pode permitir que pequenos sinais de sofrimento, abuso ou isolamento se agravem. Estar atento não é viver desconfiado de todos; é reparar no que muda e perguntar com cuidado quando algo parece errado. A atenção responsável procura proteger sem transformar suspeitas em acusações precipitadas.",
-    "question": "Que mudança no comportamento de alguém tens notado, mas ainda não perguntaste se está tudo bem?",
-    "action": "Faz uma pergunta discreta e sem julgamento a alguém que pareça estar a atravessar uma fase diferente.",
-    "origin": "1 Pedro 5:8–9",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A atenção responsável procura sinais de dificuldade sem transformar suspeitas em acusações.",
-    "example": "Um colega que se tornou subitamente silencioso pode estar sobrecarregado; uma pergunta respeitosa pode abrir espaço para pedir ajuda."
-  },
-  {
-    "id": 2000076,
-    "title": "A palavra que constrói confiança",
-    "theme": "Comunidade",
-    "angle": "Honestidade",
-    "post": "A confiança depende de informação suficientemente clara para que as outras pessoas possam decidir. A desonestidade nem sempre aparece como uma invenção completa; pode surgir em omissões estratégicas, meias-verdades ou promessas vagas. Ser honesto exige considerar o que a outra pessoa precisa de saber e não esconder deliberadamente aquilo que pode alterar a sua escolha.",
-    "question": "Que informação estás a omitir porque receias a reação que ela pode provocar?",
-    "action": "Corrige uma informação incompleta que tenhas transmitido e que possa influenciar a decisão de outra pessoa.",
-    "origin": "Efésios 4:25",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Omitir informação relevante pode retirar aos outros a possibilidade de decidir livremente.",
-    "example": "Se um fornecedor não consegue cumprir o prazo, informar o cliente cedo permite-lhe reorganizar-se; esconder o atraso retira-lhe essa possibilidade."
-  },
-  {
-    "id": 2000077,
-    "title": "A paciência com o processo dos outros",
-    "theme": "Comunidade",
-    "angle": "Crescimento",
-    "post": "É importante tratar com paciência quem está a aprender e a corrigir o caminho. Esta orientação reconhece ritmos diferentes e evita exigir que todos atinjam a mesma maturidade ao mesmo tempo. A paciência não é ausência de expectativas; é ajustar a forma de acompanhar sem desistir da pessoa. O crescimento pode exigir repetição, orientação e limites, e raramente acontece apenas porque alguém recebeu uma ordem.",
-    "question": "Estás a exigir que alguém aprenda ao teu ritmo, sem considerar o ponto de partida dessa pessoa?",
-    "action": "Adapta uma explicação ou tarefa ao nível atual de quem estás a acompanhar, mantendo claro o objetivo.",
-    "origin": "1 Tessalonicenses 5:14",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Acompanhar alguém exige ajustar o apoio ao seu ponto de partida sem desistir de expectativas claras.",
-    "example": "Um colega experiente pode explicar um procedimento por etapas a alguém novo, em vez de o criticar por não dominar tudo de imediato."
   },
   {
     "id": 2000078,
@@ -1120,34 +742,6 @@
     "example": "Um serviço pode cumprir todos os passos administrativos e, ainda assim, deixar uma pessoa vulnerável sem resposta urgente."
   },
   {
-    "id": 2000081,
-    "title": "A capacidade de receber sem controlar",
-    "theme": "Comunidade",
-    "angle": "Confiança",
-    "post": "Receber alguém não é apenas tolerar a sua presença; é reconhecer que a pessoa merece atenção mesmo quando não oferece prestígio ou utilidade. Em grupos, famílias e equipas, podemos criar hierarquias informais que determinam quem tem voz e quem fica à margem. Acolher exige abandonar a pergunta «o que ganho com esta relação?» e perguntar também «que responsabilidade tenho perante quem está aqui?».",
-    "question": "Quem acolhes apenas quando pode ser útil ou interessante para ti?",
-    "action": "Inclui numa atividade alguém que normalmente não seria escolhido por influência, estatuto ou popularidade.",
-    "origin": "Marcos 9:33–37",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Acolher é reconhecer dignidade para além do prestígio, da popularidade ou da utilidade.",
-    "example": "Num grupo de adolescentes, convidar alguém menos popular a participar pode contrariar a hierarquia informal que o grupo criou."
-  },
-  {
-    "id": 2000082,
-    "title": "A diferença entre corrigir e condenar",
-    "theme": "Comunidade",
-    "angle": "Correção",
-    "post": "Corrigir alguém em público pode transformar uma falha numa humilhação e fechar a possibilidade de diálogo. Quando existe segurança e não há obrigação de proteger terceiros através de canais formais, uma conversa privada pode permitir que a pessoa compreenda o impacto e corrija o comportamento. O objectivo é resolver o problema, não conquistar uma plateia.",
-    "question": "Quando apontas um erro, procuras resolvê-lo ou procuras que os outros vejam que tinhas razão?",
-    "action": "Se for adequado e seguro, aborda uma falha diretamente com a pessoa, em privado e com exemplos concretos.",
-    "origin": "Mateus 18:15–17",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A correção procura tornar possível uma mudança; a humilhação procura fixar alguém no erro.",
-    "example": "Um colega pode alertar outro sobre um erro num relatório em conversa reservada, em vez de o ridicularizar numa reunião."
-  },
-  {
     "id": 2000083,
     "title": "O valor de quem se afasta",
     "theme": "Comunidade",
@@ -1162,62 +756,6 @@
     "example": "Uma pessoa que deixou de frequentar um clube pode receber uma mensagem de alguém que quer saber como está, sem exigir explicações."
   },
   {
-    "id": 2000084,
-    "title": "O valor de resolver o conflito cedo",
-    "theme": "Comunidade",
-    "angle": "Conflito",
-    "post": "Quando existe segurança para conversar, esclarecer um conflito cedo pode impedir que o ressentimento se transforme numa disputa maior. Adiar indefinidamente uma conversa difícil raramente faz desaparecer o problema. Nem todos os conflitos podem ser resolvidos diretamente, sobretudo quando existe abuso ou desigualdade de poder. Mas, quando ambas as partes podem falar em segurança, uma tentativa atempada de entendimento pode evitar danos maiores.",
-    "question": "Que desacordo estás a deixar crescer por esperares que a outra pessoa tome a iniciativa?",
-    "action": "Propõe uma conversa breve e objetiva sobre o problema, escolhendo um momento em que ambos possam falar com calma.",
-    "origin": "Mateus 5:25–26",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Quando existe segurança para conversar, enfrentar cedo um desacordo pode evitar que o ressentimento se torne hábito.",
-    "example": "Dois vizinhos que esclarecem cedo um problema de ruído podem evitar meses de hostilidade e queixas."
-  },
-  {
-    "id": 2000085,
-    "title": "A amizade não se mede pela utilidade",
-    "theme": "Comunidade",
-    "angle": "Amizade",
-    "post": "Relações construídas apenas sobre utilidade tornam-se frágeis quando alguém deixa de poder oferecer alguma coisa. A amizade reconhece a pessoa para além do que ela resolve, sabe ou proporciona. Isso não elimina a reciprocidade nem dispensa cuidado mútuo; impede apenas que a relação seja reduzida a uma contabilidade de benefícios. Estar presente quando não há vantagem é uma das formas de mostrar que a amizade tem valor próprio.",
-    "question": "Continuarias próximo de alguém se essa pessoa deixasse de poder ajudar-te ou acompanhar o teu ritmo?",
-    "action": "Contacta um amigo sem lhe pedir nada, mostrando interesse genuíno pela vida dele.",
-    "origin": "João 15:13–15",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A amizade tem valor para além da utilidade que cada pessoa consegue oferecer.",
-    "example": "Manter contacto com um amigo desempregado, sem transformar cada conversa em perguntas sobre oportunidades, pode comunicar que a relação vale por si."
-  },
-  {
-    "id": 2000086,
-    "title": "A coragem de permanecer quando a conversa fica difícil",
-    "theme": "Comunidade",
-    "angle": "Diálogo",
-    "post": "Relações e compromissos importantes podem atravessar momentos de incompreensão. Permanecer numa conversa não significa aceitar tudo sem pensar; significa não abandonar automaticamente o diálogo só porque deixou de ser confortável. Há questões que exigem tempo, perguntas e coragem para continuar a escutar. Também é importante reconhecer quando a conversa deixou de ser segura ou respeitosa e precisa de limites.",
-    "question": "Que conversa importante abandonaste porque se tornou desconfortável ou desafiante?",
-    "action": "Retoma uma conversa pendente com disponibilidade para ouvir uma perspetiva que ainda não compreendes.",
-    "origin": "João 6:60–69",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Uma conversa difícil merece continuidade quando existe respeito; merece limites quando deixa de ser segura.",
-    "example": "Uma família pode continuar a conversar sobre uma decisão difícil sem exigir que todos cheguem imediatamente à mesma conclusão."
-  },
-  {
-    "id": 2000087,
-    "title": "O cuidado que respeita a liberdade do outro",
-    "theme": "Comunidade",
-    "angle": "Autonomia",
-    "post": "Ajudar ou orientar alguém não significa controlar a sua decisão. Podemos dizer a verdade, mostrar consequências e oferecer apoio, mas a escolha continua a pertencer à pessoa. Respeitar a liberdade também significa aceitar que alguém possa não escolher aquilo que consideramos melhor. Cuidar não é desistir de aconselhar; é reconhecer que a responsabilidade final não pode ser retirada ao outro.",
-    "question": "Estás a aconselhar alguém ou a tentar decidir por essa pessoa?",
-    "action": "Apresenta a tua preocupação com clareza e deixa explícito que a decisão final pertence ao outro.",
-    "origin": "Marcos 10:17–22",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Apoiar alguém não significa retirar-lhe a responsabilidade de decidir.",
-    "example": "Um amigo pode alertar alguém para os riscos de uma mudança profissional, mas não deve fingir que pode escolher por ele."
-  },
-  {
     "id": 2000088,
     "title": "A dignidade de quem é ignorado",
     "theme": "Comunidade",
@@ -1230,48 +768,6 @@
     "likes": 0,
     "takeaway": "Dar voz a quem costuma ser ignorado exige escutar antes de decidir em seu nome.",
     "example": "Uma pessoa com mobilidade reduzida pode precisar de tempo extra para participar, sem que o grupo fale por ela ou decida sem a consultar."
-  },
-  {
-    "id": 2000089,
-    "title": "A capacidade de reparar antes de perder",
-    "theme": "Comunidade",
-    "angle": "Reconciliação",
-    "post": "Quando existe um conflito, esperar indefinidamente que a outra pessoa dê o primeiro passo pode transformar a distância numa rotina. Se for seguro, tomar a iniciativa permite reconhecer a nossa parte e abrir espaço para uma conversa. Isso não garante reconciliação, nem significa insistir quando o outro não quer ou quando existe risco. Significa não usar o orgulho como desculpa para evitar aquilo que depende de nós.",
-    "question": "Que relação está a deteriorar-se porque ambos esperam que o outro dê o primeiro passo?",
-    "action": "Se for seguro, inicia uma conversa curta em que reconheças a tua parte sem exigir uma resposta imediata.",
-    "origin": "Mateus 5:23–24",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A iniciativa pode abrir uma porta à reconciliação, mas não permite controlar a resposta do outro.",
-    "example": "Irmãos que deixam de falar por causa de uma discussão podem começar por reconhecer a frase ou atitude que agravou o afastamento."
-  },
-  {
-    "id": 2000090,
-    "title": "A maturidade de não procurar os primeiros lugares",
-    "theme": "Comunidade",
-    "angle": "Humildade",
-    "post": "A necessidade de garantir antecipadamente o reconhecimento pode impedir que os outros tenham espaço. Quem precisa sempre de ocupar o centro transforma a participação numa disputa por estatuto. A humildade permite contribuir sem exigir prioridade e receber reconhecimento quando ele surge, em vez de o reclamar como condição para participar. Nem toda a contribuição importante é a mais visível.",
-    "question": "Em que situação procuras garantir destaque antes de saberes se ele te cabe?",
-    "action": "Numa atividade de grupo, escolhe contribuir para o resultado sem disputar a posição mais visível.",
-    "origin": "Lucas 14:7–11",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Contribuir sem disputar protagonismo permite que o grupo reconheça outras capacidades e vozes.",
-    "example": "Numa reunião, alguém pode deixar outra pessoa apresentar o trabalho coletivo, mesmo tendo contribuído bastante para ele."
-  },
-  {
-    "id": 2000091,
-    "title": "A compaixão que atravessa a vergonha",
-    "theme": "Comunidade",
-    "angle": "Acolhimento",
-    "post": "A reputação pode levar-nos a afastar pessoas cuja história é difícil ou socialmente malvista. A compaixão não exige ignorar o passado de alguém nem desculpar comportamentos prejudiciais. Recusa, isso sim, que esse passado seja usado para negar qualquer possibilidade de dignidade, mudança ou recomeço. Tratar alguém com respeito não significa abandonar o discernimento; significa não reduzir a pessoa ao seu pior momento.",
-    "question": "Que pessoa continuas a avaliar sobretudo pelo passado, sem reconhecer o que está a tentar fazer agora?",
-    "action": "Dá espaço a alguém para ser ouvido no presente, sem reduzir toda a conversa ao erro que conheces sobre essa pessoa.",
-    "origin": "Lucas 7:36–50",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "Respeitar alguém não exige apagar o passado; exige não o transformar na única coisa que vemos.",
-    "example": "Uma pessoa que cumpriu uma pena pode ser tratada como se nunca pudesse reconstruir uma vida responsável."
   },
   {
     "id": 2000092,
@@ -1300,34 +796,6 @@
     "likes": 0,
     "takeaway": "Uma afirmação repetida muitas vezes não se torna verdadeira; a responsabilidade começa por verificar.",
     "example": "Um comentário sobre a vida privada de um colega pode espalhar-se pela equipa mesmo sem qualquer confirmação."
-  },
-  {
-    "id": 2000094,
-    "title": "A coragem de incluir quem costuma ficar de fora",
-    "theme": "Comunidade",
-    "angle": "Serviço",
-    "post": "Os grupos tendem a aproximar-se de quem é semelhante, conveniente ou influente. A hospitalidade alarga o círculo e reconhece valor em quem costuma ficar de fora. Incluir exige intenção, porque os hábitos sociais reproduzem facilmente as mesmas escolhas e deixam algumas pessoas sem oportunidade de participar. Um grupo torna-se mais justo quando não confunde familiaridade com mérito ou pertença com privilégio.",
-    "question": "Que pessoas nunca convidarias naturalmente para participar num projeto ou atividade?",
-    "action": "Alarga deliberadamente um convite ou oportunidade a alguém que costuma ficar fora do teu círculo.",
-    "origin": "Lucas 14:15–24",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A inclusão exige criar oportunidades reais para quem não pertence ainda ao círculo habitual.",
-    "example": "Uma associação pode reservar lugares para pessoas que não têm redes de contacto ou recursos para participar nas suas atividades."
-  },
-  {
-    "id": 2000095,
-    "title": "A força de não responder com desprezo",
-    "theme": "Comunidade",
-    "angle": "Respeito",
-    "post": "Uma provocação não precisa de se transformar numa oportunidade para devolver humilhação. Isto não significa deixar de confrontar a injustiça ou aceitar insultos em silêncio; significa que a resposta não tem de copiar a violência verbal recebida. O desprezo tende a fechar a possibilidade de diálogo e a aumentar a hostilidade. É possível defender a verdade com firmeza sem reduzir o outro a um alvo.",
-    "question": "Que resposta tua procura sobretudo fazer o outro sentir-se pequeno?",
-    "action": "Reescreve uma resposta que estás tentado a enviar, retirando o desprezo e mantendo apenas o limite ou a ideia que precisas de comunicar.",
-    "origin": "1 Pedro 2:23; João 18:19–23",
-    "source_testament": "Novo",
-    "likes": 0,
-    "takeaway": "A firmeza protege os limites sem precisar de reproduzir a humilhação recebida.",
-    "example": "Perante uma crítica injusta, responder com factos e limites é mais eficaz do que atacar a inteligência de quem criticou."
   },
   {
     "id": 2000096,
@@ -1428,20 +896,6 @@
     "example": "Um adulto pode corrigir um adolescente por não cumprir uma tarefa, explicando a consequência e combinando uma forma de reparar, em vez de o atacar pessoalmente."
   },
   {
-    "id": 2000103,
-    "title": "Uma conversa não é uma técnica de desempenho",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Comunicação e presença",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Comunicação e presença",
-    "post": "Transformar cada conversa num exercício de causar boa impressão pode fazer-nos esquecer a pessoa que está à nossa frente. Uma observação simples pode abrir diálogo, mas nenhuma fórmula substitui a curiosidade genuína. Quando a conversa se torna uma performance, o outro passa de interlocutor a audiência.",
-    "question": "Estás interessado em conhecer a pessoa ou preocupado em parecer interessante?",
-    "action": "Repara numa conversa em que estejas a tentar controlar a impressão que causas e devolve a atenção ao que a outra pessoa realmente partilha.",
-    "takeaway": "A conversa perde autenticidade quando o objectivo passa a ser representar um papel.",
-    "example": "Num encontro, alguém prepara frases para parecer descontraído e deixa de acompanhar o que os outros dizem."
-  },
-  {
     "id": 2000104,
     "title": "Uma pergunta aberta também pode ser uma forma de pressão",
     "theme": "Comunidade",
@@ -1470,20 +924,6 @@
     "example": "Alguém partilha uma perda e recebe de imediato uma história semelhante que desloca a atenção para quem responde."
   },
   {
-    "id": 2000106,
-    "title": "Lembrar um nome não é o mesmo que reconhecer alguém",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Reconhecimento",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Reconhecimento",
-    "post": "Usar o nome de uma pessoa pode transmitir atenção, mas não garante que a estejamos a reconhecer. É possível lembrar nomes e continuar a ignorar necessidades, ideias ou limites. A consideração revela-se na forma como tratamos a pessoa depois da apresentação.",
-    "question": "Que pessoa conheces pelo nome, mas continuas a tratar como parte do cenário?",
-    "action": "Observa se dás atenção às contribuições e preferências da pessoa, não apenas aos seus dados pessoais.",
-    "takeaway": "Reconhecer alguém exige mais do que saber como se chama.",
-    "example": "Numa equipa, todos sabem o nome do funcionário da limpeza, mas poucos o cumprimentam ou consideram o seu trabalho."
-  },
-  {
     "id": 2000107,
     "title": "Partilhar também pode ser uma forma de ocupar espaço",
     "theme": "Comunidade",
@@ -1496,20 +936,6 @@
     "action": "Repara se costumas interromper relatos alheios para contar uma experiência própria e experimenta permanecer mais tempo na escuta.",
     "takeaway": "Partilhar aproxima quando não transforma o diálogo num monólogo alternado.",
     "example": "Uma pessoa responde a cada dificuldade do amigo com um problema seu, até o amigo deixar de contar o que sente."
-  },
-  {
-    "id": 2000108,
-    "title": "Uma pergunta de seguimento revela o que valorizaste",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Atenção",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Atenção",
-    "post": "Perguntar mais sobre um detalhe pode mostrar atenção, mas também pode conduzir a conversa para o que nos interessa. A diferença está em acompanhar o caminho escolhido pela outra pessoa, em vez de usar a resposta como pretexto para mudar de assunto.",
-    "question": "Que detalhe da conversa escolheste ignorar porque não era o tema que querias abordar?",
-    "action": "Retoma um ponto que a outra pessoa considerou importante, sem transformar a curiosidade num interrogatório.",
-    "takeaway": "A atenção aparece no que decidimos acompanhar.",
-    "example": "Um colega fala de uma preocupação familiar e a conversa é desviada para o assunto profissional que interessa ao grupo."
   },
   {
     "id": 2000109,
@@ -1526,62 +952,6 @@
     "example": "Duas pessoas estão tranquilas em silêncio, mas uma sente que tem de inventar assunto para provar que a relação está bem."
   },
   {
-    "id": 2000110,
-    "title": "Preparar uma conversa pode impedir que a escutemos",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Espontaneidade e controlo",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Espontaneidade e controlo",
-    "post": "Preparar temas pode reduzir a insegurança, mas um guião rígido faz-nos procurar oportunidades para o usar em vez de responder ao que acontece. Uma conversa não é uma sequência a executar; é uma construção entre pessoas que podem surpreender-nos.",
-    "question": "Estás a acompanhar a conversa ou à espera da oportunidade para usar o próximo tema?",
-    "action": "Repara quando um assunto preparado deixa de fazer sentido e permite que a conversa siga noutra direcção.",
-    "takeaway": "A preparação ajuda até ao momento em que começa a substituir a atenção.",
-    "example": "Alguém muda abruptamente de assunto para falar do tema que tinha preparado, ignorando a preocupação partilhada pelo interlocutor."
-  },
-  {
-    "id": 2000111,
-    "title": "Sair de uma conversa também comunica",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Limites e consideração",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Limites e consideração",
-    "post": "Terminar uma conversa é legítimo, mas desaparecer sem contexto pode deixar a outra pessoa a interpretar a saída como rejeição. A clareza não exige justificações elaboradas; exige reconhecer que o outro também está a viver aquele encontro.",
-    "question": "Quando te afastas, estás a proteger um limite ou a deixar a outra pessoa sem qualquer contexto?",
-    "action": "Se precisares de terminar uma conversa, comunica a saída com clareza e sem inventar desculpas.",
-    "takeaway": "Um limite pode ser claro sem ser indiferente.",
-    "example": "Num convívio, alguém abandona repetidamente conversas sem se despedir e os outros deixam de saber se fez algo errado."
-  },
-  {
-    "id": 2000112,
-    "title": "Lembrar um detalhe pode ser cuidado ou vigilância",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Memória e relações",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Memória e relações",
-    "post": "Recordar algo que alguém partilhou pode mostrar que foi ouvido. Mas a memória também pode ser usada para cobrar, controlar ou demonstrar superioridade. O valor do detalhe depende da intenção e da forma como é retomado.",
-    "question": "A tua memória de um detalhe serve para cuidar da relação ou para cobrar algo à pessoa?",
-    "action": "Retoma uma informação pessoal apenas quando for relevante e respeita se a pessoa não quiser falar dela.",
-    "takeaway": "A atenção não dá direito a usar a memória como instrumento de controlo.",
-    "example": "Alguém pergunta repetidamente por um assunto sensível que o outro já mostrou não querer discutir."
-  },
-  {
-    "id": 2000113,
-    "title": "O elogio pode reconhecer ou tentar comprar aprovação",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Reconhecimento",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Reconhecimento",
-    "post": "Um elogio específico pode tornar visível uma contribuição que passaria despercebida. Mas também pode ser usado para obter simpatia, influenciar uma decisão ou criar uma dívida emocional. O reconhecimento perde autenticidade quando a pessoa elogiada sente que tem de retribuir.",
-    "question": "O que esperas receber depois de fazeres um elogio?",
-    "action": "Distingue o reconhecimento genuíno de um elogio usado para obter uma resposta ou vantagem.",
-    "takeaway": "O elogio deixa de ser livre quando traz uma factura escondida.",
-    "example": "Um responsável elogia repetidamente um colega antes de lhe pedir que aceite mais trabalho."
-  },
-  {
     "id": 2000114,
     "title": "Discordar não é uma prova de deslealdade",
     "theme": "Comunidade",
@@ -1594,48 +964,6 @@
     "action": "Identifica uma divergência que ficou por expressar e avalia se o silêncio protege a relação ou apenas evita desconforto.",
     "takeaway": "Uma relação segura não exige que as pessoas pensem da mesma maneira.",
     "example": "Numa equipa, ninguém questiona a chefia porque a discordância é tratada como falta de compromisso."
-  },
-  {
-    "id": 2000115,
-    "title": "Uma interpretação pode transformar-se numa acusação",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Ambiguidade e julgamento",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Ambiguidade e julgamento",
-    "post": "Uma frase ambígua deixa espaço para várias interpretações. Quando escolhemos a mais hostil sem verificar, reagimos não ao que foi dito, mas à história que construímos sobre a intenção do outro. Perguntar pode esclarecer; também pode revelar que estávamos demasiado certos da nossa leitura.",
-    "question": "Que intenção atribuída a alguém estás a tratar como facto?",
-    "action": "Separa a frase que ouviste da interpretação que fizeste antes de responder.",
-    "takeaway": "A interpretação não é prova da intenção.",
-    "example": "Uma mensagem curta é tomada como desprezo, embora a pessoa estivesse apenas com pressa."
-  },
-  {
-    "id": 2000116,
-    "title": "As pequenas promessas revelam o peso que damos ao tempo alheio",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Confiança e compromisso",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Confiança e compromisso",
-    "post": "Uma promessa pequena pode parecer irrelevante para quem a faz e importante para quem depende dela. Quando os compromissos falham repetidamente, o problema deixa de ser o atraso isolado e passa a ser a falta de consideração pelas expectativas criadas.",
-    "question": "Que compromisso pequeno estás a tratar como insignificante porque o custo da falha recai sobre outra pessoa?",
-    "action": "Revê um compromisso pendente e comunica honestamente se o vais cumprir ou renegociar.",
-    "takeaway": "A dimensão de uma promessa não mede o impacto que a sua quebra pode ter.",
-    "example": "Uma pessoa atrasa repetidamente o envio de informação que bloqueia o trabalho de toda a equipa."
-  },
-  {
-    "id": 2000117,
-    "title": "Nem todo o problema pede um conselho",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Escuta e autonomia",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Escuta e autonomia",
-    "post": "Dar conselhos pode aliviar a nossa impotência perante o problema de alguém, mas pode também deslocar a conversa para a solução que nós preferimos. A pessoa que fala pode precisar de companhia, reconhecimento ou tempo para pensar — não de mais uma instrução.",
-    "question": "Estás a aconselhar para ajudar a pessoa ou para deixares de sentir desconforto perante o problema?",
-    "action": "Antes de responder, procura perceber se a pessoa pediu conselho ou apenas partilhou o que está a viver.",
-    "takeaway": "A necessidade de resolver nem sempre é a necessidade de quem fala.",
-    "example": "Um amigo relata uma decisão difícil e recebe ordens sobre o que deve fazer antes de conseguir explicar os seus motivos."
   },
   {
     "id": 2000118,
@@ -1652,20 +980,6 @@
     "example": "Numa reunião, alguém anuncia que um colega tímido deve falar para todos o conhecerem, expondo-o contra a vontade."
   },
   {
-    "id": 2000119,
-    "title": "Dizer não também revela como vemos os limites dos outros",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Limites e reciprocidade",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Limites e reciprocidade",
-    "post": "Um não claro pode ser mais respeitador do que um sim dado por culpa e depois incumprido. Mas a forma como recebemos o não dos outros também revela se reconhecemos a sua autonomia ou se tratamos a disponibilidade como obrigação.",
-    "question": "Aceitas o não dos outros com a mesma facilidade com que esperas que aceitem o teu?",
-    "action": "Recorda uma recusa que recebeste e verifica se respeitaste a decisão sem exigir justificações adicionais.",
-    "takeaway": "Os limites só são recíprocos quando respeitamos também os dos outros.",
-    "example": "Um amigo aceita a própria indisponibilidade, mas insiste e se zanga quando outra pessoa recusa um pedido."
-  },
-  {
     "id": 2000120,
     "title": "Uma crítica pode discutir a ideia e esconder um ataque pessoal",
     "theme": "Comunidade",
@@ -1680,20 +994,6 @@
     "example": "Uma proposta é rejeitada como ingénua até ser repetida por alguém com mais autoridade."
   },
   {
-    "id": 2000121,
-    "title": "Ser compreendido não é o mesmo que ter sido ouvido",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Comunicação e poder",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Comunicação e poder",
-    "post": "Uma pessoa pode ouvir as palavras e continuar sem compreender o que está em causa. Mas pedir ao outro que repita a mensagem também pode transferir-lhe toda a responsabilidade por uma comunicação confusa. Compreender exige esforço dos dois lados e atenção ao contexto.",
-    "question": "Que parte da mensagem estás a assumir que foi compreendida sem verificar?",
-    "action": "Numa conversa importante, confirma o entendimento do ponto essencial sem transformar a verificação num teste à outra pessoa.",
-    "takeaway": "Comunicar é construir entendimento, não apenas emitir palavras.",
-    "example": "Uma equipa executa uma instrução de forma diferente porque cada membro interpretou de modo distinto o que ficou combinado."
-  },
-  {
     "id": 2000122,
     "title": "O silêncio dos outros não é uma janela transparente",
     "theme": "Comunidade",
@@ -1706,20 +1006,6 @@
     "action": "Quando notares uma mudança, descreve o que observaste e pergunta se a pessoa quer falar, sem sugerir a resposta.",
     "takeaway": "Observar não é saber o que o outro sente.",
     "example": "Um colega fica calado numa reunião e os restantes concluem que está zangado, sem lhe perguntarem."
-  },
-  {
-    "id": 2000123,
-    "title": "Pedir ajuda não diminui a responsabilidade",
-    "theme": "Comunidade",
-    "origin": "Prática Sapientia — Cooperação e confiança",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "angle": "Cooperação e confiança",
-    "post": "Tentar resolver tudo sozinho pode parecer sinal de competência, mas também pode atrasar uma solução e transferir custos para quem depende do resultado. Pedir ajuda a tempo não elimina a responsabilidade: reconhece os limites da nossa capacidade e torna o problema partilhável.",
-    "question": "A tua insistência em resolver sozinho está a proteger a tua autonomia ou a atrasar quem depende de ti?",
-    "action": "Identifica uma dificuldade em que a colaboração possa evitar que outras pessoas suportem as consequências do atraso.",
-    "takeaway": "A autonomia não exige isolamento.",
-    "example": "Um responsável esconde que está bloqueado num projecto e a equipa descobre tarde que o prazo está comprometido."
   },
   {
     "id": 2000124,
@@ -1748,20 +1034,6 @@
     "likes": 0,
     "takeaway": "A responsabilidade inclui reduzir o trabalho desnecessário que deixamos para quem vem a seguir.",
     "example": "Depois de uma reunião, organizas as notas e partilhas as decisões e tarefas para que a equipa não tenha de reconstruir o que ficou combinado."
-  },
-  {
-    "id": 2000126,
-    "title": "Dá atenção inteira a uma pessoa por dia",
-    "theme": "Comunidade",
-    "angle": "Presença e relações",
-    "post": "Estar perto não é o mesmo que estar presente. Uma conversa curta, sem olhar para o ecrã nem preparar mentalmente a resposta, pode mostrar à outra pessoa que aquele momento tem valor.",
-    "question": "Quem na tua rotina recebe muitas vezes apenas a tua atenção dividida?",
-    "action": "Hoje, oferece a alguém cinco minutos de atenção sem telemóvel e sem fazer outra tarefa ao mesmo tempo.",
-    "origin": "Prática Sapientia — Presença e relações",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A presença não é estar no mesmo espaço; é oferecer atenção que a outra pessoa consegue sentir.",
-    "example": "Durante o jantar, pousas o telefone e perguntas ao teu filho como correu realmente o dia."
   },
   {
     "id": 2000127,
@@ -1832,20 +1104,6 @@
     "likes": 0,
     "takeaway": "Uma experiência difícil pode explicar a nossa reacção sem justificar que a repitamos nos outros.",
     "example": "Depois de seres tratado com impaciência, tens o cuidado de não descarregar essa impaciência em alguém mais vulnerável."
-  },
-  {
-    "id": 2000132,
-    "title": "Assume a tua influência",
-    "theme": "Comunidade",
-    "angle": "Coragem e responsabilidade",
-    "post": "Mesmo sem cargo ou autoridade formal, influenciamos o ambiente através do que toleramos, repetimos e valorizamos. A responsabilidade começa quando reconhecemos que as nossas atitudes podem facilitar ou dificultar a vida dos outros.",
-    "question": "Que comportamento teu está a criar um exemplo que talvez não tenhas intenção de dar?",
-    "action": "Escolhe uma atitude visível que gostarias de ver mais no teu grupo e começa por praticá-la consistentemente.",
-    "origin": "Prática Sapientia — Coragem e responsabilidade",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A influência não começa com um cargo; começa nos comportamentos que normalizamos.",
-    "example": "Se queres uma equipa pontual, deixas de chegar sistematicamente atrasado e passas a respeitar o tempo de todos."
   },
   {
     "id": 2000133,
@@ -1932,20 +1190,6 @@
     "example": "Continuas disponível para conversar com alguém, mas deixas de aceitar chamadas agressivas a qualquer hora."
   },
   {
-    "id": 2000139,
-    "title": "Faz o bem sem precisares de reconhecimento",
-    "theme": "Comunidade",
-    "angle": "Propósito e serviço",
-    "post": "Nem toda a contribuição será vista ou agradecida. Se só ajudamos quando recebemos atenção, o nosso compromisso fica dependente da reacção dos outros. Há valor em fazer o que é necessário mesmo quando ninguém aplaude.",
-    "question": "Que contributo deixarias de dar se não recebesses qualquer reconhecimento?",
-    "action": "Faz uma pequena tarefa útil para alguém ou para a comunidade sem anunciar que foste tu.",
-    "origin": "Prática Sapientia — Propósito e serviço",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Contribuir sem palco permite que o valor da acção exista para além do reconhecimento.",
-    "example": "Arrumas o espaço comum depois de uma actividade, mesmo sabendo que ninguém vai reparar."
-  },
-  {
     "id": 2000140,
     "title": "Descobre o que podes oferecer, não apenas o que podes obter",
     "theme": "Comunidade",
@@ -1958,20 +1202,6 @@
     "likes": 0,
     "takeaway": "Uma capacidade ganha sentido comunitário quando responde a uma necessidade real.",
     "example": "Usas a tua facilidade com tecnologia para ajudar alguém a aceder a um serviço de que precisa."
-  },
-  {
-    "id": 2000141,
-    "title": "Não esperes pelo momento ideal para contribuir",
-    "theme": "Comunidade",
-    "angle": "Propósito e serviço",
-    "post": "É fácil adiar a participação até termos mais tempo, mais experiência ou melhores condições. Muitas vezes, a contribuição começa com aquilo que já está ao nosso alcance, sem exigir que resolvamos tudo.",
-    "question": "Que pequena necessidade estás a deixar por atender à espera de poderes fazer mais?",
-    "action": "Escolhe uma acção simples que consigas realizar esta semana, sem prometer mais do que podes cumprir.",
-    "origin": "Prática Sapientia — Propósito e serviço",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Uma contribuição possível e honesta vale mais do que uma promessa grandiosa que não se cumpre.",
-    "example": "Não consegues assumir a organização de uma iniciativa, mas disponibilizas uma hora para apoiar quem a está a preparar."
   },
   {
     "id": 2000142,
@@ -1988,20 +1218,6 @@
     "example": "Depois de aprenderes uma competência no trabalho, ajudas um colega novo a ganhar autonomia."
   },
   {
-    "id": 2000143,
-    "title": "Pergunta que diferença deixas no teu caminho",
-    "theme": "Comunidade",
-    "angle": "Propósito e serviço",
-    "post": "A importância de uma vida não se mede apenas por metas alcançadas ou coisas acumuladas. Também se revela nas pessoas que ajudámos, nos problemas que não ignorámos e nos ambientes que deixámos um pouco melhores.",
-    "question": "Se alguém descrevesse o impacto das tuas atitudes, o que gostarias que pudesse dizer com verdade?",
-    "action": "No fim do dia, identifica uma atitude tua que tenha facilitado a vida de alguém e uma oportunidade que amanhã não queres ignorar.",
-    "origin": "Prática Sapientia — Propósito e serviço",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "O impacto de uma vida também se mede pelas condições que ajudamos a melhorar à nossa volta.",
-    "example": "Ao reveres a semana, percebes que o momento mais importante foi teres acompanhado alguém numa fase difícil."
-  },
-  {
     "id": 2000144,
     "title": "A maioria pode estar errada em conjunto",
     "theme": "Comunidade",
@@ -2014,34 +1230,6 @@
     "likes": 0,
     "takeaway": "O consenso só vale pelas razões que o sustentam.",
     "example": "Numa reunião, todos aprovam uma estimativa que ninguém verificou."
-  },
-  {
-    "id": 2000145,
-    "title": "O trabalho invisível também sustenta a comunidade",
-    "theme": "Comunidade",
-    "angle": "Reconhecimento",
-    "post": "Organizar, lembrar, limpar e acolher mantêm um grupo a funcionar, mas raramente aparecem nos elogios. Quando são tratados como naturais, concentram-se nas mesmas pessoas.",
-    "question": "Quem assegura estas tarefas quando a pessoa que costuma fazê-las não está?",
-    "action": "Torna visíveis as tarefas de bastidores e distribui-as antes de se tornarem uma sobrecarga.",
-    "origin": "Prática Sapientia — Reconhecimento",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "O trabalho invisível não deixa de ser trabalho.",
-    "example": "Numa associação, a mesma pessoa prepara a sala, confirma presenças e arruma no fim."
-  },
-  {
-    "id": 2000146,
-    "title": "Um pedido de desculpa não conclui a reparação",
-    "theme": "Comunidade",
-    "angle": "Responsabilidade nas relações",
-    "post": "Reconhecer que causámos dano pode começar com um pedido de desculpa, mas não termina necessariamente aí. A reparação exige escutar o impacto, assumir responsabilidade e perceber o que pode ser corrigido. A pessoa afectada pode precisar de tempo; pedir desculpa não cria uma obrigação de perdoar.",
-    "question": "O que tornaria credível uma reparação para além das palavras «desculpa»?",
-    "action": "Se magoaste alguém, pergunta o que pode ser reparado sem exigir uma resposta ou perdão imediato.",
-    "origin": "Prática Sapientia — Responsabilidade",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Um pedido de desculpa abre um processo; não o encerra.",
-    "example": "Se partilhaste uma informação privada sem autorização, reparar inclui reconhecer a quebra de confiança, travar a divulgação e respeitar os limites da pessoa."
   },
   {
     "id": 2000147,
@@ -2058,48 +1246,6 @@
     "example": "Num conflito laboral, uma das partes controla o horário e a avaliação da outra."
   },
   {
-    "id": 2000148,
-    "title": "A reputação pode sobreviver aos factos",
-    "theme": "Comunidade",
-    "angle": "Rótulos",
-    "post": "Depois de alguém receber um rótulo, os comportamentos seguintes são interpretados à sua luz. A reputação pode deixar de descrever a pessoa e passar a filtrar o que vemos.",
-    "question": "Que evidência recente estás a desvalorizar porque contradiz o rótulo que atribuíste?",
-    "action": "Procura um comportamento concreto que contrarie a tua opinião e actualiza o julgamento se os factos o justificarem.",
-    "origin": "Prática Sapientia — Rótulos",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Um rótulo pode impedir-nos de ver a pessoa actual.",
-    "example": "Um aluno continua a ser tratado como irresponsável apesar de cumprir os compromissos recentes."
-  },
-  {
-    "id": 2000149,
-    "title": "O favor pode criar uma dívida invisível",
-    "theme": "Comunidade",
-    "angle": "Reciprocidade",
-    "post": "Uma ajuda pode aproximar, mas também tornar-se controlo quando é usada para exigir obediência ou favores futuros.",
-    "question": "A pessoa ajudada poderia recusar um pedido teu sem recear perder o teu apoio?",
-    "action": "Oferece ajuda sem associá-la a favores futuros e explicita que a recusa não altera a relação.",
-    "origin": "Prática Sapientia — Reciprocidade",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A ajuda não deve criar uma dívida escondida.",
-    "example": "Um familiar lembra um favor sempre que quer obter concordância."
-  },
-  {
-    "id": 2000150,
-    "title": "A pressa pode transformar pessoas em obstáculos",
-    "theme": "Comunidade",
-    "angle": "Convivência",
-    "post": "Quando estamos focados numa tarefa, os outros podem parecer interrupções. A eficiência empobrece relações se cada dúvida for tratada como atraso.",
-    "question": "A pessoa que estás a apressar está a atrasar o trabalho ou a revelar uma falha no processo?",
-    "action": "Antes de classificar uma dúvida como atraso, verifica se as instruções ou o processo são claros para todos.",
-    "origin": "Prática Sapientia — Convivência",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A eficiência não deve confundir pessoas com obstáculos.",
-    "example": "Um utente demora a preencher um formulário porque as instruções estão pouco claras."
-  },
-  {
     "id": 2000151,
     "title": "O silêncio distribui poder",
     "theme": "Comunidade",
@@ -2112,20 +1258,6 @@
     "likes": 0,
     "takeaway": "Ter voz sem influência é participação incompleta.",
     "example": "Numa reunião, a proposta de um elemento novo é ignorada até ser repetida pela chefia."
-  },
-  {
-    "id": 2000152,
-    "title": "Ajudar sem perguntar pode ser uma invasão",
-    "theme": "Comunidade",
-    "angle": "Autonomia",
-    "post": "Decidir por alguém pode parecer generoso, mas retira-lhe a possibilidade de escolher. Cuidar também exige respeitar a autonomia.",
-    "question": "Que direito de escolha estás a retirar ao tentares resolver o problema por alguém?",
-    "action": "Pergunta primeiro se a pessoa quer ajuda e respeita a resposta, mesmo que escolha uma solução diferente da tua.",
-    "origin": "Prática Sapientia — Autonomia",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Cuidar também é respeitar a autonomia.",
-    "example": "Alguém reorganiza a casa de um familiar sem lhe perguntar o que prefere."
   },
   {
     "id": 2000153,
@@ -2170,20 +1302,6 @@
     "example": "Num grupo, os comentários sobre a aparência recaem sempre sobre o mesmo membro."
   },
   {
-    "id": 2000156,
-    "title": "A ausência também comunica",
-    "theme": "Comunidade",
-    "angle": "Compromisso",
-    "post": "A ausência repetida sem comunicação deixa os outros a preencher o silêncio com hipóteses. A liberdade não elimina a responsabilidade pelos compromissos assumidos.",
-    "question": "Que compromisso estás a deixar a outra pessoa interpretar sozinha?",
-    "action": "Quando não puderes estar presente, comunica a mudança e esclarece se o compromisso será retomado.",
-    "origin": "Prática Sapientia — Compromisso",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A ausência torna-se mais pesada quando não é explicada.",
-    "example": "Um amigo deixa de aparecer aos encontros e nunca diz se quer continuar a relação."
-  },
-  {
     "id": 2000157,
     "title": "O conflito não começa sempre onde explode",
     "theme": "Comunidade",
@@ -2196,20 +1314,6 @@
     "likes": 0,
     "takeaway": "A explosão pode ser apenas a parte visível do conflito.",
     "example": "Uma discussão por causa de uma tarefa doméstica revela meses de divisão desigual."
-  },
-  {
-    "id": 2000158,
-    "title": "O consenso pode proteger o conforto, não a verdade",
-    "theme": "Comunidade",
-    "angle": "Decisão",
-    "post": "Um grupo pode concordar porque a proposta é boa ou porque questioná-la seria desconfortável. As dúvidas podem desaparecer da conversa sem desaparecerem da realidade.",
-    "question": "Que dúvida seria levantada se não houvesse receio de estragar a harmonia?",
-    "action": "Pede uma objecção concreta antes da decisão e agradece a análise, mesmo que não altere o resultado.",
-    "origin": "Prática Sapientia — Decisão",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A harmonia não é prova de que a decisão está certa.",
-    "example": "Uma equipa aprova um plano frágil porque ninguém quer prolongar a reunião."
   },
   {
     "id": 2000159,
@@ -2226,34 +1330,6 @@
     "example": "Um mentor toma uma decisão errada, mas o aprendiz cala-se por dívida emocional."
   },
   {
-    "id": 2000160,
-    "title": "A igualdade de regras pode produzir desigualdade",
-    "theme": "Comunidade",
-    "angle": "Equidade",
-    "post": "Aplicar a mesma regra a todos parece justo, mas as pessoas podem partir de condições diferentes. Uma regra uniforme pode favorecer quem já tem recursos.",
-    "question": "A regra mede o mesmo esforço quando as condições de partida são diferentes?",
-    "action": "Analisa quem consegue cumprir a regra com facilidade e quem enfrenta obstáculos que a regra ignora.",
-    "origin": "Prática Sapientia — Equidade",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Igualdade formal pode perpetuar desigualdade real.",
-    "example": "Uma formação obrigatória decorre num horário inacessível a quem trabalha por turnos."
-  },
-  {
-    "id": 2000161,
-    "title": "A segunda versão merece ser ouvida",
-    "theme": "Comunidade",
-    "angle": "Escuta",
-    "post": "Uma história transmitida por terceiros inclui omissões e interpretações. Pode ser sincera e continuar incompleta.",
-    "question": "Que parte da história pode mudar quando ouvirmos directamente a pessoa ausente?",
-    "action": "Antes de formar uma opinião definitiva, procura a versão de quem será julgado e verifica os pontos concretos em disputa.",
-    "origin": "Prática Sapientia — Escuta",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Um relato sincero pode continuar incompleto.",
-    "example": "Um colega é acusado com base numa conversa recontada por várias pessoas."
-  },
-  {
     "id": 2000162,
     "title": "A comunidade também é feita de desconhecidos",
     "theme": "Comunidade",
@@ -2268,20 +1344,6 @@
     "example": "Deixar objectos num passeio obriga alguém com mobilidade reduzida a desviar-se."
   },
   {
-    "id": 2000163,
-    "title": "O reconhecimento distribuído muda o grupo",
-    "theme": "Comunidade",
-    "angle": "Mérito",
-    "post": "Quando o mérito é atribuído sempre às figuras visíveis, o grupo aprende que aparecer importa mais do que contribuir.",
-    "question": "Que contributo tornou o resultado possível sem aparecer associado ao sucesso?",
-    "action": "Ao reconhecer um resultado, identifica uma contribuição específica de bastidores e não apenas quem o apresentou.",
-    "origin": "Prática Sapientia — Mérito",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A visibilidade não é a mesma coisa que contribuição.",
-    "example": "O evento recebe elogios pelo palco, mas ninguém menciona a equipa de montagem."
-  },
-  {
     "id": 2000164,
     "title": "A liberdade pode transferir custos para os outros",
     "theme": "Comunidade",
@@ -2294,20 +1356,6 @@
     "likes": 0,
     "takeaway": "A liberdade não elimina consequências para terceiros.",
     "example": "Uma pessoa ocupa sistematicamente uma área comum com os seus pertences."
-  },
-  {
-    "id": 2000165,
-    "title": "O pedido de desculpa pode recentrar quem causou o dano",
-    "theme": "Comunidade",
-    "angle": "Reparação",
-    "post": "Um pedido de desculpa pode tornar-se uma exigência dirigida à pessoa afectada: que escute, perdoe e tranquilize quem a magoou.",
-    "question": "O teu pedido de desculpa deixa espaço à pessoa afectada ou pede-lhe que te tranquilize?",
-    "action": "Reconhece o dano, pergunta se há algo concreto a reparar e não exijas perdão nem resposta imediata.",
-    "origin": "Prática Sapientia — Reparação",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Desculpar-se não dá direito a ser absolvido depressa.",
-    "example": "Depois de pedir desculpa, alguém insiste para que o outro diga que está tudo bem."
   },
   {
     "id": 2000166,
@@ -2380,34 +1428,6 @@
     "example": "Uma equipa é responsabilizada por um prazo que só a direcção podia tornar viável."
   },
   {
-    "id": 2000171,
-    "title": "O cuidado pode tornar-se controlo",
-    "theme": "Comunidade",
-    "angle": "Autonomia",
-    "post": "A preocupação pode justificar apoio, mas também ser usada para vigiar e limitar. A diferença está em saber se a pessoa mantém voz e escolha.",
-    "question": "A pessoa que queres proteger pode discordar da forma como a estás a proteger?",
-    "action": "Pergunta que apoio é desejado e combina limites que respeitem a segurança e a autonomia.",
-    "origin": "Prática Sapientia — Autonomia",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Cuidado sem autonomia pode tornar-se controlo.",
-    "example": "Um familiar exige acesso às mensagens privadas de um adulto para o proteger."
-  },
-  {
-    "id": 2000172,
-    "title": "O boato oferece uma explicação demasiado fácil",
-    "theme": "Comunidade",
-    "angle": "Rumor",
-    "post": "A repetição dá a um rumor aparência de confirmação, mesmo quando todos dependem da mesma fonte inicial.",
-    "question": "Quantas fontes independentes confirmam o que estás prestes a repetir?",
-    "action": "Segue a informação até à origem e não confundas várias repetições da mesma fonte com confirmação independente.",
-    "origin": "Prática Sapientia — Rumor",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A repetição não transforma rumor em prova.",
-    "example": "Cinco pessoas repetem uma acusação que ouviram todas do mesmo conhecido."
-  },
-  {
     "id": 2000173,
     "title": "A participação sem influência é apenas presença",
     "theme": "Comunidade",
@@ -2448,20 +1468,6 @@
     "likes": 0,
     "takeaway": "A vergonha pode proteger a aparência e agravar o problema.",
     "example": "Um estudante esconde que não compreende a matéria porque os colegas gozam com as dúvidas."
-  },
-  {
-    "id": 2000176,
-    "title": "O espaço comum revela o acordo entre desconhecidos",
-    "theme": "Comunidade",
-    "angle": "Bens comuns",
-    "post": "Um espaço partilhado funciona porque pessoas aceitam limites e responsabilidades recíprocas. O custo de quem o usa como propriedade privada distribui-se pelos restantes.",
-    "question": "Que estado vais deixar o espaço comum para a próxima pessoa?",
-    "action": "Depois de usar um recurso partilhado, verifica se o deixaste em condições de ser usado pelos outros.",
-    "origin": "Prática Sapientia — Bens comuns",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "O que é comum não é terra de ninguém.",
-    "example": "Uma sala partilhada fica desarrumada porque cada equipa espera que a seguinte limpe."
   },
   {
     "id": 2000177,
@@ -2506,20 +1512,6 @@
     "example": "Um trabalhador é rotulado como resistente por apontar riscos que a equipa não avaliou."
   },
   {
-    "id": 2000180,
-    "title": "O tempo dos outros também é um recurso comum",
-    "theme": "Comunidade",
-    "angle": "Tempo",
-    "post": "Atrasos e reuniões sem propósito consomem tempo de muitas pessoas e comunicam que a disponibilidade delas vale menos.",
-    "question": "Que tempo dos outros estás a consumir por falta de preparação ou clareza?",
-    "action": "Chega preparado, define o propósito de uma reunião e avisa cedo quando o compromisso muda.",
-    "origin": "Prática Sapientia — Tempo",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "O tempo dos outros também merece consideração.",
-    "example": "Uma reunião começa sempre tarde porque quem a coordena não prepara a agenda."
-  },
-  {
     "id": 2000181,
     "title": "O agradecimento pode esconder uma distribuição injusta",
     "theme": "Comunidade",
@@ -2560,20 +1552,6 @@
     "likes": 0,
     "takeaway": "O silêncio pode fabricar um consenso inexistente.",
     "example": "Todos desaprovam piadas ofensivas, mas ninguém o diz no grupo."
-  },
-  {
-    "id": 2000184,
-    "title": "A ajuda pública pode servir mais a imagem do que a necessidade",
-    "theme": "Comunidade",
-    "angle": "Solidariedade",
-    "post": "Ajudar em público pode mobilizar recursos, mas também transformar a dificuldade alheia num cenário para a reputação de quem ajuda.",
-    "question": "A pessoa apoiada escolheu como a sua história seria divulgada?",
-    "action": "Antes de publicar um acto de solidariedade, pede consentimento informado e considera se a identificação é necessária.",
-    "origin": "Prática Sapientia — Solidariedade",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A necessidade de ajuda não elimina o direito à privacidade.",
-    "example": "Uma campanha divulga imagens de uma família vulnerável sem explicar onde serão usadas."
   },
   {
     "id": 2000185,
@@ -2674,76 +1652,6 @@
     "example": "Uma escola altera horários sem ouvir famílias dependentes de transportes pouco frequentes."
   },
   {
-    "id": 2000192,
-    "title": "O perdão não pode ser exigido pela comunidade",
-    "theme": "Comunidade",
-    "angle": "Perdão",
-    "post": "Quem observa um conflito pode pressionar a pessoa magoada a perdoar para que tudo volte ao normal.",
-    "question": "Estás a pedir perdão para reparar o dano ou para recuperar o conforto do grupo?",
-    "action": "Não imponhas prazos ao perdão; concentra-te na reparação e respeita a distância de quem foi afectado.",
-    "origin": "Prática Sapientia — Perdão",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A tranquilidade dos outros não pode exigir perdão.",
-    "example": "Um grupo pressiona alguém a esquecer uma ofensa para poder voltar à rotina."
-  },
-  {
-    "id": 2000193,
-    "title": "A cooperação exige tornar o contributo visível",
-    "theme": "Comunidade",
-    "angle": "Cooperação",
-    "post": "Se os contributos ficam invisíveis, as tarefas concentram-se em poucos e os restantes presumem que tudo está resolvido.",
-    "question": "Quem está a fazer tarefas que o resto do grupo presume estarem resolvidas?",
-    "action": "Torna visíveis tarefas, responsáveis e bloqueios para que a carga possa ser distribuída.",
-    "origin": "Prática Sapientia — Cooperação",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Cooperar exige saber quem está a carregar o quê.",
-    "example": "Num projecto, todos dizem ajudar, mas só uma pessoa sabe o que falta fazer."
-  },
-  {
-    "id": 2000194,
-    "title": "A diferença entre ouvir e dar razão",
-    "theme": "Comunidade",
-    "angle": "Escuta",
-    "post": "Ouvir alguém não significa aceitar a sua interpretação. Significa permitir que a experiência seja apresentada com fidelidade.",
-    "question": "Consegues resumir a posição da outra pessoa de forma que ela a reconheça como justa?",
-    "action": "Confirma se compreendeste o argumento antes de apresentar a tua discordância.",
-    "origin": "Prática Sapientia — Escuta",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Escutar com seriedade não obriga a concordar.",
-    "example": "Duas pessoas reconhecem os motivos uma da outra, mas mantêm posições diferentes."
-  },
-  {
-    "id": 2000195,
-    "title": "A comunidade revela-se no tratamento de quem não pode retribuir",
-    "theme": "Comunidade",
-    "angle": "Dignidade",
-    "post": "O carácter colectivo aparece na forma como são tratados os que dependem do serviço ou têm menos influência.",
-    "question": "Como trata o grupo quem não tem poder, influência ou possibilidade de retribuir?",
-    "action": "Observa o comportamento com pessoas em posições menos valorizadas e compara-o com o tratamento dado a quem tem influência.",
-    "origin": "Prática Sapientia — Dignidade",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A dignidade não deve depender da utilidade.",
-    "example": "Uma equipa é cordial com clientes importantes e desrespeitosa com quem limpa o espaço."
-  },
-  {
-    "id": 2000196,
-    "title": "A pressa de resolver pode impedir alguém de ser ouvido",
-    "theme": "Comunidade",
-    "angle": "Escuta",
-    "post": "A urgência de resolver pode fazer-nos interromper ou decidir pelo outro. Às vezes, a primeira necessidade é ter espaço para contar.",
-    "question": "A pessoa pediu uma solução ou precisava primeiro de ser ouvida?",
-    "action": "Pergunta se a pessoa quer escuta, ajuda a pensar ou apoio prático antes de aconselhar.",
-    "origin": "Prática Sapientia — Escuta",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Ajudar começa por perceber o que foi pedido.",
-    "example": "Um amigo recebe conselhos imediatos quando ainda está a tentar explicar o problema."
-  },
-  {
     "id": 2000197,
     "title": "O direito de mudar de opinião também merece respeito",
     "theme": "Comunidade",
@@ -2758,20 +1666,6 @@
     "example": "Uma direcção mantém um plano ultrapassado para não admitir que a decisão inicial estava errada."
   },
   {
-    "id": 2000198,
-    "title": "A comunidade não é uma plateia",
-    "theme": "Comunidade",
-    "angle": "Participação",
-    "post": "Uma comunidade enfraquece quando a maioria espera sempre que uma minoria faça acontecer.",
-    "question": "Que parte do trabalho colectivo depende sempre das mesmas pessoas?",
-    "action": "Assume uma tarefa concreta e verifica se a responsabilidade está distribuída de forma sustentável.",
-    "origin": "Prática Sapientia — Participação",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "Uma comunidade não pode viver apenas do esforço de poucos.",
-    "example": "Todos elogiam uma associação, mas quase ninguém ajuda a organizar a actividade seguinte."
-  },
-  {
     "id": 2000199,
     "title": "A forma de decidir importa tanto como a decisão",
     "theme": "Comunidade",
@@ -2784,34 +1678,6 @@
     "likes": 0,
     "takeaway": "Um bom resultado não corrige um processo que excluiu pessoas.",
     "example": "Uma direcção consulta os membros quando a decisão já não pode ser alterada."
-  },
-  {
-    "id": 2000200,
-    "title": "O respeito não exige concordância",
-    "theme": "Comunidade",
-    "angle": "Discordância",
-    "post": "Uma relação madura suporta a diferença. O problema não é discordar, mas transformar a divergência numa medida do valor de alguém.",
-    "question": "Consegues discordar sem transformar a divergência num julgamento sobre o carácter da pessoa?",
-    "action": "Nomeia a ideia de que discordas e apresenta razões sem atribuir intenções ou defeitos pessoais.",
-    "origin": "Prática Sapientia — Discordância",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A dignidade da pessoa não depende da qualidade da sua ideia.",
-    "example": "Dois colegas discutem uma proposta sem se atacarem pessoalmente."
-  },
-  {
-    "id": 2000201,
-    "title": "A ajuda deve preservar a dignidade",
-    "theme": "Comunidade",
-    "angle": "Solidariedade",
-    "post": "Apoiar alguém não dá direito a expor a sua história, decidir por essa pessoa ou exigir gratidão pública.",
-    "question": "A pessoa apoiada teve poder para decidir como receber ajuda e como a sua história seria contada?",
-    "action": "Antes de ajudar publicamente, combina com a pessoa o tipo de apoio e os limites de exposição.",
-    "origin": "Prática Sapientia — Solidariedade",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A solidariedade não compra o direito de decidir pelo outro.",
-    "example": "Uma campanha angaria fundos usando a imagem de alguém que não escolheu ser identificado."
   },
   {
     "id": 2000202,
