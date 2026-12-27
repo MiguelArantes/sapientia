@@ -174,7 +174,7 @@ footer{padding:25px 20px}
   <button class="mobile-filter" type="button" data-read-filter aria-label="Mostrar reflexões lidas" title="Lidas"><b>✓</b><span>Lidas</span></button>
   <button class="mobile-filter" type="button" data-unread-filter aria-label="Mostrar reflexões não lidas" title="Não lidas"><b>◷</b><span>Não lidas</span></button>
 </nav>
-<div class="modal-bg" id="modalBg" aria-hidden="true"><article class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1"><button class="close" id="close" type="button" aria-label="Fechar reflexão">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question" id="mQuestionBlock"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action" id="mExampleBlock"><div class="detail-label">UM EXEMPLO</div><p id="mExample"></p></div><div class="detail-action" id="mActionBlock"><div class="detail-label">EXPLORA, SE FIZER SENTIDO</div><p id="mAction"></p></div><div class="detail-controls">
+<div class="modal-bg" id="modalBg" aria-hidden="true"><article class="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" tabindex="-1"><button class="close" id="close" type="button" aria-label="Fechar reflexão">×</button><div class="post-head"><span class="post-name">Sapientia</span><span class="verified">✦</span><span class="post-handle">@sapientia</span></div><h2 id="mTitle"></h2><div class="detail-label">A IDEIA</div><p id="mBody"></p><div class="post-question" id="mQuestionBlock"><strong>REFLECTE</strong><div id="mQuestion"></div></div><div class="detail-action" id="mExampleBlock"><div class="detail-label">UM EXEMPLO</div><p id="mExample"></p></div><div class="detail-action" id="mTakeawayWrap"><div class="detail-label">UMA PERSPECTIVA</div><p id="mTakeaway"></p></div><div class="detail-action" id="mActionBlock"><div class="detail-label">EXPLORA, SE FIZER SENTIDO</div><p id="mAction"></p></div><div class="detail-controls">
 <button class="stash-like" id="mLike" type="button" aria-label="Gosto" aria-pressed="false" title="Gosto">♡ Gosto</button>
 <button class="detail-share" id="mShare" type="button" aria-label="Partilhar reflexão" title="Partilhar">↗ Partilhar</button>
 </div></article></div>
@@ -296,6 +296,8 @@ function open(id){
  $('#mQuestionBlock').hidden=!x.question;
  $('#mExample').textContent=x.example||'';
  $('#mExampleBlock').hidden=!x.example;
+ $('#mTakeaway').textContent=x.takeaway||'';
+ $('#mTakeawayWrap').hidden=!x.takeaway;
  $('#mAction').textContent=x.action||'';
  $('#mActionBlock').hidden=!x.action;
  $('#modalBg').style.display='flex';
