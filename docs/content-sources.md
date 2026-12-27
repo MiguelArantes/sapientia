@@ -309,3 +309,18 @@ Em 26 de Dezembro de 4000064 foram confrontadas as afirmações centrais destas 
 Foram acrescentadas 80 propostas à secção Descoberta. As referências indicadas no campo `origin` são pistas bibliográficas internas para a verificação editorial; não constituem, por si só, uma auditoria factual concluída. Antes de considerar este lote definitivamente validado, cada afirmação deve ser confrontada com a fonte primária ou institucional específica, registando URL directo, afirmação sustentada, data de consulta e eventuais limites ou simplificações. As referências destinam-se ao controlo interno da Sapientia e não implicam a apresentação de bibliografia na experiência de leitura.
 
 **Estado do lote:** 80 entradas integradas estruturalmente; verificação individual das afirmações e afinação editorial pendentes. Não contabilizar este lote como factualmente auditado.
+
+
+## Pistas bibliográficas adicionadas — História (IDs 4000063–4000146)
+
+As 84 entradas deste intervalo tinham a origem genérica `Prática Sapientia — História`. Essa indicação foi substituída por referências temáticas mais específicas no campo interno `origin`, incluindo:
+
+- Gresham College e OpenStax — cosmologia medieval, história da ciência, industrialização, fomes, peste e impérios.
+- MacTutor History of Mathematics e British Library — história do zero, invenções e imprensa.
+- UNESCO e The Metropolitan Museum of Art — rotas comerciais, património, intercâmbios e expansão marítima.
+- Encyclopaedia Britannica — temas históricos como democracia ateniense, escravatura, Haiti, Índia, China, Japão, Império Otomano, Polónia e Rússia.
+- Library of Congress, Oral History Association e United States Holocaust Memorial Museum — história oral, migrações, propaganda e eugenia.
+- United Nations, WHO, UNEP, UNICEF e UNCTAD — direitos, saúde pública, ambiente, infância e descolonização.
+- Assembleia da República, Arquivo Nacional da Torre do Tombo e fontes académicas de história portuguesa — formação do Estado, concelhos, diversidade religiosa, Inquisição, expansão, escravatura, massacre de 1506, Ultimato e Estado Novo.
+
+**Estado:** referências de partida atribuídas por assunto. Não foram ainda consultadas e confrontadas individualmente com cada afirmação do texto. Não contar estas 84 entradas como verificadas. A auditoria factual deve registar, para cada ID, o URL exacto, a passagem relevante, a data de consulta e o resultado (confirmado, confirmado com nuance ou corrigir).
