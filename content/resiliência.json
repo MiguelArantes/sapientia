@@ -1709,17 +1709,17 @@
   },
   {
     "id": 3000123,
-    "title": "A paciência também tem critérios",
+    "title": "A recuperação raramente é linear",
     "theme": "Resiliência",
-    "angle": "Paciência",
-    "post": "A paciência é útil quando existe uma razão para dar tempo e um momento para reavaliar; sem isso, pode esconder medo de agir.",
-    "question": "Que razão concreta justifica continuares à espera, e em que momento deverás reavaliar essa espera?",
-    "action": "Define que sinal ou prazo te levará a reavaliar a situação.",
+    "angle": "Adaptação e progresso",
+    "post": "Depois de uma perda, uma mudança ou um período difícil, a recuperação pode avançar aos solavancos. Um dia pior não apaga necessariamente semanas de progresso, tal como um dia bom não significa que tudo esteja resolvido. Observar tendências mais longas pode dar uma imagem mais justa do caminho percorrido.",
+    "question": "Que sinais de progresso consegues reconhecer sem exigir que cada dia seja melhor do que o anterior?",
+    "action": "Compara o que mudou ao longo de algumas semanas, em vez de avaliares tudo por um único dia.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A paciência é útil quando existe uma razão para dar tempo e um momento para reavaliar; sem isso, pode esconder medo de agir.",
-    "example": "Aguardas uma resposta importante, mas defines quando voltarás a contactar em vez de esperar indefinidamente."
+    "takeaway": "O progresso pode ser irregular sem deixar de existir.",
+    "example": "Depois de um revés profissional, alguém pode recuperar confiança gradualmente, com dias de dúvida pelo meio."
   },
   {
     "id": 3000124,
@@ -1891,17 +1891,17 @@
   },
   {
     "id": 3000136,
-    "title": "A atenção também é uma escolha",
+    "title": "As interrupções fragmentam a experiência",
     "theme": "Resiliência",
-    "angle": "Presença",
-    "post": "A tua atenção determina o que ganha espaço na experiência. Quando é constantemente interrompida, podes passar o dia ocupado sem estares verdadeiramente presente.",
-    "question": "O que perde espaço na tua vida quando a tua atenção é interrompida constantemente?",
-    "action": "Escolhe um momento diário para dar atenção inteira a uma pessoa ou actividade.",
+    "angle": "Atenção e adaptação",
+    "post": "A atenção pode ser interrompida tantas vezes que uma actividade parece ocupar o dia inteiro sem receber continuidade suficiente. Alternar constantemente entre mensagens, tarefas e conversas tem um custo: torna mais difícil perceber o que realmente avançou e estar presente no que está a acontecer.",
+    "question": "Que actividade importante perde profundidade quando a interrompes repetidamente?",
+    "action": "Observa durante um dia quantas vezes mudas de tarefa sem teres decidido fazê-lo.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A tua atenção determina o que ganha espaço na experiência.",
-    "example": "Durante uma refeição, pousas o telemóvel e escutas a pessoa que está contigo."
+    "takeaway": "Estar ocupado não é o mesmo que estar presente.",
+    "example": "Durante uma conversa, cada notificação interrompe o raciocínio e obriga a pessoa a reconstruir o fio da conversa."
   },
   {
     "id": 3000137,
@@ -1987,17 +1987,17 @@
   },
   {
     "id": 3000143,
-    "title": "A esperança precisa de realidade",
+    "title": "A esperança também prepara alternativas",
     "theme": "Resiliência",
-    "angle": "Esperança",
-    "post": "A esperança que sustenta escolhas observa a realidade, reconhece obstáculos e procura possibilidades concretas. Sem esse contacto, pode tornar-se uma forma de adiar decisões.",
-    "question": "Que obstáculo precisas de encarar directamente para que a tua esperança não se transforme em adiamento?",
-    "action": "Mantém uma possibilidade aberta e prepara uma alternativa realista para o obstáculo mais provável.",
+    "angle": "Esperança e planeamento",
+    "post": "Esperar por um bom resultado pode dar energia para continuar, mas não dispensa pensar no que faremos se ele não chegar. Preparar uma alternativa não significa desistir da possibilidade desejada; significa reconhecer que o futuro não está inteiramente sob o nosso controlo.",
+    "question": "Que alternativa te daria margem de escolha se o resultado que esperas não acontecer?",
+    "action": "Identifica um obstáculo provável e pensa numa resposta que não dependa de controlar outras pessoas.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A esperança que sustenta escolhas observa a realidade, reconhece obstáculos e procura possibilidades concretas.",
-    "example": "Continuas a preparar alternativas enquanto aguardas uma resposta positiva a uma candidatura."
+    "takeaway": "Preparar alternativas permite manter a esperança sem depender de uma única possibilidade.",
+    "example": "Enquanto aguardas resposta a uma candidatura, podes continuar a desenvolver outras oportunidades."
   },
   {
     "id": 3000144,
