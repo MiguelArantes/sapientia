@@ -25,15 +25,15 @@ A validação estrutural confirmou 638 entradas, IDs únicos e presença dos cam
 4. **Reflexões do Novo Testamento.** Existem 225 entradas identificadas como `source_testament: "Novo"`. A validação estrutural não confirma a correspondência teológica e textual de cada reflexão com a passagem indicada.
 5. **Conteúdo original de prática.** As restantes 150 entradas de Sabedoria, Comunidade e Resiliência devem ser revistas quanto a clareza, limites, aplicabilidade e ausência de generalizações apresentadas como regras universais.
 
-## Primeira verificação factual — IDs 1715–1730
+## Primeira verificação factual — IDs migrados
 
 Foi concluída uma primeira amostra de 16 entradas de História e Descoberta, confrontando as afirmações centrais com fontes institucionais ou académicas. O lote ficou confirmado, com nuances assinaladas para Magna Carta, Revolução de 25 de Abril e história do zero. O registo individual, com ligações e observações, está em [content-sources.md](content-sources.md). Esta amostra não permite extrapolar a confirmação às restantes 247 entradas.
 
-## Segunda verificação factual — IDs 1731–1741
+## Segunda verificação factual — IDs migrados
 
-Foi verificado um segundo lote de dez entradas históricas e científicas (IDs 1731–1741; o ID 1734 não existe). As dez afirmações centrais foram confirmadas ou confirmadas com nuance. O registo individual está em [content-sources.md](content-sources.md). Em conjunto com o primeiro lote, são 26 entradas verificadas de 263 entradas de História e Descoberta.
+Foi verificado um segundo lote de dez entradas históricas e científicas (IDs migrados; o ID 1734 não existe). As dez afirmações centrais foram confirmadas ou confirmadas com nuance. O registo individual está em [content-sources.md](content-sources.md). Em conjunto com o primeiro lote, são 26 entradas verificadas de 263 entradas de História e Descoberta.
 
-## Terceira verificação factual — IDs 1742–1753
+## Terceira verificação factual — IDs migrados
 
 Foi verificado um terceiro lote de 12 entradas de Descoberta. As afirmações centrais foram confirmadas com fontes institucionais ou científicas, incluindo NINDS, APA, Smithsonian, NIH, NIDCD, NASA e IPCC. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 38 entradas verificadas em 263 de História e Descoberta.
 
@@ -45,7 +45,7 @@ Foi feita uma comparação lexical entre textos de temas diferentes. Depois da c
 
 O workflow de GitHub Actions `Sapientia quality checks` foi executado com sucesso na versão actual da branch `main`. A verificação automática confirma contagem, distribuição por tema, IDs únicos e campos essenciais preenchidos. Não executa testes de navegador nem auditoria factual.
 
-## Quarta verificação factual — IDs 1754–1772
+## Quarta verificação factual — IDs migrados
 
 Foi verificado um quarto lote de 15 entradas históricas. As afirmações centrais foram confirmadas ou confirmadas com nuance através de arquivos, organismos internacionais, museus e instituições científicas. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 53 entradas verificadas em 263 de História e Descoberta.
 

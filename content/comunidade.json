@@ -1,6 +1,6 @@
 [
   {
-    "id": 99,
+    "id": 2000001,
     "title": "Ninguém deve sentir-se descartável",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -14,7 +14,7 @@
     "example": "Um gestor pode corrigir uma falha grave e, ao mesmo tempo, criar condições para que a pessoa aprenda e repare o dano."
   },
   {
-    "id": 141,
+    "id": 2000002,
     "title": "Ajudar é mais importante do que julgar",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -28,7 +28,7 @@
     "example": "Oferecer conselhos pode ser menos útil do que acompanhar alguém a um serviço, ajudar numa tarefa ou simplesmente escutar."
   },
   {
-    "id": 155,
+    "id": 2000003,
     "title": "A dificuldade de perdoar",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -42,7 +42,7 @@
     "example": "É possível deixar de alimentar a vingança e, ainda assim, manter distância de alguém que continua a agir de forma abusiva."
   },
   {
-    "id": 197,
+    "id": 2000004,
     "title": "Não ignores quem está ao teu lado",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -56,7 +56,7 @@
     "example": "Um colega que deixou de participar nas conversas pode estar a atravessar dificuldades, não necessariamente a perder interesse."
   },
   {
-    "id": 239,
+    "id": 2000005,
     "title": "Pedir ajuda também exige clareza",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -70,7 +70,7 @@
     "example": "Dizer «não aguento mais» pode expressar sofrimento, mas indicar «preciso que me ajudes a dividir esta tarefa» torna o apoio mais concreto."
   },
   {
-    "id": 309,
+    "id": 2000006,
     "title": "As atitudes falam mais alto",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -84,7 +84,7 @@
     "example": "Prometer que vais telefonar a um familiar e nunca encontrar tempo transforma uma boa intenção numa expectativa frustrada."
   },
   {
-    "id": 323,
+    "id": 2000007,
     "title": "A confiança traz responsabilidade",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -98,7 +98,7 @@
     "example": "Receber acesso a informação confidencial exige discrição mesmo quando partilhar um detalhe parece inofensivo."
   },
   {
-    "id": 337,
+    "id": 2000008,
     "title": "Estar presente é uma escolha",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -112,7 +112,7 @@
     "example": "Estar numa reunião enquanto respondes continuamente a mensagens reduz a qualidade da participação de todos."
   },
   {
-    "id": 421,
+    "id": 2000009,
     "title": "A diferença que fazes à tua volta",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -126,7 +126,7 @@
     "example": "Uma criança observa como os adultos tratam quem os serve; um colega observa como reages quando recebes uma crítica."
   },
   {
-    "id": 463,
+    "id": 2000010,
     "title": "Trata os outros como gostarias de ser tratado",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -140,7 +140,7 @@
     "example": "Uma pessoa pode preferir receber espaço em vez de conselhos; outra pode precisar de uma explicação directa em vez de silêncio."
   },
   {
-    "id": 519,
+    "id": 2000011,
     "title": "As relações precisam de cuidado",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -154,7 +154,7 @@
     "example": "Uma amizade antiga pode continuar a ser valiosa, mas perder proximidade se ambos esperarem sempre que o outro tome a iniciativa."
   },
   {
-    "id": 533,
+    "id": 2000012,
     "title": "Liderar também é cuidar",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -168,7 +168,7 @@
     "example": "Uma equipa pode cumprir instruções e, ainda assim, esconder problemas se o líder reage mal a más notícias."
   },
   {
-    "id": 589,
+    "id": 2000013,
     "title": "A gratidão muda a forma de ver os outros",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -182,7 +182,7 @@
     "example": "Recordar quem esteve presente numa fase difícil pode alterar a forma como valorizas relações que tomas por garantidas."
   },
   {
-    "id": 631,
+    "id": 2000014,
     "title": "Uma conversa pode mudar tudo",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -196,7 +196,7 @@
     "example": "Uma conversa com alguém de outra geração ou contexto pode revelar que a tua interpretação de um problema é incompleta."
   },
   {
-    "id": 701,
+    "id": 2000015,
     "title": "A força de servir sem esperar nada",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -210,7 +210,7 @@
     "example": "Ajudar um colega novo a compreender um processo pode melhorar a equipa sem trazer reconhecimento imediato."
   },
   {
-    "id": 729,
+    "id": 2000016,
     "title": "O essencial está na forma como tratamos os outros",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -224,7 +224,7 @@
     "example": "Publicar mensagens sobre respeito não substitui tratar com respeito quem discorda de ti em privado."
   },
   {
-    "id": 743,
+    "id": 2000017,
     "title": "Perdoar é mais do que contar oportunidades",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -238,7 +238,7 @@
     "example": "Depois de uma relação marcada por manipulação, é possível abandonar o ressentimento sem restabelecer contacto ou intimidade."
   },
   {
-    "id": 757,
+    "id": 2000018,
     "title": "Partilhar pode transformar a escassez",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -252,7 +252,7 @@
     "example": "Partilhar conhecimento profissional pode ajudar alguém a entrar numa área sem exigir uma doação financeira."
   },
   {
-    "id": 827,
+    "id": 2000019,
     "title": "Leva os mais novos a sério",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -266,7 +266,7 @@
     "example": "Uma família pode definir regras necessárias e, ainda assim, ouvir os adolescentes sobre horários, responsabilidades e consequências."
   },
   {
-    "id": 1289,
+    "id": 2000020,
     "title": "A força de construir algo em conjunto",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -280,7 +280,7 @@
     "example": "Uma equipa melhora quando as tarefas invisíveis, como organizar, documentar e apoiar, também são reconhecidas e distribuídas."
   },
   {
-    "id": 1303,
+    "id": 2000021,
     "title": "Uma comunidade cresce quando partilha",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -294,7 +294,7 @@
     "example": "Dar exactamente o mesmo apoio a todos pode perpetuar desigualdades quando alguns enfrentam obstáculos muito maiores."
   },
   {
-    "id": 1359,
+    "id": 2000022,
     "title": "Cada pessoa tem algo único para oferecer",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -308,7 +308,7 @@
     "example": "Uma pessoa pode ser forte a iniciar projectos e outra a concluí-los; reconhecer essa diferença melhora a cooperação."
   },
   {
-    "id": 1373,
+    "id": 2000023,
     "title": "O amor exige tempo e cuidado",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -322,7 +322,7 @@
     "example": "Apoiar um familiar não significa decidir todas as suas escolhas; pode significar acompanhá-lo enquanto toma a própria decisão."
   },
   {
-    "id": 1415,
+    "id": 2000024,
     "title": "A força não é carregar tudo sozinho",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -336,7 +336,7 @@
     "example": "Uma discussão sobre atrasos pode esconder uma sensação de desrespeito ou de desigualdade na distribuição de responsabilidades."
   },
   {
-    "id": 1457,
+    "id": 2000025,
     "title": "A compaixão também se pratica",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -350,7 +350,7 @@
     "example": "Ajudar alguém a resolver uma tarefa difícil sem expor a sua situação pode proteger a dignidade da pessoa."
   },
   {
-    "id": 1499,
+    "id": 2000026,
     "title": "Ouvir pode evitar muitos conflitos",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -364,7 +364,7 @@
     "example": "Numa discussão entre colegas, perceber a preocupação por trás de uma crítica pode revelar uma solução que não estava visível."
   },
   {
-    "id": 1527,
+    "id": 2000027,
     "title": "Interromper a agressividade exige segurança",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -378,7 +378,7 @@
     "example": "Uma frase depreciativa dita por uma figura de autoridade pode afectar a confiança de alguém durante anos."
   },
   {
-    "id": 1541,
+    "id": 2000028,
     "title": "O cuidado também se mostra nos limites",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -392,7 +392,7 @@
     "example": "Perante intimidação no trabalho, apoiar a pessoa afectada e recorrer a canais formais pode ser mais seguro do que confrontar sozinho o agressor."
   },
   {
-    "id": 1555,
+    "id": 2000029,
     "title": "O presente não é uma sentença definitiva",
     "theme": "Comunidade",
     "angle": "Escolhas",
@@ -406,7 +406,7 @@
     "example": "Numa relação, respeitar um limite mesmo quando não coincide com a tua vontade pode ser uma expressão mais profunda de cuidado do que uma declaração."
   },
   {
-    "id": 1574,
+    "id": 2000030,
     "title": "O limite de julgar os outros",
     "theme": "Comunidade",
     "angle": "Humildade",
@@ -420,7 +420,7 @@
     "example": "Um responsável que repreende um colaborador por um atraso deve também reconhecer se criou condições realistas para cumprir o prazo."
   },
   {
-    "id": 1578,
+    "id": 2000031,
     "title": "A grandeza que serve",
     "theme": "Comunidade",
     "angle": "Liderança",
@@ -434,7 +434,7 @@
     "example": "Um chefe que protege a equipa de exigências contraditórias e assume a responsabilidade pelos erros exerce autoridade de forma diferente de quem procura apenas crédito."
   },
   {
-    "id": 1579,
+    "id": 2000032,
     "title": "O valor de parar para escutar",
     "theme": "Comunidade",
     "angle": "Escuta",
@@ -448,7 +448,7 @@
     "example": "Um familiar pode estar a contar uma preocupação enquanto nós continuamos a responder a mensagens, transmitindo que a conversa é secundária."
   },
   {
-    "id": 1580,
+    "id": 2000033,
     "title": "A pergunta que devolve dignidade",
     "theme": "Comunidade",
     "angle": "Respeito",
@@ -462,7 +462,7 @@
     "example": "Um amigo em dificuldade pode precisar primeiro de ser ouvido, e não de receber imediatamente uma lista de conselhos."
   },
   {
-    "id": 1581,
+    "id": 2000034,
     "title": "A mudança que começa por reparar",
     "theme": "Comunidade",
     "angle": "Responsabilidade",
@@ -476,7 +476,7 @@
     "example": "Depois de espalhar uma informação falsa sobre um colega, não basta dizer que lamentas; é preciso corrigir a informação junto das mesmas pessoas."
   },
   {
-    "id": 1582,
+    "id": 2000035,
     "title": "A compaixão interrompe a agenda",
     "theme": "Comunidade",
     "angle": "Disponibilidade",
@@ -490,7 +490,7 @@
     "example": "Uma pessoa pode reparar que um vizinho idoso precisa de ajuda com compras e oferecer-se para tratar de uma ida ao supermercado."
   },
   {
-    "id": 1583,
+    "id": 2000036,
     "title": "O perdão não apaga a responsabilidade",
     "theme": "Comunidade",
     "angle": "Reconciliação",
@@ -504,7 +504,7 @@
     "example": "Uma família pode acolher alguém que regressa depois de uma decisão destrutiva e, ao mesmo tempo, estabelecer condições para reconstruir a confiança."
   },
   {
-    "id": 1584,
+    "id": 2000037,
     "title": "Conseguir celebrar o bem que acontece aos outros",
     "theme": "Comunidade",
     "angle": "Inveja",
@@ -518,7 +518,7 @@
     "example": "Um colaborador que regressa depois de um período difícil pode merecer uma nova oportunidade sem que isso signifique desvalorizar quem manteve o trabalho a funcionar."
   },
   {
-    "id": 1589,
+    "id": 2000038,
     "title": "A humildade de não te colocares acima",
     "theme": "Comunidade",
     "angle": "Humildade",
@@ -532,7 +532,7 @@
     "example": "Alguém que cumpre as regras pode desprezar quem falhou, esquecendo as próprias formas de egoísmo ou falta de cuidado."
   },
   {
-    "id": 1590,
+    "id": 2000039,
     "title": "Não desistir de quem se afastou",
     "theme": "Comunidade",
     "angle": "Procura",
@@ -546,7 +546,7 @@
     "example": "Um jovem que deixou de participar numa associação pode estar a enfrentar dificuldades que ninguém conhece; um contacto atento pode abrir caminho ao regresso."
   },
   {
-    "id": 1592,
+    "id": 2000040,
     "title": "Não confundas a pessoa com o rótulo",
     "theme": "Comunidade",
     "angle": "Dignidade",
@@ -560,7 +560,7 @@
     "example": "Uma criança com dificuldades escolares pode ser chamada de preguiçosa quando existem problemas de aprendizagem ou circunstâncias que ninguém procurou compreender."
   },
   {
-    "id": 1593,
+    "id": 2000041,
     "title": "Reconhecer quem contribuiu para o nosso bem",
     "theme": "Comunidade",
     "angle": "Reconhecimento",
@@ -574,7 +574,7 @@
     "example": "Depois de recuperar de uma doença, alguém pode agradecer à pessoa que acompanhou consultas e tarefas quotidianas, em vez de tratar esse apoio como garantido."
   },
   {
-    "id": 1596,
+    "id": 2000042,
     "title": "Conversar para lá das divisões",
     "theme": "Comunidade",
     "angle": "Inclusão",
@@ -588,7 +588,7 @@
     "example": "Num projeto comunitário, pessoas de bairros com rivalidades antigas podem trabalhar juntas para resolver um problema que afeta ambos."
   },
   {
-    "id": 1599,
+    "id": 2000043,
     "title": "A amizade que se mostra presente",
     "theme": "Comunidade",
     "angle": "Amizade",
@@ -602,7 +602,7 @@
     "example": "Visitar alguém em luto, mesmo sem saber o que dizer, pode ser mais significativo do que esperar por uma frase perfeita."
   },
   {
-    "id": 1600,
+    "id": 2000044,
     "title": "Liderar fazendo também o trabalho humilde",
     "theme": "Comunidade",
     "angle": "Serviço",
@@ -616,7 +616,7 @@
     "example": "Um responsável de loja que ajuda a repor produtos numa hora de maior movimento mostra que a equipa está acima do estatuto individual."
   },
   {
-    "id": 1601,
+    "id": 2000045,
     "title": "Uma ligação que permite crescer",
     "theme": "Comunidade",
     "angle": "Liberdade",
@@ -630,7 +630,7 @@
     "example": "Uma amizade sólida apoia decisões difíceis e mudanças pessoais, mesmo quando isso significa aceitar que o outro siga um caminho diferente."
   },
   {
-    "id": 1602,
+    "id": 2000046,
     "title": "A amizade que aceita dizer a verdade",
     "theme": "Comunidade",
     "angle": "Honestidade",
@@ -644,7 +644,7 @@
     "example": "Dizer a um amigo que uma decisão o está a prejudicar pode ser um ato de cuidado, se for feito com respeito e abertura para o ouvir."
   },
   {
-    "id": 1606,
+    "id": 2000047,
     "title": "A dignidade de quem é interrompido",
     "theme": "Comunidade",
     "angle": "Atenção",
@@ -658,7 +658,7 @@
     "example": "Numa reunião, um estagiário pode ter uma observação importante, mas não a apresenta se todos os mais experientes dominarem a conversa."
   },
   {
-    "id": 1608,
+    "id": 2000048,
     "title": "A palavra dada tem peso",
     "theme": "Comunidade",
     "angle": "Confiança",
@@ -672,7 +672,7 @@
     "example": "Um colega que não consegue terminar uma tarefa deve comunicar cedo a dificuldade, em vez de garantir repetidamente que estará pronta."
   },
   {
-    "id": 1609,
+    "id": 2000049,
     "title": "A reconciliação antes da vitória na discussão",
     "theme": "Comunidade",
     "angle": "Conflito",
@@ -686,7 +686,7 @@
     "example": "Dois colegas podem continuar a trocar mensagens profissionais enquanto evitam reconhecer uma ofensa que prejudica a colaboração."
   },
   {
-    "id": 1610,
+    "id": 2000050,
     "title": "A generosidade sem cálculo de retorno",
     "theme": "Comunidade",
     "angle": "Generosidade",
@@ -700,7 +700,7 @@
     "example": "Ajudar um colega a preparar-se para uma entrevista pode ser valioso mesmo que ele nunca venha a poder retribuir."
   },
   {
-    "id": 1611,
+    "id": 2000051,
     "title": "A medida que usamos regressa às relações",
     "theme": "Comunidade",
     "angle": "Equidade",
@@ -714,7 +714,7 @@
     "example": "Um pai que exige que os filhos admitam erros deve também ser capaz de reconhecer quando se enganou."
   },
   {
-    "id": 1612,
+    "id": 2000052,
     "title": "O que sai da boca revela o que cultivamos",
     "theme": "Comunidade",
     "angle": "Comunicação",
@@ -728,7 +728,7 @@
     "example": "Quem ridiculariza frequentemente os colegas pode descobrir que a linguagem está a expressar uma competição ou ressentimento que nunca enfrentou."
   },
   {
-    "id": 1615,
+    "id": 2000053,
     "title": "A comunidade não é feita de cópias",
     "theme": "Comunidade",
     "angle": "Diferenças",
@@ -742,7 +742,7 @@
     "example": "Uma equipa precisa tanto de quem comunica bem com clientes como de quem deteta erros técnicos que passam despercebidos aos outros."
   },
   {
-    "id": 1618,
+    "id": 2000054,
     "title": "A reconciliação começa por uma iniciativa",
     "theme": "Comunidade",
     "angle": "Paz",
@@ -756,7 +756,7 @@
     "example": "Uma equipa pode evitar discutir um erro para manter o ambiente calmo, mas o problema continuará a afetar o trabalho até ser enfrentado."
   },
   {
-    "id": 1619,
+    "id": 2000055,
     "title": "A paciência é uma forma ativa de amor",
     "theme": "Comunidade",
     "angle": "Paciência",
@@ -770,7 +770,7 @@
     "example": "Um professor pode corrigir repetidamente o mesmo erro de um aluno sem o rotular como incapaz."
   },
   {
-    "id": 1622,
+    "id": 2000056,
     "title": "A palavra certa no momento certo",
     "theme": "Comunidade",
     "angle": "Edificação",
@@ -784,7 +784,7 @@
     "example": "Ao corrigir um erro, explicar como o resolver é mais construtivo do que fazer um comentário sarcástico sobre quem o cometeu."
   },
   {
-    "id": 1623,
+    "id": 2000057,
     "title": "A bondade não é ingenuidade",
     "theme": "Comunidade",
     "angle": "Caráter",
@@ -798,7 +798,7 @@
     "example": "Um responsável pode recusar uma prática injusta de um colega sem o humilhar publicamente."
   },
   {
-    "id": 1624,
+    "id": 2000058,
     "title": "A unidade exige esforço de todos",
     "theme": "Comunidade",
     "angle": "Cooperação",
@@ -812,7 +812,7 @@
     "example": "Duas equipas podem discordar sobre métodos e ainda cooperar se mantiverem claro o objetivo comum."
   },
   {
-    "id": 1625,
+    "id": 2000059,
     "title": "A responsabilidade de carregar pesos em conjunto",
     "theme": "Comunidade",
     "angle": "Apoio",
@@ -826,7 +826,7 @@
     "example": "Ajudar um colega a organizar o trabalho pode ser mais útil do que fazer todas as tarefas por ele."
   },
   {
-    "id": 1627,
+    "id": 2000060,
     "title": "A generosidade começa na atenção",
     "theme": "Comunidade",
     "angle": "Partilha",
@@ -840,7 +840,7 @@
     "example": "Doar roupa em bom estado e adequada às necessidades é mais útil do que entregar objetos inutilizáveis só para esvaziar armários."
   },
   {
-    "id": 1630,
+    "id": 2000061,
     "title": "O amor não transforma o outro num projeto",
     "theme": "Comunidade",
     "angle": "Aceitação",
@@ -854,7 +854,7 @@
     "example": "Um pai pode apoiar o filho na escolha de um percurso próprio sem transformar as expectativas parentais numa obrigação."
   },
   {
-    "id": 1631,
+    "id": 2000062,
     "title": "A alegria não precisa de diminuir ninguém",
     "theme": "Comunidade",
     "angle": "Alegria",
@@ -868,7 +868,7 @@
     "example": "Quando alguém anuncia uma conquista, evita responder imediatamente com uma comparação sobre o que tu ainda não alcançaste."
   },
   {
-    "id": 1632,
+    "id": 2000063,
     "title": "A paz não é fugir ao conflito",
     "theme": "Comunidade",
     "angle": "Conflito",
@@ -882,7 +882,7 @@
     "example": "Uma pessoa pode pedir desculpa e propor uma conversa, mas não pode obrigar a outra a retomar a relação."
   },
   {
-    "id": 1635,
+    "id": 2000064,
     "title": "A responsabilidade de acolher sem favoritismo",
     "theme": "Comunidade",
     "angle": "Igualdade",
@@ -896,7 +896,7 @@
     "example": "Num evento profissional, dar atenção apenas aos participantes mais influentes deixa de fora pessoas que podem ter contributos importantes."
   },
   {
-    "id": 1636,
+    "id": 2000065,
     "title": "A escuta antes da resposta",
     "theme": "Comunidade",
     "angle": "Diálogo",
@@ -910,7 +910,7 @@
     "example": "Num desacordo familiar, repetir com as próprias palavras a preocupação do outro pode evitar uma discussão baseada em mal-entendidos."
   },
   {
-    "id": 1640,
+    "id": 2000066,
     "title": "A verdade não precisa de agressividade",
     "theme": "Comunidade",
     "angle": "Firmeza",
@@ -924,7 +924,7 @@
     "example": "É possível dizer a um colega que o trabalho não cumpre os requisitos sem o chamar incompetente."
   },
   {
-    "id": 1641,
+    "id": 2000067,
     "title": "A sabedoria reconhece os frutos da rivalidade",
     "theme": "Comunidade",
     "angle": "Competição",
@@ -938,7 +938,7 @@
     "example": "Dois colegas que escondem soluções para parecerem indispensáveis prejudicam a equipa e a qualidade do resultado."
   },
   {
-    "id": 1642,
+    "id": 2000068,
     "title": "A responsabilidade de reconhecer o próprio erro",
     "theme": "Comunidade",
     "angle": "Integridade",
@@ -952,7 +952,7 @@
     "example": "Um gestor que tomou uma decisão injusta pode reconhecer o erro perante a equipa e explicar como vai corrigir as consequências."
   },
   {
-    "id": 1643,
+    "id": 2000069,
     "title": "O cuidado com quem não tem voz",
     "theme": "Comunidade",
     "angle": "Proteção",
@@ -966,7 +966,7 @@
     "example": "Uma comunidade pode assegurar que pessoas isoladas ou com mobilidade reduzida conseguem participar nas suas atividades."
   },
   {
-    "id": 1644,
+    "id": 2000070,
     "title": "A coragem de não devolver o mal",
     "theme": "Comunidade",
     "angle": "Resposta à injustiça",
@@ -980,7 +980,7 @@
     "example": "Depois de receber uma mensagem ofensiva, alguém pode responder com firmeza e encerrar a conversa, em vez de publicar insultos sobre a outra pessoa."
   },
   {
-    "id": 1645,
+    "id": 2000071,
     "title": "A coragem de acolher quem regressa",
     "theme": "Comunidade",
     "angle": "Reintegração",
@@ -994,7 +994,7 @@
     "example": "Dois amigos podem discordar sobre escolhas alimentares ou costumes sem transformar a diferença numa avaliação global do caráter um do outro."
   },
   {
-    "id": 1649,
+    "id": 2000072,
     "title": "A força de uma comunidade que encoraja",
     "theme": "Comunidade",
     "angle": "Encorajamento",
@@ -1008,7 +1008,7 @@
     "example": "Depois de uma apresentação, reconhecer uma ideia bem explicada e sugerir uma forma de melhorar a estrutura é mais útil do que dizer apenas «foi mau»."
   },
   {
-    "id": 1652,
+    "id": 2000073,
     "title": "Acolher quem chega de fora",
     "theme": "Comunidade",
     "angle": "Acolhimento",
@@ -1022,7 +1022,7 @@
     "example": "Num clube, associação ou equipa, alguém que chega pela primeira vez pode sentir-se perdido. Apresentá-lo às pessoas e explicar como pode participar transforma a receção num gesto concreto de hospitalidade."
   },
   {
-    "id": 1653,
+    "id": 2000074,
     "title": "A responsabilidade de usar bem a influência",
     "theme": "Comunidade",
     "angle": "Exemplo",
@@ -1036,7 +1036,7 @@
     "example": "Um treinador que exige pontualidade deve chegar preparado e respeitar o tempo dos atletas."
   },
   {
-    "id": 1655,
+    "id": 2000075,
     "title": "O cuidado que começa por prestar atenção",
     "theme": "Comunidade",
     "angle": "Vigilância",
@@ -1050,7 +1050,7 @@
     "example": "Um colega que se tornou subitamente silencioso pode estar sobrecarregado; uma pergunta respeitosa pode abrir espaço para pedir ajuda."
   },
   {
-    "id": 1656,
+    "id": 2000076,
     "title": "A palavra que constrói confiança",
     "theme": "Comunidade",
     "angle": "Honestidade",
@@ -1064,7 +1064,7 @@
     "example": "Se um fornecedor não consegue cumprir o prazo, informar o cliente cedo permite-lhe reorganizar-se; esconder o atraso retira-lhe essa possibilidade."
   },
   {
-    "id": 1657,
+    "id": 2000077,
     "title": "A paciência com o processo dos outros",
     "theme": "Comunidade",
     "angle": "Crescimento",
@@ -1078,7 +1078,7 @@
     "example": "Um colega experiente pode explicar um procedimento por etapas a alguém novo, em vez de o criticar por não dominar tudo de imediato."
   },
   {
-    "id": 1663,
+    "id": 2000078,
     "title": "A compaixão que se transforma em ajuda",
     "theme": "Comunidade",
     "angle": "Compaixão",
@@ -1092,7 +1092,7 @@
     "example": "Ao encontrar alguém desorientado na rua, uma pessoa pode parar num local seguro, perguntar do que precisa e contactar os serviços adequados."
   },
   {
-    "id": 1664,
+    "id": 2000079,
     "title": "A coragem de reconhecer o bem fora do teu grupo",
     "theme": "Comunidade",
     "angle": "Abertura",
@@ -1106,7 +1106,7 @@
     "example": "Uma equipa pode adotar uma solução criada por outro departamento, em vez de a rejeitar por não ter sido ideia sua."
   },
   {
-    "id": 1665,
+    "id": 2000080,
     "title": "O perigo de transformar regras em desculpa",
     "theme": "Comunidade",
     "angle": "Compaixão",
@@ -1120,7 +1120,7 @@
     "example": "Um serviço pode cumprir todos os passos administrativos e, ainda assim, deixar uma pessoa vulnerável sem resposta urgente."
   },
   {
-    "id": 1666,
+    "id": 2000081,
     "title": "A capacidade de receber sem controlar",
     "theme": "Comunidade",
     "angle": "Confiança",
@@ -1134,7 +1134,7 @@
     "example": "Num grupo de adolescentes, convidar alguém menos popular a participar pode contrariar a hierarquia informal que o grupo criou."
   },
   {
-    "id": 1676,
+    "id": 2000082,
     "title": "A diferença entre corrigir e condenar",
     "theme": "Comunidade",
     "angle": "Correção",
@@ -1148,7 +1148,7 @@
     "example": "Um colega pode alertar outro sobre um erro num relatório em conversa reservada, em vez de o ridicularizar numa reunião."
   },
   {
-    "id": 1677,
+    "id": 2000083,
     "title": "O valor de quem se afasta",
     "theme": "Comunidade",
     "angle": "Dignidade",
@@ -1162,7 +1162,7 @@
     "example": "Uma pessoa que deixou de frequentar um clube pode receber uma mensagem de alguém que quer saber como está, sem exigir explicações."
   },
   {
-    "id": 1678,
+    "id": 2000084,
     "title": "O valor de resolver o conflito cedo",
     "theme": "Comunidade",
     "angle": "Conflito",
@@ -1176,7 +1176,7 @@
     "example": "Dois vizinhos que esclarecem cedo um problema de ruído podem evitar meses de hostilidade e queixas."
   },
   {
-    "id": 1679,
+    "id": 2000085,
     "title": "A amizade não se mede pela utilidade",
     "theme": "Comunidade",
     "angle": "Amizade",
@@ -1190,7 +1190,7 @@
     "example": "Manter contacto com um amigo desempregado, sem transformar cada conversa em perguntas sobre oportunidades, pode comunicar que a relação vale por si."
   },
   {
-    "id": 1680,
+    "id": 2000086,
     "title": "A coragem de permanecer quando a conversa fica difícil",
     "theme": "Comunidade",
     "angle": "Diálogo",
@@ -1204,7 +1204,7 @@
     "example": "Uma família pode continuar a conversar sobre uma decisão difícil sem exigir que todos cheguem imediatamente à mesma conclusão."
   },
   {
-    "id": 1681,
+    "id": 2000087,
     "title": "O cuidado que respeita a liberdade do outro",
     "theme": "Comunidade",
     "angle": "Autonomia",
@@ -1218,7 +1218,7 @@
     "example": "Um amigo pode alertar alguém para os riscos de uma mudança profissional, mas não deve fingir que pode escolher por ele."
   },
   {
-    "id": 1686,
+    "id": 2000088,
     "title": "A dignidade de quem é ignorado",
     "theme": "Comunidade",
     "angle": "Atenção",
@@ -1232,7 +1232,7 @@
     "example": "Uma pessoa com mobilidade reduzida pode precisar de tempo extra para participar, sem que o grupo fale por ela ou decida sem a consultar."
   },
   {
-    "id": 1688,
+    "id": 2000089,
     "title": "A capacidade de reparar antes de perder",
     "theme": "Comunidade",
     "angle": "Reconciliação",
@@ -1246,7 +1246,7 @@
     "example": "Irmãos que deixam de falar por causa de uma discussão podem começar por reconhecer a frase ou atitude que agravou o afastamento."
   },
   {
-    "id": 1689,
+    "id": 2000090,
     "title": "A maturidade de não procurar os primeiros lugares",
     "theme": "Comunidade",
     "angle": "Humildade",
@@ -1260,7 +1260,7 @@
     "example": "Numa reunião, alguém pode deixar outra pessoa apresentar o trabalho coletivo, mesmo tendo contribuído bastante para ele."
   },
   {
-    "id": 1690,
+    "id": 2000091,
     "title": "A compaixão que atravessa a vergonha",
     "theme": "Comunidade",
     "angle": "Acolhimento",
@@ -1274,7 +1274,7 @@
     "example": "Uma pessoa que cumpriu uma pena pode ser tratada como se nunca pudesse reconstruir uma vida responsável."
   },
   {
-    "id": 1692,
+    "id": 2000092,
     "title": "Perguntar para compreender, não para escapar",
     "theme": "Comunidade",
     "angle": "Escuta",
@@ -1288,7 +1288,7 @@
     "example": "Numa reunião, alguém que questiona os critérios de uma decisão deve estar disposto a aplicar os mesmos critérios ao seu próprio trabalho."
   },
   {
-    "id": 1693,
+    "id": 2000093,
     "title": "A confiança que não se alimenta de rumores",
     "theme": "Comunidade",
     "angle": "Comunicação",
@@ -1302,7 +1302,7 @@
     "example": "Um comentário sobre a vida privada de um colega pode espalhar-se pela equipa mesmo sem qualquer confirmação."
   },
   {
-    "id": 1694,
+    "id": 2000094,
     "title": "A coragem de incluir quem costuma ficar de fora",
     "theme": "Comunidade",
     "angle": "Serviço",
@@ -1316,7 +1316,7 @@
     "example": "Uma associação pode reservar lugares para pessoas que não têm redes de contacto ou recursos para participar nas suas atividades."
   },
   {
-    "id": 1698,
+    "id": 2000095,
     "title": "A força de não responder com desprezo",
     "theme": "Comunidade",
     "angle": "Respeito",
@@ -1330,7 +1330,7 @@
     "example": "Perante uma crítica injusta, responder com factos e limites é mais eficaz do que atacar a inteligência de quem criticou."
   },
   {
-    "id": 1699,
+    "id": 2000096,
     "title": "A importância de proteger quem depende de ti",
     "theme": "Comunidade",
     "angle": "Responsabilidade",
@@ -1344,7 +1344,7 @@
     "example": "Um gestor deve considerar como uma mudança de horário afeta trabalhadores com responsabilidades familiares, e não apenas a eficiência da escala."
   },
   {
-    "id": 1701,
+    "id": 2000097,
     "title": "A justiça também se mede pelo que pagamos",
     "theme": "Comunidade",
     "angle": "Justiça e responsabilidade",
@@ -1358,7 +1358,7 @@
     "example": "Uma empresa que atrasa sistematicamente pagamentos a prestadores pequenos está a transferir para os mais vulneráveis o custo da sua própria gestão."
   },
   {
-    "id": 1703,
+    "id": 2000098,
     "title": "A dignidade não depende da posição que ocupas",
     "theme": "Comunidade",
     "angle": "Dignidade e igualdade",
@@ -1372,7 +1372,7 @@
     "example": "Um responsável pode discordar de um colaborador e exigir que corrija um erro sem o reduzir ao cargo, à dependência ou à falha que cometeu."
   },
   {
-    "id": 1707,
+    "id": 2000099,
     "title": "Apoiar cada pessoa de maneira diferente",
     "theme": "Comunidade",
     "angle": "Atenção às necessidades",
@@ -1386,7 +1386,7 @@
     "example": "A um colega sobrecarregado pode ser necessário retirar uma tarefa; a outro, que está a adiar responsabilidades, pode ser necessário definir expectativas claras."
   },
   {
-    "id": 1708,
+    "id": 2000100,
     "title": "Depois da correção, também é preciso reconstruir",
     "theme": "Comunidade",
     "angle": "Reconciliação e restauração",
@@ -1400,7 +1400,7 @@
     "example": "Depois de um colaborador reconhecer uma falha, corrigir o dano e mudar o procedimento, a equipa pode voltar a confiar-lhe responsabilidades de forma gradual."
   },
   {
-    "id": 1711,
+    "id": 2000101,
     "title": "O cuidado com a família também é uma responsabilidade",
     "theme": "Comunidade",
     "angle": "Família e compromisso",
@@ -1414,7 +1414,7 @@
     "example": "Quando um familiar mais velho precisa de acompanhamento, os membros da família podem organizar turnos, despesas e apoio externo em vez de concentrar tudo numa única pessoa."
   },
   {
-    "id": 1712,
+    "id": 2000102,
     "title": "A autoridade de educar exige cuidado",
     "theme": "Comunidade",
     "angle": "Educação e responsabilidade",
@@ -1428,7 +1428,7 @@
     "example": "Um adulto pode corrigir um adolescente por não cumprir uma tarefa, explicando a consequência e combinando uma forma de reparar, em vez de o atacar pessoalmente."
   },
   {
-    "id": 1875,
+    "id": 2000103,
     "title": "A conversa de café começa melhor com uma observação",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1442,7 +1442,7 @@
     "takeaway": "Uma conversa começa melhor quando procuramos ligação, não uma frase que nos faça parecer interessantes."
   },
   {
-    "id": 1876,
+    "id": 2000104,
     "title": "Faz perguntas abertas, mas fáceis de responder",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1456,7 +1456,7 @@
     "takeaway": "Uma boa pergunta abre espaço à outra pessoa sem a obrigar a revelar mais do que deseja."
   },
   {
-    "id": 1877,
+    "id": 2000105,
     "title": "Escuta para compreender, não apenas para responder",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1470,7 +1470,7 @@
     "takeaway": "Escutar é dar atenção à ideia do outro antes de decidir o que vais responder."
   },
   {
-    "id": 1878,
+    "id": 2000106,
     "title": "Usa o nome da pessoa com naturalidade",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1484,7 +1484,7 @@
     "takeaway": "A atenção aos detalhes pessoais pode tornar um encontro menos impessoal, desde que não pareça uma técnica."
   },
   {
-    "id": 1879,
+    "id": 2000107,
     "title": "Partilha um pouco de ti sem monopolizar a conversa",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1498,7 +1498,7 @@
     "takeaway": "A ligação cresce quando existe espaço para ambos partilharem, em vez de um só conduzir a conversa."
   },
   {
-    "id": 1880,
+    "id": 2000108,
     "title": "Aprende a fazer perguntas de seguimento",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1512,7 +1512,7 @@
     "takeaway": "A curiosidade torna-se visível quando acompanhamos o que a outra pessoa escolheu partilhar."
   },
   {
-    "id": 1881,
+    "id": 2000109,
     "title": "Não tenhas medo de uma pausa",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1526,7 +1526,7 @@
     "takeaway": "Nem todo o silêncio é um problema; por vezes, é o espaço necessário para a conversa respirar."
   },
   {
-    "id": 1882,
+    "id": 2000110,
     "title": "Tem três temas leves preparados, mas não um guião",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1540,7 +1540,7 @@
     "takeaway": "Preparar pontos de partida pode ajudar, desde que a conversa continue a responder à pessoa e ao momento."
   },
   {
-    "id": 1883,
+    "id": 2000111,
     "title": "Aprende a sair de uma conversa com elegância",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1554,7 +1554,7 @@
     "takeaway": "Sair de uma conversa com clareza e respeito também é uma forma de cuidar da relação."
   },
   {
-    "id": 1884,
+    "id": 2000112,
     "title": "Recorda um detalhe e retoma-o mais tarde",
     "theme": "Comunidade",
     "angle": "Comunicação e relações",
@@ -1568,7 +1568,7 @@
     "takeaway": "Lembrar o que alguém partilhou mostra continuidade e atenção, não apenas boa memória."
   },
   {
-    "id": 1885,
+    "id": 2000113,
     "title": "Dá elogios específicos e verdadeiros",
     "theme": "Comunidade",
     "angle": "Hábitos e desenvolvimento",
@@ -1582,7 +1582,7 @@
     "takeaway": "O reconhecimento é mais credível quando descreve algo real, em vez de distribuir elogios automáticos."
   },
   {
-    "id": 1886,
+    "id": 2000114,
     "title": "Discorda sem transformar a conversa num combate",
     "theme": "Comunidade",
     "angle": "Hábitos e desenvolvimento",
@@ -1596,7 +1596,7 @@
     "takeaway": "Discordar de uma ideia não exige atacar a pessoa que a apresentou."
   },
   {
-    "id": 1887,
+    "id": 2000115,
     "title": "Pede esclarecimentos antes de tirares conclusões",
     "theme": "Comunidade",
     "angle": "Hábitos e desenvolvimento",
@@ -1610,7 +1610,7 @@
     "takeaway": "Confirmar o significado de uma frase é mais justo do que reagir a uma intenção que imaginámos."
   },
   {
-    "id": 1890,
+    "id": 2000116,
     "title": "Cumpre pequenas promessas",
     "theme": "Comunidade",
     "angle": "Hábitos e desenvolvimento",
@@ -1624,7 +1624,7 @@
     "takeaway": "A confiança quotidiana depende de promessas proporcionais àquilo que realmente conseguimos cumprir."
   },
   {
-    "id": 1891,
+    "id": 2000117,
     "title": "Faz uma pergunta antes de oferecer um conselho",
     "theme": "Comunidade",
     "angle": "Hábitos e desenvolvimento",
@@ -1638,7 +1638,7 @@
     "takeaway": "Antes de oferecer uma solução, percebe se a pessoa procura conselho, companhia ou ajuda prática."
   },
   {
-    "id": 1892,
+    "id": 2000118,
     "title": "Treina a atenção aos pequenos sinais de inclusão",
     "theme": "Comunidade",
     "angle": "Hábitos e desenvolvimento",
@@ -1652,7 +1652,7 @@
     "takeaway": "A inclusão acontece quando alguém encontra uma forma real de participar, não apenas quando recebe um convite."
   },
   {
-    "id": 1901,
+    "id": 2000119,
     "title": "Aprende a dizer não sem inventar desculpas",
     "theme": "Comunidade",
     "angle": "Limites e assertividade",
@@ -1666,7 +1666,7 @@
     "example": "Pedem-te para participar num projecto extra. Explicas que não tens disponibilidade sem inventar uma justificação elaborada."
   },
   {
-    "id": 1902,
+    "id": 2000120,
     "title": "Critica a ideia sem diminuir a pessoa",
     "theme": "Comunidade",
     "angle": "Conflito e respeito",
@@ -1680,7 +1680,7 @@
     "example": "Numa reunião, questionas a estimativa apresentada e mostras o pressuposto que te parece pouco sustentado, sem ridicularizar o colega."
   },
   {
-    "id": 1903,
+    "id": 2000121,
     "title": "Confirma se foste compreendido",
     "theme": "Comunidade",
     "angle": "Comunicação clara",
@@ -1694,7 +1694,7 @@
     "example": "Depois de distribuir tarefas, pedes a cada pessoa que resuma o próximo passo e o prazo."
   },
   {
-    "id": 1904,
+    "id": 2000122,
     "title": "Escuta também o que não está a ser dito",
     "theme": "Comunidade",
     "angle": "Empatia",
@@ -1708,7 +1708,7 @@
     "example": "Numa conversa de equipa, alguém fica calado após uma decisão. Perguntas em privado se tem alguma preocupação que ainda não partilhou."
   },
   {
-    "id": 1905,
+    "id": 2000123,
     "title": "Pede ajuda antes de chegares ao limite",
     "theme": "Comunidade",
     "angle": "Cooperação e confiança",
@@ -1722,7 +1722,7 @@
     "example": "Estás bloqueado num relatório e pedes a um colega que valide a estrutura antes de continuares a investir horas na direcção errada."
   },
   {
-    "id": 1906,
+    "id": 2000124,
     "title": "Dá feedback com um exemplo concreto",
     "theme": "Comunidade",
     "angle": "Comunicação e confiança",
@@ -1736,7 +1736,7 @@
     "example": "Em vez de dizeres «nunca comunicas», explicas que a alteração do horário não foi partilhada e dificultou a preparação da equipa."
   },
   {
-    "id": 1912,
+    "id": 2000125,
     "title": "Deixa as coisas um pouco melhores do que as encontraste",
     "theme": "Comunidade",
     "angle": "Responsabilidade quotidiana",
@@ -1750,7 +1750,7 @@
     "example": "Depois de uma reunião, organizas as notas e partilhas as decisões e tarefas para que a equipa não tenha de reconstruir o que ficou combinado."
   },
   {
-    "id": 1913,
+    "id": 2000126,
     "title": "Dá atenção inteira a uma pessoa por dia",
     "theme": "Comunidade",
     "angle": "Presença e relações",
@@ -1764,7 +1764,7 @@
     "example": "Durante o jantar, pousas o telefone e perguntas ao teu filho como correu realmente o dia."
   },
   {
-    "id": 1926,
+    "id": 2000127,
     "title": "Não uses a verdade como arma",
     "theme": "Comunidade",
     "angle": "Integridade",
@@ -1778,7 +1778,7 @@
     "example": "Apontas um erro numa tarefa em privado e explicas como pode ser corrigido, em vez de ridicularizares quem o cometeu."
   },
   {
-    "id": 1928,
+    "id": 2000128,
     "title": "Não prometas para agradar",
     "theme": "Comunidade",
     "angle": "Integridade",
@@ -1792,7 +1792,7 @@
     "example": "Em vez de dizeres que estarás presente, explicas que ainda não sabes se consegues e dás uma resposta numa data concreta."
   },
   {
-    "id": 1929,
+    "id": 2000129,
     "title": "Não confundas silêncio com concordância",
     "theme": "Comunidade",
     "angle": "Integridade",
@@ -1806,7 +1806,7 @@
     "example": "Numa reunião, perguntas quem será afectado por uma decisão antes de todos avançarem."
   },
   {
-    "id": 1934,
+    "id": 2000130,
     "title": "Dá crédito a quem te ajudou a crescer",
     "theme": "Comunidade",
     "angle": "Humildade e aprendizagem",
@@ -1820,7 +1820,7 @@
     "example": "Numa apresentação, mencionas a contribuição de um colega em vez de apresentares o trabalho como exclusivamente teu."
   },
   {
-    "id": 1936,
+    "id": 2000131,
     "title": "Não passes adiante aquilo que te fez mal",
     "theme": "Comunidade",
     "angle": "Coragem e responsabilidade",
@@ -1834,7 +1834,7 @@
     "example": "Depois de seres tratado com impaciência, tens o cuidado de não descarregar essa impaciência em alguém mais vulnerável."
   },
   {
-    "id": 1937,
+    "id": 2000132,
     "title": "Assume a tua influência",
     "theme": "Comunidade",
     "angle": "Coragem e responsabilidade",
@@ -1848,7 +1848,7 @@
     "example": "Se queres uma equipa pontual, deixas de chegar sistematicamente atrasado e passas a respeitar o tempo de todos."
   },
   {
-    "id": 1939,
+    "id": 2000133,
     "title": "Protege quem tem menos poder",
     "theme": "Comunidade",
     "angle": "Coragem e responsabilidade",
@@ -1862,7 +1862,7 @@
     "example": "Ao organizar uma actividade, perguntas às pessoas mais novas se se sentem seguras e incluídas."
   },
   {
-    "id": 1945,
+    "id": 2000134,
     "title": "Perdoar não é fingir que nada aconteceu",
     "theme": "Comunidade",
     "angle": "Perdão e reconstrução",
@@ -1876,7 +1876,7 @@
     "example": "Decides não procurar vingança, mas manténs distância enquanto a outra pessoa não demonstra uma mudança consistente."
   },
   {
-    "id": 1946,
+    "id": 2000135,
     "title": "Reparar vale mais do que pedir desculpa depressa",
     "theme": "Comunidade",
     "angle": "Perdão e reconstrução",
@@ -1890,7 +1890,7 @@
     "example": "Depois de falhares um compromisso, reorganizas o trabalho para não voltares a deixar a pessoa sem resposta."
   },
   {
-    "id": 1947,
+    "id": 2000136,
     "title": "Não confundas paz com evitar conversas difíceis",
     "theme": "Comunidade",
     "angle": "Perdão e reconstrução",
@@ -1904,7 +1904,7 @@
     "example": "Dizes a um familiar que uma decisão te afectou e procuras combinar uma forma de comunicarem melhor no futuro."
   },
   {
-    "id": 1948,
+    "id": 2000137,
     "title": "Reconstrói a confiança com consistência",
     "theme": "Comunidade",
     "angle": "Perdão e reconstrução",
@@ -1918,7 +1918,7 @@
     "example": "Depois de falhares vários prazos, passas a comunicar antecipadamente os atrasos e a cumprir as novas datas acordadas."
   },
   {
-    "id": 1949,
+    "id": 2000138,
     "title": "Aceita que algumas relações precisam de novos limites",
     "theme": "Comunidade",
     "angle": "Perdão e reconstrução",
@@ -1932,7 +1932,7 @@
     "example": "Continuas disponível para conversar com alguém, mas deixas de aceitar chamadas agressivas a qualquer hora."
   },
   {
-    "id": 1950,
+    "id": 2000139,
     "title": "Faz o bem sem precisares de reconhecimento",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",
@@ -1946,7 +1946,7 @@
     "example": "Arrumas o espaço comum depois de uma actividade, mesmo sabendo que ninguém vai reparar."
   },
   {
-    "id": 1951,
+    "id": 2000140,
     "title": "Descobre o que podes oferecer, não apenas o que podes obter",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",
@@ -1960,7 +1960,7 @@
     "example": "Usas a tua facilidade com tecnologia para ajudar alguém a aceder a um serviço de que precisa."
   },
   {
-    "id": 1952,
+    "id": 2000141,
     "title": "Não esperes pelo momento ideal para contribuir",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",
@@ -1974,7 +1974,7 @@
     "example": "Não consegues assumir a organização de uma iniciativa, mas disponibilizas uma hora para apoiar quem a está a preparar."
   },
   {
-    "id": 1953,
+    "id": 2000142,
     "title": "Faz do teu sucesso uma oportunidade para levantar outros",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",
@@ -1988,7 +1988,7 @@
     "example": "Depois de aprenderes uma competência no trabalho, ajudas um colega novo a ganhar autonomia."
   },
   {
-    "id": 1954,
+    "id": 2000143,
     "title": "Pergunta que diferença deixas no teu caminho",
     "theme": "Comunidade",
     "angle": "Propósito e serviço",

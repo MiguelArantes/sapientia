@@ -1,6 +1,6 @@
 [
   {
-    "id": 127,
+    "id": 3000001,
     "title": "Há sempre espaço para recomeçar",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -14,7 +14,7 @@
     "example": "Depois de uma quebra de confiança, pedir desculpa não obriga a outra pessoa a retomar a relação; cabe-te agir com coerência."
   },
   {
-    "id": 211,
+    "id": 3000002,
     "title": "A força de não desistir",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -28,7 +28,7 @@
     "example": "Continuar a reclamar de um serviço pelo mesmo canal pode não resolver; reunir provas e procurar a entidade adequada pode ser mais eficaz."
   },
   {
-    "id": 253,
+    "id": 3000003,
     "title": "O tempo também pede mudança",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -42,7 +42,7 @@
     "example": "Adiar uma conversa difícil pode parecer prudência, mas semanas de silêncio podem tornar o problema mais pesado."
   },
   {
-    "id": 351,
+    "id": 3000004,
     "title": "Não deixes tudo para depois",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -56,7 +56,7 @@
     "example": "Criar uma reserva financeira, fazer manutenção preventiva ou estudar com regularidade reduz a pressão das urgências."
   },
   {
-    "id": 365,
+    "id": 3000005,
     "title": "Não escondas aquilo que sabes fazer",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -70,7 +70,7 @@
     "example": "Aprender a falar em público implica aceitar apresentações imperfeitas antes de ganhar confiança e competência."
   },
   {
-    "id": 379,
+    "id": 3000006,
     "title": "O que fazes com as oportunidades",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -84,7 +84,7 @@
     "example": "Uma bolsa, uma função de liderança ou a confiança de um cliente exige comunicação, preparação e prestação de contas."
   },
   {
-    "id": 393,
+    "id": 3000007,
     "title": "Viver preparado para o que importa",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -98,7 +98,7 @@
     "example": "A qualidade de um relatório ou a honestidade de uma declaração não deveriam depender da probabilidade de alguém detectar falhas."
   },
   {
-    "id": 407,
+    "id": 3000008,
     "title": "Constrói sobre aquilo que resiste",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -112,7 +112,7 @@
     "example": "Uma rotina de estudo ou exercício mantém-se melhor quando está ligada a um compromisso claro e não apenas à motivação do dia."
   },
   {
-    "id": 477,
+    "id": 3000009,
     "title": "Não deixes que a raiva te defina",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -126,7 +126,7 @@
     "example": "Uma discussão sobre tarefas domésticas pode esconder uma sensação antiga de falta de reconhecimento ou desequilíbrio."
   },
   {
-    "id": 491,
+    "id": 3000010,
     "title": "Não vivas preso ao que ainda não aconteceu",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -140,7 +140,7 @@
     "example": "Preparar uma entrevista é útil; imaginar repetidamente todos os cenários de fracasso sem praticar não aumenta a preparação."
   },
   {
-    "id": 547,
+    "id": 3000011,
     "title": "Nem sempre o caminho fácil é o melhor",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -154,7 +154,7 @@
     "example": "Evitar falar sobre uma dívida pode adiar a vergonha, mas também reduzir as opções de negociação."
   },
   {
-    "id": 561,
+    "id": 3000012,
     "title": "Reconhecer que precisas de ajuda",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -168,7 +168,7 @@
     "example": "Apoiar um familiar desempregado pode passar por rever um currículo com ele, sem escolher por ele que emprego deve aceitar."
   },
   {
-    "id": 645,
+    "id": 3000013,
     "title": "O passado não tem de decidir o futuro",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -182,7 +182,7 @@
     "example": "Depois de falhares repetidamente prazos, uma promessa de melhoria vale menos do que entregas pequenas e consistentes."
   },
   {
-    "id": 673,
+    "id": 3000014,
     "title": "O que te impede de avançar?",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -196,7 +196,7 @@
     "example": "Permanecer num projecto apenas porque já investiste muito tempo pode impedir-te de reconhecer que a estratégia deixou de fazer sentido."
   },
   {
-    "id": 687,
+    "id": 3000015,
     "title": "Encontra calma no meio do caos",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -210,7 +210,7 @@
     "example": "Perante uma falha técnica durante um evento, distribuir tarefas e comunicar o essencial é mais útil do que procurar culpados no primeiro minuto."
   },
   {
-    "id": 785,
+    "id": 3000016,
     "title": "Errar não tem de ser o fim",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -224,7 +224,7 @@
     "example": "Reprovar num exame pode indicar que reler apontamentos não é suficiente e que precisas de praticar recuperação activa e exercícios."
   },
   {
-    "id": 799,
+    "id": 3000017,
     "title": "A coragem de pedir o que precisas",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -238,7 +238,7 @@
     "example": "Pedir ao supervisor prioridades claras pode evitar semanas de trabalho em tarefas incompatíveis."
   },
   {
-    "id": 813,
+    "id": 3000018,
     "title": "Não desistas de procurar ajuda",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -252,7 +252,7 @@
     "example": "Um colega que falha compromissos pode estar sobrecarregado ou a atravessar uma dificuldade que não conhece como partilhar."
   },
   {
-    "id": 1317,
+    "id": 3000019,
     "title": "Ninguém está condenado a ser sempre igual",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -266,7 +266,7 @@
     "example": "Reconstruir confiança depois de uma falha exige consistência ao longo do tempo, não apenas um pedido de desculpa convincente."
   },
   {
-    "id": 1331,
+    "id": 3000020,
     "title": "Encontrar esperança nos momentos difíceis",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -280,7 +280,7 @@
     "example": "Durante uma procura de emprego, a esperança pode significar manter uma rotina de candidaturas e aceitar feedback sem controlar as respostas."
   },
   {
-    "id": 1345,
+    "id": 3000021,
     "title": "Resiliência quando os planos falham",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -294,7 +294,7 @@
     "example": "Depois de um projecto falhar, uma revisão honesta pode revelar prazos irrealistas, falhas de comunicação ou dependência excessiva de uma pessoa."
   },
   {
-    "id": 1387,
+    "id": 3000022,
     "title": "Como resistir ao que te faz mal",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -308,7 +308,7 @@
     "example": "Se verificas o telemóvel sempre que sentes ansiedade, a necessidade de alívio imediato pode estar a reforçar o hábito."
   },
   {
-    "id": 1429,
+    "id": 3000023,
     "title": "Escolhe aquilo que alimenta a tua mente",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -322,7 +322,7 @@
     "example": "Durante um período de incerteza, manter honestidade, procurar ajuda e cumprir pequenas responsabilidades pode preservar estabilidade."
   },
   {
-    "id": 1443,
+    "id": 3000024,
     "title": "A compaixão exige mais do que intenção",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -336,7 +336,7 @@
     "example": "Perante alguém em dificuldade, perguntar de que precisa pode ser mais útil do que avançar com conselhos ou soluções que não pediu."
   },
   {
-    "id": 1471,
+    "id": 3000025,
     "title": "A força exige equilíbrio",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -350,7 +350,7 @@
     "example": "O trabalho invisível de quem organiza a casa, prepara uma reunião ou acompanha um familiar sustenta muitas coisas que parecem acontecer sozinhas."
   },
   {
-    "id": 1485,
+    "id": 3000026,
     "title": "Ouvir antes de responder",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -364,7 +364,7 @@
     "example": "Persistir num ritmo de trabalho insustentável pode comprometer a saúde e a qualidade das decisões."
   },
   {
-    "id": 1569,
+    "id": 3000027,
     "title": "O futuro não está fechado",
     "theme": "Resiliência",
     "angle": "Escolhas",
@@ -378,7 +378,7 @@
     "example": "Uma conversa honesta, uma candidatura ou o início de uma aprendizagem podem não resolver tudo, mas podem criar caminhos que hoje ainda não existem."
   },
   {
-    "id": 1577,
+    "id": 3000028,
     "title": "Não esconder aquilo que podes desenvolver",
     "theme": "Resiliência",
     "angle": "Potencial",
@@ -392,7 +392,7 @@
     "example": "Uma pessoa com uma ideia de negócio pode começar por testar o interesse de alguns clientes, em vez de a manter indefinidamente guardada por receio de críticas."
   },
   {
-    "id": 1588,
+    "id": 3000029,
     "title": "A persistência que não se confunde com pressão",
     "theme": "Resiliência",
     "angle": "Perseverança",
@@ -406,7 +406,7 @@
     "example": "Uma pessoa que denuncia uma falha de segurança pode ter de insistir por canais formais quando a primeira comunicação é ignorada."
   },
   {
-    "id": 1595,
+    "id": 3000030,
     "title": "Perceber a necessidade por detrás do pedido",
     "theme": "Resiliência",
     "angle": "Sentido",
@@ -420,7 +420,7 @@
     "example": "Um colega que pede ajuda para organizar o calendário pode estar, na verdade, sobrecarregado e sem saber como pedir apoio."
   },
   {
-    "id": 1604,
+    "id": 3000031,
     "title": "O fracasso não tem de ser a última palavra",
     "theme": "Resiliência",
     "angle": "Recomeço",
@@ -434,7 +434,7 @@
     "example": "Depois de falhar num projeto, alguém pode reconhecer o que correu mal e voltar a assumir uma tarefa, agora com mais preparação."
   },
   {
-    "id": 1605,
+    "id": 3000032,
     "title": "A força de reconhecer limites",
     "theme": "Resiliência",
     "angle": "Limites",
@@ -448,7 +448,7 @@
     "example": "Um responsável por uma equipa pode admitir que está sobrecarregado e renegociar prioridades antes de comprometer o trabalho de todos."
   },
   {
-    "id": 1614,
+    "id": 3000033,
     "title": "A coragem de mudar de direção",
     "theme": "Resiliência",
     "angle": "Conversão",
@@ -462,7 +462,7 @@
     "example": "Alguém que se arrepende de reagir agressivamente pode preparar uma pausa e uma conversa posterior em vez de repetir a mesma discussão."
   },
   {
-    "id": 1617,
+    "id": 3000034,
     "title": "A força que se manifesta na fragilidade",
     "theme": "Resiliência",
     "angle": "Vulnerabilidade",
@@ -476,7 +476,7 @@
     "example": "Uma pessoa com uma limitação física pode reorganizar a forma de trabalhar sem reduzir o seu valor àquilo que já não consegue fazer."
   },
   {
-    "id": 1620,
+    "id": 3000035,
     "title": "A esperança não é negar a realidade",
     "theme": "Resiliência",
     "angle": "Esperança",
@@ -490,7 +490,7 @@
     "example": "Uma reprovação num exame é um resultado real, mas não determina por si só todas as possibilidades académicas ou profissionais futuras."
   },
   {
-    "id": 1626,
+    "id": 3000036,
     "title": "A perseverança precisa de direção",
     "theme": "Resiliência",
     "angle": "Disciplina",
@@ -504,7 +504,7 @@
     "example": "Treinar muitas horas sem corrigir a técnica pode consolidar erros em vez de melhorar o desempenho."
   },
   {
-    "id": 1628,
+    "id": 3000037,
     "title": "A identidade não depende da comparação",
     "theme": "Resiliência",
     "angle": "Autoimagem",
@@ -518,7 +518,7 @@
     "example": "Um trabalhador que começou mais tarde numa área não deve avaliar todo o seu valor comparando-se com alguém que tem dez anos de experiência."
   },
   {
-    "id": 1629,
+    "id": 3000038,
     "title": "A esperança também se pratica na espera",
     "theme": "Resiliência",
     "angle": "Paciência",
@@ -532,7 +532,7 @@
     "example": "A recuperação de uma relação ou a aprendizagem de uma competência pode exigir meses de consistência, mesmo quando os progressos são pouco visíveis."
   },
   {
-    "id": 1633,
+    "id": 3000039,
     "title": "A esperança que não humilha quem sofre",
     "theme": "Resiliência",
     "angle": "Sofrimento",
@@ -546,7 +546,7 @@
     "example": "Dizer «vai correr tudo bem» a alguém em luto pode fechar a conversa; reconhecer a perda permite que a pessoa se sinta acompanhada."
   },
   {
-    "id": 1634,
+    "id": 3000040,
     "title": "O valor de fazer o bem sem desistir",
     "theme": "Resiliência",
     "angle": "Constância",
@@ -560,7 +560,7 @@
     "example": "Um trabalhador pode continuar a tratar clientes com respeito mesmo quando a organização não reconhece esse esforço individual."
   },
   {
-    "id": 1639,
+    "id": 3000041,
     "title": "A paciência de quem trabalha sem ver logo o fruto",
     "theme": "Resiliência",
     "angle": "Tempo",
@@ -574,7 +574,7 @@
     "example": "Aprender uma língua exige prática regular muito antes de a pessoa conseguir conversar com fluência."
   },
   {
-    "id": 1646,
+    "id": 3000042,
     "title": "A liberdade de não ser dominado",
     "theme": "Resiliência",
     "angle": "Autonomia",
@@ -588,7 +588,7 @@
     "example": "Consultar constantemente o telemóvel pode deixar de ser uma escolha pontual e passar a interromper todas as atividades."
   },
   {
-    "id": 1648,
+    "id": 3000043,
     "title": "A gratidão que muda a forma de olhar",
     "theme": "Resiliência",
     "angle": "Gratidão",
@@ -602,7 +602,7 @@
     "example": "Uma pessoa pode reconhecer o apoio diário de um familiar sem deixar de falar das dificuldades que existem na relação."
   },
   {
-    "id": 1650,
+    "id": 3000044,
     "title": "A esperança que se apoia em comunidade",
     "theme": "Resiliência",
     "angle": "Apoio",
@@ -616,7 +616,7 @@
     "example": "Duas pessoas que querem estudar regularmente podem combinar sessões curtas e acompanhar o progresso uma da outra."
   },
   {
-    "id": 1654,
+    "id": 3000045,
     "title": "A esperança que resiste ao medo",
     "theme": "Resiliência",
     "angle": "Coragem",
@@ -630,7 +630,7 @@
     "example": "Numa discussão pública, responder a uma crítica com razões e respeito pode ser mais convincente do que ridicularizar quem a fez."
   },
   {
-    "id": 1659,
+    "id": 3000046,
     "title": "A força de terminar o que começaste",
     "theme": "Resiliência",
     "angle": "Compromisso",
@@ -644,7 +644,7 @@
     "example": "Concluir a comunicação de que já não podes participar num projeto é mais responsável do que desaparecer e deixar os outros sem resposta."
   },
   {
-    "id": 1662,
+    "id": 3000047,
     "title": "A coragem de continuar a fazer o bem em silêncio",
     "theme": "Resiliência",
     "angle": "Constância",
@@ -658,7 +658,7 @@
     "example": "Um familiar que cuida diariamente de alguém pode não receber elogios, mas o seu trabalho continua a ter valor concreto."
   },
   {
-    "id": 1668,
+    "id": 3000048,
     "title": "A esperança que transforma a forma de tratar o passado",
     "theme": "Resiliência",
     "angle": "Recomeço",
@@ -672,7 +672,7 @@
     "example": "Depois de quebrar a confiança de uma equipa, alguém pode reconstruí-la cumprindo compromissos pequenos e consistentes ao longo do tempo."
   },
   {
-    "id": 1682,
+    "id": 3000049,
     "title": "A coragem de reconhecer o medo sem lhe obedecer",
     "theme": "Resiliência",
     "angle": "Coragem",
@@ -686,7 +686,7 @@
     "example": "Uma pessoa pode adiar indefinidamente uma candidatura por medo de ser rejeitada, sem considerar que o custo de tentar é limitado."
   },
   {
-    "id": 1683,
+    "id": 3000050,
     "title": "A força de continuar depois de uma perda",
     "theme": "Resiliência",
     "angle": "Luto",
@@ -700,7 +700,7 @@
     "example": "Acompanhar alguém numa consulta ou simplesmente estar presente num dia difícil pode ser uma ajuda real."
   },
   {
-    "id": 1684,
+    "id": 3000051,
     "title": "A coragem de pedir ajuda",
     "theme": "Resiliência",
     "angle": "Vulnerabilidade",
@@ -714,7 +714,7 @@
     "example": "Um estudante pode dizer ao professor que estudou, mas continua sem compreender um passo concreto do exercício."
   },
   {
-    "id": 1685,
+    "id": 3000052,
     "title": "A esperança que não depende de controlar tudo",
     "theme": "Resiliência",
     "angle": "Confiança",
@@ -728,7 +728,7 @@
     "example": "Um professor pode preparar boas aulas e acompanhar os alunos, mas não consegue determinar exatamente quando cada um vai compreender."
   },
   {
-    "id": 1687,
+    "id": 3000053,
     "title": "A humildade de aceitar que precisas de mudar",
     "theme": "Resiliência",
     "angle": "Mudança",
@@ -742,7 +742,7 @@
     "example": "Alguém que quer deixar de interromper os outros pode precisar de rever a crença de que só será ouvido se falar mais alto."
   },
   {
-    "id": 1691,
+    "id": 3000054,
     "title": "A importância de agir enquanto há oportunidade",
     "theme": "Resiliência",
     "angle": "Ação",
@@ -756,7 +756,7 @@
     "example": "Um voluntário pode aceitar ajudar numa atividade e nunca aparecer; outro pode hesitar, mas depois cumprir a tarefa assumida."
   },
   {
-    "id": 1695,
+    "id": 3000055,
     "title": "A perseverança de quem não é visto",
     "theme": "Resiliência",
     "angle": "Fidelidade",
@@ -770,7 +770,7 @@
     "example": "Um aluno que melhora ligeiramente apesar de grandes dificuldades pode ter feito um esforço maior do que outro que alcança uma nota elevada com facilidade."
   },
   {
-    "id": 1696,
+    "id": 3000056,
     "title": "O valor de ser reconhecido como pessoa",
     "theme": "Resiliência",
     "angle": "Identidade",
@@ -784,7 +784,7 @@
     "example": "Um trabalhador que é tratado apenas como número pode sentir diferença quando alguém reconhece o seu nome e o contributo específico que oferece."
   },
   {
-    "id": 1700,
+    "id": 3000057,
     "title": "A coragem de continuar quando não tens todas as respostas",
     "theme": "Resiliência",
     "angle": "Incerteza",
@@ -798,7 +798,7 @@
     "example": "Uma pessoa pode escolher um curso depois de investigar opções e falar com profissionais, mesmo sabendo que não consegue prever toda a carreira."
   },
   {
-    "id": 1704,
+    "id": 3000058,
     "title": "A experiência difícil pode tornar-nos apoio para alguém",
     "theme": "Resiliência",
     "angle": "Experiência e empatia",
@@ -812,7 +812,7 @@
     "example": "Quem já atravessou um período de desemprego pode ajudar outra pessoa a preparar uma candidatura, escutando primeiro o que ela realmente precisa."
   },
   {
-    "id": 1705,
+    "id": 3000059,
     "title": "O equilíbrio não depende de ter sempre mais",
     "theme": "Resiliência",
     "angle": "Contentamento e estabilidade",
@@ -826,7 +826,7 @@
     "example": "Uma pessoa pode atravessar uma fase de menor rendimento sem desistir dos seus objetivos, preservar relações importantes e ajustar o estilo de vida sem medir o próprio valor pelo dinheiro."
   },
   {
-    "id": 1713,
+    "id": 3000060,
     "title": "Considerar os outros antes de decidir",
     "theme": "Resiliência",
     "angle": "Responsabilidade coletiva",
@@ -840,7 +840,7 @@
     "example": "Ao alterar um horário de trabalho, uma equipa de gestão deve ouvir quem depende de transportes públicos ou tem responsabilidades de cuidado, em vez de avaliar apenas a conveniência operacional."
   },
   {
-    "id": 1888,
+    "id": 3000061,
     "title": "Aprende a receber feedback sem te defenderes imediatamente",
     "theme": "Resiliência",
     "angle": "Hábitos e desenvolvimento",
@@ -854,7 +854,7 @@
     "takeaway": "Uma crítica pode conter informação útil mesmo quando a forma como foi apresentada não foi a melhor."
   },
   {
-    "id": 1889,
+    "id": 3000062,
     "title": "Faz uma pausa antes de responder quando estás irritado",
     "theme": "Resiliência",
     "angle": "Hábitos e desenvolvimento",
@@ -868,7 +868,7 @@
     "takeaway": "A pausa não elimina a emoção; impede que ela seja a única a escolher a resposta."
   },
   {
-    "id": 1893,
+    "id": 3000063,
     "title": "Termina o dia com uma revisão de dois minutos",
     "theme": "Resiliência",
     "angle": "Hábitos e desenvolvimento",
@@ -882,7 +882,7 @@
     "takeaway": "Rever o dia com curiosidade permite aprender sem transformar a reflexão num julgamento sobre o próprio valor."
   },
   {
-    "id": 1895,
+    "id": 3000064,
     "title": "Conhece os teus sinais de alerta",
     "theme": "Resiliência",
     "angle": "Autoconhecimento",
@@ -896,7 +896,7 @@
     "example": "Antes de uma reunião difícil, notas que começas a falar mais depressa. Abranda e organiza os dois pontos que queres transmitir."
   },
   {
-    "id": 1896,
+    "id": 3000065,
     "title": "Dá um nome ao que estás a sentir",
     "theme": "Resiliência",
     "angle": "Inteligência emocional",
@@ -910,7 +910,7 @@
     "example": "Depois de uma crítica, percebes que não estás zangado: estás desapontado porque esperavas outro reconhecimento."
   },
   {
-    "id": 1898,
+    "id": 3000066,
     "title": "Faz uma coisa de cada vez",
     "theme": "Resiliência",
     "angle": "Atenção e presença",
@@ -924,7 +924,7 @@
     "example": "Enquanto preparas uma aula, fechas as mensagens e terminas primeiro o plano dos próximos vinte minutos."
   },
   {
-    "id": 1899,
+    "id": 3000067,
     "title": "Transforma intenções em próximos passos",
     "theme": "Resiliência",
     "angle": "Disciplina e hábitos",
@@ -938,7 +938,7 @@
     "example": "Em vez de «tratar da papelada», decides abrir o documento e preencher apenas os primeiros campos às 18h."
   },
   {
-    "id": 1900,
+    "id": 3000068,
     "title": "Prepara o ambiente para o comportamento que queres",
     "theme": "Resiliência",
     "angle": "Organização pessoal",
@@ -952,7 +952,7 @@
     "example": "Se queres ler antes de dormir, deixas o livro na mesa de cabeceira e o telemóvel a carregar noutra divisão."
   },
   {
-    "id": 1908,
+    "id": 3000069,
     "title": "Reserva espaço para não fazer nada",
     "theme": "Resiliência",
     "angle": "Presença e equilíbrio",
@@ -966,7 +966,7 @@
     "example": "Enquanto esperas por alguém, guardas o telemóvel e observas o movimento à tua volta em vez de abrir outra aplicação."
   },
   {
-    "id": 1909,
+    "id": 3000070,
     "title": "Faz uma revisão semanal sem te julgares",
     "theme": "Resiliência",
     "angle": "Aprendizagem contínua",
@@ -980,7 +980,7 @@
     "example": "Percebes que marcaste demasiadas tarefas para sexta-feira e distribuis melhor o trabalho na semana seguinte."
   },
   {
-    "id": 1910,
+    "id": 3000071,
     "title": "Distingue o que controlas do que não controlas",
     "theme": "Resiliência",
     "angle": "Resiliência",
@@ -994,7 +994,7 @@
     "example": "Não podes decidir se alguém aceita a tua proposta, mas podes preparar os argumentos e apresentá-la com clareza."
   },
   {
-    "id": 1914,
+    "id": 3000072,
     "title": "Celebra o progresso que ainda não é perfeito",
     "theme": "Resiliência",
     "angle": "Consistência",
@@ -1008,7 +1008,7 @@
     "example": "Ainda não conseguiste manter uma rotina todos os dias, mas já a retomaste mais depressa depois de uma interrupção."
   },
   {
-    "id": 1915,
+    "id": 3000073,
     "title": "Conhece o que te move",
     "theme": "Resiliência",
     "angle": "Autoconhecimento",
@@ -1022,7 +1022,7 @@
     "example": "Aceitas um convite porque te interessa ou apenas porque receias desiludir quem te convidou?"
   },
   {
-    "id": 1916,
+    "id": 3000074,
     "title": "Não és tudo aquilo que sentes",
     "theme": "Resiliência",
     "angle": "Autoconhecimento",
@@ -1036,7 +1036,7 @@
     "example": "Sentes irritação com um colega, mas esperas até conseguires falar do problema sem o atacar."
   },
   {
-    "id": 1918,
+    "id": 3000075,
     "title": "Não confundas valor com desempenho",
     "theme": "Resiliência",
     "angle": "Identidade",
@@ -1050,7 +1050,7 @@
     "example": "Depois de uma entrevista sem sucesso, revês a preparação e continuas a reconhecer as tuas competências."
   },
   {
-    "id": 1920,
+    "id": 3000076,
     "title": "A raiva pede atenção, não o volante",
     "theme": "Resiliência",
     "angle": "Maturidade emocional",
@@ -1064,7 +1064,7 @@
     "example": "Numa discussão, percebes que estás exausto e adias a conversa para explicares melhor o que te incomodou."
   },
   {
-    "id": 1921,
+    "id": 3000077,
     "title": "Não transformes a frustração em dureza",
     "theme": "Resiliência",
     "angle": "Maturidade emocional",
@@ -1078,7 +1078,7 @@
     "example": "Um atraso deixa-te irritado, mas não falas agressivamente com quem está a tentar resolver o problema."
   },
   {
-    "id": 1922,
+    "id": 3000078,
     "title": "Aprende a ficar com o desconforto",
     "theme": "Resiliência",
     "angle": "Maturidade emocional",
@@ -1092,7 +1092,7 @@
     "example": "Marcas uma conversa necessária mesmo sabendo que poderás ficar nervoso."
   },
   {
-    "id": 1923,
+    "id": 3000079,
     "title": "Não alimentes a comparação",
     "theme": "Resiliência",
     "angle": "Maturidade emocional",
@@ -1106,7 +1106,7 @@
     "example": "Ao veres uma conquista nas redes sociais, inspiras-te nela sem concluir que estás atrasado."
   },
   {
-    "id": 1924,
+    "id": 3000080,
     "title": "Dá espaço à tristeza sem lhe entregares tudo",
     "theme": "Resiliência",
     "angle": "Maturidade emocional",
@@ -1120,7 +1120,7 @@
     "example": "Depois de uma desilusão, falas sobre o que sentes e dás-te tempo antes de decidir o próximo passo."
   },
   {
-    "id": 1938,
+    "id": 3000081,
     "title": "Não confundas coragem com impulsividade",
     "theme": "Resiliência",
     "angle": "Coragem e responsabilidade",
@@ -1134,7 +1134,7 @@
     "example": "Antes de confrontares alguém publicamente, procuras perceber os factos e escolhes uma forma proporcional de abordar o problema."
   },
   {
-    "id": 1940,
+    "id": 3000082,
     "title": "Cria uma pausa entre o impulso e a escolha",
     "theme": "Resiliência",
     "angle": "Autocontrolo e escolhas",
@@ -1148,7 +1148,7 @@
     "example": "Antes de responderes a uma mensagem irritante, pousas o telefone e voltas a lê-la mais tarde."
   },
   {
-    "id": 1941,
+    "id": 3000083,
     "title": "Não alimentes aquilo que queres deixar para trás",
     "theme": "Resiliência",
     "angle": "Autocontrolo e escolhas",
@@ -1162,7 +1162,7 @@
     "example": "Queres reduzir o tempo nas redes sociais e deixas o telemóvel fora do quarto durante a noite."
   },
   {
-    "id": 1942,
+    "id": 3000084,
     "title": "Aprende a dizer não ao que te afasta do essencial",
     "theme": "Resiliência",
     "angle": "Autocontrolo e escolhas",
@@ -1176,7 +1176,7 @@
     "example": "Não aceitas mais uma tarefa esta semana porque precisas de cumprir com qualidade as responsabilidades que já assumiste."
   },
   {
-    "id": 1943,
+    "id": 3000085,
     "title": "Não deixes que o conforto escolha sempre por ti",
     "theme": "Resiliência",
     "angle": "Autocontrolo e escolhas",
@@ -1190,7 +1190,7 @@
     "example": "Começas por abrir os documentos e organizar a informação para enfrentar um trabalho que tens vindo a adiar."
   },
   {
-    "id": 1944,
+    "id": 3000086,
     "title": "Escolhe com antecedência quem queres ser sob pressão",
     "theme": "Resiliência",
     "angle": "Autocontrolo e escolhas",
@@ -1204,7 +1204,7 @@
     "example": "Se sabes que uma discussão te leva a levantar a voz, decides antecipadamente fazer uma pausa antes de continuar."
   },
   {
-    "id": 1995,
+    "id": 3000087,
     "title": "Recuperar também faz parte do progresso",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1218,7 +1218,7 @@
     "example": "Depois de vários dias intensos, reorganizas a agenda e reservas uma noite sem compromissos para dormir e recuperar."
   },
   {
-    "id": 1996,
+    "id": 3000088,
     "title": "Não exijas de ti uma resposta imediata",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1232,7 +1232,7 @@
     "example": "Perante uma mudança inesperada, decides primeiro reunir informação e só depois escolher o rumo a seguir."
   },
   {
-    "id": 1997,
+    "id": 3000089,
     "title": "Aprende a reconhecer quando estás a chegar ao limite",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1246,7 +1246,7 @@
     "example": "Quando notas que estás a responder com irritação a pequenas solicitações, interrompes o trabalho e revês a carga de tarefas."
   },
   {
-    "id": 1998,
+    "id": 3000090,
     "title": "Não transformes um dia difícil numa identidade",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1260,7 +1260,7 @@
     "example": "Depois de perderes a paciência, reconheces o impacto, pedes desculpa e trabalhas para responder de outra forma."
   },
   {
-    "id": 1999,
+    "id": 3000091,
     "title": "Divide uma dificuldade até encontrares um começo",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1274,7 +1274,7 @@
     "example": "Uma tarefa acumulada deixa de parecer interminável quando identificas o primeiro documento, a primeira chamada e o primeiro prazo."
   },
   {
-    "id": 2000,
+    "id": 3000092,
     "title": "Aceita que a energia não é igual todos os dias",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1288,7 +1288,7 @@
     "example": "Num dia cansativo, em vez de desistires completamente do estudo, revês apenas os pontos essenciais durante quinze minutos."
   },
   {
-    "id": 2001,
+    "id": 3000093,
     "title": "Não confundas adaptação com desistência",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1302,7 +1302,7 @@
     "example": "Percebes que o horário de treino já não é compatível com a tua rotina e mudas a hora em vez de abandonares o hábito."
   },
   {
-    "id": 2002,
+    "id": 3000094,
     "title": "Prepara uma resposta para os teus momentos mais difíceis",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1316,7 +1316,7 @@
     "example": "Sabes que as críticas inesperadas te deixam defensivo. Preparas a resposta: vou ouvir primeiro e pensar antes de responder."
   },
   {
-    "id": 2003,
+    "id": 3000095,
     "title": "Pede apoio antes de ficares sem alternativas",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1330,7 +1330,7 @@
     "example": "Antes de um prazo se tornar impossível, explicas a dificuldade a um colega e combinam como dividir o trabalho."
   },
   {
-    "id": 2004,
+    "id": 3000096,
     "title": "Não precisas de resolver a emoção para a escutar",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1344,7 +1344,7 @@
     "example": "Sentes ansiedade antes de uma conversa e, em vez de cancelares tudo, procuras perceber o que te preocupa e preparas-te."
   },
   {
-    "id": 2005,
+    "id": 3000097,
     "title": "Distingue responsabilidade de culpa excessiva",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1358,7 +1358,7 @@
     "example": "Num projecto que falhou, reconheces a tua decisão menos acertada sem assumires também as falhas de comunicação de toda a equipa."
   },
   {
-    "id": 2006,
+    "id": 3000098,
     "title": "Faz uma coisa pequena que devolva ordem ao dia",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1372,7 +1372,7 @@
     "example": "Arrumas a secretária e preparas o material necessário para a primeira tarefa de amanhã."
   },
   {
-    "id": 2007,
+    "id": 3000099,
     "title": "Não alimentes a previsão mais catastrófica",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1386,7 +1386,7 @@
     "example": "Antes de uma avaliação, reconheces que podes não ter o resultado desejado, mas também consideras o cenário mais provável e preparas os próximos passos."
   },
   {
-    "id": 2008,
+    "id": 3000100,
     "title": "Aprende a terminar o dia sem resolver tudo",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1400,7 +1400,7 @@
     "example": "Antes de desligar o computador, registas o que falta e marcas quando retomarás o trabalho."
   },
   {
-    "id": 2009,
+    "id": 3000101,
     "title": "Reconhece o progresso invisível",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1414,7 +1414,7 @@
     "example": "Depois de uma crítica, consegues ouvir, fazer perguntas e só mais tarde formular a tua resposta."
   },
   {
-    "id": 2010,
+    "id": 3000102,
     "title": "Não compares o teu processo com o momento dos outros",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1428,7 +1428,7 @@
     "example": "Em vez de comparares o teu ritmo com o de um colega, avalias se estás a cumprir melhor os teus próprios objectivos."
   },
   {
-    "id": 2011,
+    "id": 3000103,
     "title": "Aceita que algumas respostas levam tempo",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1442,7 +1442,7 @@
     "example": "Depois de uma conversa importante, esperas por alguma distância emocional antes de decidir como queres avançar."
   },
   {
-    "id": 2012,
+    "id": 3000104,
     "title": "Protege a tua recuperação de novas exigências",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1456,7 +1456,7 @@
     "example": "Depois de uma semana intensa, recusas um compromisso não essencial para teres tempo de recuperar."
   },
   {
-    "id": 2013,
+    "id": 3000105,
     "title": "Não transformes a disciplina em castigo",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1470,7 +1470,7 @@
     "example": "Depois de falhares um treino, regressas ao plano seguinte sem duplicar o esforço como forma de compensação."
   },
   {
-    "id": 2014,
+    "id": 3000106,
     "title": "Aprende a recuperar depois de uma conversa difícil",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1484,7 +1484,7 @@
     "example": "Depois de uma discussão, fazes uma pausa, identificas o ponto por esclarecer e decides quando voltar a falar."
   },
   {
-    "id": 2015,
+    "id": 3000107,
     "title": "Não confundas controlo com segurança",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1498,7 +1498,7 @@
     "example": "Preparas uma reunião com cuidado, mas aceitas que as perguntas e reacções dos outros não podem ser totalmente previstas."
   },
   {
-    "id": 2016,
+    "id": 3000108,
     "title": "Dá-te permissão para começar abaixo do ideal",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1512,7 +1512,7 @@
     "example": "Queres retomar a leitura, mas tens pouco tempo. Começas por cinco páginas em vez de esperares por uma hora livre."
   },
   {
-    "id": 2017,
+    "id": 3000109,
     "title": "Reconhece quando precisas de mudar de ritmo",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1526,7 +1526,7 @@
     "example": "Reduzes a duração de uma sessão de estudo durante uma semana exigente, mas manténs o hábito de estudar."
   },
   {
-    "id": 2018,
+    "id": 3000110,
     "title": "Não deixes que um contratempo apague o que já construíste",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1540,7 +1540,7 @@
     "example": "Depois de semanas sem praticar uma competência, regressas com exercícios mais simples e recuperas gradualmente a confiança."
   },
   {
-    "id": 2019,
+    "id": 3000111,
     "title": "Escolhe uma referência estável para os dias incertos",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1554,7 +1554,7 @@
     "example": "Durante uma semana de trabalho irregular, manténs uma caminhada curta depois do almoço para criar um ponto estável no dia."
   },
   {
-    "id": 2020,
+    "id": 3000112,
     "title": "Aprende a dizer o que precisas sem te desculpares por existir",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1568,7 +1568,7 @@
     "example": "Dizes que precisas de algum tempo para concluir uma tarefa e combinas uma nova hora para responder."
   },
   {
-    "id": 2021,
+    "id": 3000113,
     "title": "Não precisas de transformar cada dificuldade numa lição imediata",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1582,7 +1582,7 @@
     "example": "Depois de uma desilusão, não te forças a encontrar vantagens. Dás espaço ao que sentes e procuras alguém com quem conversar."
   },
   {
-    "id": 2022,
+    "id": 3000114,
     "title": "Recomeça pelo próximo passo, não pela culpa",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1596,7 +1596,7 @@
     "example": "Depois de vários dias sem estudar, abres os apontamentos e resolves um exercício simples em vez de esperares pela motivação perfeita."
   },
   {
-    "id": 2023,
+    "id": 3000115,
     "title": "Aceita apoio sem sentires que perdes autonomia",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",
@@ -1610,7 +1610,7 @@
     "example": "Aceitas que alguém te acompanhe na preparação de uma tarefa difícil, mantendo contigo as decisões principais."
   },
   {
-    "id": 2024,
+    "id": 3000116,
     "title": "Constrói confiança através de pequenas promessas cumpridas",
     "theme": "Resiliência",
     "angle": "Autoconhecimento e recuperação",

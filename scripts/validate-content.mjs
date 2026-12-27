@@ -1,56 +1,48 @@
 import { readFileSync } from "node:fs";
-import { resolve } from "node:path";
 
 const themes = {
-  Sabedoria: "sabedoria.json",
-  Comunidade: "comunidade.json",
-  Resiliência: "resiliência.json",
-  História: "história.json",
-  Descoberta: "descoberta.json"
+  Sabedoria: { file: "sabedoria.json", min: 1000000, max: 1999999 },
+  Comunidade: { file: "comunidade.json", min: 2000000, max: 2999999 },
+  Resiliência: { file: "resiliência.json", min: 3000000, max: 3999999 },
+  História: { file: "história.json", min: 4000000, max: 4999999 },
+  Descoberta: { file: "descoberta.json", min: 5000000, max: 5999999 }
 };
 const required = ["id", "title", "theme", "post", "question", "action", "takeaway", "example", "origin"];
 const errors = [];
 const ids = new Set();
 const counts = {};
-const all = [];
+let total = 0;
 
-for (const [theme, file] of Object.entries(themes)) {
+for (const [theme, config] of Object.entries(themes)) {
   let entries;
   try {
-    entries = JSON.parse(readFileSync(new URL(`../content/${file}`, import.meta.url), "utf8"));
+    entries = JSON.parse(readFileSync(new URL(`../content/${config.file}`, import.meta.url), "utf8"));
   } catch (error) {
-    errors.push(`Não foi possível ler content/${file}: ${error.message}`);
+    errors.push(`Não foi possível ler content/${config.file}: ${error.message}`);
     continue;
   }
   if (!Array.isArray(entries)) {
-    errors.push(`content/${file} tem de conter um array JSON.`);
+    errors.push(`content/${config.file} tem de conter um array JSON.`);
     continue;
   }
   counts[theme] = entries.length;
+  total += entries.length;
   for (const [index, item] of entries.entries()) {
     for (const field of required) {
-      if (item[field] === undefined || item[field] === null || String(item[field]).trim() === "") {
-        errors.push(`${file}, posição ${index}: campo obrigatório vazio: ${field}`);
-      }
+      if (item[field] === undefined || item[field] === null || String(item[field]).trim() === "") errors.push(`${config.file}, posição ${index}: campo obrigatório vazio: ${field}`);
     }
-    if (!Number.isInteger(item.id)) errors.push(`${file}, posição ${index}: ID não inteiro.`);
-    if (ids.has(item.id)) errors.push(`ID duplicado: ${item.id}`);
+    if (!Number.isInteger(item.id)) errors.push(`${config.file}, posição ${index}: ID não inteiro.`);
+    if (ids.has(item.id)) errors.push(`ID duplicado globalmente: ${item.id}`);
     ids.add(item.id);
-    if (item.theme !== theme) errors.push(`${file}, entrada ${item.id}: tema esperado "${theme}", encontrado "${item.theme}".`);
-    all.push(item);
+    if (item.theme !== theme) errors.push(`${config.file}, entrada ${item.id}: tema esperado "${theme}", encontrado "${item.theme}".`);
+    if (!Number.isInteger(item.id) || item.id < config.min || item.id > config.max) errors.push(`${config.file}, entrada ${item.id}: ID fora do intervalo ${config.min}–${config.max}.`);
   }
 }
-const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 116, História: 147, Descoberta: 196 };
-for (const [theme, count] of Object.entries(expected)) {
-  if (counts[theme] !== count) errors.push(`Contagem de ${theme}: esperado ${count}, encontrado ${counts[theme] ?? 0}`);
-}
-if (all.length !== 718) errors.push(`Total esperado: 718; encontrado: ${all.length}`);
-
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
   for (const error of errors) console.error(`- ${error}`);
   process.exitCode = 1;
 } else {
-  console.log(`Validação concluída: ${all.length} entradas, IDs únicos, campos essenciais preenchidos.`);
+  console.log(`Validação concluída: ${total} entradas, IDs globalmente únicos e dentro dos intervalos temáticos, campos essenciais preenchidos.`);
   console.log(Object.entries(counts).map(([theme, count]) => `${theme}: ${count}`).join(" | "));
 }

@@ -1,6 +1,6 @@
 [
   {
-    "id": 1722,
+    "id": 5000001,
     "title": "Os polvos têm três corações",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -14,7 +14,7 @@
     "takeaway": "A evolução não procura uma única solução: experimenta caminhos moldados pelas condições de cada espécie."
   },
   {
-    "id": 1723,
+    "id": 5000002,
     "title": "O som não se propaga no vazio",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -28,7 +28,7 @@
     "takeaway": "Até o silêncio do espaço revela que fenómenos diferentes obedecem a regras diferentes."
   },
   {
-    "id": 1724,
+    "id": 5000003,
     "title": "A luz do Sol demora a chegar à Terra",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -42,7 +42,7 @@
     "takeaway": "Olhar para longe é também olhar para trás: a observação tem uma dimensão temporal."
   },
   {
-    "id": 1725,
+    "id": 5000004,
     "title": "O gelo flutua porque é menos denso",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -56,7 +56,7 @@
     "takeaway": "Uma propriedade física pode ter consequências muito maiores do que a sua descrição parece sugerir."
   },
   {
-    "id": 1726,
+    "id": 5000005,
     "title": "A Antártida é um deserto polar",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -70,7 +70,7 @@
     "takeaway": "As categorias que usamos para compreender o mundo dependem dos critérios que escolhemos, não apenas da aparência."
   },
   {
-    "id": 1727,
+    "id": 5000006,
     "title": "A Lua afasta-se lentamente da Terra",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -84,7 +84,7 @@
     "takeaway": "Medir com precisão permite tornar visíveis transformações que os sentidos nunca conseguiriam detectar."
   },
   {
-    "id": 1728,
+    "id": 5000007,
     "title": "Os fungos são mais próximos dos animais",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -98,7 +98,7 @@
     "takeaway": "A história evolutiva pode aproximar organismos que, à primeira vista, parecem pertencer a mundos diferentes."
   },
   {
-    "id": 1729,
+    "id": 5000008,
     "title": "O número zero mudou a matemática",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -112,7 +112,7 @@
     "takeaway": "Algumas das maiores transformações começam com uma ideia tão simples que, depois de conhecida, parece inevitável."
   },
   {
-    "id": 1742,
+    "id": 5000009,
     "title": "O cérebro continua activo durante o sono",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -126,7 +126,7 @@
     "takeaway": "Nem toda a actividade importante é visível; por vezes, o trabalho essencial acontece quando parece que nada acontece."
   },
   {
-    "id": 1743,
+    "id": 5000010,
     "title": "A memória não funciona como uma gravação",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -140,7 +140,7 @@
     "takeaway": "A confiança com que recordamos algo não é, por si só, uma garantia de exactidão."
   },
   {
-    "id": 1744,
+    "id": 5000011,
     "title": "As abelhas comunicam a localização de alimento",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -154,7 +154,7 @@
     "takeaway": "A comunicação não precisa de palavras para transportar informação complexa."
   },
   {
-    "id": 1745,
+    "id": 5000012,
     "title": "Os morcegos usam ecolocalização",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -168,7 +168,7 @@
     "takeaway": "Os nossos sentidos não são a medida de tudo o que pode ser percebido."
   },
   {
-    "id": 1746,
+    "id": 5000013,
     "title": "As girafas têm sete vértebras cervicais",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -182,7 +182,7 @@
     "takeaway": "A evolução transforma estruturas herdadas de formas surpreendentes, sem ter de reinventar tudo."
   },
   {
-    "id": 1747,
+    "id": 5000014,
     "title": "O axolote consegue regenerar membros",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -196,7 +196,7 @@
     "takeaway": "Descobrir como a natureza funciona é diferente de conseguir reproduzir os seus mecanismos."
   },
   {
-    "id": 1748,
+    "id": 5000015,
     "title": "O picante não é um sabor básico",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -210,7 +210,7 @@
     "takeaway": "Aquilo que sentimos como uma experiência única pode resultar da combinação de sistemas sensoriais diferentes."
   },
   {
-    "id": 1749,
+    "id": 5000016,
     "title": "O ouvido interno ajuda a manter o equilíbrio",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -224,7 +224,7 @@
     "takeaway": "Uma experiência aparentemente simples pode depender da cooperação silenciosa de vários sistemas."
   },
   {
-    "id": 1750,
+    "id": 5000017,
     "title": "O arco-íris é parte de um círculo",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -238,7 +238,7 @@
     "takeaway": "O limite da nossa perspectiva não é necessariamente o limite do fenómeno observado."
   },
   {
-    "id": 1751,
+    "id": 5000018,
     "title": "A Estação Espacial está em queda livre",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -252,7 +252,7 @@
     "takeaway": "Uma experiência pode ser real mesmo quando a explicação intuitiva que lhe damos está errada."
   },
   {
-    "id": 1752,
+    "id": 5000019,
     "title": "A gravidade na Lua é cerca de um sexto da terrestre",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -266,7 +266,7 @@
     "takeaway": "Uma propriedade que julgamos pertencer ao objecto pode depender do ambiente onde o medimos."
   },
   {
-    "id": 1753,
+    "id": 5000020,
     "title": "Os oceanos absorvem grande parte do excesso de calor",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -280,7 +280,7 @@
     "takeaway": "Os sistemas naturais podem amortecer um impacto sem o eliminar; por vezes, apenas redistribuem os seus efeitos."
   },
   {
-    "id": 1774,
+    "id": 5000021,
     "title": "Os tardígrados sobrevivem a condições extremas",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -294,7 +294,7 @@
     "takeaway": "A resistência extraordinária depende de condições concretas; não significa que os limites tenham desaparecido."
   },
   {
-    "id": 1775,
+    "id": 5000022,
     "title": "Um dia em Vénus é mais longo do que um ano venusiano",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -308,7 +308,7 @@
     "takeaway": "O que chamamos dia e ano depende de movimentos diferentes e do referencial usado para os medir."
   },
   {
-    "id": 1776,
+    "id": 5000023,
     "title": "As árvores transportam água até às folhas através do xilema",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -322,7 +322,7 @@
     "takeaway": "A natureza pode resolver problemas de transporte através de propriedades físicas e estruturas distribuídas."
   },
   {
-    "id": 1777,
+    "id": 5000024,
     "title": "O ADN usa quatro bases para codificar informação genética",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -336,7 +336,7 @@
     "takeaway": "A complexidade nem sempre exige muitas peças: pode nascer das combinações e da organização de poucas unidades."
   },
   {
-    "id": 1778,
+    "id": 5000025,
     "title": "As placas tectónicas continuam a mover-se",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -350,7 +350,7 @@
     "takeaway": "A escala temporal muda aquilo que consideramos imóvel: o que parece permanente pode estar em transformação contínua."
   },
   {
-    "id": 1779,
+    "id": 5000026,
     "title": "O ponto mais profundo conhecido dos oceanos fica na Fossa das Marianas",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -364,7 +364,7 @@
     "takeaway": "Conhecer o mundo também significa reconhecer onde os nossos instrumentos ainda não chegam."
   },
   {
-    "id": 1780,
+    "id": 5000027,
     "title": "Os beija-flores conseguem pairar no ar",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -378,7 +378,7 @@
     "takeaway": "A especialização pode abrir possibilidades que parecem contrariar os limites habituais do movimento."
   },
   {
-    "id": 1781,
+    "id": 5000028,
     "title": "As impressões digitais dos coalas são muito semelhantes às humanas",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -392,7 +392,7 @@
     "takeaway": "A semelhança pode surgir por caminhos evolutivos independentes; parecer igual não prova ter a mesma origem."
   },
   {
-    "id": 1782,
+    "id": 5000029,
     "title": "A baleia-azul é o maior animal conhecido",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -406,7 +406,7 @@
     "takeaway": "A escala de um ser vivo não determina, por si só, o tamanho daquilo de que se alimenta."
   },
   {
-    "id": 1783,
+    "id": 5000030,
     "title": "Um relâmpago pode aquecer o ar mais do que a superfície do Sol",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -420,7 +420,7 @@
     "takeaway": "Os sentidos recebem aspectos diferentes de um mesmo fenómeno a velocidades muito diferentes."
   },
   {
-    "id": 1784,
+    "id": 5000031,
     "title": "As plantas respondem à luz com mecanismos de crescimento",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -434,7 +434,7 @@
     "takeaway": "Responder ao ambiente não exige necessariamente um cérebro ou uma intenção consciente."
   },
   {
-    "id": 1785,
+    "id": 5000032,
     "title": "O sangue não é azul dentro das veias",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -448,7 +448,7 @@
     "takeaway": "A aparência de uma coisa pode resultar da interacção entre a luz, o material e o observador."
   },
   {
-    "id": 1786,
+    "id": 5000033,
     "title": "O cheiro da chuva tem um nome: petricor",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -462,7 +462,7 @@
     "takeaway": "A percepção liga sinais químicos a experiências e memórias, transformando estímulos em significado."
   },
   {
-    "id": 1787,
+    "id": 5000034,
     "title": "As formigas criam caminhos químicos para encontrar alimento",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -476,7 +476,7 @@
     "takeaway": "A ordem pode emergir de interacções locais, sem existir um coordenador que conheça o plano completo."
   },
   {
-    "id": 1788,
+    "id": 5000035,
     "title": "O vidro comum é um sólido amorfo",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -490,7 +490,7 @@
     "takeaway": "As categorias que parecem simples podem esconder estruturas físicas muito diferentes."
   },
   {
-    "id": 1789,
+    "id": 5000036,
     "title": "A água pode ferver a temperaturas diferentes conforme a pressão",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -504,7 +504,7 @@
     "takeaway": "Uma propriedade física não existe isolada: depende das condições em que é medida."
   },
   {
-    "id": 1790,
+    "id": 5000037,
     "title": "O cheiro é uma combinação de muitos receptores",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -518,7 +518,7 @@
     "takeaway": "A experiência sensorial é uma interpretação construída a partir de muitos sinais, não uma leitura simples do mundo."
   },
   {
-    "id": 1791,
+    "id": 5000038,
     "title": "As nuvens podem pesar centenas de toneladas",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -532,7 +532,7 @@
     "takeaway": "A aparência não revela directamente a massa, a distribuição nem as forças que mantêm um sistema em equilíbrio."
   },
   {
-    "id": 1792,
+    "id": 5000039,
     "title": "O bambu pode crescer muito depressa",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -546,7 +546,7 @@
     "takeaway": "A velocidade de crescimento depende de estratégias biológicas e condições específicas, não de uma simples ideia de força."
   },
   {
-    "id": 1793,
+    "id": 5000040,
     "title": "O cérebro consome uma parte significativa da energia do corpo",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -560,7 +560,7 @@
     "takeaway": "O tamanho de uma estrutura não revela necessariamente a quantidade de trabalho que realiza."
   },
   {
-    "id": 1814,
+    "id": 5000041,
     "title": "Os corvos conseguem reconhecer rostos humanos",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -574,7 +574,7 @@
     "takeaway": "Capacidades cognitivas não se distribuem apenas pelas espécies que mais se parecem connosco."
   },
   {
-    "id": 1815,
+    "id": 5000042,
     "title": "As plantas podem emitir sinais químicos quando são danificadas",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -588,7 +588,7 @@
     "takeaway": "A comunicação na natureza pode acontecer por canais que não vemos nem reconhecemos intuitivamente."
   },
   {
-    "id": 1816,
+    "id": 5000043,
     "title": "O olho humano tem um ponto cego",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -602,7 +602,7 @@
     "takeaway": "A percepção não é uma janela passiva: o cérebro combina informação e preenche lacunas."
   },
   {
-    "id": 1817,
+    "id": 5000044,
     "title": "O sangue dos polvos contém hemocianina",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -616,7 +616,7 @@
     "takeaway": "A vida não tem uma única solução universal para desempenhar funções essenciais."
   },
   {
-    "id": 1818,
+    "id": 5000045,
     "title": "O planeta Saturno tem uma densidade média inferior à da água",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -630,7 +630,7 @@
     "takeaway": "A densidade descreve a relação entre massa e volume, não a capacidade de um objecto real flutuar num oceano imaginário."
   },
   {
-    "id": 1819,
+    "id": 5000046,
     "title": "A atmosfera de Marte é muito mais fina do que a da Terra",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -644,7 +644,7 @@
     "takeaway": "A atmosfera não é apenas o ar que respiramos: condiciona temperatura, pressão, radiação e possibilidade de água líquida."
   },
   {
-    "id": 1820,
+    "id": 5000047,
     "title": "As borboletas provam o sabor com as patas",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -658,7 +658,7 @@
     "takeaway": "A forma como imaginamos os sentidos humanos não é uma regra para os restantes animais."
   },
   {
-    "id": 1821,
+    "id": 5000048,
     "title": "O coração de uma baleia-azul pode pesar centenas de quilos",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -672,7 +672,7 @@
     "takeaway": "A escala obriga os organismos a resolver problemas físicos que não surgem da mesma forma em corpos pequenos."
   },
   {
-    "id": 1822,
+    "id": 5000049,
     "title": "Os flamingos obtêm a cor da alimentação",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -686,7 +686,7 @@
     "takeaway": "O que vemos num organismo pode ser resultado directo do ambiente e dos recursos que encontra."
   },
   {
-    "id": 1823,
+    "id": 5000050,
     "title": "A maioria dos mamíferos não consegue produzir vitamina C",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -700,7 +700,7 @@
     "takeaway": "A evolução não conserva todas as capacidades possíveis; cada linhagem segue uma história própria."
   },
   {
-    "id": 1824,
+    "id": 5000051,
     "title": "As aranhas não são insectos",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -714,7 +714,7 @@
     "takeaway": "A classificação científica procura relações e características partilhadas, não apenas semelhanças superficiais."
   },
   {
-    "id": 1825,
+    "id": 5000052,
     "title": "O gelo seco passa directamente de sólido a gás",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -728,7 +728,7 @@
     "takeaway": "Os estados da matéria dependem das condições físicas; a sequência que observamos no quotidiano não é obrigatória."
   },
   {
-    "id": 1826,
+    "id": 5000053,
     "title": "O bambu é uma erva, não uma árvore",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -742,7 +742,7 @@
     "takeaway": "A classificação científica revela relações que a forma exterior pode esconder."
   },
   {
-    "id": 1827,
+    "id": 5000054,
     "title": "As lulas gigantes têm olhos enormes",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -756,7 +756,7 @@
     "takeaway": "Os sentidos evoluem em resposta às condições do ambiente, não segundo um modelo universal de eficiência."
   },
   {
-    "id": 1828,
+    "id": 5000055,
     "title": "O som viaja mais depressa na água do que no ar",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -770,7 +770,7 @@
     "takeaway": "O fenómeno pode manter a mesma natureza enquanto o ambiente altera a forma como se propaga."
   },
   {
-    "id": 1829,
+    "id": 5000056,
     "title": "As sementes podem permanecer dormentes durante anos",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -784,7 +784,7 @@
     "takeaway": "A ausência de actividade visível não significa necessariamente que um processo tenha terminado."
   },
   {
-    "id": 1830,
+    "id": 5000057,
     "title": "Os pinguins têm joelhos",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -798,7 +798,7 @@
     "takeaway": "A forma como vemos um corpo não mostra necessariamente como ele está construído."
   },
   {
-    "id": 1831,
+    "id": 5000058,
     "title": "A luz pode comportar-se como onda e como partícula",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -812,7 +812,7 @@
     "takeaway": "Os modelos científicos não são fotografias da realidade: são ferramentas para explicar aspectos diferentes de um fenómeno."
   },
   {
-    "id": 1832,
+    "id": 5000059,
     "title": "A maior parte da massa de um átomo está no núcleo",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -826,7 +826,7 @@
     "takeaway": "A matéria não está distribuída da forma compacta que a experiência quotidiana nos leva a imaginar."
   },
   {
-    "id": 1833,
+    "id": 5000060,
     "title": "Os recifes de coral são construídos por animais",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -840,7 +840,7 @@
     "takeaway": "A importância de um organismo não se mede pelo seu tamanho, mas também pelo efeito das suas relações."
   },
   {
-    "id": 1854,
+    "id": 5000061,
     "title": "O camarão-mantis vê luz polarizada",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -854,7 +854,7 @@
     "takeaway": "O mundo contém propriedades da luz que a visão humana comum não capta."
   },
   {
-    "id": 1855,
+    "id": 5000062,
     "title": "As árvores registam condições de crescimento nos anéis do tronco",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -868,7 +868,7 @@
     "takeaway": "A natureza pode conservar registos do passado em estruturas que continuam presentes."
   },
   {
-    "id": 1856,
+    "id": 5000063,
     "title": "As aves migratórias podem usar o campo magnético da Terra",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -882,7 +882,7 @@
     "takeaway": "A orientação depende de informação disponível no ambiente, mesmo quando os nossos sentidos não a detectam."
   },
   {
-    "id": 1857,
+    "id": 5000064,
     "title": "O polvo muda de cor com células especializadas na pele",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -896,7 +896,7 @@
     "takeaway": "Uma aparência pode ser dinâmica: o que vemos num organismo pode mudar com sinais, contexto e estado interno."
   },
   {
-    "id": 1858,
+    "id": 5000065,
     "title": "O sal pode baixar o ponto de congelação da água",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -910,7 +910,7 @@
     "takeaway": "Uma pequena alteração na composição de uma substância pode mudar as condições em que ocorre uma transformação."
   },
   {
-    "id": 1859,
+    "id": 5000066,
     "title": "Os elefantes comunicam também através de vibrações no solo",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -924,7 +924,7 @@
     "takeaway": "A comunicação depende do meio e dos sentidos disponíveis, não apenas do som que os humanos conseguem ouvir."
   },
   {
-    "id": 1860,
+    "id": 5000067,
     "title": "Os dentes dos roedores crescem continuamente",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -938,7 +938,7 @@
     "takeaway": "A forma de um organismo resulta de processos contínuos de construção e desgaste, não de um estado fixo."
   },
   {
-    "id": 1861,
+    "id": 5000068,
     "title": "O mel pode conservar-se durante muito tempo se estiver bem armazenado",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -952,7 +952,7 @@
     "takeaway": "A conservação depende de condições físicas e químicas que dificultam a actividade dos microrganismos."
   },
   {
-    "id": 1862,
+    "id": 5000069,
     "title": "Os golfinhos dormem mantendo parte do cérebro activa",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -966,7 +966,7 @@
     "takeaway": "Até uma função aparentemente simples como dormir pode exigir soluções diferentes para responder ao ambiente."
   },
   {
-    "id": 1863,
+    "id": 5000070,
     "title": "O planeta Terra não é uma esfera perfeita",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -980,7 +980,7 @@
     "takeaway": "Os modelos simplificam a realidade; a forma exacta depende de forças e movimentos que a nossa escala não revela."
   },
   {
-    "id": 1864,
+    "id": 5000071,
     "title": "As sementes de algumas plantas precisam de fogo para germinar",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -994,7 +994,7 @@
     "takeaway": "Um fenómeno destrutivo num contexto pode ser uma condição necessária noutro, dependendo da adaptação dos organismos."
   },
   {
-    "id": 1865,
+    "id": 5000072,
     "title": "Os corais podem fluorescer sob luz azul ou ultravioleta",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1008,7 +1008,7 @@
     "takeaway": "A aparência de um ambiente pode mudar radicalmente quando observamos comprimentos de onda diferentes."
   },
   {
-    "id": 1866,
+    "id": 5000073,
     "title": "A língua não tem zonas exclusivas para cada sabor",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1022,7 +1022,7 @@
     "takeaway": "Uma explicação simples pode sobreviver mesmo quando a evidência que a sustenta é fraca ou mal interpretada."
   },
   {
-    "id": 1867,
+    "id": 5000074,
     "title": "Os camaleões não mudam de cor apenas para se esconder",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1036,7 +1036,7 @@
     "takeaway": "Uma característica pode desempenhar várias funções; a explicação mais conhecida nem sempre é a mais completa."
   },
   {
-    "id": 1868,
+    "id": 5000075,
     "title": "A água quente pode congelar mais depressa em certas condições",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1050,7 +1050,7 @@
     "takeaway": "Mesmo fenómenos familiares podem ter resultados inesperados quando as condições iniciais mudam."
   },
   {
-    "id": 1869,
+    "id": 5000076,
     "title": "Os tubarões têm sensores capazes de detectar campos eléctricos",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1064,7 +1064,7 @@
     "takeaway": "O ambiente contém sinais físicos que passam despercebidos aos sentidos humanos, mas são informação para outras espécies."
   },
   {
-    "id": 1870,
+    "id": 5000077,
     "title": "O maior deserto do planeta é a Antártida",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1078,7 +1078,7 @@
     "takeaway": "A linguagem quotidiana associa conceitos a imagens; a ciência define-os através de critérios mensuráveis."
   },
   {
-    "id": 1871,
+    "id": 5000078,
     "title": "As borboletas-monarca fazem migrações de milhares de quilómetros",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1092,7 +1092,7 @@
     "takeaway": "A capacidade de um organismo só se compreende quando observamos o ciclo de vida e as condições que tornam possível a viagem."
   },
   {
-    "id": 1872,
+    "id": 5000079,
     "title": "O cérebro tem uma barreira que regula a passagem de substâncias do sangue",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1106,7 +1106,7 @@
     "takeaway": "Proteger um sistema complexo implica controlar trocas, não simplesmente fechar todas as entradas."
   },
   {
-    "id": 1873,
+    "id": 5000080,
     "title": "O musgo não tem raízes verdadeiras",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1120,7 +1120,7 @@
     "takeaway": "A natureza pode desempenhar funções essenciais através de estruturas diferentes das que esperamos encontrar."
   },
   {
-    "id": 1874,
+    "id": 5000081,
     "title": "A luz das estrelas permite olhar para o passado",
     "theme": "Descoberta",
     "angle": "Ciência e natureza",
@@ -1134,7 +1134,7 @@
     "takeaway": "A luz transforma o céu numa espécie de arquivo: observar o Universo é receber sinais de outros tempos."
   },
   {
-    "id": 2069,
+    "id": 5000082,
     "title": "O tempo passa mais devagar quanto maior é a velocidade",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1148,7 +1148,7 @@
     "example": "Relógios atómicos transportados em aviões permitem comparar medições com relógios no solo."
   },
   {
-    "id": 2070,
+    "id": 5000083,
     "title": "Um baralho de 52 cartas tem mais combinações do que estrelas no Universo observável",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1162,7 +1162,7 @@
     "example": "O número de maneiras de ordenar 10 livros é 10!, mais de três milhões."
   },
   {
-    "id": 2071,
+    "id": 5000084,
     "title": "A luz pode ficar presa à volta de um buraco negro",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1176,7 +1176,7 @@
     "example": "Um objecto pode orbitar um buraco negro sem atravessar o horizonte de acontecimentos."
   },
   {
-    "id": 2072,
+    "id": 5000085,
     "title": "O universo não tem um centro conhecido",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1190,7 +1190,7 @@
     "example": "Na superfície de um balão a encher, todos os pontos se afastam uns dos outros."
   },
   {
-    "id": 2073,
+    "id": 5000086,
     "title": "O corpo humano emite fotões em níveis extremamente fracos",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1204,7 +1204,7 @@
     "example": "Em laboratório, detectores muito sensíveis conseguem medir emissões luminosas extremamente fracas associadas a processos biológicos."
   },
   {
-    "id": 2074,
+    "id": 5000087,
     "title": "As plantas conseguem distinguir diferentes tipos de luz",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1218,7 +1218,7 @@
     "example": "Uma planta pode crescer na direcção de uma janela porque os seus tecidos respondem à luz."
   },
   {
-    "id": 2075,
+    "id": 5000088,
     "title": "O cérebro pode criar memórias de acontecimentos que não ocorreram",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1232,7 +1232,7 @@
     "example": "Uma pergunta formulada de maneira diferente pode influenciar a recordação de um detalhe."
   },
   {
-    "id": 2076,
+    "id": 5000089,
     "title": "O sabor depende também do nariz",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1246,7 +1246,7 @@
     "example": "O aroma libertado ao mastigar ajuda a distinguir alimentos com sabores básicos semelhantes."
   },
   {
-    "id": 2077,
+    "id": 5000090,
     "title": "O espaço entre os átomos não é simplesmente vazio",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1260,7 +1260,7 @@
     "example": "A sensação de uma mesa sólida não resulta de pequenas esferas a tocar-se."
   },
   {
-    "id": 2078,
+    "id": 5000091,
     "title": "A água pode existir em três estados ao mesmo tempo",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1274,7 +1274,7 @@
     "example": "O ponto triplo da água é usado como referência em medições de temperatura."
   },
   {
-    "id": 2079,
+    "id": 5000092,
     "title": "O metal pode lembrar-se da sua forma",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1288,7 +1288,7 @@
     "example": "Alguns dispositivos médicos usam fios de nitinol que mudam de comportamento com a temperatura."
   },
   {
-    "id": 2080,
+    "id": 5000093,
     "title": "O vidro não é um líquido a escorrer lentamente",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1302,7 +1302,7 @@
     "example": "O vidro antigo pode ter espessuras irregulares devido ao processo de produção."
   },
   {
-    "id": 2081,
+    "id": 5000094,
     "title": "O som pode fazer levitar pequenos objectos",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1316,7 +1316,7 @@
     "example": "Laboratórios usam levitação acústica para manipular pequenas amostras sem as tocar."
   },
   {
-    "id": 2082,
+    "id": 5000095,
     "title": "Há animais que conseguem ver a luz ultravioleta",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1330,7 +1330,7 @@
     "example": "Algumas flores apresentam padrões ultravioletas que ajudam a orientar insectos polinizadores."
   },
   {
-    "id": 2083,
+    "id": 5000096,
     "title": "As estrelas não cintilam da mesma forma quando vistas do espaço",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1344,7 +1344,7 @@
     "example": "Telescópios espaciais evitam a distorção atmosférica que faz as estrelas cintilar."
   },
   {
-    "id": 2084,
+    "id": 5000097,
     "title": "O planeta mais quente não é o mais próximo do Sol",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1358,7 +1358,7 @@
     "example": "A temperatura média de Vénus é superior à de Mercúrio devido ao forte efeito de estufa."
   },
   {
-    "id": 2085,
+    "id": 5000098,
     "title": "Um dia em Marte tem quase a mesma duração de um dia terrestre",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1372,7 +1372,7 @@
     "example": "Algumas equipas de missões marcianas ajustaram os horários ao ciclo solar local."
   },
   {
-    "id": 2086,
+    "id": 5000099,
     "title": "A Lua provoca marés, mas o Sol também",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1386,7 +1386,7 @@
     "example": "As marés vivas ocorrem perto da Lua nova e da Lua cheia."
   },
   {
-    "id": 2087,
+    "id": 5000100,
     "title": "O campo magnético da Terra já mudou de orientação",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1400,7 +1400,7 @@
     "example": "O fundo oceânico conserva faixas magnéticas que ajudam a estudar a expansão dos oceanos."
   },
   {
-    "id": 2088,
+    "id": 5000101,
     "title": "Os continentes continuam a deslocar-se alguns centímetros por ano",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1414,7 +1414,7 @@
     "example": "O GPS permite medir deslocamentos de placas tectónicas ao longo do tempo."
   },
   {
-    "id": 2089,
+    "id": 5000102,
     "title": "A maior parte da biodiversidade ainda não foi descrita",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1428,7 +1428,7 @@
     "example": "Novas espécies de insectos e fungos continuam a ser identificadas."
   },
   {
-    "id": 2090,
+    "id": 5000103,
     "title": "Os fungos podem ligar raízes de plantas através de redes subterrâneas",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1442,7 +1442,7 @@
     "example": "As micorrizas podem aumentar a capacidade de muitas plantas absorverem fósforo do solo."
   },
   {
-    "id": 2091,
+    "id": 5000104,
     "title": "As bactérias vivem também dentro de nós e ajudam a manter funções do organismo",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1456,7 +1456,7 @@
     "example": "Certas bactérias intestinais ajudam a produzir metabolitos que influenciam o organismo."
   },
   {
-    "id": 2092,
+    "id": 5000105,
     "title": "Nem todas as mutações são prejudiciais",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1470,7 +1470,7 @@
     "example": "A persistência da lactase na idade adulta é uma adaptação comum em algumas populações."
   },
   {
-    "id": 2093,
+    "id": 5000106,
     "title": "A evolução não tem um objectivo final",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1484,7 +1484,7 @@
     "example": "A perda de visão em animais de cavernas pode ser vantajosa quando manter olhos deixa de trazer benefícios."
   },
   {
-    "id": 2094,
+    "id": 5000107,
     "title": "Os dinossauros não desapareceram todos",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1498,7 +1498,7 @@
     "example": "As penas e certas estruturas ósseas ajudam a estabelecer relações evolutivas entre aves e dinossauros."
   },
   {
-    "id": 2095,
+    "id": 5000108,
     "title": "Os fósseis podem revelar comportamentos, não apenas formas",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1512,7 +1512,7 @@
     "example": "Uma sequência de pegadas fossilizadas pode revelar direcção e padrão de deslocação."
   },
   {
-    "id": 2096,
+    "id": 5000109,
     "title": "A inteligência artificial aprende padrões, não compreende automaticamente o mundo",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1526,7 +1526,7 @@
     "example": "Um modelo pode completar uma frase de forma plausível e ainda assim apresentar um facto incorrecto."
   },
   {
-    "id": 2097,
+    "id": 5000110,
     "title": "A Internet não é uma nuvem sem localização",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1540,7 +1540,7 @@
     "example": "Cabos de fibra óptica submarinos transportam grande parte do tráfego internacional de dados."
   },
   {
-    "id": 2098,
+    "id": 5000111,
     "title": "Os cabos submarinos transportam quase toda a comunicação intercontinental",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1554,7 +1554,7 @@
     "example": "Um corte num cabo submarino pode afectar comunicações e serviços digitais em várias regiões."
   },
   {
-    "id": 2099,
+    "id": 5000112,
     "title": "A criptografia protege mensagens através de matemática",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1568,7 +1568,7 @@
     "example": "Uma ligação HTTPS usa criptografia para proteger a comunicação entre o navegador e o servidor."
   },
   {
-    "id": 2100,
+    "id": 5000113,
     "title": "O GPS precisa de corrigir efeitos da relatividade",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1582,7 +1582,7 @@
     "example": "A precisão do GPS depende de sincronização temporal extremamente rigorosa."
   },
   {
-    "id": 2101,
+    "id": 5000114,
     "title": "A matemática dos fractais descreve padrões que se repetem a várias escalas",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1596,7 +1596,7 @@
     "example": "Ramificações de árvores e redes de rios podem apresentar propriedades fractais aproximadas."
   },
   {
-    "id": 2102,
+    "id": 5000115,
     "title": "O infinito tem tamanhos matematicamente diferentes",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1610,7 +1610,7 @@
     "example": "Os números reais entre zero e um não podem ser enumerados numa lista completa como os números naturais."
   },
   {
-    "id": 2103,
+    "id": 5000116,
     "title": "O cérebro prepara movimentos através de processos que nem sempre são conscientes",
     "theme": "Descoberta",
     "angle": "Ciência, natureza e conhecimento",
@@ -1624,7 +1624,7 @@
     "example": "Preparar um movimento simples envolve processos cerebrais que não são todos conscientes."
   },
   {
-    "id": 2145,
+    "id": 5000117,
     "title": "Planetas errantes",
     "theme": "Descoberta",
     "angle": "Astronomia",
@@ -1638,7 +1638,7 @@
     "likes": 0
   },
   {
-    "id": 2146,
+    "id": 5000118,
     "title": "Matéria escura",
     "theme": "Descoberta",
     "angle": "Astronomia e física",
@@ -1652,7 +1652,7 @@
     "likes": 0
   },
   {
-    "id": 2147,
+    "id": 5000119,
     "title": "Ondas gravitacionais",
     "theme": "Descoberta",
     "angle": "Astronomia e física",
@@ -1666,7 +1666,7 @@
     "likes": 0
   },
   {
-    "id": 2148,
+    "id": 5000120,
     "title": "Fundo cósmico de micro-ondas",
     "theme": "Descoberta",
     "angle": "Astronomia",
@@ -1680,7 +1680,7 @@
     "likes": 0
   },
   {
-    "id": 2149,
+    "id": 5000121,
     "title": "Estrelas achatadas pela rotação",
     "theme": "Descoberta",
     "angle": "Astronomia",
@@ -1694,7 +1694,7 @@
     "likes": 0
   },
   {
-    "id": 2150,
+    "id": 5000122,
     "title": "O tempo depende da gravidade",
     "theme": "Descoberta",
     "angle": "Física",
@@ -1708,7 +1708,7 @@
     "likes": 0
   },
   {
-    "id": 2151,
+    "id": 5000123,
     "title": "A gravidade desvia a luz",
     "theme": "Descoberta",
     "angle": "Física e astronomia",
@@ -1722,7 +1722,7 @@
     "likes": 0
   },
   {
-    "id": 2152,
+    "id": 5000124,
     "title": "O cérebro completa imagens",
     "theme": "Descoberta",
     "angle": "Neurociência",
@@ -1736,7 +1736,7 @@
     "likes": 0
   },
   {
-    "id": 2153,
+    "id": 5000125,
     "title": "As emoções não têm um centro único",
     "theme": "Descoberta",
     "angle": "Neurociência",
@@ -1750,7 +1750,7 @@
     "likes": 0
   },
   {
-    "id": 2154,
+    "id": 5000126,
     "title": "O sono consolida memórias",
     "theme": "Descoberta",
     "angle": "Neurociência",
@@ -1764,7 +1764,7 @@
     "likes": 0
   },
   {
-    "id": 2155,
+    "id": 5000127,
     "title": "A dor não mede directamente o dano",
     "theme": "Descoberta",
     "angle": "Neurociência",
@@ -1778,7 +1778,7 @@
     "likes": 0
   },
   {
-    "id": 2156,
+    "id": 5000128,
     "title": "Intestino e cérebro comunicam",
     "theme": "Descoberta",
     "angle": "Biologia e neurociência",
@@ -1792,7 +1792,7 @@
     "likes": 0
   },
   {
-    "id": 2157,
+    "id": 5000129,
     "title": "A pele é um órgão sensorial",
     "theme": "Descoberta",
     "angle": "Biologia",
@@ -1806,7 +1806,7 @@
     "likes": 0
   },
   {
-    "id": 2158,
+    "id": 5000130,
     "title": "As células do corpo renovam-se a ritmos diferentes",
     "theme": "Descoberta",
     "angle": "Biologia",
@@ -1820,7 +1820,7 @@
     "likes": 0
   },
   {
-    "id": 2159,
+    "id": 5000131,
     "title": "As plantas detectam a gravidade",
     "theme": "Descoberta",
     "angle": "Botânica",
@@ -1834,7 +1834,7 @@
     "likes": 0
   },
   {
-    "id": 2160,
+    "id": 5000132,
     "title": "As plantas produzem sinais eléctricos",
     "theme": "Descoberta",
     "angle": "Botânica",
@@ -1848,7 +1848,7 @@
     "likes": 0
   },
   {
-    "id": 2161,
+    "id": 5000133,
     "title": "Os líquenes são associações entre espécies",
     "theme": "Descoberta",
     "angle": "Ecologia",
@@ -1862,7 +1862,7 @@
     "likes": 0
   },
   {
-    "id": 2162,
+    "id": 5000134,
     "title": "Algumas plantas germinam com sinais do fumo",
     "theme": "Descoberta",
     "angle": "Ecologia",
@@ -1876,7 +1876,7 @@
     "likes": 0
   },
   {
-    "id": 2163,
+    "id": 5000135,
     "title": "Os recifes são construídos por gerações de organismos",
     "theme": "Descoberta",
     "angle": "Ecologia marinha",
@@ -1890,7 +1890,7 @@
     "likes": 0
   },
   {
-    "id": 2164,
+    "id": 5000136,
     "title": "As florestas participam no ciclo da água",
     "theme": "Descoberta",
     "angle": "Ecologia e clima",
@@ -1904,7 +1904,7 @@
     "likes": 0
   },
   {
-    "id": 2165,
+    "id": 5000137,
     "title": "O solo é um ecossistema",
     "theme": "Descoberta",
     "angle": "Ecologia",
@@ -1918,7 +1918,7 @@
     "likes": 0
   },
   {
-    "id": 2166,
+    "id": 5000138,
     "title": "Alguns animais detectam o campo magnético",
     "theme": "Descoberta",
     "angle": "Biologia e orientação",
@@ -1932,7 +1932,7 @@
     "likes": 0
   },
   {
-    "id": 2167,
+    "id": 5000139,
     "title": "As flores têm padrões ultravioletas",
     "theme": "Descoberta",
     "angle": "Ecologia",
@@ -1946,7 +1946,7 @@
     "likes": 0
   },
   {
-    "id": 2168,
+    "id": 5000140,
     "title": "A evolução converge em soluções semelhantes",
     "theme": "Descoberta",
     "angle": "Evolução",
@@ -1960,7 +1960,7 @@
     "likes": 0
   },
   {
-    "id": 2169,
+    "id": 5000141,
     "title": "Vírus transportam genes entre bactérias",
     "theme": "Descoberta",
     "angle": "Microbiologia",
@@ -1974,7 +1974,7 @@
     "likes": 0
   },
   {
-    "id": 2170,
+    "id": 5000142,
     "title": "A fotossíntese mudou a atmosfera terrestre",
     "theme": "Descoberta",
     "angle": "Evolução e planeta",
@@ -1988,7 +1988,7 @@
     "likes": 0
   },
   {
-    "id": 2171,
+    "id": 5000143,
     "title": "A deriva continental continua",
     "theme": "Descoberta",
     "angle": "Geologia",
@@ -2002,7 +2002,7 @@
     "likes": 0
   },
   {
-    "id": 2172,
+    "id": 5000144,
     "title": "Lagos podem libertar gás subitamente",
     "theme": "Descoberta",
     "angle": "Geologia",
@@ -2016,7 +2016,7 @@
     "likes": 0
   },
   {
-    "id": 2173,
+    "id": 5000145,
     "title": "A água subterrânea pode ser muito antiga",
     "theme": "Descoberta",
     "angle": "Hidrologia",
@@ -2030,7 +2030,7 @@
     "likes": 0
   },
   {
-    "id": 2174,
+    "id": 5000146,
     "title": "O gelo guarda bolhas de atmosferas antigas",
     "theme": "Descoberta",
     "angle": "Clima e geologia",
@@ -2044,7 +2044,7 @@
     "likes": 0
   },
   {
-    "id": 2175,
+    "id": 5000147,
     "title": "A areia pode ser feita de restos de organismos",
     "theme": "Descoberta",
     "angle": "Geologia e ecologia",
@@ -2058,7 +2058,7 @@
     "likes": 0
   },
   {
-    "id": 2176,
+    "id": 5000148,
     "title": "O som viaja mais depressa em muitos sólidos",
     "theme": "Descoberta",
     "angle": "Física",
@@ -2072,7 +2072,7 @@
     "likes": 0
   },
   {
-    "id": 2177,
+    "id": 5000149,
     "title": "A tensão superficial sustenta alguns insectos",
     "theme": "Descoberta",
     "angle": "Física e natureza",
@@ -2086,7 +2086,7 @@
     "likes": 0
   },
   {
-    "id": 2178,
+    "id": 5000150,
     "title": "Os metais conduzem calor através da sua estrutura",
     "theme": "Descoberta",
     "angle": "Física e materiais",
@@ -2100,7 +2100,7 @@
     "likes": 0
   },
   {
-    "id": 2179,
+    "id": 5000151,
     "title": "A nanoescala altera propriedades dos materiais",
     "theme": "Descoberta",
     "angle": "Física e materiais",
@@ -2114,7 +2114,7 @@
     "likes": 0
   },
   {
-    "id": 2180,
+    "id": 5000152,
     "title": "O vidro é um sólido amorfo",
     "theme": "Descoberta",
     "angle": "Materiais",
@@ -2128,7 +2128,7 @@
     "likes": 0
   },
   {
-    "id": 2181,
+    "id": 5000153,
     "title": "A cor depende também da iluminação",
     "theme": "Descoberta",
     "angle": "Óptica",
@@ -2142,7 +2142,7 @@
     "likes": 0
   },
   {
-    "id": 2182,
+    "id": 5000154,
     "title": "Fluorescência e fosforescência diferem",
     "theme": "Descoberta",
     "angle": "Física e materiais",
@@ -2156,7 +2156,7 @@
     "likes": 0
   },
   {
-    "id": 2183,
+    "id": 5000155,
     "title": "O princípio da incerteza é fundamental",
     "theme": "Descoberta",
     "angle": "Física quântica",
@@ -2170,7 +2170,7 @@
     "likes": 0
   },
   {
-    "id": 2184,
+    "id": 5000156,
     "title": "A entropia não é simplesmente desordem",
     "theme": "Descoberta",
     "angle": "Física",
@@ -2184,7 +2184,7 @@
     "likes": 0
   },
   {
-    "id": 2185,
+    "id": 5000157,
     "title": "O zero absoluto não pode ser atingido",
     "theme": "Descoberta",
     "angle": "Física",
@@ -2198,7 +2198,7 @@
     "likes": 0
   },
   {
-    "id": 2186,
+    "id": 5000158,
     "title": "A criptografia usa problemas difíceis de inverter",
     "theme": "Descoberta",
     "angle": "Matemática e tecnologia",
@@ -2212,7 +2212,7 @@
     "likes": 0
   },
   {
-    "id": 2187,
+    "id": 5000159,
     "title": "O problema da paragem limita os algoritmos",
     "theme": "Descoberta",
     "angle": "Matemática e computação",
@@ -2226,7 +2226,7 @@
     "likes": 0
   },
   {
-    "id": 2188,
+    "id": 5000160,
     "title": "O teorema dos quatro cores",
     "theme": "Descoberta",
     "angle": "Matemática",
@@ -2240,7 +2240,7 @@
     "likes": 0
   },
   {
-    "id": 2189,
+    "id": 5000161,
     "title": "Há irracionais entre quaisquer dois racionais",
     "theme": "Descoberta",
     "angle": "Matemática",
@@ -2254,7 +2254,7 @@
     "likes": 0
   },
   {
-    "id": 2190,
+    "id": 5000162,
     "title": "A geometria muda quando mudamos os axiomas",
     "theme": "Descoberta",
     "angle": "Matemática",
@@ -2268,7 +2268,7 @@
     "likes": 0
   },
   {
-    "id": 2191,
+    "id": 5000163,
     "title": "Nem todos os ficheiros podem ser comprimidos",
     "theme": "Descoberta",
     "angle": "Matemática e computação",
@@ -2282,7 +2282,7 @@
     "likes": 0
   },
   {
-    "id": 2192,
+    "id": 5000164,
     "title": "Computadores quânticos não são apenas mais rápidos",
     "theme": "Descoberta",
     "angle": "Tecnologia e física",
@@ -2296,7 +2296,7 @@
     "likes": 0
   },
   {
-    "id": 2193,
+    "id": 5000165,
     "title": "A Internet e a Web são coisas diferentes",
     "theme": "Descoberta",
     "angle": "Tecnologia",
@@ -2310,7 +2310,7 @@
     "likes": 0
   },
   {
-    "id": 2194,
+    "id": 5000166,
     "title": "Os dados digitais têm infraestruturas físicas",
     "theme": "Descoberta",
     "angle": "Tecnologia",
@@ -2324,7 +2324,7 @@
     "likes": 0
   },
   {
-    "id": 2195,
+    "id": 5000167,
     "title": "A IA pode gerar padrões sem compreensão humana",
     "theme": "Descoberta",
     "angle": "Tecnologia e IA",
@@ -2338,7 +2338,7 @@
     "likes": 0
   },
   {
-    "id": 2196,
+    "id": 5000168,
     "title": "O código de barras mudou a circulação de produtos",
     "theme": "Descoberta",
     "angle": "Tecnologia e sociedade",
@@ -2352,7 +2352,7 @@
     "likes": 0
   },
   {
-    "id": 2197,
+    "id": 5000169,
     "title": "A navegação por satélite depende de relógios precisos",
     "theme": "Descoberta",
     "angle": "Tecnologia e física",
@@ -2366,7 +2366,7 @@
     "likes": 0
   },
   {
-    "id": 2198,
+    "id": 5000170,
     "title": "As fibras do papel encurtam na reciclagem",
     "theme": "Descoberta",
     "angle": "Materiais e ambiente",
@@ -2380,7 +2380,7 @@
     "likes": 0
   },
   {
-    "id": 2199,
+    "id": 5000171,
     "title": "O aço inoxidável protege-se com uma camada fina",
     "theme": "Descoberta",
     "angle": "Química e materiais",
@@ -2394,7 +2394,7 @@
     "likes": 0
   },
   {
-    "id": 2200,
+    "id": 5000172,
     "title": "O cheiro é detectado por padrões de receptores",
     "theme": "Descoberta",
     "angle": "Química e biologia",
@@ -2408,7 +2408,7 @@
     "likes": 0
   },
   {
-    "id": 2201,
+    "id": 5000173,
     "title": "O sal altera o ponto de congelação da água",
     "theme": "Descoberta",
     "angle": "Química",
@@ -2422,7 +2422,7 @@
     "likes": 0
   },
   {
-    "id": 2202,
+    "id": 5000174,
     "title": "A ferrugem resulta de reacções com o ambiente",
     "theme": "Descoberta",
     "angle": "Química",
@@ -2436,7 +2436,7 @@
     "likes": 0
   },
   {
-    "id": 2203,
+    "id": 5000175,
     "title": "O aroma de um alimento muda com a temperatura",
     "theme": "Descoberta",
     "angle": "Química e percepção",
@@ -2450,7 +2450,7 @@
     "likes": 0
   },
   {
-    "id": 2204,
+    "id": 5000176,
     "title": "O diamante e o grafite são feitos do mesmo elemento",
     "theme": "Descoberta",
     "angle": "Química e materiais",
@@ -2464,7 +2464,7 @@
     "likes": 0
   },
   {
-    "id": 2205,
+    "id": 5000177,
     "title": "O sal pode preservar alimentos",
     "theme": "Descoberta",
     "angle": "Química e biologia",
@@ -2478,7 +2478,7 @@
     "likes": 0
   },
   {
-    "id": 2206,
+    "id": 5000178,
     "title": "O fermento transforma açúcares em gases",
     "theme": "Descoberta",
     "angle": "Química e biologia",
@@ -2492,7 +2492,7 @@
     "likes": 0
   },
   {
-    "id": 2207,
+    "id": 5000179,
     "title": "O cheiro a terra depois da chuva tem origem em compostos naturais",
     "theme": "Descoberta",
     "angle": "Química e natureza",
@@ -2506,7 +2506,7 @@
     "likes": 0
   },
   {
-    "id": 2208,
+    "id": 5000180,
     "title": "A luz ultravioleta revela padrões invisíveis nas flores",
     "theme": "Descoberta",
     "angle": "Óptica e biologia",
@@ -2520,7 +2520,7 @@
     "likes": 0
   },
   {
-    "id": 2209,
+    "id": 5000181,
     "title": "O cérebro usa previsões para interpretar o que sente",
     "theme": "Descoberta",
     "angle": "Neurociência",
@@ -2534,7 +2534,7 @@
     "likes": 0
   },
   {
-    "id": 2210,
+    "id": 5000182,
     "title": "O cérebro pode reorganizar-se depois de uma lesão",
     "theme": "Descoberta",
     "angle": "Neurociência",
@@ -2548,7 +2548,7 @@
     "likes": 0
   },
   {
-    "id": 2211,
+    "id": 5000183,
     "title": "Os músculos também produzem calor",
     "theme": "Descoberta",
     "angle": "Fisiologia",
@@ -2562,7 +2562,7 @@
     "likes": 0
   },
   {
-    "id": 2212,
+    "id": 5000184,
     "title": "As impressões digitais formam-se antes do nascimento",
     "theme": "Descoberta",
     "angle": "Biologia",
@@ -2576,7 +2576,7 @@
     "likes": 0
   },
   {
-    "id": 2213,
+    "id": 5000185,
     "title": "As aves são dinossauros sobreviventes",
     "theme": "Descoberta",
     "angle": "Evolução",
@@ -2590,7 +2590,7 @@
     "likes": 0
   },
   {
-    "id": 2214,
+    "id": 5000186,
     "title": "A evolução humana não foi uma escada",
     "theme": "Descoberta",
     "angle": "Evolução",
@@ -2604,7 +2604,7 @@
     "likes": 0
   },
   {
-    "id": 2215,
+    "id": 5000187,
     "title": "As rochas registam o campo magnético antigo",
     "theme": "Descoberta",
     "angle": "Geologia",
@@ -2618,7 +2618,7 @@
     "likes": 0
   },
   {
-    "id": 2216,
+    "id": 5000188,
     "title": "A atmosfera não tem uma fronteira física nítida",
     "theme": "Descoberta",
     "angle": "Ciência da Terra",
@@ -2632,7 +2632,7 @@
     "likes": 0
   },
   {
-    "id": 2217,
+    "id": 5000189,
     "title": "A Lua afasta-se da Terra por causa das marés",
     "theme": "Descoberta",
     "angle": "Astronomia e física",
@@ -2646,7 +2646,7 @@
     "likes": 0
   },
   {
-    "id": 2218,
+    "id": 5000190,
     "title": "A água pode existir em três estados em equilíbrio",
     "theme": "Descoberta",
     "angle": "Química e física",
@@ -2660,7 +2660,7 @@
     "likes": 0
   },
   {
-    "id": 2219,
+    "id": 5000191,
     "title": "Nem todos os vírus usam ADN",
     "theme": "Descoberta",
     "angle": "Biologia",
@@ -2674,7 +2674,7 @@
     "likes": 0
   },
   {
-    "id": 2220,
+    "id": 5000192,
     "title": "As bactérias trocam genes sem se reproduzirem",
     "theme": "Descoberta",
     "angle": "Microbiologia",
@@ -2688,7 +2688,7 @@
     "likes": 0
   },
   {
-    "id": 2221,
+    "id": 5000193,
     "title": "Existem rios e cascatas debaixo do oceano",
     "theme": "Descoberta",
     "angle": "Oceanografia",
@@ -2702,7 +2702,7 @@
     "likes": 0
   },
   {
-    "id": 2222,
+    "id": 5000194,
     "title": "O gelo marinho e os glaciares afectam o nível do mar de forma diferente",
     "theme": "Descoberta",
     "angle": "Clima e oceanografia",
@@ -2716,7 +2716,7 @@
     "likes": 0
   },
   {
-    "id": 2223,
+    "id": 5000195,
     "title": "A luz solar é composta por cores que a atmosfera separa",
     "theme": "Descoberta",
     "angle": "Óptica",
@@ -2730,7 +2730,7 @@
     "likes": 0
   },
   {
-    "id": 2224,
+    "id": 5000196,
     "title": "A matéria pode comportar-se como onda",
     "theme": "Descoberta",
     "angle": "Física quântica",
