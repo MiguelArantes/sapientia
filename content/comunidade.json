@@ -1692,5 +1692,41 @@
     "likes": 0,
     "takeaway": "A resposta ao erro revela os valores reais do grupo.",
     "example": "Um voluntário comete um erro e a associação decide se o apoia a corrigir ou o exclui sem ouvir."
+  },
+  {
+    "id": 2000203,
+    "title": "Reconhecer o que alguém sente não exige concordar com tudo",
+    "theme": "Comunidade",
+    "angle": "Escuta e empatia",
+    "post": "Quando alguém partilha uma emoção, podemos sentir vontade de corrigir a interpretação, apresentar outra perspectiva ou explicar por que não deveria sentir-se assim. Mas reconhecer a experiência emocional não significa confirmar todas as conclusões da pessoa. Podemos mostrar que percebemos o que ela está a viver e, depois, conversar com honestidade sobre os factos ou as escolhas envolvidas.",
+    "question": "Quando alguém te conta que ficou magoado, tentas primeiro compreender a experiência ou começas logo por discutir se a reacção foi proporcional?",
+    "action": "Numa conversa difícil, experimenta resumir o que percebeste que a outra pessoa sentiu antes de apresentares a tua perspectiva. Pergunta se a compreendeste correctamente.",
+    "origin": "Síntese editorial original — empatia e literacia emocional; referências metodológicas: Lorraine M. Hobbs e Niina Tamura, Teaching Self-Compassion to Teens; O Meu Diário das Emoções, de Catarina Raminhos e Ana Mota Veiga.",
+    "takeaway": "Podes reconhecer a emoção de alguém sem teres de concordar com todas as interpretações ou decisões dessa pessoa.",
+    "example": "Um amigo sente-se excluído de uma actividade. Podes reconhecer que se sentiu posto de parte e, ao mesmo tempo, explicar que a decisão teve outra razão."
+  },
+  {
+    "id": 2000204,
+    "title": "Apoiar também é respeitar o tempo de cada pessoa",
+    "theme": "Comunidade",
+    "angle": "Apoio e autonomia",
+    "post": "Quando queremos ajudar, podemos insistir para que alguém fale, aceite conselhos ou tome uma decisão. A intenção pode ser boa, mas a pressão nem sempre é apoio. Algumas pessoas precisam de tempo para organizar o que sentem ou perceber o que querem fazer. Estar disponível, perguntar do que precisam e respeitar a resposta pode ser mais útil do que tentar acelerar o processo.",
+    "question": "Já insististe numa solução ou numa conversa porque a espera te deixava desconfortável?",
+    "action": "Se alguém te confiar uma dificuldade, pergunta se prefere falar agora, pensar primeiro ou combinar outro momento. Respeita a escolha, mantendo claro que continuas disponível dentro dos teus limites.",
+    "origin": "Síntese editorial original — autonomia, apoio e relações; referências metodológicas: The Self-Compassion Workbook for Teens, de Karen Bluth; Teaching Self-Compassion to Teens, de Lorraine M. Hobbs e Niina Tamura.",
+    "takeaway": "A ajuda respeita a autonomia: estar presente não significa decidir o ritmo ou a resposta pela outra pessoa.",
+    "example": "Uma amiga conta-te que está indecisa sobre uma escolha importante. Em vez de lhe exigires uma decisão, perguntas se quer pensar contigo ou se prefere voltar ao assunto noutro dia."
+  },
+  {
+    "id": 2000205,
+    "title": "Não precisas de ter a resposta certa para estar presente",
+    "theme": "Comunidade",
+    "angle": "Presença e compaixão",
+    "post": "Perante a tristeza ou a dificuldade de alguém, podemos ficar tão preocupados em encontrar as palavras certas que acabamos por evitar a conversa. Mas a presença não depende de um conselho brilhante. Ouvir com atenção, reconhecer que não sabemos resolver a situação e perguntar o que seria útil pode transmitir mais cuidado do que uma explicação apressada.",
+    "question": "Há alguém de quem te afastaste porque não sabias o que dizer numa situação difícil?",
+    "action": "Se for adequado, aproxima-te sem prometer soluções: diz que não sabes bem o que dizer, mas que estás disponível para ouvir ou acompanhar a pessoa de uma forma concreta.",
+    "origin": "Síntese editorial original — presença, compaixão e apoio; referências metodológicas: Lorraine M. Hobbs e Niina Tamura, Teaching Self-Compassion to Teens; O Novelo de Emoções — O Meu Diário Secreto, de Elizabete Neves.",
+    "takeaway": "A presença sincera pode ser mais valiosa do que um conselho que a outra pessoa não pediu.",
+    "example": "Um colega recebe uma notícia difícil. Em vez de tentares explicar que tudo vai correr bem, perguntas se quer companhia durante a pausa ou ajuda com uma tarefa."
   }
 ]
