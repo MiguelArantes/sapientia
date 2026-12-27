@@ -22,8 +22,8 @@
 - [x] Ícone PNG dedicado para ecrã inicial iOS e incluído na cache PWA
 
 ## Auditorias e validação pendentes
-- [ ] Verificar individualmente as afirmações e fontes das 200 entradas de História
-- [ ] Verificar individualmente as afirmações e fontes das 211 entradas de Descoberta
+- [ ] Verificar individualmente as afirmações e fontes das 152 entradas de História ainda não verificadas
+- [ ] Verificar individualmente as afirmações e fontes das 176 entradas de Descoberta ainda não verificadas
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
 - [ ] Rever semanticamente, mensagem a mensagem, as 1043 entradas e o equilíbrio entre os cinco temas
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
