@@ -74,3 +74,29 @@ Também permanecem por concluir:
 4. Testes funcionais em Android, iOS e desktop, incluindo funcionamento offline e leitor de ecrã.
 
 **Conclusão:** a biblioteca consolidada cumpre o mínimo quantitativo e os controlos estruturais definidos, e as correcções editoriais identificadas foram aplicadas. A identidade filosófica está reflectida na documentação e na interface. Não se declara concluída a auditoria factual integral nem a validação em dispositivos reais.
+
+
+## Revisão de sobreposições conceptuais — Dezembro de 2026
+
+Uma comparação lexical dos títulos e textos das 1043 mensagens assinalou 79 pares candidatos a revisão antes das correcções. A semelhança lexical não prova duplicação: em vários casos, o mesmo tema é abordado a partir de contextos diferentes. A revisão dos candidatos de maior proximidade levou à reescrita de dezassete mensagens, em Sabedoria, Comunidade, Resiliência, História e Descoberta, para separar melhor os respectivos focos:
+
+- confiança como consistência, em vez de verificação;
+- transparência institucional, em vez de transparência na gestão de recursos;
+- reparação depois de um pedido de desculpa, em vez de intenção e impacto;
+- silêncio em grupos, em vez de ausência de resposta individual;
+- interrupção da atenção, em vez de atenção como escolha ética;
+- recuperação irregular, em vez de paciência e espera;
+- preparação de alternativas, em vez de esperança como reconhecimento da realidade;
+- dimensão estratégica da ponte aérea de Berlim, em vez de logística;
+- influência de perguntas sugestivas na memória, em vez de memória reconstrutiva em geral.
+
+A validação estrutural continua a encontrar zero duplicações literais nos campos editoriais. Os restantes pares assinalados pela análise lexical não são declarados semanticamente aprovados; a revisão humana integral continua pendente.
+
+
+A segunda ronda acrescentou mais seis reescritas: pioneirismo de Tereshkova e mudança institucional; diversidade de mercadorias na Rota da Seda; presença indígena e ideia de natureza intocada em Yellowstone; transmissão contemporânea da navegação polinésia; paleomagnetismo como evidência da expansão dos fundos oceânicos; rotação síncrona da Lua. O total desta revisão direccionada é de dezassete mensagens reescritas. As fontes directas estão registadas em `docs/content-sources.md`.
+
+
+A revisão de proximidade também diferenciou a reconstrução de confiança após uma quebra (2000137) da consistência quotidiana (1000157), e o recomeço de uma rotina (3000128) da recuperação irregular após uma dificuldade (3000123).
+
+
+Depois das dezassete reescritas, a mesma triagem lexical assinala 63 pares por semelhança de títulos. A semelhança máxima entre os textos principais desses pares é 0,25 (Jaccard de palavras, após normalização e remoção de palavras funcionais). Estes pares não são duplicações literais e não foram automaticamente eliminados; a revisão semântica humana dos restantes candidatos continua pendente.

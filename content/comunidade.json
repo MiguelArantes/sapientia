@@ -1905,17 +1905,17 @@
   },
   {
     "id": 2000137,
-    "title": "Reconstrói a confiança com consistência",
+    "title": "A confiança depois de uma falha precisa de acordos claros",
     "theme": "Comunidade",
-    "angle": "Perdão e reconstrução",
-    "post": "A confiança pode ser abalada num instante, mas raramente regressa apenas porque alguém promete que tudo será diferente. A reconstrução exige tempo, transparência e comportamentos repetidos que confirmem a mudança.",
-    "question": "Que comportamento consistente seria necessário para voltares a confiar numa situação?",
-    "action": "Identifica uma promessa pequena que possas cumprir de forma repetida durante as próximas semanas.",
+    "angle": "Reconstrução de relações",
+    "post": "Depois de uma quebra de confiança, dizer que tudo será diferente não esclarece o que cada pessoa pode esperar. Reconstruir a relação pode exigir acordos explícitos: o que muda, que limites importam, como se acompanha o compromisso e o que acontece se a falha se repetir. A pessoa afectada não tem obrigação de voltar a confiar imediatamente.",
+    "question": "O que teria de mudar, de forma concreta, para que a confiança pudesse ser reconstruída?",
+    "action": "Identifica um limite ou acordo que tornaria o próximo passo mais claro para ambas as partes.",
     "origin": "Prática Sapientia — Perdão e reconstrução",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A confiança não regressa por promessa; reconstrói-se com comportamentos consistentes ao longo do tempo.",
-    "example": "Depois de falhares vários prazos, passas a comunicar antecipadamente os atrasos e a cumprir as novas datas acordadas."
+    "takeaway": "Depois de uma falha, a confiança precisa de mudanças credíveis e limites claros, não apenas de promessas repetidas.",
+    "example": "Depois de alguém partilhar informação confidencial, a equipa define regras de acesso e passos transparentes para evitar nova divulgação."
   },
   {
     "id": 2000138,
@@ -2031,17 +2031,17 @@
   },
   {
     "id": 2000146,
-    "title": "A intenção não apaga o impacto",
+    "title": "Um pedido de desculpa não conclui a reparação",
     "theme": "Comunidade",
-    "angle": "Responsabilidade",
-    "post": "A intenção ajuda a explicar o que aconteceu, mas não anula o efeito das nossas palavras ou decisões. Invocá-la para encerrar a conversa deixa a pessoa afectada sem espaço.",
-    "question": "Que efeito teve a tua atitude, independentemente do que pretendias?",
-    "action": "Reconhece primeiro o impacto descrito pela outra pessoa; explica a intenção depois, sem a usar para anular o dano.",
+    "angle": "Responsabilidade nas relações",
+    "post": "Reconhecer que causámos dano pode começar com um pedido de desculpa, mas não termina necessariamente aí. A reparação exige escutar o impacto, assumir responsabilidade e perceber o que pode ser corrigido. A pessoa afectada pode precisar de tempo; pedir desculpa não cria uma obrigação de perdoar.",
+    "question": "O que tornaria credível uma reparação para além das palavras «desculpa»?",
+    "action": "Se magoaste alguém, pergunta o que pode ser reparado sem exigir uma resposta ou perdão imediato.",
     "origin": "Prática Sapientia — Responsabilidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A intenção explica; não apaga o impacto.",
-    "example": "Uma observação dita como brincadeira faz um colega deixar de participar."
+    "takeaway": "Um pedido de desculpa abre um processo; não o encerra.",
+    "example": "Se partilhaste uma informação privada sem autorização, reparar inclui reconhecer a quebra de confiança, travar a divulgação e respeitar os limites da pessoa."
   },
   {
     "id": 2000147,
@@ -2353,17 +2353,17 @@
   },
   {
     "id": 2000169,
-    "title": "A confiança pública exige transparência",
+    "title": "A transparência torna o poder escrutinável",
     "theme": "Comunidade",
-    "angle": "Instituições",
-    "post": "Uma decisão opaca enfraquece a confiança mesmo quando é legal. Explicar critérios permite avaliar os motivos, mesmo quando há desacordo.",
-    "question": "Consegues reconstruir os critérios de uma decisão institucional com a informação que foi divulgada?",
-    "action": "Quando participares numa decisão colectiva, torna públicos os critérios e explica as alternativas rejeitadas.",
+    "angle": "Instituições e cidadania",
+    "post": "As instituições tomam decisões que afectam pessoas que não participaram nelas. Tornar públicos os critérios, os motivos, as alternativas consideradas e os possíveis conflitos de interesse permite avaliar não apenas se uma decisão é legal, mas também se é justa. A transparência não garante uma boa decisão; permite questioná-la com informação.",
+    "question": "Que informação precisarias de conhecer para avaliar uma decisão pública que te afecta?",
+    "action": "Ao analisar uma decisão institucional, procura os critérios, a fundamentação e os meios disponíveis para a contestar.",
     "origin": "Prática Sapientia — Instituições",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A confiança precisa de razões que possam ser examinadas.",
-    "example": "Uma associação muda as regras de apoio sem explicar os critérios."
+    "takeaway": "A transparência não elimina o desacordo; permite que o desacordo tenha fundamento.",
+    "example": "Um município publica os critérios e a fundamentação da adjudicação de um contrato."
   },
   {
     "id": 2000170,
