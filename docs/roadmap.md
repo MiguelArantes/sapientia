@@ -10,17 +10,18 @@
 - [x] Interface responsiva para computador e dispositivos móveis
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] 943 mensagens distribuídas por cinco temas
+- [x] 938 mensagens distribuídas por cinco temas
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
 - [x] IDs globais migrados para intervalos exclusivos por tema
 - [x] Validação estrutural de IDs, campos e duplicações literais nos campos editoriais
-- [x] Sabedoria: 116; Comunidade: 202; Resiliência: 214; História: 200; Descoberta: 211
+- [x] Sabedoria: 116; Comunidade: 202; Resiliência: 214; História: 200; Descoberta: 206
 - [x] Remoção de duplicações literais de acções e exemplos detectadas na revisão transversal
+- [x] Remoção de cinco entradas de Descoberta que repetiam factos já apresentados
 
 ## Auditorias e validação pendentes
-- [ ] Rever semanticamente todas as 943 mensagens à luz da filosofia: ajudar uma pessoa a crescer através do pensamento
+- [ ] Rever semanticamente todas as 938 mensagens à luz da filosofia: ajudar uma pessoa a crescer através do pensamento
 - [ ] Verificar individualmente as afirmações e fontes das 200 mensagens de História
-- [ ] Verificar individualmente as afirmações e fontes das 211 mensagens de Descoberta (15 mensagens novas já verificadas)
+- [ ] Verificar individualmente as afirmações e fontes das 206 mensagens de Descoberta (15 mensagens novas já verificadas)
 - [ ] Confirmar a correspondência entre as reflexões identificadas como Novo Testamento e as respectivas passagens
 - [ ] Rever sobreposições conceptuais entre os cinco temas, para além de duplicações literais
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
