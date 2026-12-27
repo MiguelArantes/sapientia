@@ -12,7 +12,7 @@ https://miguelarantes.github.io/sapientia/
 
 ## Identidade visual
 
-A identidade visual usa um símbolo de livro aberto e crescimento, em tons de índigo, dourado e verde. O ícone é disponibilizado em SVG escalável para os diferentes tamanhos da aplicação e instalação PWA.
+A identidade visual usa um símbolo de livro aberto, em tons de índigo, dourado e verde. O ícone é disponibilizado em SVG escalável para os diferentes tamanhos da aplicação e instalação PWA.
 
 ## Instalar
 
