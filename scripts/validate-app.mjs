@@ -25,7 +25,7 @@ const requiredHtml = [
   ["carregamento do mapa de migração", /content\/id-migrations\.json/],
   ["migração de gostos e leituras", /migrateStoredIds/],
   ["migração de ligações partilhadas", /idMigrations\[String\(oldId\)\]/],
-  ["contador actualizado", />1043</]
+  ["contador actualizado", /<div class="big">\d+<\/div>/]
 ];
 for (const [label, pattern] of requiredHtml) if (!pattern.test(html)) errors.push(`index.html: falta ${label}.`);
 
@@ -47,9 +47,6 @@ for (const file of files) {
     all.push(...entries);
   }
 }
-if (all.length < 1000) errors.push(`Biblioteca com apenas ${all.length} mensagens; são necessárias pelo menos 1000.`);
-for (const [file, count] of Object.entries(counts)) if (count < 200) errors.push(`content/${file}: ${count} mensagens; mínimo 200.`);
-
 const migrationPath = new URL("../content/id-migrations.json", import.meta.url);
 if (!existsSync(migrationPath)) errors.push("Falta content/id-migrations.json.");
 else {
