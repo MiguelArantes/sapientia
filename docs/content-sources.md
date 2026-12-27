@@ -324,3 +324,21 @@ As 84 entradas deste intervalo tinham a origem genérica `Prática Sapientia —
 - Assembleia da República, Arquivo Nacional da Torre do Tombo e fontes académicas de história portuguesa — formação do Estado, concelhos, diversidade religiosa, Inquisição, expansão, escravatura, massacre de 1506, Ultimato e Estado Novo.
 
 **Estado:** referências de partida atribuídas por assunto. Não foram ainda consultadas e confrontadas individualmente com cada afirmação do texto. Não contar estas 84 entradas como verificadas. A auditoria factual deve registar, para cada ID, o URL exacto, a passagem relevante, a data de consulta e o resultado (confirmado, confirmado com nuance ou corrigir).
+
+
+## Verificação directa adicional — História (27 de Dezembro de 2026)
+
+As seguintes afirmações foram confrontadas com as páginas institucionais indicadas. A confirmação refere-se ao núcleo factual descrito, não a todas as interpretações ou implicações editoriais da reflexão.
+
+| ID | Afirmação verificada | Fonte consultada | Resultado |
+|---:|---|---|---|
+| 4000067 | A Rota da Seda era uma rede de rotas terrestres e marítimas que ligava várias regiões da Ásia e áreas vizinhas. | [UNESCO — Silk Roads](https://whc.unesco.org/en/list/1442) | Confirmado; a UNESCO descreve uma rede interligada e os seus efeitos comerciais, sociais e culturais. |
+| 4000099 | A descolonização produziu trajectórias políticas distintas, e a independência não gerou resultados uniformes entre os novos Estados. | [U.S. Department of State — Decolonization of Asia and Africa, 1945–1960](https://history.state.gov/milestones/1945-1952/asia-and-africa) | Confirmado quanto à diversidade de trajectórias; a afirmação sobre dependência económica exige fontes económicas específicas e não fica integralmente provada por esta página. |
+| 4000137 | A formação do Estado português incluiu o Tratado de Zamora de 1143 e o reconhecimento papal de 1179. | [Assembleia da República — cronologia histórica](https://www.parlamento.pt/Parlamento/Paginas/liberdade-religiosa.aspx) | Confirmado no essencial; a consolidação territorial foi um processo mais longo, como a reflexão também assinala. |
+| 4000140 | A decisão de 1496 determinou a expulsão de judeus e muçulmanos que não aceitassem a conversão, seguida de conversões forçadas. | [Assembleia da República — Os Caminhos da Liberdade Religiosa em Portugal](https://www.parlamento.pt/Parlamento/Paginas/liberdade-religiosa.aspx) | Confirmado no essencial; distinguir a ordem de 1496 dos baptismos forçados de 1497. |
+| 4000141 | A Inquisição foi estabelecida em Portugal em 1536 e abolida em 1821. | [Assembleia da República — A abolição da Inquisição](https://www.parlamento.pt/Parlamento/Paginas/A-abolicao-da-Inquisicao-1821.aspx) | Confirmado. |
+| 4000144 | O massacre de Lisboa de 1506 ocorreu num contexto de violência contra cristãos-novos. | [Assembleia da República — Os Caminhos da Liberdade Religiosa em Portugal](https://www.parlamento.pt/Parlamento/Paginas/liberdade-religiosa.aspx) | Confirmado quanto à ocorrência e ao contexto; evitar números de vítimas sem fonte específica e metodologia explícita. |
+| 4000145 | O Ultimato britânico de Janeiro de 1890 exigiu a retirada portuguesa dos territórios entre Angola e Moçambique e desencadeou contestação política. | [Assembleia da República — Ultimato britânico (1890)](https://www.parlamento.pt/Parlamento/Paginas/Ultimato-britanico.aspx) | Confirmado. |
+| 4000146 | O Estado Novo recorreu a censura, propaganda, polícia política e repressão da oposição. | [Debates Parlamentares — Estado Novo](https://debates.parlamento.pt/?pid=r3) | Confirmado no essencial; a reflexão resume mecanismos distintos que devem continuar contextualizados por período. |
+
+**Resultado deste lote:** oito entradas verificadas directamente ou com ressalvas explicitadas. A verificação destas oito não fecha a auditoria das restantes entradas históricas.
