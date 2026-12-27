@@ -1,87 +1,101 @@
-# Orientações editoriais
+# Orientações editoriais da SAPIENTIA
 
-## Propósito central
+## Único objectivo
 
-A SAPIENTIA existe para provocar uma mudança de perspectiva e transformar essa descoberta numa oportunidade de crescimento pessoal.
+**Fazer as pessoas parar para pensar.**
 
-A experiência ideal começa com uma sensação como «nunca tinha olhado para isto desta maneira». Mas não termina aí. Deve também abrir espaço para perguntas como «o que é que isto me ajuda a compreender melhor?» ou «como posso crescer, pensar, agir ou relacionar-me de forma mais consciente a partir daqui?».
+Este é o único objectivo da SAPIENTIA. Não existem objectivos secundários, versões alternativas ou missões adicionais.
 
-O objectivo não é dizer às pessoas como devem ser, impor uma moral ou oferecer respostas fechadas. É dar-lhes matéria para pensarem, descobrirem novas ligações e se tornarem pessoas mais conscientes, completas e capazes de escolher.
+Cada mensagem deve criar um momento de reflexão. Deve levar o leitor a interromper, ainda que por instantes, o pensamento automático e a considerar uma ideia, uma pergunta, uma situação ou uma perspectiva.
 
-## O efeito pretendido em cada reflexão
+Não acrescentar ao propósito expressões como «compreender melhor o mundo», «ser uma pessoa melhor», «promover o crescimento» ou «desenvolver competências». Podem surgir efeitos diferentes em cada leitor, mas não são objectivos editoriais da aplicação.
 
-Sempre que possível, cada conteúdo deve reunir duas dimensões:
+## O que uma mensagem deve fazer
 
-1. **Mudança de perspectiva:** revelar algo que não era evidente, questionar uma ideia tomada como certa, ligar conceitos que pareciam separados ou apresentar uma realidade sob outro ângulo.
-2. **Possibilidade de crescimento:** ajudar o leitor a desenvolver discernimento, curiosidade, empatia, autoconhecimento, pensamento crítico, responsabilidade, criatividade ou capacidade de agir melhor.
+Uma mensagem só pertence à SAPIENTIA se oferecer matéria real para pensar. Pode fazê-lo ao:
 
-Nem todas as entradas têm de terminar numa acção prática explícita. Algumas podem valer sobretudo pela pergunta que deixam a ecoar. Mas nenhuma deve limitar-se a transmitir informação interessante sem uma razão para a incluir na SAPIENTIA.
+- questionar uma ideia que parece óbvia;
+- revelar uma contradição, tensão ou consequência pouco considerada;
+- apresentar um facto ou situação que altere a leitura habitual de um assunto;
+- aproximar ideias que raramente são relacionadas;
+- explorar uma escolha, comportamento, relação ou acontecimento por outro ângulo;
+- deixar uma pergunta genuína sem impor uma resposta.
+
+A mensagem não precisa de surpreender, aconselhar ou terminar com uma tarefa. Precisa de justificar o instante de atenção que pede ao leitor.
 
 ## O que a SAPIENTIA não é
 
-- Não é uma enciclopédia de curiosidades: um facto surpreendente, por si só, não constitui uma reflexão.
-- Não é uma colecção de frases inspiracionais: uma frase bonita não substitui uma ideia desenvolvida.
-- Não é um manual de moral: não deve dar sermões nem impor uma interpretação única.
-- Não é uma lista de conselhos genéricos: perguntas e acções devem nascer da ideia concreta, não ser acrescentadas mecanicamente.
-- Não deve confundir crescimento com produtividade, sucesso, optimismo permanente ou resistência a qualquer custo.
-- Não deve transformar sofrimento, erro ou dificuldade em lições obrigatórias, nem sugerir que todas as situações têm uma resposta simples.
+- Não é uma enciclopédia de curiosidades: informação interessante sem reflexão não chega.
+- Não é uma colecção de frases inspiracionais: uma frase bonita não substitui uma ideia.
+- Não é um manual de moral: não dá sermões nem impõe uma interpretação.
+- Não é uma lista de conselhos: não transforma cada mensagem numa instrução.
+- Não é uma aplicação de produtividade, auto-ajuda ou optimismo obrigatório.
+- Não romantiza sofrimento, erro ou dificuldade.
+- Não apresenta generalizações como verdades universais.
+- Não acrescenta uma lição artificial a um facto apenas para o tornar edificante.
+
+## Os cinco temas
+
+Sabedoria, Comunidade, Resiliência, História e Descoberta são áreas temáticas para organizar conteúdos. Não são cinco objectivos diferentes.
+
+Cada tema deve cumprir exactamente o mesmo objectivo: **fazer as pessoas parar para pensar**.
+
+- **Sabedoria:** ideias, decisões, conhecimento, percepção e pensamento.
+- **Comunidade:** relações, convivência, cooperação, diferenças e responsabilidade partilhada.
+- **Resiliência:** dificuldade, mudança, adaptação, limites e recuperação.
+- **História:** acontecimentos, escolhas e transformações do passado que permitem uma reflexão.
+- **Descoberta:** fenómenos, ciência, ideias e conhecimento que desafiam a percepção habitual.
+
+A classificação temática não deve obrigar uma mensagem a seguir uma moral ou uma fórmula.
 
 ## Estrutura das mensagens
 
-Os campos devem funcionar como partes de um percurso de pensamento. Não são caixas independentes a preencher nem uma fórmula rígida.
+Os campos são instrumentos editoriais. Não são uma fórmula que tenha de ser preenchida mecanicamente.
 
-- **title — Título:** apresenta a tensão, a ideia ou a descoberta de forma breve. Deve despertar interesse sem revelar necessariamente toda a conclusão.
-- **post — Reflexão:** desenvolve a ideia central. Pode partir de um facto, situação, pergunta, observação ou contraste. Deve conduzir o leitor a ver algo de forma diferente, com clareza e sem exagerar o que se sabe.
-- **question — Pergunta:** leva a nova perspectiva para o pensamento ou experiência do leitor. Deve abrir espaço a uma reflexão genuína, não pedir apenas que repita a mensagem nem sugerir uma resposta moralmente correcta.
-- **action — Experimenta / Acção:** quando fizer sentido, propõe uma experiência pequena, concreta e voluntária: observar, testar, conversar, reconsiderar, procurar evidência ou fazer algo de maneira diferente. Deve ser possível e estar ligada à reflexão. Não inventar uma tarefa só para preencher o campo.
-- **takeaway — Ideia a reter:** condensa a descoberta ou a mudança de perspectiva numa formulação memorável. Não deve ser apenas uma repetição do título nem uma ordem.
-- **example — Exemplo:** aproxima a ideia da realidade através de uma situação concreta e credível. Deve esclarecer, não manipular emocionalmente nem fingir provar uma regra universal.
-- **origin — Origem / referência interna:** regista a origem, passagem ou fonte que permite verificar a ideia. É documentação editorial interna e não deve ser exposta na interface pública.
+- **title — Título:** desperta interesse e apresenta o assunto ou a tensão central, sem recorrer a sensacionalismo.
+- **post — Reflexão:** contém a ideia principal. Deve ser clara, rigorosa, autónoma e suficientemente desenvolvida para sustentar a reflexão.
+- **question — Pergunta:** abre espaço para o leitor pensar. Não deve repetir o texto, conduzir a uma resposta moralmente correcta ou funcionar como pergunta retórica vazia.
+- **action — Acção:** só deve existir quando uma experiência, observação ou pesquisa acrescenta valor à reflexão. Deve ser concreta, voluntária e directamente ligada à ideia. Não inventar tarefas para preencher o campo.
+- **takeaway — Ideia a reter:** condensa uma descoberta ou tensão sem repetir simplesmente o título, dar uma ordem ou fechar a reflexão.
+- **example — Exemplo:** aproxima a ideia de uma situação concreta e credível. Não deve fingir provar uma regra universal.
+- **origin — Origem / referência interna:** identifica a passagem, obra ou fonte necessária para a verificação editorial. Não é apresentada na interface pública.
 
-A sequência desejável é: **despertar interesse → desenvolver uma nova perspectiva → convidar à reflexão pessoal → abrir uma possibilidade de crescimento**. A ordem pode variar conforme o conteúdo, e nem todas as mensagens precisam de enfatizar todos os passos com a mesma intensidade.
+## Critérios de revisão
 
-## Critérios de qualidade
+Antes de aceitar uma entrada, verificar:
 
-Antes de aceitar ou rever uma entrada, perguntar:
+1. Esta mensagem faz realmente parar para pensar?
+2. Existe uma ideia concreta ou apenas informação, inspiração ou conselho?
+3. O leitor encontra uma perspectiva, tensão ou pergunta que merece atenção?
+4. O texto é claro, autónomo e rigoroso?
+5. A pergunta nasce naturalmente da reflexão e não impõe uma resposta?
+6. A acção, se existir, acrescenta valor e não é artificial?
+7. O exemplo é credível e não exagera o que pretende ilustrar?
+8. A mensagem evita moralização, paternalismo e conclusões simplistas?
+9. Acrescenta uma reflexão própria ou repete outra já existente?
+10. Está classificada no tema mais adequado sem transformar o tema num objectivo independente?
 
-1. O que é que o leitor pode ver aqui que talvez nunca tenha visto desta maneira?
-2. A ideia é realmente interessante para a reflexão ou é apenas uma curiosidade?
-3. A pergunta nasce naturalmente do conteúdo e permite uma resposta pessoal honesta?
-4. Existe uma possibilidade real de aprender, crescer ou agir com mais consciência?
-5. A acção, se existir, é concreta, proporcional e não paternalista?
-6. O exemplo é credível e ajuda a compreender a ideia?
-7. Estamos a respeitar a complexidade do tema, distinguindo factos, interpretações e incerteza?
-8. A entrada acrescenta algo próprio à SAPIENTIA ou repete uma ideia já presente?
+Se a resposta à primeira pergunta for não, a entrada não cumpre a filosofia da SAPIENTIA e deve ser reescrita ou removida. A presença de todos os campos não torna uma mensagem automaticamente válida.
 
-Se a mensagem só informa, só inspira ou só aconselha, deve ser repensada. O leitor não tem de concordar com uma conclusão pré-fabricada; deve sair com mais possibilidades de pensar.
+## Conteúdos de origem no Novo Testamento
 
-## Diferença entre os cinco temas
-
-Os temas partilham o propósito central, mas não devem tornar-se cinco versões da mesma mensagem:
-
-- **Sabedoria:** melhorar a forma de pensar, decidir, interpretar e lidar com a complexidade.
-- **Comunidade:** compreender melhor os outros, as relações, a cooperação, a empatia e a responsabilidade partilhada.
-- **Resiliência:** compreender a mudança, a dificuldade, a adaptação, os limites e a capacidade de recuperar sem romantizar o sofrimento.
-- **História:** olhar para o presente com maior profundidade através das experiências, escolhas, conflitos e transformações do passado.
-- **Descoberta:** explorar o desconhecido, questionar certezas e deixar que novos conhecimentos alterem a forma como vemos a realidade e a nós próprios.
-
-## Reflexões de origem no Novo Testamento
-
-- As 225 reflexões originais derivam exclusivamente de fontes do Novo Testamento.
-- As referências de origem são mantidas para verificação editorial interna; não são apresentadas na interface pública.
-- A experiência pública não usa rótulos bíblicos, referências de capítulos e versículos, enquadramento litúrgico ou nomes de figuras bíblicas.
-- As parábolas podem ser modernizadas, desde que o sentido original seja preservado.
-- Cada texto deve constituir uma reflexão autónoma, clara e relevante para a vida contemporânea.
-- Não basta retirar nomes próprios: é necessário reescrever o pensamento quando a compreensão depende de conhecer o episódio original.
+- Quando uma reflexão deriva de uma passagem do Novo Testamento, a referência deve ser exacta e o sentido original deve ser respeitado.
+- A interface pública não apresenta referências bíblicas, enquadramento litúrgico ou nomes de figuras bíblicas, de acordo com a opção editorial do projecto.
+- As parábolas podem ser transpostas para contextos actuais, desde que a ideia central não seja distorcida.
+- A reflexão deve ser autónoma: não pode depender de o leitor conhecer o episódio original.
+- Não atribuir ao texto bíblico conclusões que a passagem não sustenta.
 
 ## História, ciência e conhecimento
 
-- Estes conteúdos são independentes das reflexões de origem no Novo Testamento e não devem ser apresentados como derivados de fontes religiosas.
-- Factos históricos e científicos devem ter fonte identificável no campo interno de origem.
-- Distinguir factos documentados de interpretações, hipóteses ou simplificações populares.
-- Evitar datas, prioridades e afirmações absolutas quando a investigação apresenta incerteza ou debate.
-- A curiosidade deve servir a descoberta de uma perspectiva, não ser o destino final da mensagem.
+- Factos históricos e científicos devem ter uma fonte identificável e consultável.
+- A fonte tem de sustentar a afirmação concreta, não apenas tratar do mesmo tema.
+- Distinguir factos documentados, interpretações, hipóteses e simplificações.
+- Confirmar datas, números, causalidade e afirmações de prioridade.
+- Quando existe debate ou incerteza, isso deve ficar explícito.
+- O facto ou a descoberta deve servir a reflexão; não basta ser curioso.
 
-## Crescimento sem imposição
+## Regra final
 
-A SAPIENTIA deve ajudar o leitor a crescer sem o tratar como alguém que precisa de ser corrigido. Deve oferecer possibilidades, não receitas; perguntas, não julgamentos; perspectivas, não certezas artificiais. Crescer pode significar mudar de opinião, reconhecer limites, pedir ajuda, escutar melhor, agir, parar ou simplesmente compreender algo com maior profundidade.
+A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**.
+
+Toda a decisão editorial — criar, manter, rever, classificar ou remover uma mensagem — deve ser avaliada exclusivamente por este critério.
