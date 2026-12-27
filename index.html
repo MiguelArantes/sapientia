@@ -281,7 +281,7 @@ function open(id){
  $('#mQuestion').textContent=x.question;
  $('#mExample').textContent=x.example;
  $('#mTakeaway').textContent=x.takeaway;
- $('#mAction').textContent=x.action;
+ $('#mAction').textContent=x.action||'';
  $('#mActionWrap').hidden=!x.action?.trim();
  $('#modalBg').style.display='flex';
  $('#modalBg').setAttribute('aria-hidden','false');
