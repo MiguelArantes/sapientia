@@ -66,7 +66,7 @@ if (counts.Descoberta < 200) errors.push(`Descoberta tem de ter pelo menos 200 e
 for (const item of all.filter(item => item.id >= 5000000)) {
   if (item.id < 5000000 || item.id > 5999999) errors.push(`ID de Descoberta fora do intervalo reservado: ${item.id}`);
 }
-if (all.length !== 832) errors.push(`Total esperado: 832; encontrado: ${all.length}`);
+if (all.length !== 885) errors.push(`Total esperado: 885; encontrado: ${all.length}`);
 
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
