@@ -59,7 +59,7 @@ Este documento distingue **fontes directamente consultadas** de **pistas bibliog
 
 ## Verificações directas — Descoberta
 
-**35 das 211 entradas verificadas:** 20 entradas preexistentes e 15 novas entradas acrescentadas nesta integração.
+**35 das 205 entradas verificadas:** 20 entradas preexistentes e 15 novas entradas acrescentadas nesta integração.
 
 | ID actual | Título | Afirmação verificada | Fonte directa | Resultado |
 |---:|---|---|---|---|
