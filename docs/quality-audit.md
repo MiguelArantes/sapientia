@@ -51,3 +51,15 @@ Foram também corrigidos 12 conjuntos de acção/exemplo que estavam repetidos o
 A distribuição actual da biblioteca é: Sabedoria 116, Comunidade 143, Resiliência 215, História 147 e Descoberta 211 — 832 mensagens no total. A validação estrutural foi actualizada para estes valores, para verificar o intervalo de IDs reservado a Resiliência e para rejeitar perguntas duplicadas.
 
 **Limite:** esta etapa revê editorialmente o tema Resiliência. Não constitui uma verificação factual individual das origens nem fecha a auditoria semântica integral dos restantes temas. Os testes em dispositivos reais também permanecem em aberto.
+
+
+## História — expansão para 200 mensagens (27 de Dezembro de 2026)
+
+- A biblioteca passou de 147 para **200 mensagens**; total global: **786 mensagens**.
+- Foram acrescentadas 53 entradas com IDs no intervalo reservado à História (4000001–4000053). Os 147 IDs anteriores foram preservados por compatibilidade: podem estar associados a favoritos, leituras ou outros dados persistidos. A migração desses identificadores exige uma estratégia própria e não foi feita nesta alteração.
+- As 53 entradas novas tiveram acções, sínteses e exemplos revistos individualmente para remover texto genérico e ligar cada elemento à pergunta e ao assunto da mensagem.
+- Validação estrutural: 200 registos, sem IDs ou títulos duplicados, sem campos obrigatórios em falta; as acções, sínteses e exemplos das 53 entradas novas são individualizados.
+- **Limite factual:** 84 entradas antigas continuam com a origem interna «Prática Sapientia — História», sem fonte externa identificável. A indicação de instituições ou referências nos restantes registos também não equivale a uma verificação individual. Não se declara concluída a verificação factual integral das 200 mensagens.
+- **Critério filosófico:** a revisão editorial usa a regra única: a SAPIENTIA ajuda uma pessoa a crescer através do pensamento. A pergunta deve abrir espaço à reflexão; acções e sínteses são opcionais e nunca devem impor uma lição ou resposta.
+
+A alteração quantitativa e estrutural está validada. A verificação factual integral das entradas antigas permanece explicitamente pendente e não deve ser confundida com a auditoria editorial realizada.
