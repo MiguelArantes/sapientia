@@ -86,3 +86,14 @@ A aplicação continua a ser uma experiência de leitura. Este documento não pr
 ## Manutenção
 
 Antes de acrescentar um exercício, verificar se já existe no catálogo uma mensagem que o possa acolher. Preferir melhorar uma acção existente a criar outra mensagem que repita a mesma ideia. Registar o ID da mensagem revista e manter a rastreabilidade das referências metodológicas em [Leituras de referência](reading-inspirations.md).
+
+
+## Primeira integração de conteúdos — 27 de Dezembro de 2026
+
+Foram acrescentadas dez mensagens originais ao catálogo após comparação com os conteúdos existentes:
+
+- **Sabedoria:** 1000217 (voz interior justa) e 1000218 (capacidades e expectativas).
+- **Comunidade:** 2000203 (validar emoções sem concordância automática), 2000204 (respeitar o tempo de cada pessoa) e 2000205 (presença sem conselho perfeito).
+- **Resiliência:** 3000215 (emoções simultâneas), 3000216 (sofrimento sem competição), 3000217 (descanso antes do limite), 3000218 (correcção sem crueldade) e 3000219 (pedir companhia sem explicação completa).
+
+As mensagens foram escritas de raiz. As obras indicadas nos campos `origin` funcionaram como referências metodológicas, não como fontes de texto para reprodução. A revisão verificou relevância humana, especificidade, autonomia, proporcionalidade, coerência entre campos e distinção face às mensagens existentes. A validação estrutural confirmou campos obrigatórios, IDs únicos, ausência de duplicações literais e exemplos distintos do texto principal.
