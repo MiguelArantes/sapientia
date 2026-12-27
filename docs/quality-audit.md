@@ -1,6 +1,6 @@
 # Auditoria de qualidade — SAPIENTIA
 
-**Estado:** validação estrutural e revisão de duplicações literais concluídas; auditoria semântica integral, verificação factual completa e testes em dispositivos continuam pendentes.
+**Estado:** validação estrutural, revisão de duplicações literais e verificação factual de amostras concluídas; auditoria semântica integral, verificação factual completa e testes em dispositivos continuam pendentes.
 
 ## Filosofia da aplicação
 
@@ -10,12 +10,14 @@ A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. O s
 
 | Tema | Mensagens |
 |---|---:|
-| Sabedoria | 116 |
-| Comunidade | 202 |
+| Sabedoria | 216 |
+| Comunidade | 201 |
 | Resiliência | 214 |
 | História | 200 |
-| Descoberta | 206 |
-| **Total** | **938** |
+| Descoberta | 205 |
+| **Total** | **1036** |
+
+Todos os cinco temas têm pelo menos 200 mensagens.
 
 ## Estrutura e IDs
 
@@ -26,47 +28,51 @@ Os cinco ficheiros foram migrados para intervalos exclusivos de IDs:
 - História: 4000000–4999999
 - Descoberta: 5000000–5999999
 
-O validador verifica os campos obrigatórios, o tema, os intervalos, a unicidade global dos IDs, as contagens e a ausência de duplicações literais em título, texto, pergunta, acção, síntese e exemplo.
+O schema e o validador verificam os intervalos temáticos. O validador também verifica campos obrigatórios, correspondência do tema, unicidade global dos IDs, contagens e ausência de duplicações literais em título, texto, pergunta, acção, síntese e exemplo.
 
 ## Correcções resultantes da revisão transversal
 
-A comparação das cinco bibliotecas detectou duplicações literais de acções e exemplos, concentradas em Resiliência. Como os campos `action` e `example` são opcionais, as repetições foram removidas em vez de manter texto genérico apenas para preencher a estrutura. Foram removidas 36 repetições de acções e 36 de exemplos, preservando a primeira ocorrência de cada formulação. Foi também removida uma entrada de Resiliência cujo título e ideia repetiam uma mensagem de Sabedoria. A biblioteca de Resiliência ficou com 214 mensagens.
+Na biblioteca de Resiliência foram removidas 36 repetições literais de acções e 36 de exemplos, preservando a primeira ocorrência de cada formulação. Como estes campos são opcionais, as repetições foram removidas em vez de manter texto genérico apenas para preencher a estrutura. Foi também removida uma entrada cujo título e ideia repetiam uma mensagem de Sabedoria. Resiliência ficou com 214 mensagens.
 
-Na biblioteca de Descoberta foram removidas cinco entradas que repetiam factos já apresentados: Antártida como deserto, movimento das placas tectónicas, depressão do ponto de congelação da água com sal, petricor e ponto triplo da água. A biblioteca ficou com 206 mensagens, mantendo-se acima de 200.
+Em Descoberta foram removidas seis entradas que repetiam factos já apresentados: Antártida como deserto, movimento das placas tectónicas, depressão do ponto de congelação da água com sal, petricor, ponto triplo da água e tamanhos diferentes do infinito. Descoberta ficou com 205 mensagens.
 
-Foram integradas 59 mensagens novas em Comunidade e 53 em História, preservando o conteúdo já existente na versão principal. A colecção total é agora de 938 mensagens.
+Em Comunidade foi removida uma entrada sobre perdão cuja ideia e pergunta se sobrepunham fortemente a uma reflexão de Sabedoria. O tema ficou com 201 mensagens.
 
-A comparação lexical também assinalou grupos de História que tratam do mesmo acontecimento com perspectivas próximas, incluindo a partição da Índia, Yellowstone, o Tratado da Antártida, a ponte aérea de Berlim, a Restauração Meiji e a primeira imagem de um buraco negro. Algumas entradas parecem trabalhar ângulos diferentes; a distinção conceptual ainda exige leitura humana. A ausência de duplicações literais não prova que todas as mensagens apresentem ideias distintas.
+A comparação lexical de História também assinalou grupos que tratam do mesmo acontecimento com perspectivas próximas, incluindo a partição da Índia, Yellowstone, o Tratado da Antártida, a ponte aérea de Berlim, a Restauração Meiji e a primeira imagem de um buraco negro. Algumas entradas parecem trabalhar ângulos diferentes; a distinção conceptual ainda exige leitura humana.
 
-## Descoberta
+Foram integradas 100 mensagens novas em Sabedoria. A colecção total é agora de 1036 mensagens. A ausência de duplicações literais não prova que todas as mensagens apresentem ideias distintas; a revisão semântica integral continua pendente.
 
-A biblioteca de Descoberta contém 206 mensagens. As 15 mensagens novas da expansão anterior foram confrontadas com fontes institucionais ou académicas específicas; o registo de fontes documenta URLs e o âmbito da confirmação. Esta verificação não cobre individualmente todas as mensagens anteriores. A presença de uma instituição no campo `origin` não prova, por si só, que a formulação específica esteja confirmada.
+## Sabedoria
 
-## Resiliência
-
-A biblioteca foi expandida de 116 para 215 mensagens. As 99 perguntas acrescentadas foram reescritas individualmente para evitar fórmulas genéricas. Foram corrigidos conjuntos de acção/exemplo repetidos ou desalinhados. Na revisão transversal seguinte, foram ainda removidas acções e exemplos literalmente repetidos e uma entrada conceptualmente sobreposta com Sabedoria, resultando em 214 mensagens.
-
-A revisão editorial não equivale a uma verificação factual de cada origem nem certifica que todas as 214 mensagens contribuam adequadamente para o crescimento através do pensamento.
+A biblioteca contém 216 mensagens, incluindo 100 entradas novas sobre julgamento, decisão, dúvida, conhecimento, atenção, linguagem, responsabilidade e interpretação. A estrutura e a ausência de duplicações literais foram verificadas. A adequação de cada mensagem à filosofia — ajudar a pessoa a crescer através do pensamento — ainda requer leitura editorial individual.
 
 ## Comunidade
 
-A biblioteca contém 202 mensagens, incluindo 59 entradas acrescentadas. A revisão anterior reescreveu as entradas 2000103–2000124 para evitar o formato de manual de técnicas sociais e privilegiar reflexão sobre autenticidade, reciprocidade, limites e relações de poder. A validação estrutural confirma IDs únicos e campos essenciais completos.
+A biblioteca contém 201 mensagens. As 59 entradas acrescentadas receberam perguntas, acções e exemplos específicos; as entradas 2000103–2000124 foram reescritas para deixarem de funcionar como um manual de técnicas sociais e passarem a questionar autenticidade, reciprocidade, limites e relações de poder. Uma entrada redundante sobre perdão foi removida na revisão transversal.
+
+## Resiliência
+
+A biblioteca contém 214 mensagens. As 99 perguntas acrescentadas foram reescritas individualmente para evitar fórmulas genéricas. A revisão transversal removeu acções e exemplos literalmente repetidos e uma entrada conceptualmente sobreposta com Sabedoria. A revisão editorial não equivale a uma verificação factual de cada origem nem certifica que todas as mensagens contribuem adequadamente para o crescimento através do pensamento.
 
 ## História
 
-A biblioteca contém 200 mensagens, incluindo 53 entradas acrescentadas sobre processos históricos, instituições, relações entre sociedades e escolhas colectivas. As origens estão registadas nos próprios conteúdos, mas as afirmações das 53 novas entradas ainda precisam de verificação factual individual antes de serem descritas como confirmadas.
+A biblioteca contém 200 mensagens, incluindo 53 entradas acrescentadas sobre processos históricos, instituições, relações entre sociedades e escolhas colectivas. **48 das 200 entradas têm verificação factual directa documentada** em [content-sources.md](content-sources.md). As restantes 152 continuam por confrontar individualmente com as fontes.
+
+## Descoberta
+
+A biblioteca contém 205 mensagens. **35 das 205 entradas têm verificação factual directa documentada** em [content-sources.md](content-sources.md). As restantes 170 continuam por confrontar individualmente com as fontes. Seis entradas que repetiam factos já presentes foram removidas.
 
 ## Fontes e limites factuais
 
-O registo [content-sources.md](content-sources.md) documenta amostras de verificações factuais anteriores. As 15 novas mensagens de Descoberta foram verificadas individualmente. As verificações anteriores de História e Descoberta abrangem amostras, não a totalidade das bibliotecas. As mensagens de Comunidade e Resiliência também não foram todas verificadas contra as respectivas fontes.
+O registo [content-sources.md](content-sources.md) distingue fontes directamente consultadas de pistas bibliográficas. As verificações confirmam afirmações concretas com ressalvas quando necessário; não validam automaticamente todas as interpretações ou aplicações presentes nas reflexões.
 
 As 225 reflexões identificadas como provenientes do Novo Testamento devem ser confrontadas individualmente com as passagens indicadas. A presença de uma referência bíblica não garante, por si só, fidelidade textual ou teológica.
 
 ## Produto, acessibilidade e PWA
 
-A inspecção do código confirma funcionamento sem backend e sem contas, armazenamento local de gostos e leituras, Ideia do Dia determinística por data local, pesquisa, filtros, partilha por ligação e leitura detalhada. O service worker inclui cache da estrutura essencial e fallback offline após uma primeira visita online.
+A aplicação tem validação automatizada de HTML, JavaScript, manifesto PWA, cache e alguns requisitos de acessibilidade estrutural, incluindo atalho para o conteúdo, estado acessível do feed e estrutura do diálogo. Isto não substitui testes com teclado, leitores de ecrã, navegadores e dispositivos reais.
 
-Ainda não estão certificados por testes em dispositivos reais a instalação, o funcionamento offline, a partilha nativa, a acessibilidade com leitores de ecrã ou o comportamento em todos os navegadores e sistemas operativos de destino.
+Ainda não estão certificados por testes em dispositivos reais a instalação, o funcionamento offline, a partilha nativa, a acessibilidade completa ou o comportamento em todos os navegadores e sistemas operativos de destino.
 
 ## Critérios para fechar a auditoria
 
@@ -77,4 +83,4 @@ Ainda não estão certificados por testes em dispositivos reais a instalação, 
 5. Confirmar a fidelidade das reflexões associadas a passagens do Novo Testamento.
 6. Testar os fluxos principais, a acessibilidade e o funcionamento PWA em dispositivos reais.
 
-A validação estrutural e a revisão de duplicações literais são resultados concretos, mas não permitem declarar a biblioteca editorial integralmente auditada.
+A validação estrutural, a revisão de duplicações literais e a verificação factual de amostras são resultados concretos, mas não permitem declarar a biblioteca editorial integralmente auditada.
