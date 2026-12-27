@@ -37,7 +37,7 @@ A validação automática não detecta necessariamente paráfrases, ideias repet
 ## Correcções editoriais aplicadas
 
 - As 80 entradas de expansão de Descoberta (5000117–5000196) receberam acções e exemplos próprios, em substituição de formulações genéricas ou repetidas do texto principal.
-- As entradas de História 4000063–4000146 deixaram de usar a origem genérica `Prática Sapientia — História`. Foram associadas a pistas bibliográficas institucionais ou académicas específicas no campo interno `origin`; 12 dessas afirmações foram já confrontadas directamente com fontes e têm resultado registado em `content-sources.md`.
+- As entradas de História 4000063–4000146 deixaram de usar a origem genérica `Prática Sapientia — História`. Foram associadas a pistas bibliográficas institucionais ou académicas específicas no campo interno `origin`; 15 dessas afirmações foram já confrontadas directamente com fontes e têm resultado registado em `content-sources.md`.
 - As orientações editoriais, a visão, o README, a interface e o manifesto PWA foram alinhados com o propósito único.
 - A leitura detalhada distingue agora reflexão, pergunta, exemplo, ideia a reter e acção opcional.
 - A cache do service worker foi actualizada para a versão v56.
@@ -46,7 +46,7 @@ A validação automática não detecta necessariamente paráfrases, ideias repet
 
 ## Verificação factual registada nesta ronda
 
-Foram verificadas directamente 12 entradas de História (IDs 4000063, 4000067, 4000080, 4000099, 4000113, 4000114, 4000137, 4000140, 4000141, 4000144, 4000145 e 4000146). As fontes, o âmbito exacto da confirmação e as ressalvas estão registados em `content-sources.md`. A confirmação destas 12 não permite extrapolar para as restantes entradas.
+Foram verificadas directamente 15 entradas de História (IDs 4000063, 4000067, 4000079, 4000080, 4000081, 4000099, 4000113, 4000114, 4000123, 4000137, 4000140, 4000141, 4000144, 4000145 e 4000146). As fontes, o âmbito exacto da confirmação e as ressalvas estão registados em `content-sources.md`. A confirmação destas 12 não permite extrapolar para as restantes entradas.
 
 ## Revisão técnica por inspecção do código
 
@@ -56,7 +56,7 @@ Esta inspecção é uma revisão de implementação, não um teste de execução
 
 ## Pendências para fechar a auditoria
 
-1. **História:** confrontar as restantes 135 afirmações com fontes directas, confirmar datas, causalidade, números e contexto; registar URL e resultado por entrada.
+1. **História:** confrontar as restantes 132 afirmações com fontes directas, confirmar datas, causalidade, números e contexto; registar URL e resultado por entrada.
 2. **Descoberta:** confrontar individualmente as 196 afirmações com fontes científicas ou institucionais, distinguindo consenso, hipótese e simplificação.
 3. **Novo Testamento:** verificar cada uma das 225 entradas identificadas como derivadas do Novo Testamento, confirmando a passagem e a fidelidade ao sentido original.
 4. **Revisão editorial:** ler as 818 mensagens, não apenas os títulos, e avaliar se cada uma cria uma oportunidade real de reflexão, sem moralização, repetição ou conselhos artificiais.
