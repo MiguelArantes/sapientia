@@ -1,6 +1,6 @@
 [
   {
-    "id": 1,
+    "id": 1000001,
     "title": "O que faz uma ideia crescer",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -14,7 +14,7 @@
     "example": "Uma pessoa pode ouvir um conselho útil muitas vezes sem o aplicar; outra pode mudar depois de uma conversa porque está pronta para o receber."
   },
   {
-    "id": 15,
+    "id": 1000002,
     "title": "Nem tudo se resolve à força",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -28,7 +28,7 @@
     "example": "Num conflito de equipa, interromper logo pode silenciar informação importante; ignorar uma injustiça evidente também pode causar dano."
   },
   {
-    "id": 29,
+    "id": 1000003,
     "title": "O poder de começar pequeno",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -42,7 +42,7 @@
     "example": "Aprender uma língua, recuperar a confiança ou desenvolver uma competência começa muitas vezes com quinze minutos por dia."
   },
   {
-    "id": 43,
+    "id": 1000004,
     "title": "A mudança começa por dentro",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -56,7 +56,7 @@
     "example": "Numa equipa, pedir pontualidade enquanto chegas sistematicamente atrasado enfraquece a tua credibilidade."
   },
   {
-    "id": 57,
+    "id": 1000005,
     "title": "Aquilo que realmente vale a pena",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -70,7 +70,7 @@
     "example": "Uma promoção pode ser importante, mas não compensa necessariamente perder a saúde ou negligenciar relações que sustentam a tua vida."
   },
   {
-    "id": 71,
+    "id": 1000006,
     "title": "Quando encontras algo que importa",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -84,7 +84,7 @@
     "example": "Uma relação não se fortalece apenas porque é importante para ti; precisa de tempo marcado, atenção e disponibilidade real."
   },
   {
-    "id": 85,
+    "id": 1000007,
     "title": "Aprender a escolher o que fica",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -98,7 +98,7 @@
     "example": "Aceitar mais um projecto profissional pode significar abdicar de descanso, estudo ou presença familiar."
   },
   {
-    "id": 113,
+    "id": 1000008,
     "title": "O valor do que parece pequeno",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -112,7 +112,7 @@
     "example": "Uma mensagem de reconhecimento a alguém que trabalha nos bastidores pode dar visibilidade a um esforço que todos tomam por garantido."
   },
   {
-    "id": 169,
+    "id": 1000009,
     "title": "Ter muito não é o mesmo que viver bem",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -126,7 +126,7 @@
     "example": "Aumentar o rendimento pode melhorar a vida, mas a procura permanente de mais pode adiar indefinidamente a sensação de suficiência."
   },
   {
-    "id": 183,
+    "id": 1000010,
     "title": "A inteligência também exige responsabilidade",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -140,7 +140,7 @@
     "example": "Uma pessoa pode usar competência técnica para resolver um problema público ou para explorar a falta de conhecimento de outros."
   },
   {
-    "id": 225,
+    "id": 1000011,
     "title": "A humildade vale mais do que a aparência",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -154,7 +154,7 @@
     "example": "Um profissional experiente pode continuar a cometer o mesmo erro se só aceitar feedback de quem concorda consigo."
   },
   {
-    "id": 267,
+    "id": 1000012,
     "title": "Não precisas de ser o primeiro",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -168,7 +168,7 @@
     "example": "Fazer um trabalho rigoroso sem receber elogios revela uma motivação diferente de trabalhar apenas para ser visto."
   },
   {
-    "id": 281,
+    "id": 1000013,
     "title": "Há convites que não devemos ignorar",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -182,7 +182,7 @@
     "example": "Uma conversa com alguém de outra área pode abrir uma possibilidade que não estava no teu plano inicial."
   },
   {
-    "id": 295,
+    "id": 1000014,
     "title": "A comparação rouba-te a alegria",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -196,7 +196,7 @@
     "example": "Comparar o teu salário com o de alguém sem considerar experiência, responsabilidades ou circunstâncias dá uma imagem incompleta."
   },
   {
-    "id": 435,
+    "id": 1000015,
     "title": "Não percas aquilo que te torna único",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -210,7 +210,7 @@
     "example": "Uma equipa precisa tanto de quem organiza e ouve como de quem apresenta ideias ou toma decisões."
   },
   {
-    "id": 449,
+    "id": 1000016,
     "title": "Começa por olhar para ti",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -224,7 +224,7 @@
     "example": "É fácil chamar desorganização à falha de um colega e justificar a própria falha como excesso de trabalho."
   },
   {
-    "id": 505,
+    "id": 1000017,
     "title": "Onde colocas a tua atenção?",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -238,7 +238,7 @@
     "example": "Acompanhar continuamente a vida de pessoas nas redes pode ocupar o tempo que querias dedicar aos teus próprios projectos."
   },
   {
-    "id": 575,
+    "id": 1000018,
     "title": "Nem tudo se resolve com velhas fórmulas",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -252,7 +252,7 @@
     "example": "Uma reunião semanal sem objectivo claro pode consumir tempo e energia só por fazer parte da rotina."
   },
   {
-    "id": 603,
+    "id": 1000019,
     "title": "As escolhas revelam quem somos",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -266,7 +266,7 @@
     "example": "Se aceitas sempre compromissos em excesso, o problema pode não ser apenas a agenda, mas a dificuldade em dizer não."
   },
   {
-    "id": 617,
+    "id": 1000020,
     "title": "Pensa antes de começar",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -280,7 +280,7 @@
     "example": "Aceitar organizar um evento sem confirmar orçamento ou disponibilidade pode transferir o custo para outras pessoas."
   },
   {
-    "id": 659,
+    "id": 1000021,
     "title": "Aprender a estar no momento",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -294,7 +294,7 @@
     "example": "Um jantar em família pode decorrer com todos à mesa, mas sem conversa se cada pessoa estiver concentrada no ecrã."
   },
   {
-    "id": 715,
+    "id": 1000022,
     "title": "Uma forma diferente de medir o sucesso",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -308,7 +308,7 @@
     "example": "Uma carreira bem-sucedida pode perder sentido se for construída à custa de relações destruídas e compromissos éticos abandonados."
   },
   {
-    "id": 771,
+    "id": 1000023,
     "title": "Ter dúvidas também faz parte",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -322,7 +322,7 @@
     "example": "Uma opinião política, científica ou social torna-se mais sólida quando consegues identificar os argumentos mais fortes do outro lado."
   },
   {
-    "id": 1401,
+    "id": 1000024,
     "title": "O que fazes com a tua raiva?",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -336,7 +336,7 @@
     "example": "A forma como tratas alguém que cometeu um erro pode revelar mais sobre os teus valores do que aquilo que dizes defender."
   },
   {
-    "id": 1513,
+    "id": 1000025,
     "title": "As palavras também deixam consequências",
     "theme": "Sabedoria",
     "angle": "Escolhas",
@@ -350,7 +350,7 @@
     "example": "Querer estar mais presente para a família exige reservar tempo real, não apenas pensar nisso quando sobra espaço."
   },
   {
-    "id": 1570,
+    "id": 1000026,
     "title": "A influência que não precisa de palco",
     "theme": "Sabedoria",
     "angle": "Influência",
@@ -364,7 +364,7 @@
     "example": "Numa equipa, alguém pode não liderar reuniões, mas garantir que todos são ouvidos e que um colega novo não fica isolado."
   },
   {
-    "id": 1571,
+    "id": 1000027,
     "title": "A luz não existe para se esconder",
     "theme": "Sabedoria",
     "angle": "Responsabilidade",
@@ -378,7 +378,7 @@
     "example": "Um aluno que percebe uma matéria pode ajudar um colega em dificuldade em vez de fingir que não sabe para evitar chamar a atenção."
   },
   {
-    "id": 1572,
+    "id": 1000028,
     "title": "O que alimentas dentro de ti ganha espaço",
     "theme": "Sabedoria",
     "angle": "Atenção",
@@ -392,7 +392,7 @@
     "example": "Quem passa horas a observar vidas aparentemente perfeitas pode começar a interpretar a própria vida normal como um fracasso."
   },
   {
-    "id": 1573,
+    "id": 1000029,
     "title": "A ansiedade não resolve o dia de amanhã",
     "theme": "Sabedoria",
     "angle": "Incerteza",
@@ -406,7 +406,7 @@
     "example": "Antes de uma entrevista, preparar respostas é útil; imaginar durante horas todas as formas de falhar não melhora a preparação."
   },
   {
-    "id": 1575,
+    "id": 1000030,
     "title": "A diferença entre ouvir e construir",
     "theme": "Sabedoria",
     "angle": "Coerência",
@@ -420,7 +420,7 @@
     "example": "Alguém pode falar frequentemente de respeito e, ainda assim, interromper ou ridicularizar quem discorda."
   },
   {
-    "id": 1576,
+    "id": 1000031,
     "title": "Preparar-se antes de ser necessário",
     "theme": "Sabedoria",
     "angle": "Preparação",
@@ -434,7 +434,7 @@
     "example": "Antes de uma apresentação, não basta esperar que um colega leve os materiais necessários: cada pessoa deve confirmar a parte que lhe cabe."
   },
   {
-    "id": 1585,
+    "id": 1000032,
     "title": "A riqueza não mede a vida",
     "theme": "Sabedoria",
     "angle": "Prioridades",
@@ -448,7 +448,7 @@
     "example": "Alguém pode trabalhar incessantemente para aumentar o património e perceber tarde que quase não esteve presente na vida dos filhos."
   },
   {
-    "id": 1586,
+    "id": 1000033,
     "title": "O custo de uma escolha",
     "theme": "Sabedoria",
     "angle": "Decisão",
@@ -462,7 +462,7 @@
     "example": "Aceitar coordenar um projeto implica considerar prazos, disponibilidade da equipa e responsabilidades, não apenas o entusiasmo inicial."
   },
   {
-    "id": 1587,
+    "id": 1000034,
     "title": "A fidelidade nas pequenas decisões",
     "theme": "Sabedoria",
     "angle": "Integridade",
@@ -476,7 +476,7 @@
     "example": "Registar corretamente horas ou despesas, mesmo quando ninguém verifica, protege a confiança numa equipa."
   },
   {
-    "id": 1591,
+    "id": 1000035,
     "title": "A verdade que liberta também responsabiliza",
     "theme": "Sabedoria",
     "angle": "Verdade",
@@ -490,7 +490,7 @@
     "example": "Alguém que atribui todos os conflitos ao mau feitio dos outros pode precisar de reconhecer o modo como também contribui para eles."
   },
   {
-    "id": 1594,
+    "id": 1000036,
     "title": "A coragem de fazer uma pergunta difícil",
     "theme": "Sabedoria",
     "angle": "Procura",
@@ -504,7 +504,7 @@
     "example": "Um profissional experiente pode admitir que não compreende uma nova ferramenta e, com isso, abrir caminho a uma aprendizagem real."
   },
   {
-    "id": 1597,
+    "id": 1000037,
     "title": "A responsabilidade de não desperdiçar o que sobra",
     "theme": "Sabedoria",
     "angle": "Recursos",
@@ -518,7 +518,7 @@
     "example": "Uma família pode planear refeições com o que já tem em casa e evitar que alimentos em boas condições acabem no lixo."
   },
   {
-    "id": 1598,
+    "id": 1000038,
     "title": "A pergunta que revela o que procuras",
     "theme": "Sabedoria",
     "angle": "Motivação",
@@ -532,7 +532,7 @@
     "example": "Alguém pode aceitar uma função por interesse genuíno no trabalho ou apenas porque o título impressiona os outros."
   },
   {
-    "id": 1603,
+    "id": 1000039,
     "title": "A coragem de examinar uma convicção",
     "theme": "Sabedoria",
     "angle": "Dúvida",
@@ -546,7 +546,7 @@
     "example": "Um cidadão pode questionar uma notícia partilhada por amigos e verificar a informação antes de a divulgar."
   },
   {
-    "id": 1607,
+    "id": 1000040,
     "title": "A justiça não pode ser apenas aparência",
     "theme": "Sabedoria",
     "angle": "Justiça",
@@ -560,7 +560,7 @@
     "example": "Ajudar uma pessoa em dificuldade pode ser genuíno mesmo quando não existe fotografia, publicação ou agradecimento público."
   },
   {
-    "id": 1613,
+    "id": 1000041,
     "title": "A capacidade de ver o que está diante de ti",
     "theme": "Sabedoria",
     "angle": "Discernimento",
@@ -574,7 +574,7 @@
     "example": "Depois de uma mudança profissional inesperada, alguém pode inicialmente ver apenas perda e, mais tarde, reconhecer oportunidades ou problemas que antes não via."
   },
   {
-    "id": 1616,
+    "id": 1000042,
     "title": "A liberdade não é fazer tudo o que podes",
     "theme": "Sabedoria",
     "angle": "Autocontrolo",
@@ -588,7 +588,7 @@
     "example": "Ter liberdade para publicar uma opinião não significa que seja responsável expor dados privados de outra pessoa."
   },
   {
-    "id": 1621,
+    "id": 1000043,
     "title": "A consciência de que não sabes tudo",
     "theme": "Sabedoria",
     "angle": "Humildade intelectual",
@@ -602,7 +602,7 @@
     "example": "Um especialista pode conhecer profundamente uma área e, ainda assim, precisar de ouvir quem vive as consequências práticas das suas decisões."
   },
   {
-    "id": 1637,
+    "id": 1000044,
     "title": "As convicções tornam-se visíveis nas ações",
     "theme": "Sabedoria",
     "angle": "Coerência",
@@ -616,7 +616,7 @@
     "example": "Dizer que a educação é importante ganha sentido quando alguém dedica tempo a apoiar uma criança que precisa de aprender."
   },
   {
-    "id": 1638,
+    "id": 1000045,
     "title": "O perigo de falar como se controlasses o futuro",
     "theme": "Sabedoria",
     "angle": "Planeamento",
@@ -630,7 +630,7 @@
     "example": "Uma empresa pode preparar um lançamento e, ao mesmo tempo, prever o que fará se um fornecedor falhar."
   },
   {
-    "id": 1647,
+    "id": 1000046,
     "title": "O valor de trabalhar com integridade quando ninguém vê",
     "theme": "Sabedoria",
     "angle": "Ética",
@@ -644,7 +644,7 @@
     "example": "Um técnico que regista corretamente uma falha, mesmo sabendo que ninguém a irá detetar naquele dia, protege quem vai depender do sistema."
   },
   {
-    "id": 1651,
+    "id": 1000047,
     "title": "A maturidade de aceitar correção",
     "theme": "Sabedoria",
     "angle": "Aprendizagem",
@@ -658,7 +658,7 @@
     "example": "Um profissional pode não gostar da forma como recebeu feedback, mas ainda assim aproveitar a observação sobre um erro recorrente."
   },
   {
-    "id": 1658,
+    "id": 1000048,
     "title": "A coragem de enfrentar a injustiça sem parcialidade",
     "theme": "Sabedoria",
     "angle": "Justiça",
@@ -672,7 +672,7 @@
     "example": "Um responsável não deve ignorar uma infração de um colaborador próximo enquanto sanciona imediatamente outro por comportamento idêntico."
   },
   {
-    "id": 1660,
+    "id": 1000049,
     "title": "A sabedoria de não responder a tudo",
     "theme": "Sabedoria",
     "angle": "Autocontrolo",
@@ -686,7 +686,7 @@
     "example": "Numa rede social, abandonar uma troca de insultos pode preservar tempo e atenção para uma conversa mais produtiva."
   },
   {
-    "id": 1661,
+    "id": 1000050,
     "title": "Cuidar do que te foi confiado",
     "theme": "Sabedoria",
     "angle": "Fidelidade",
@@ -700,7 +700,7 @@
     "example": "Quem gere dados de clientes deve protegê-los e usá-los apenas para os fins autorizados, mesmo quando seria mais conveniente fazer outra coisa."
   },
   {
-    "id": 1667,
+    "id": 1000051,
     "title": "A coragem de não viver para agradar a todos",
     "theme": "Sabedoria",
     "angle": "Convicção",
@@ -714,7 +714,7 @@
     "example": "Um profissional pode recusar maquilhar resultados mesmo sabendo que a decisão desagradará a quem esperava números melhores."
   },
   {
-    "id": 1669,
+    "id": 1000052,
     "title": "O que faz uma decisão ser livre",
     "theme": "Sabedoria",
     "angle": "Liberdade",
@@ -728,7 +728,7 @@
     "example": "Alguém pode aceitar todos os convites de um grupo por receio de deixar de ser incluído, mesmo quando precisa de descansar."
   },
   {
-    "id": 1670,
+    "id": 1000053,
     "title": "A diferença entre convicção e teimosia",
     "theme": "Sabedoria",
     "angle": "Discernimento",
@@ -742,7 +742,7 @@
     "example": "Um profissional pode alterar um procedimento que sempre defendeu quando os resultados mostram que outro método é mais seguro."
   },
   {
-    "id": 1671,
+    "id": 1000054,
     "title": "A importância de não confundir aparência com caráter",
     "theme": "Sabedoria",
     "angle": "Integridade",
@@ -756,7 +756,7 @@
     "example": "Um candidato mais reservado pode ser tão competente como outro que domina a entrevista com grande segurança."
   },
   {
-    "id": 1672,
+    "id": 1000055,
     "title": "O que significa estar preparado",
     "theme": "Sabedoria",
     "angle": "Preparação",
@@ -770,7 +770,7 @@
     "example": "Uma pessoa que quer agradecer ou pedir desculpa pode adiar durante anos uma conversa que poderia ter iniciado com simplicidade."
   },
   {
-    "id": 1673,
+    "id": 1000056,
     "title": "A sabedoria de reconhecer o que não sabes",
     "theme": "Sabedoria",
     "angle": "Conhecimento",
@@ -784,7 +784,7 @@
     "example": "Um novo elemento numa equipa pode esclarecer um procedimento perguntando, em vez de copiar um erro que todos repetem."
   },
   {
-    "id": 1674,
+    "id": 1000057,
     "title": "A liberdade também tem impacto nos outros",
     "theme": "Sabedoria",
     "angle": "Consequências",
@@ -798,7 +798,7 @@
     "example": "Um adulto que brinca com comportamentos perigosos pode normalizá-los perante adolescentes que o tomam como referência."
   },
   {
-    "id": 1675,
+    "id": 1000058,
     "title": "A coragem de procurar o que está certo",
     "theme": "Sabedoria",
     "angle": "Justiça",
@@ -812,7 +812,7 @@
     "example": "Numa escola, um aluno pode procurar apoio para corrigir uma regra que prejudica repetidamente colegas com necessidades específicas."
   },
   {
-    "id": 1697,
+    "id": 1000059,
     "title": "A coragem de continuar a procurar compreensão",
     "theme": "Sabedoria",
     "angle": "Aprendizagem",
@@ -826,7 +826,7 @@
     "example": "Um estudante pode compreender um conceito matemático semanas depois, quando encontra um exemplo que lhe dá significado."
   },
   {
-    "id": 1702,
+    "id": 1000060,
     "title": "Boas intenções não substituem uma organização justa",
     "theme": "Sabedoria",
     "angle": "Decisão e organização",
@@ -840,7 +840,7 @@
     "example": "Uma associação que distribui apoio deve ouvir as famílias que não estão a conseguir aceder aos recursos e rever os critérios ou horários."
   },
   {
-    "id": 1706,
+    "id": 1000061,
     "title": "A confiança exige transparência",
     "theme": "Sabedoria",
     "angle": "Integridade e prestação de contas",
@@ -854,7 +854,7 @@
     "example": "Quem gere o orçamento de uma associação pode apresentar despesas, comprovativos e critérios de utilização aos restantes membros."
   },
   {
-    "id": 1709,
+    "id": 1000062,
     "title": "Adaptar a forma sem perder o essencial",
     "theme": "Sabedoria",
     "angle": "Comunicação e compreensão",
@@ -868,7 +868,7 @@
     "example": "Uma pessoa que explica uma alteração técnica a colegas de outras áreas pode trocar o jargão por exemplos concretos, sem esconder os riscos ou as limitações."
   },
   {
-    "id": 1710,
+    "id": 1000063,
     "title": "Respeitar o espaço e a responsabilidade dos outros",
     "theme": "Sabedoria",
     "angle": "Autonomia e limites",
@@ -882,7 +882,7 @@
     "example": "Um familiar pode mostrar disponibilidade para ajudar um adulto a organizar as suas finanças sem exigir acesso permanente às contas ou decidir por ele."
   },
   {
-    "id": 1894,
+    "id": 1000064,
     "title": "Explica uma ideia de forma simples e breve",
     "theme": "Sabedoria",
     "angle": "Comunicação e clareza",
@@ -896,7 +896,7 @@
     "takeaway": "Uma explicação clara começa por perceber o que o outro precisa de compreender."
   },
   {
-    "id": 1897,
+    "id": 1000065,
     "title": "Separa os factos das interpretações",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico",
@@ -910,7 +910,7 @@
     "example": "Um colega não respondeu ao teu email. Antes de assumires desinteresse, confirmas se o recebeu e se teve oportunidade de o ler."
   },
   {
-    "id": 1907,
+    "id": 1000066,
     "title": "Não confundas urgência com importância",
     "theme": "Sabedoria",
     "angle": "Prioridades",
@@ -924,7 +924,7 @@
     "example": "Reservas meia hora para preparar uma apresentação antes de abrir mensagens que podem esperar."
   },
   {
-    "id": 1911,
+    "id": 1000067,
     "title": "Procura a melhor versão do argumento contrário",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico",
@@ -938,7 +938,7 @@
     "example": "Num debate, começas por reconhecer a preocupação legítima do outro lado e só depois apresentas os limites da proposta."
   },
   {
-    "id": 1917,
+    "id": 1000068,
     "title": "Reconhece os teus pontos cegos",
     "theme": "Sabedoria",
     "angle": "Autoconhecimento",
@@ -952,7 +952,7 @@
     "example": "Um amigo diz-te que interrompes frequentemente as pessoas; em vez de rejeitares a observação, começas a reparar nisso."
   },
   {
-    "id": 1919,
+    "id": 1000069,
     "title": "Distingue os teus valores das tuas preferências",
     "theme": "Sabedoria",
     "angle": "Identidade",
@@ -966,7 +966,7 @@
     "example": "Dizes que valorizas a família e reservas um momento sem ecrãs para estar verdadeiramente com ela."
   },
   {
-    "id": 1925,
+    "id": 1000070,
     "title": "Sê a mesma pessoa quando ninguém vê",
     "theme": "Sabedoria",
     "angle": "Integridade",
@@ -980,7 +980,7 @@
     "example": "Recebes troco a mais e devolves a diferença, mesmo sabendo que ninguém repararia."
   },
   {
-    "id": 1927,
+    "id": 1000071,
     "title": "Admite o erro antes de construíres a desculpa",
     "theme": "Sabedoria",
     "angle": "Integridade",
@@ -994,7 +994,7 @@
     "example": "Percebes que enviaste informação errada e corriges a mensagem antes de culpares quem a recebeu."
   },
   {
-    "id": 1930,
+    "id": 1000072,
     "title": "Recebe uma crítica sem a transformares num ataque",
     "theme": "Sabedoria",
     "angle": "Humildade e aprendizagem",
@@ -1008,7 +1008,7 @@
     "example": "Um colega aponta uma falha no teu trabalho; pedes-lhe que mostre onde aconteceu e verificas o processo."
   },
   {
-    "id": 1931,
+    "id": 1000073,
     "title": "Muda de opinião quando os factos mudam",
     "theme": "Sabedoria",
     "angle": "Humildade e aprendizagem",
@@ -1022,7 +1022,7 @@
     "example": "Depois de conheceres novos dados, corriges uma afirmação que tinhas defendido com convicção."
   },
   {
-    "id": 1932,
+    "id": 1000074,
     "title": "Aprende com quem pensa de outra maneira",
     "theme": "Sabedoria",
     "angle": "Humildade e aprendizagem",
@@ -1036,7 +1036,7 @@
     "example": "Numa conversa controversa, procuras perceber a experiência do outro antes de apresentares a tua opinião."
   },
   {
-    "id": 1933,
+    "id": 1000075,
     "title": "Não tenhas vergonha de começar por não saber",
     "theme": "Sabedoria",
     "angle": "Humildade e aprendizagem",
@@ -1050,7 +1050,7 @@
     "example": "Numa reunião, pedes que expliquem um conceito em vez de concordares apenas para não pareceres despreparado."
   },
   {
-    "id": 1935,
+    "id": 1000076,
     "title": "Faz o que está certo quando custa",
     "theme": "Sabedoria",
     "angle": "Coragem e responsabilidade",
@@ -1064,7 +1064,7 @@
     "example": "Recusas participar numa conversa que humilha alguém, mesmo quando o grupo espera que alinhes."
   },
   {
-    "id": 1955,
+    "id": 1000077,
     "title": "O que te chama nem sempre merece prioridade",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1078,7 +1078,7 @@
     "example": "Interrompes um trabalho importante para responder a uma notificação que podia esperar. Decides terminar primeiro a tarefa que tem consequências reais."
   },
   {
-    "id": 1956,
+    "id": 1000078,
     "title": "O primeiro pensamento nem sempre é o melhor",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1092,7 +1092,7 @@
     "example": "Recebes uma mensagem curta e assumes que a outra pessoa está zangada. Mais tarde descobres que estava apenas sem tempo para escrever."
   },
   {
-    "id": 1957,
+    "id": 1000079,
     "title": "Não confundas o mapa com o território",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1106,7 +1106,7 @@
     "example": "Uma equipa avalia o desempenho apenas por números mensais e percebe, ao falar com clientes, que há problemas importantes que os indicadores não mostram."
   },
   {
-    "id": 1958,
+    "id": 1000080,
     "title": "O preço de continuar também conta",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1120,7 +1120,7 @@
     "example": "Continuas num projecto que deixou de ser útil apenas porque já investiste muitos meses. Reavalias os objectivos e decides ajustar o plano."
   },
   {
-    "id": 1959,
+    "id": 1000081,
     "title": "Pensa no que acontece depois da primeira consequência",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1134,7 +1134,7 @@
     "example": "Para poupar tempo, deixas de explicar uma alteração à equipa. O trabalho avança depressa, mas surgem erros e desconfiança que acabam por atrasá-lo."
   },
   {
-    "id": 1960,
+    "id": 1000082,
     "title": "A confiança não é uma medida de competência",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1148,7 +1148,7 @@
     "example": "Numa reunião, alguém apresenta uma proposta com grande segurança. Em vez de concordares de imediato, perguntas como foram obtidos os resultados apresentados."
   },
   {
-    "id": 1961,
+    "id": 1000083,
     "title": "Procura o que poderia provar que estás errado",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1162,7 +1162,7 @@
     "example": "Acreditas que uma nova rotina funciona. Em vez de contares apenas os dias bons, observas também os momentos em que falha e tentas perceber porquê."
   },
   {
-    "id": 1962,
+    "id": 1000084,
     "title": "O que é fácil de recordar não é necessariamente comum",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1176,7 +1176,7 @@
     "example": "Depois de ouvires vários relatos de um problema, verificas os dados disponíveis antes de concluir que ele está a aumentar."
   },
   {
-    "id": 1963,
+    "id": 1000085,
     "title": "Uma coincidência não explica uma causa",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1190,7 +1190,7 @@
     "example": "Uma pessoa muda de alimentação e sente-se melhor na mesma semana. Antes de atribuir toda a melhoria à mudança, considera o sono, o stress e outros factores."
   },
   {
-    "id": 1964,
+    "id": 1000086,
     "title": "O silêncio também pode ser uma resposta",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1204,7 +1204,7 @@
     "example": "Envias uma proposta e não recebes resposta. Em vez de assumires rejeição, perguntas se a pessoa teve oportunidade de a analisar."
   },
   {
-    "id": 1965,
+    "id": 1000087,
     "title": "A primeira versão de uma ideia não precisa de ser definitiva",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1218,7 +1218,7 @@
     "example": "Apresentas um primeiro esboço de um projecto e incorporas comentários úteis antes de investir tempo na versão final."
   },
   {
-    "id": 1966,
+    "id": 1000088,
     "title": "Aprende a distinguir o problema da pessoa",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1232,7 +1232,7 @@
     "example": "Em vez de dizeres que um colega é irresponsável, explicas que a entrega combinada não chegou e como isso afectou o trabalho."
   },
   {
-    "id": 1967,
+    "id": 1000089,
     "title": "A liberdade precisa de limites escolhidos",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1246,7 +1246,7 @@
     "example": "Decides não consultar o telemóvel durante as refeições para estares realmente presente com quem está contigo."
   },
   {
-    "id": 1968,
+    "id": 1000090,
     "title": "Não deixes que uma perda decida por ti",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1260,7 +1260,7 @@
     "example": "Depois de uma tentativa falhada, preparas melhor a próxima oportunidade em vez de concluíres que não deves voltar a tentar."
   },
   {
-    "id": 1969,
+    "id": 1000091,
     "title": "O excesso de opções também cansa",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1274,7 +1274,7 @@
     "example": "Ao escolheres um curso, decides primeiro quais são os requisitos indispensáveis e deixas de comparar opções que não correspondem a eles."
   },
   {
-    "id": 1970,
+    "id": 1000092,
     "title": "O tempo livre precisa de espaço para existir",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1288,7 +1288,7 @@
     "example": "Guardas meia hora ao fim do dia sem reuniões, tarefas domésticas ou ecrãs, apenas para recuperares."
   },
   {
-    "id": 1971,
+    "id": 1000093,
     "title": "O ambiente influencia mais do que imaginas",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1302,7 +1302,7 @@
     "example": "Deixas o livro junto ao sofá e o telemóvel noutra divisão para facilitar a leitura ao fim do dia."
   },
   {
-    "id": 1972,
+    "id": 1000094,
     "title": "O hábito começa antes da decisão",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1316,7 +1316,7 @@
     "example": "Reparas que consultas redes sociais sempre que te sentas para trabalhar. Começas por deixar o telemóvel fora do alcance."
   },
   {
-    "id": 1973,
+    "id": 1000095,
     "title": "A prática transforma intenção em capacidade",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1330,7 +1330,7 @@
     "example": "Queres falar melhor em público e passas a treinar apresentações curtas, revendo um ponto específico em cada tentativa."
   },
   {
-    "id": 1974,
+    "id": 1000096,
     "title": "O conhecimento precisa de ser posto à prova",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1344,7 +1344,7 @@
     "example": "Depois de leres sobre um conceito, tentas explicá-lo com um exemplo teu e percebes que ainda precisas de esclarecer uma parte."
   },
   {
-    "id": 1975,
+    "id": 1000097,
     "title": "Mudar de opinião pode ser uma conquista",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1358,7 +1358,7 @@
     "example": "Depois de ouvires argumentos e consultares dados, alteras a tua posição numa discussão e explicas porquê."
   },
   {
-    "id": 1976,
+    "id": 1000098,
     "title": "O problema pode estar na pergunta",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1372,7 +1372,7 @@
     "example": "Em vez de perguntares como trabalhar mais depressa, perguntas que tarefas poderiam deixar de ser necessárias."
   },
   {
-    "id": 1977,
+    "id": 1000099,
     "title": "A simplicidade exige trabalho",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1386,7 +1386,7 @@
     "example": "Preparas uma apresentação e substituis vários termos técnicos por uma explicação directa, mantendo a precisão."
   },
   {
-    "id": 1978,
+    "id": 1000100,
     "title": "O que não medes também pode ter valor",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1400,7 +1400,7 @@
     "example": "Avalias uma equipa pela quantidade de tarefas concluídas, mas também recolhes exemplos sobre a qualidade da colaboração."
   },
   {
-    "id": 1979,
+    "id": 1000101,
     "title": "A regra certa depende do contexto",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1414,7 +1414,7 @@
     "example": "Uma regra de prazos é importante, mas analisam-se circunstâncias excepcionais sem abandonar a responsabilidade de cumprir o trabalho."
   },
   {
-    "id": 1980,
+    "id": 1000102,
     "title": "Não transformes uma excepção numa regra",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1428,7 +1428,7 @@
     "example": "Depois de uma má experiência com um serviço, evitas concluir que todos os profissionais da área trabalham da mesma forma."
   },
   {
-    "id": 1981,
+    "id": 1000103,
     "title": "O benefício de esperar antes de reagir",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1442,7 +1442,7 @@
     "example": "Lês uma mensagem que te irrita, esperas alguns minutos e respondes ao assunto concreto sem transformar a conversa num confronto."
   },
   {
-    "id": 1982,
+    "id": 1000104,
     "title": "O elogio também pode ensinar",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1456,7 +1456,7 @@
     "example": "Dizes a um colega que a forma como organizou a informação tornou a reunião mais clara, em vez de ficares por um elogio genérico."
   },
   {
-    "id": 1983,
+    "id": 1000105,
     "title": "A curiosidade protege contra a arrogância",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1470,7 +1470,7 @@
     "example": "Depois de anos numa área, pedes a alguém mais novo que te mostre como aborda um problema que julgavas conhecer bem."
   },
   {
-    "id": 1984,
+    "id": 1000106,
     "title": "A experiência não dispensa a reflexão",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1484,7 +1484,7 @@
     "example": "No fim de um projecto, não te limitas a celebrar a conclusão: revês as decisões e registas melhorias para a próxima vez."
   },
   {
-    "id": 1985,
+    "id": 1000107,
     "title": "O que é familiar não é necessariamente melhor",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1498,7 +1498,7 @@
     "example": "Continuas a usar um método antigo por hábito, mas experimentas uma alternativa durante um período definido e comparas os resultados."
   },
   {
-    "id": 1986,
+    "id": 1000108,
     "title": "A tua atenção é também uma escolha ética",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1512,7 +1512,7 @@
     "example": "Numa conversa familiar, pousas o telemóvel e escutas até ao fim, mesmo quando o assunto não te interessa directamente."
   },
   {
-    "id": 1987,
+    "id": 1000109,
     "title": "Não precisas de ganhar todas as discussões",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1526,7 +1526,7 @@
     "example": "Percebes que a discussão se tornou repetitiva e propões retomá-la quando ambos tiverem informação nova."
   },
   {
-    "id": 1988,
+    "id": 1000110,
     "title": "O conforto pode esconder o custo de não mudar",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1540,7 +1540,7 @@
     "example": "Adias uma conversa necessária para evitar desconforto, mas reconheces que a distância entre as pessoas continua a aumentar."
   },
   {
-    "id": 1989,
+    "id": 1000111,
     "title": "Uma decisão pode ser boa mesmo sem um resultado perfeito",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1554,7 +1554,7 @@
     "example": "Escolhes a melhor opção disponível após comparar riscos e informação. O resultado não é o esperado, mas consegues identificar o que estava e não estava sob o teu controlo."
   },
   {
-    "id": 1990,
+    "id": 1000112,
     "title": "A humildade começa por reconhecer os limites da perspectiva",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1568,7 +1568,7 @@
     "example": "Ao avaliar um conflito, procuras ouvir quem viveu a situação de forma diferente antes de decidires o que aconteceu."
   },
   {
-    "id": 1991,
+    "id": 1000113,
     "title": "O que repetes torna-se mais fácil de escolher",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1582,7 +1582,7 @@
     "example": "Depois do pequeno-almoço, lês duas páginas de um livro. A prática curta torna mais fácil manter a leitura ao longo das semanas."
   },
   {
-    "id": 1992,
+    "id": 1000114,
     "title": "O acaso favorece quem está atento",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1596,7 +1596,7 @@
     "example": "Uma conversa informal revela um problema que sabes resolver. Por estares atento, propões uma experiência simples em vez de deixares a oportunidade passar."
   },
   {
-    "id": 1993,
+    "id": 1000115,
     "title": "A paciência também precisa de critérios",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
@@ -1610,7 +1610,7 @@
     "example": "Dás tempo a um projecto para produzir resultados, mas marcas uma data para avaliar indicadores e decidir os próximos passos."
   },
   {
-    "id": 1994,
+    "id": 1000116,
     "title": "A boa pergunta abre espaço à descoberta",
     "theme": "Sabedoria",
     "angle": "Pensamento crítico e discernimento",
