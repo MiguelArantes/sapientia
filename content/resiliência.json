@@ -1700,12 +1700,12 @@
     "angle": "Autoimagem",
     "post": "Comparar o teu interior com a imagem exterior dos outros cria uma competição desigual. A comparação pode inspirar, mas não deve decidir o teu valor.",
     "question": "Em que momento a comparação com os outros deixa de te inspirar e começa a distorcer a forma como avalias o teu percurso?",
-    "action": "Descreve o comportamento ou resultado concreto sem o transformar numa definição global de quem és.",
+    "action": "Escolhe uma medida do teu próprio percurso — uma competência, um esforço ou uma mudança — e avalia-a sem recorrer à comparação com outra pessoa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Comparar o teu interior com a imagem exterior dos outros cria uma competição desigual.",
-    "example": "Falhas uma apresentação e identificas o que precisas de treinar, sem concluir que és incapaz de comunicar."
+    "example": "Vês alguém publicar uma conquista e, em vez de concluíres que estás atrasado, comparas o teu progresso com o que querias aprender há seis meses."
   },
   {
     "id": 3000123,
@@ -1826,12 +1826,12 @@
     "angle": "Responsabilidade",
     "post": "Assumir a tua parte é diferente de te responsabilizares por tudo o que acontece. Quando tentas controlar as escolhas alheias, acabas por carregar culpas que não te pertencem.",
     "question": "Que responsabilidade estás a carregar que, na realidade, depende das escolhas de outra pessoa?",
-    "action": "Comunica a tua parte, o impacto conhecido e o passo concreto que propões para corrigir.",
+    "action": "Escreve duas colunas: o que depende das tuas escolhas e o que pertence às escolhas dos outros; age apenas sobre a tua parte.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Assumir a tua parte é diferente de te responsabilizares por tudo o que acontece.",
-    "example": "Avisas a equipa de um erro assim que o detectas e explicas o impacto e a forma de o corrigir."
+    "example": "Numa equipa, assumes o atraso que causaste, mas não tomas para ti a responsabilidade pelas decisões que os colegas ainda têm de resolver."
   },
   {
     "id": 3000132,
@@ -1854,12 +1854,12 @@
     "angle": "Coragem",
     "post": "O medo pode alertar para riscos reais, falta de preparação ou consequências que merecem atenção. O problema começa quando o aviso se transforma numa ordem automática para não tentar.",
     "question": "Que risco merece ser escutado pelo medo, e que possibilidade estás a excluir apenas para não sentires medo?",
-    "action": "Diz com clareza o que consideras necessário, sem transformar a firmeza num ataque.",
+    "action": "Identifica o risco concreto por trás do medo, verifica que preparação o pode reduzir e escolhe um passo proporcional.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "O medo pode alertar para riscos reais, falta de preparação ou consequências que merecem atenção.",
-    "example": "Dizes que não concordas numa reunião e apresentas os motivos sem elevar o tom."
+    "example": "Tens receio de apresentar uma ideia; preparas os dados e ensaias, em vez de desistires antes de saberes como a reunião irá correr."
   },
   {
     "id": 3000134,
@@ -2022,12 +2022,12 @@
     "angle": "Relações",
     "post": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade. Nem sempre tens de falar imediatamente, mas podes explicar quando voltarás ao assunto.",
     "question": "Quando o teu silêncio é uma pausa legítima e quando se torna uma forma de evitar uma conversa necessária?",
-    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
+    "action": "Se precisares de tempo, diz que não consegues responder já e combina quando retomarás a conversa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade.",
-    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
+    "example": "Depois de receberes uma mensagem difícil, explicas que precisas de pensar e que voltarás ao assunto no dia seguinte."
   },
   {
     "id": 3000146,
@@ -2106,12 +2106,12 @@
     "angle": "Integridade",
     "post": "A forma como falas de alguém quando essa pessoa não está presente revela o respeito que lhe reconheces. Defender a dignidade não exige concordar com tudo; exige não humilhar.",
     "question": "Como falas de alguém quando essa pessoa não está presente, sobretudo quando estás magoado ou em desacordo?",
-    "action": "Corrige um detalhe ou reconhece um contributo mesmo que ninguém te peça.",
+    "action": "Quando falares de alguém ausente, descreve o desacordo sem expor detalhes privados nem transformar a pessoa num rótulo.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A forma como falas de alguém quando essa pessoa não está presente revela o respeito que lhe reconheces.",
-    "example": "Atribuis a um colega a ideia que ele trouxe para o projecto."
+    "example": "Numa conversa de equipa, explicas por que discordas de uma decisão sem ridicularizar quem a tomou."
   },
   {
     "id": 3000152,
@@ -2302,12 +2302,12 @@
     "angle": "Integridade",
     "post": "Uma promessa pode aliviar o momento em que é feita, mas o seu valor aparece depois. Se não consegues cumprir, avisar cedo e renegociar é mais honesto do que deixar o outro descobrir sozinho.",
     "question": "Se já sabes que não vais conseguir cumprir uma promessa, o que te impede de avisar e renegociar a tempo?",
-    "action": "Corrige um detalhe ou reconhece um contributo mesmo que ninguém te peça.",
+    "action": "Regista o compromisso e a data de verificação; se surgir um impedimento, informa a outra pessoa antes do prazo.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Uma promessa pode aliviar o momento em que é feita, mas o seu valor aparece depois.",
-    "example": "Atribuis a um colega a ideia que ele trouxe para o projecto."
+    "example": "Prometes entregar uma revisão na sexta-feira; na quarta percebes que falta informação e avisas, propondo uma nova data realista."
   },
   {
     "id": 3000166,
@@ -2316,12 +2316,12 @@
     "angle": "Autonomia",
     "post": "Algumas estruturas reduzem o peso de decidir continuamente e protegem aquilo que valorizas. A estrutura torna-se prisão quando deixa de poder ser revista.",
     "question": "Que estrutura te ajuda a proteger uma prioridade, e em que momento se torna uma regra que já não serve?",
-    "action": "Pede a orientação de que precisas e explicita qual decisão continua a ser tua.",
+    "action": "Escolhe uma estrutura simples que proteja uma prioridade e marca uma data para avaliar se continua a ajudar.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Algumas estruturas reduzem o peso de decidir continuamente e protegem aquilo que valorizas.",
-    "example": "Pedes a um colega que reveja o teu plano, mas manténs contigo a decisão final."
+    "example": "Reservas duas manhãs para trabalho concentrado, mas revês o horário quando as responsabilidades familiares mudam."
   },
   {
     "id": 3000167,
@@ -2400,12 +2400,12 @@
     "angle": "Maturidade",
     "post": "Nem todas as mudanças importantes são visíveis para os outros. Às vezes, amadurecer é cumprir um compromisso discreto ou reconhecer um limite sem procurar aplauso.",
     "question": "Que mudança importante estás a fazer sem precisar que os outros a reconheçam?",
-    "action": "Reconhece os dois lados da experiência antes de escolheres como agir.",
+    "action": "Mantém um compromisso discreto que consideras importante, mesmo que ninguém veja ou elogie o esforço.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Nem todas as mudanças importantes são visíveis para os outros.",
-    "example": "Sentes saudades de uma fase da vida e reconheces, ao mesmo tempo, que não queres regressar a ela."
+    "example": "Passas a ouvir antes de responder numa conversa familiar, sem anunciar a mudança nem esperar reconhecimento."
   },
   {
     "id": 3000173,
@@ -2456,12 +2456,12 @@
     "angle": "Presença",
     "post": "É possível estar fisicamente presente e continuar ausente na atenção. O tempo com alguém ganha qualidade quando não é tratado como intervalo entre tarefas.",
     "question": "Quando estás com alguém, que sinais mostram que a tua presença é também uma presença de atenção?",
-    "action": "Escolhe um momento diário para dar atenção inteira a uma pessoa ou actividade.",
+    "action": "Combina um período sem interrupções com alguém importante e protege esse tempo como protegerias um compromisso de trabalho.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "É possível estar fisicamente presente e continuar ausente na atenção.",
-    "example": "Durante uma refeição, pousas o telemóvel e escutas a pessoa que está contigo."
+    "example": "Durante um passeio, deixas o telemóvel no bolso e acompanhas a conversa em vez de responder a notificações."
   },
   {
     "id": 3000177,
@@ -2848,12 +2848,12 @@
     "angle": "Presença",
     "post": "Esperar por grandes acontecimentos para sentir que a vida está a acontecer pode fazer passar despercebidos os momentos comuns.",
     "question": "Que momento simples da tua rotina merece atenção antes de passar despercebido?",
-    "action": "Escolhe um momento diário para dar atenção inteira a uma pessoa ou actividade.",
+    "action": "Escolhe hoje um momento comum e observa um pormenor que normalmente atravessaria sem atenção.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Esperar por grandes acontecimentos para sentir que a vida está a acontecer pode fazer passar despercebidos os momentos comuns.",
-    "example": "Durante uma refeição, pousas o telemóvel e escutas a pessoa que está contigo."
+    "example": "No caminho habitual para casa, reparas numa mudança da estação ou numa pessoa que encontras frequentemente e a quem nunca prestaste atenção."
   },
   {
     "id": 3000205,
@@ -2974,12 +2974,12 @@
     "angle": "Aceitação",
     "post": "Reconhecer limites permite escolher melhor onde investir esforço e quando procurar ajuda. Aceitar limites não é desistir de crescer; é deixar de lutar contra a realidade errada.",
     "question": "Que limite precisas de aceitar para deixar de gastar energia numa luta que não pode produzir o resultado que desejas?",
-    "action": "Nomeia o facto que não podes alterar e escolhe o passo que continua ao teu alcance.",
+    "action": "Distingue um limite que tens de aceitar de uma parte da situação em que ainda podes agir; não confundas as duas.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Reconhecer limites permite escolher melhor onde investir esforço e quando procurar ajuda.",
-    "example": "Depois de perderes uma oportunidade, reorganizas os próximos passos sem negar a desilusão."
+    "example": "Não podes controlar a decisão de uma entidade, mas podes pedir esclarecimentos, preparar uma alternativa e decidir quando voltar a tentar."
   },
   {
     "id": 3000214,
@@ -3002,11 +3002,11 @@
     "angle": "Autoconhecimento",
     "post": "A reflexão é útil enquanto clarifica; torna-se adiamento quando apenas repete o que já está claro. Há aprendizagens que só chegam depois da acção.",
     "question": "Que passo concreto já sabes que precisas de dar, e que receio está a transformar a reflexão em adiamento?",
-    "action": "Nomeia a tua participação no problema sem acrescentar uma justificação automática.",
+    "action": "Escolhe a conversa ou tarefa que já sabes estar a adiar e dá-lhe um primeiro passo com data e duração definidas.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A reflexão é útil enquanto clarifica; torna-se adiamento quando apenas repete o que já está claro.",
-    "example": "Reconheces que evitaste uma conversa por receio e marcas um momento concreto para a iniciar."
+    "example": "Depois de reconheceres que estás a evitar uma conversa, envias uma mensagem a pedir quinze minutos para a iniciar."
   }
 ]
