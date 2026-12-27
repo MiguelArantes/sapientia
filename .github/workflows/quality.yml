@@ -18,3 +18,5 @@ jobs:
           node-version: 20
       - name: Validate editorial data structure
         run: node scripts/validate-content.mjs
+      - name: Validate application and accessibility structure
+        run: node scripts/validate-app.mjs
