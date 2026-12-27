@@ -78,7 +78,7 @@ Também permanecem por concluir:
 
 ## Revisão de sobreposições conceptuais — Dezembro de 2026
 
-Uma comparação lexical dos títulos e textos das 1043 mensagens assinalou 79 pares candidatos a revisão. A semelhança lexical não prova duplicação: em vários casos, o mesmo tema é abordado a partir de contextos diferentes. A revisão dos candidatos de maior proximidade levou à reescrita de dezassete mensagens, em Sabedoria, Comunidade, Resiliência, História e Descoberta, para separar melhor os respectivos focos:
+Uma comparação lexical dos títulos e textos das 1043 mensagens assinalou 79 pares candidatos a revisão antes das correcções. A semelhança lexical não prova duplicação: em vários casos, o mesmo tema é abordado a partir de contextos diferentes. A revisão dos candidatos de maior proximidade levou à reescrita de dezassete mensagens, em Sabedoria, Comunidade, Resiliência, História e Descoberta, para separar melhor os respectivos focos:
 
 - confiança como consistência, em vez de verificação;
 - transparência institucional, em vez de transparência na gestão de recursos;
@@ -97,3 +97,6 @@ A segunda ronda acrescentou mais seis reescritas: pioneirismo de Tereshkova e mu
 
 
 A revisão de proximidade também diferenciou a reconstrução de confiança após uma quebra (2000137) da consistência quotidiana (1000157), e o recomeço de uma rotina (3000128) da recuperação irregular após uma dificuldade (3000123).
+
+
+Depois das dezassete reescritas, a mesma triagem lexical assinala 63 pares por semelhança de títulos. A semelhança máxima entre os textos principais desses pares é 0,25 (Jaccard de palavras, após normalização e remoção de palavras funcionais). Estes pares não são duplicações literais e não foram automaticamente eliminados; a revisão semântica humana dos restantes candidatos continua pendente.
