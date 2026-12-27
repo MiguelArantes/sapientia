@@ -221,7 +221,7 @@ function renderDailyIdea(){
  $('#dailyTitle').textContent=x.title;
  $('#dailyPost').textContent=x.post;
  $('#dailyQuestion').textContent=x.question;
- $('#dailyText').textContent=x.takeaway||x.question||x.post;
+ $('#dailyText').textContent=x.question||x.post;
  $('#dailyOpen').dataset.id=String(x.id);
 }
 function postHTML(x){
