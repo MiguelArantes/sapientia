@@ -10,25 +10,25 @@
 - [x] Interface responsiva para computador e dispositivos móveis
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] 733 conteúdos distribuídos por cinco temas
+- [x] 1043 mensagens distribuídas por cinco temas, com pelo menos 200 em cada tema
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
 - [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
 - [x] Validação estrutural automatizada dos conteúdos JSON
-- [x] Descoberta expandida para 211 mensagens (mínimo editorial de 200 atingido)
-- [x] Reescrita dos 80 exemplos que repetiam literalmente o texto principal
-- [x] Primeira verificação factual individual das 15 novas mensagens de Descoberta
+- [x] Cinco temas expandidos para pelo menos 200 mensagens cada (1043 no total)
+- [x] Eliminação de duplicações literais em títulos, textos, perguntas, acções, sínteses e exemplos
+- [x] Verificação factual de lotes específicos e registo explícito das fontes e limitações
 - [x] Correcção de uma entrada com pergunta, acção e exemplo desalinhados
 - [x] Respeito pela preferência do sistema por movimento reduzido
 - [x] Ícone PNG dedicado para ecrã inicial iOS e incluído na cache PWA
 
 ## Auditorias e validação pendentes
-- [ ] Verificar individualmente as afirmações e fontes das 147 entradas de História
-- [ ] Verificar individualmente as afirmações e fontes das 196 entradas preexistentes de Descoberta (15 novas já verificadas)
+- [ ] Verificar individualmente as afirmações e fontes das 200 entradas de História
+- [ ] Verificar individualmente as afirmações e fontes das 211 entradas de Descoberta
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
-- [ ] Rever sobreposições temáticas, repetições de ideias e equilíbrio entre os cinco temas
+- [ ] Rever semanticamente, mensagem a mensagem, as 1043 entradas e o equilíbrio entre os cinco temas
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
-- [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas
-- [ ] Testar pesquisa, filtros, partilha, leitura e selecção da Ideia do Dia em navegadores reais
+- [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas (link de salto e estado de pesquisa já implementados)
+- [ ] Testar pesquisa, filtros, partilha, leitura, migração de IDs e Ideia do Dia em navegadores reais
 - [ ] Rever a apresentação pública e onboarding
 - [ ] Substituir a imagem de partilha SVG por PNG/JPEG e testar pré-visualizações em redes sociais e mensagens
 
@@ -43,3 +43,12 @@
 - Não introduzir contas, sincronização ou notificações sem uma necessidade clara.
 - Manter as preferências locais transparentes: gostos e leituras ficam guardados neste dispositivo e navegador.
 - Não declarar uma auditoria factual concluída apenas porque a estrutura dos conteúdos passou nos testes.
+
+
+## Consolidação editorial — 27 de Dezembro de 2026
+
+A biblioteca tem agora 1043 mensagens: Sabedoria 216, Comunidade 202, Resiliência 214, História 200 e Descoberta 211. Os IDs estão separados por intervalos temáticos. A interface e a documentação distinguem o objectivo único — fazer parar para pensar — do propósito — ajudar a crescer através do pensamento.
+
+Os campos `action`, `takeaway` e `example` são opcionais. A migração de IDs preserva 857 referências antigas; 28 entradas antigas foram substituídas ou retiradas sem correspondência directa. A validação estrutural foi alargada a todos os temas e à aplicação.
+
+A auditoria factual individual e os testes em dispositivos reais continuam explicitamente pendentes. Não devem ser marcados como concluídos por a validação estrutural passar.
