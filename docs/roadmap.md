@@ -1,43 +1,43 @@
 # Roteiro
 
-## Estado actual
-- [x] Feed contínuo com leitura detalhada das reflexões
-- [x] Ideia do Dia, estável durante cada data local
-- [x] Pesquisa por título, texto, tema, pergunta, exemplo, acção e síntese
-- [x] Filtros para os cinco temas
+## Estado implementado nesta branch
+
+- [x] Feed contínuo e leitura detalhada das reflexões
+- [x] Ideia do Dia estável durante cada data local
+- [x] Pesquisa e filtros dos cinco temas
 - [x] Filtros locais para gostos, leituras e conteúdos por ler
-- [x] Partilha de uma reflexão através de ligação directa
-- [x] Interface responsiva para computador e dispositivos móveis
+- [x] Partilha por ligação directa
+- [x] Interface responsiva
 - [x] Manifesto PWA, ícones e service worker
-- [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] 818 conteúdos distribuídos por cinco temas
-- [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
-- [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
-- [x] Validação estrutural automatizada dos conteúdos JSON\n- [x] IDs globais migrados para intervalos exclusivos por tema
-- [x] Correcção de uma entrada com pergunta, acção e exemplo desalinhados
+- [x] Cache essencial e fallback offline após a primeira visita online
+- [x] 818 conteúdos distribuídos pelos cinco temas
+- [x] 216 entradas de Sabedoria (mínimo solicitado: 200)
+- [x] IDs globais em intervalos exclusivos por tema
+- [x] Validação estrutural automatizada, unicidade de IDs, títulos e textos principais
+- [x] Validação automática do mínimo de 200 entradas de Sabedoria
+- [x] Correcção das 80 entradas de Descoberta com acções e exemplos genéricos
+- [x] Substituição das origens genéricas das entradas de História 4000063–4000146 por pistas de fontes específicas
+- [x] Interface, manifesto e documentação alinhados com o único objectivo da SAPIENTIA
+- [x] Cache PWA actualizada para invalidar a versão anterior
 - [x] Respeito pela preferência do sistema por movimento reduzido
-- [x] Ícone PNG dedicado para ecrã inicial iOS e incluído na cache PWA
 
-## Auditorias e validação pendentes
-- [ ] Verificar individualmente as afirmações e fontes das 147 entradas de História
-- [ ] Verificar individualmente as afirmações e fontes das 196 entradas de Descoberta
+## Auditorias ainda necessárias antes de declarar o projecto totalmente validado
+
+- [ ] Verificar individualmente todas as afirmações e fontes das 147 entradas de História
+- [ ] Verificar individualmente todas as afirmações e fontes das 196 entradas de Descoberta
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
-- [ ] Rever as reflexões de Sabedoria, Comunidade e Resiliência quanto à coerência com o objectivo único, clareza e ausência de generalizações
-- [ ] Rever sobreposições temáticas, repetições de ideias e equilíbrio entre os cinco temas
-- [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
-- [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas
-- [ ] Testar pesquisa, filtros, partilha, leitura e selecção da Ideia do Dia em navegadores reais
-- [ ] Rever a apresentação pública e onboarding
-- [ ] Substituir a imagem de partilha SVG por PNG/JPEG e testar pré-visualizações em redes sociais e mensagens
-
-## Evolução técnica
-- [ ] Separar progressivamente conteúdo, interface e lógica para facilitar manutenção e testes
-- [ ] Expandir testes automáticos para os fluxos funcionais e regressões visuais
-- [ ] Avaliar melhorias de persistência apenas se existir uma necessidade clara
+- [ ] Fazer leitura editorial humana das 818 mensagens, incluindo a expansão de Sabedoria, e corrigir repetições conceptuais, moralização ou acções artificiais
+- [ ] Rever sobreposições e equilíbrio entre os cinco temas
+- [ ] Executar testes de navegador para pesquisa, filtros, gostos, leituras, partilha e ligações directas
+- [ ] Testar instalação, actualização e modo offline em Android, iOS e desktop reais
+- [ ] Testar acessibilidade com leitores de ecrã, teclado e ferramentas automáticas
+- [ ] Validar pré-visualizações de partilha em redes sociais e aplicações de mensagens
 
 ## Princípios de evolução
-- Preservar a experiência pública secular, simples e acessível a adolescentes e adultos.
-- Privilegiar qualidade, rigor e diversidade editorial em vez de aumentar o volume por si só.\n- Todas as decisões devem servir um único objectivo: fazer as pessoas parar para pensar.\n- Os cinco temas são áreas de organização editorial, não objectivos independentes.
-- Não introduzir contas, sincronização ou notificações sem uma necessidade clara.
-- Manter as preferências locais transparentes: gostos e leituras ficam guardados neste dispositivo e navegador.
-- Não declarar uma auditoria factual concluída apenas porque a estrutura dos conteúdos passou nos testes.
+
+- A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**.
+- Os cinco temas são áreas de organização editorial, não objectivos independentes.
+- Não transformar a aplicação numa ferramenta de produtividade, auto-ajuda ou notificações.
+- Não acrescentar contas, sincronização ou notificações sem necessidade demonstrada.
+- Manter explícito que gostos e leituras são guardados localmente neste dispositivo e navegador.
+- Não declarar a auditoria factual ou editorial concluída apenas porque a validação estrutural passou.
