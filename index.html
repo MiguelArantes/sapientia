@@ -1,26 +1,28 @@
 <!doctype html>
-<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100f1b"><meta name="description" content="Reflexões breves para pensar melhor, questionar ideias e encontrar novas perspectivas."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icons/icon-192.svg?v=38" type="image/svg+xml">
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100f1b"><meta name="description" content="Fazer as pessoas parar para pensar. Reflexões breves para crescer através do pensamento."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icons/icon-192.svg?v=38" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png?v=1">
 <meta name="application-name" content="Sapientia">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sapientia">
-<meta property="og:title" content="Sapientia — Ideias que ficam">
-<meta property="og:description" content="Reflexões breves para pensar melhor e encontrar novas perspectivas.">
+<meta property="og:title" content="SAPIENTIA — Fazer as pessoas parar para pensar">
+<meta property="og:description" content="Fazer as pessoas parar para pensar. Crescer através do pensamento.">
 <meta property="og:url" content="https://miguelarantes.github.io/sapientia/">
 <meta property="og:image" content="https://miguelarantes.github.io/sapientia/assets/icons/share-preview.svg?v=38">
 <meta property="og:image:type" content="image/svg+xml">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sapientia — Ideias que ficam">
-<meta name="twitter:description" content="Reflexões breves para pensar melhor e encontrar novas perspectivas.">
+<meta name="twitter:title" content="SAPIENTIA — Fazer as pessoas parar para pensar">
+<meta name="twitter:description" content="Fazer as pessoas parar para pensar. Crescer através do pensamento.">
 <meta name="twitter:image" content="https://miguelarantes.github.io/sapientia/assets/icons/share-preview.svg?v=38"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Sapientia — Descobre ideias</title>
+<title>SAPIENTIA — Fazer as pessoas parar para pensar</title>
 <style>
 :root{--bg:#10131b;--panel:#171b26;--panel2:#202635;--ink:#f0f3f8;--muted:#929bad;--line:#2b3242;--accent:#b7f36b;--blue:#7db6ff;--pink:#f39ac7}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 .layout{max-width:1120px;margin:auto;display:grid;grid-template-columns:230px minmax(0,620px) 250px;gap:24px;padding:0 18px}
 .left{height:100vh;position:sticky;top:0;padding:28px 8px;border-right:1px solid var(--line)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:20;padding:10px 14px;border-radius:10px;background:#c8ff63;color:#171526;font-weight:800}.skip-link:focus{top:12px}
 .brand{font-size:21px;font-weight:950;letter-spacing:.14em;margin:4px 0 30px}.brand span{color:var(--accent)}
 .nav a{display:flex;gap:14px;align-items:center;padding:13px 12px;margin:4px 0;border-radius:13px;color:var(--muted);text-decoration:none;font-weight:650}.nav a:hover,.nav a.active{background:var(--panel2);color:var(--ink)}.nav b{font-size:19px;width:24px;text-align:center}
 .left-note{position:absolute;bottom:24px;left:8px;right:18px;color:var(--muted);font-size:11px;line-height:1.5}
@@ -128,15 +130,16 @@ footer{padding:25px 20px}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style></head><body>
+<a class="skip-link" href="#feed">Saltar para as reflexões</a>
 <div class="layout">
 <aside class="left"><div class="brand"><img class="brand-icon" src="./assets/icons/icon-192.svg" alt="">Sapientia<span>.</span></div><nav class="nav">
 <a class="active" href="#inicio"><b>⌂</b><span class="navtext">Início</span></a>
 <a href="#feed"><b>⌕</b><span class="navtext">Explorar</span></a>
 
 <a href="#sobre"><b>◉</b><span class="navtext">Sobre</span></a>
-</nav><div class="left-note">Uma ideia de cada vez.<br>Um passo de cada vez.</div></aside>
+</nav><div class="left-note">Uma ideia de cada vez.<br>Um instante para pensar.</div></aside>
 <main class="center" id="inicio">
-<div class="topbar"><div class="eyebrow">✨ PEQUENAS IDEIAS. GRANDES MUDANÇAS.</div><h1>Ideias para pensar melhor.</h1><small>Reflexões com profundidade, para todas as fases da vida.</small></div>
+<div class="topbar"><div class="eyebrow">UMA PAUSA PARA PENSAR</div><h1>Fazer as pessoas parar para pensar.</h1><small>Reflexões breves para crescer através do pensamento.</small></div>
 <section class="hero daily-hero" aria-labelledby="dailyTitle">
   <div class="hero-copy">
     <div class="daily-meta"><span class="hero-kicker">✦ IDEIA DO DIA</span><time id="dailyDate"></time></div>
@@ -148,14 +151,15 @@ footer{padding:25px 20px}
   <div class="daily-orbit" aria-hidden="true"><span>✦</span></div>
 </section>
 <div class="feed-tools" id="feed"><input id="search" type="search" aria-label="Pesquisar reflexões" placeholder="Pesquisar no feed…"></div>
-<div id="posts"></div>
-<footer id="sobre">Sapientia · Ideias que ficam contigo.</footer>
+<p id="feedStatus" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+<div id="posts" aria-label="Reflexões"></div>
+<footer id="sobre">SAPIENTIA · Fazer as pessoas parar para pensar.</footer>
 </main>
 <aside class="right">
-<div class="widget"><h3>O universo Sapientia</h3><div class="big">638</div><div class="muted">ideias à tua espera</div></div>
-<div class="widget"><h3>Encontra o teu mood</h3><button class="topic" type="button" data-topic="Sabedoria">✦ Sabedoria</button><button class="topic" type="button" data-topic="Comunidade">♡ Comunidade</button><button class="topic" type="button" data-topic="Resiliência">↗ Resiliência</button><button class="topic" type="button" data-topic="História">▤ História</button><button class="topic" type="button" data-topic="Descoberta">⌕ Descoberta</button></div>
-<div class="widget"><h3>✨ Pausa para pensar</h3><p class="muted" id="dailyText">Não precisas de mudar tudo hoje. Uma escolha consciente já é um começo.</p><button class="action" id="surprise">Outra ideia ↗</button></div>
-<div class="widget"><h3>Mais do que scroll</h3><p class="muted">Menos ruído. Mais sentido. Pequenas leituras que podem mudar a forma como olhas para o mundo.</p></div>
+<div class="widget"><h3>O universo Sapientia</h3><div class="big">1043</div><div class="muted">reflexões disponíveis</div></div>
+<div class="widget"><h3>Explora os temas</h3><button class="topic" type="button" data-topic="Sabedoria">✦ Sabedoria</button><button class="topic" type="button" data-topic="Comunidade">♡ Comunidade</button><button class="topic" type="button" data-topic="Resiliência">↗ Resiliência</button><button class="topic" type="button" data-topic="História">▤ História</button><button class="topic" type="button" data-topic="Descoberta">⌕ Descoberta</button></div>
+<div class="widget"><h3>✨ Pausa para pensar</h3><p class="muted" id="dailyText">Uma pergunta pode abrir outra perspectiva.</p><button class="action" id="surprise">Outra ideia ↗</button></div>
+<div class="widget"><h3>Uma pausa no feed</h3><p class="muted">Cada reflexão abre espaço para pensar e crescer, sem respostas impostas.</p></div>
 </aside>
 </div>
 <nav class="mobile-nav" aria-label="Navegação e filtros">
@@ -182,11 +186,15 @@ const contentFiles = [
   "história.json",
   "descoberta.json"
 ];
-const messages = (await Promise.all(contentFiles.map(async file => {
-  const response = await fetch(`./content/${file}`);
-  if (!response.ok) throw new Error(`Não foi possível carregar ${file}: ${response.status}`);
-  return response.json();
-}))).flat();
+const [contentArrays,idMigrations] = await Promise.all([
+  Promise.all(contentFiles.map(async file => {
+    const response = await fetch(`./content/${file}`);
+    if (!response.ok) throw new Error(`Não foi possível carregar ${file}: ${response.status}`);
+    return response.json();
+  })),
+  fetch("./content/id-migrations.json").then(response => response.ok ? response.json() : {}).catch(() => ({}))
+]);
+const messages = contentArrays.flat();
 const $=s=>document.querySelector(s);
 let filtered=messages,shown=24;
 
@@ -247,6 +255,13 @@ let lastFocusedElement=null;
 function saveReads(){try{localStorage.setItem(readKey,JSON.stringify([...readIds]))}catch(e){console.warn('Sapientia: não foi possível guardar as leituras neste dispositivo.',e)}}
 let likedIds=new Set();
 try{likedIds=new Set(JSON.parse(localStorage.getItem(likedKey)||'[]').map(Number))}catch(e){likedIds=new Set()}
+function migrateStoredIds(set,key){
+ const migrated=new Set([...set].map(id=>Number(idMigrations[String(id)]??id)));
+ try{localStorage.setItem(key,JSON.stringify([...migrated]))}catch(e){console.warn('Sapientia: não foi possível actualizar os IDs guardados.',e)}
+ return migrated;
+}
+readIds=migrateStoredIds(readIds,readKey);
+likedIds=migrateStoredIds(likedIds,likedKey);
 let likedOnly=false;
 function saveLikes(){try{localStorage.setItem(likedKey,JSON.stringify([...likedIds]))}catch(e){console.warn('Sapientia: não foi possível guardar os gostos neste dispositivo.',e)}}
 function syncMobileNav(){
@@ -265,6 +280,7 @@ function filter(){
 }
 function render(){
  const items=filtered.slice(0,shown),posts=$('#posts');
+ $('#feedStatus').textContent=filtered.length?`A mostrar ${items.length} de ${filtered.length} reflexões.`:'Não foram encontradas reflexões.';
  if(!items.length){posts.innerHTML='<div class="post"><div></div><div class="muted">Não encontrámos mensagens com esses critérios.</div></div>';return}
  posts.innerHTML=items.map(postHTML).join('');
 }
@@ -362,7 +378,7 @@ document.addEventListener('keydown',e=>{
 document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{selectedThemes.clear();selectedThemes.add(b.dataset.topic);likedOnly=false;readOnly=false;unreadOnly=false;filter();$('#feed').scrollIntoView({behavior:'smooth'})}));
 $('#surprise').addEventListener('click',()=>{const x=messages[Math.floor(Math.random()*messages.length)];open(x.id)});
 filter();
-const sharedIdea=new URLSearchParams(window.location.search).get('ideia');if(sharedIdea&&Number.isFinite(Number(sharedIdea)))open(Number(sharedIdea));
+const sharedIdea=new URLSearchParams(window.location.search).get('ideia');if(sharedIdea&&Number.isFinite(Number(sharedIdea))){const oldId=Number(sharedIdea);open(Number(idMigrations[String(oldId)]??oldId));}
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./service-worker.js").catch(error => {
