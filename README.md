@@ -1,6 +1,6 @@
 # Sapientia
 
-**Ideias para pensar melhor.**
+**Fazer as pessoas parar para pensar.**
 
 A SAPIENTIA é uma aplicação de leitura de pequenas mensagens. Tem um único objectivo: fazer as pessoas parar para pensar. O seu propósito é ajudar cada pessoa a crescer através do pensamento. A experiência pública é secular e acessível; as referências de origem são mantidas internamente para verificação. Não pretende dar lições, impor respostas ou exigir uma acção: cria espaço para a reflexão e para que cada leitor chegue às suas próprias conclusões.
 
@@ -24,18 +24,18 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 832 conteúdos distribuídos por cinco temas:
-- Sabedoria (116)
-- Comunidade (143)
-- Resiliência (215)
-- História (147)
+A versão em revisão inclui 1043 mensagens, com pelo menos 200 em cada tema:
+- Sabedoria (216)
+- Comunidade (202)
+- Resiliência (214)
+- História (200)
 - Descoberta (211)
 
 ## Desenvolvimento
 
 É uma aplicação estática, sem contas, servidor de utilizadores ou sincronização entre dispositivos. Os gostos e as leituras ficam guardados localmente no navegador e não acompanham o utilizador para outro dispositivo.
 
-Os conteúdos são mantidos em cinco ficheiros JSON, um por tema, dentro de `content/`. O contrato comum está definido em `content/schema.json`. A aplicação carrega e agrega estes ficheiros no arranque; a validação estrutural é executada por `scripts/validate-content.mjs`.
+Os conteúdos são mantidos em cinco ficheiros JSON, um por tema, dentro de `content/`. Cada tema tem um intervalo exclusivo de IDs: Sabedoria 1000001–1999999, Comunidade 2000001–2999999, Resiliência 3000001–3999999, História 4000001–4999999 e Descoberta 5000001–5999999. O contrato comum está definido em `content/schema.json`; `action`, `takeaway` e `example` são campos complementares opcionais. A aplicação carrega e agrega estes ficheiros no arranque; `content/id-migrations.json` preserva referências antigas nos gostos, leituras e ligações partilhadas sempre que existe correspondência.
 
 Ver:
 - [Visão](docs/vision.md)
@@ -57,6 +57,7 @@ Executar localmente a validação estrutural dos conteúdos:
 
 ```bash
 node scripts/validate-content.mjs
+node scripts/validate-app.mjs
 ```
 
 O GitHub Actions executa esta validação em cada push para `main` e em pull requests. O teste confirma estrutura, campos obrigatórios, IDs e distribuição por tema; não substitui a verificação factual das fontes nem os testes em dispositivos reais.
