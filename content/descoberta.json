@@ -127,17 +127,17 @@
   },
   {
     "id": 5000025,
-    "title": "A memória não funciona como uma gravação",
+    "title": "A forma de perguntar pode influenciar a memória",
     "theme": "Descoberta",
-    "angle": "Ciência e natureza",
-    "post": "A memória humana é reconstrutiva: recordar envolve recuperar informação e pode incorporar contexto, expectativas e novas pistas. Isso não significa que todas as memórias sejam falsas, mas que podem mudar.",
-    "example": "Testemunhos oculares podem divergir, razão pela qual investigações procuram corroborar relatos com outras evidências.",
-    "origin": "American Psychological Association — memory research",
-    "question": "Se recordar é reconstruir, até que ponto uma memória pode ser simultaneamente sincera e imprecisa?",
-    "action": "Quando uma lembrança for importante, distingue o que recordas do que confirmaste.",
+    "angle": "Psicologia e memória",
+    "post": "Depois de um acontecimento, perguntas sugestivas podem introduzir pressupostos ou informação que influenciam o modo como alguém recorda os detalhes. Por isso, entrevistas e investigações procuram evitar perguntas que indiquem a resposta esperada. A memória é reconstrutiva, e a forma como se pergunta pode fazer parte dessa reconstrução.",
+    "example": "Perguntar «Que cor tinha o carro?» pressupõe que havia um carro; «O que recordas da cena?» não introduz esse pressuposto.",
+    "origin": "Loftus, E. F. & Palmer, J. C. (1974), Reconstruction of automobile destruction: An example of the interaction between language and memory, Journal of Verbal Learning and Verbal Behavior, 13(5), 585–589. https://doi.org/10.1016/S0022-5371(74)80011-3",
+    "question": "Como pode a formulação de uma pergunta alterar aquilo que alguém julga recordar?",
+    "action": "Compara uma pergunta aberta com outra que já sugere uma resposta e observa o que cada uma pressupõe.",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A confiança com que recordamos algo não é, por si só, uma garantia de exactidão."
+    "takeaway": "A maneira como perguntamos sobre o passado pode influenciar a história que dele recordamos."
   },
   {
     "id": 5000026,
