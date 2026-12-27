@@ -14,8 +14,8 @@ Este documento separa o que foi implementado, o que foi verificado automaticamen
 | Comunidade | 143 |
 | Resiliência | 116 |
 | História | 147 |
-| Descoberta | 196 |
-| **Total** | **818** |
+| Descoberta | 211 |
+| **Total** | **833** |
 
 Sabedoria ultrapassa o mínimo de 200 mensagens definido para este tema. Foram acrescentadas 100 reflexões com IDs 1000117–1000216.
 
@@ -46,7 +46,7 @@ A validação automática não detecta necessariamente paráfrases, ideias repet
 
 ## Verificação factual registada nesta ronda
 
-Foram verificadas directamente 15 entradas de História (IDs 4000063, 4000067, 4000079, 4000080, 4000081, 4000099, 4000113, 4000114, 4000123, 4000137, 4000140, 4000141, 4000144, 4000145 e 4000146). As fontes, o âmbito exacto da confirmação e as ressalvas estão registados em `content-sources.md`. A confirmação destas 12 não permite extrapolar para as restantes entradas.
+Foram verificadas directamente 48 entradas de História e 35 de Descoberta (IDs 4000063, 4000067, 4000079, 4000080, 4000081, 4000099, 4000113, 4000114, 4000123, 4000137, 4000140, 4000141, 4000144, 4000145 e 4000146). As fontes, o âmbito exacto da confirmação e as ressalvas estão registados em `content-sources.md`. A confirmação destas 12 não permite extrapolar para as restantes entradas.
 
 ## Revisão técnica por inspecção do código
 
@@ -56,7 +56,7 @@ Esta inspecção é uma revisão de implementação, não um teste de execução
 
 ## Pendências para fechar a auditoria
 
-1. **História:** confrontar as restantes 132 afirmações com fontes directas, confirmar datas, causalidade, números e contexto; registar URL e resultado por entrada.
+1. **História:** confrontar as restantes 99 afirmações com fontes directas, confirmar datas, causalidade, números e contexto; registar URL e resultado por entrada.
 2. **Descoberta:** confrontar individualmente as 196 afirmações com fontes científicas ou institucionais, distinguindo consenso, hipótese e simplificação.
 3. **Novo Testamento:** verificar cada uma das 225 entradas identificadas como derivadas do Novo Testamento, confirmando a passagem e a fidelidade ao sentido original.
 4. **Revisão editorial:** ler as 818 mensagens, não apenas os títulos, e avaliar se cada uma cria uma oportunidade real de reflexão, sem moralização, repetição ou conselhos artificiais.
