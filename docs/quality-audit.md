@@ -28,11 +28,13 @@ A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. O s
 
 A leitura dos documentos revelou uma contradição: as orientações editoriais diziam que não existia obrigação de promover crescimento pessoal, mas não distinguiam essa regra local do propósito global da aplicação. Essa formulação podia ser interpretada como se o crescimento não fizesse parte da identidade da SAPIENTIA. A visão, as orientações editoriais e este relatório foram alinhados: a aplicação ajuda a crescer através do pensamento, sem transformar cada mensagem numa lição, conselho ou tarefa.
 
-A auditoria do conteúdo disponível confirmou que há mensagens com perguntas reflexivas, mas também identificou risco de automatismo nos campos `action` e `takeaway`: alguns textos encaminham o leitor para uma resposta ou comportamento demasiado prescrito. A validação estrutural existente não mede profundidade, autonomia de pensamento, repetição conceptual nem adequação filosófica. Esses critérios exigem revisão semântica individual e não podem ser declarados aprovados apenas com base em contagens ou ausência de duplicados literais.
+A auditoria estrutural das cinco bibliotecas (733 mensagens) encontrou IDs únicos, campos actualmente preenchidos, zero títulos/textos/perguntas/sínteses/exemplos exactamente repetidos, zero exemplos iguais ao texto principal e uma acção repetida em duas mensagens de Comunidade. Essa acção foi corrigida. Foi também detectada uma duplicação conceptual entre as entradas 1788 e 2180 sobre vidro amorfo; a entrada 2180 foi reescrita sobre a composição dos tipos de vidro e verificada em fontes do Corning Museum of Glass e SCHOTT. Uma heurística lexical encontrou ainda proximidade entre as entradas 1831 e 2224 sobre dualidade onda-partícula; são assuntos relacionados mas com focos distintos (luz e partículas materiais), pelo que ficam assinalados para revisão editorial humana.
+
+A revisão de amostras e da interface identificou risco de automatismo nos campos `action` e `takeaway`: alguns textos encaminham o leitor para uma resposta ou comportamento demasiado prescrito. O esquema, o validador e a interface foram alterados para que `action`, `takeaway` e `example` sejam opcionais; a interface oculta secções sem conteúdo e deixa de exigir um conselho ou tarefa em cada reflexão. A validação estrutural não mede profundidade, autonomia de pensamento nem adequação filosófica. Esses critérios exigem revisão semântica individual e não podem ser declarados aprovados apenas com base em contagens ou ausência de duplicados literais.
 
 ## Critérios ainda por concluir
 
-1. Verificação factual individual das 196 mensagens preexistentes de Descoberta.
+1. Verificação factual individual das mensagens preexistentes de Descoberta (excepto os lotes já documentados).
 2. Verificação factual individual das mensagens de História e restantes temas.
 3. Revisão semântica de duplicações conceptuais entre os cinco temas.
 4. Testes automáticos e funcionais da aplicação em navegadores e dispositivos reais.
