@@ -1,14 +1,12 @@
 # Orientações editoriais da SAPIENTIA
 
-## Único objectivo
+## Filosofia única
 
-**Fazer as pessoas parar para pensar.**
+**A SAPIENTIA deve ajudar uma pessoa a crescer através do pensamento.**
 
-Este é o único objectivo da SAPIENTIA. Não existem objectivos secundários, versões alternativas ou missões adicionais.
+Este é o único propósito da aplicação. O crescimento é o efeito humano que a reflexão pode produzir; o pensamento é o caminho. A SAPIENTIA não tenta impor uma versão de pessoa melhor, ensinar uma moral única ou conduzir todos os leitores à mesma conclusão.
 
-Cada mensagem deve criar um momento de reflexão. Deve levar o leitor a interromper, ainda que por instantes, o pensamento automático e a considerar uma ideia, uma pergunta, uma situação ou uma perspectiva.
-
-Não acrescentar ao propósito expressões como «compreender melhor o mundo», «ser uma pessoa melhor», «promover o crescimento» ou «desenvolver competências». Podem surgir efeitos diferentes em cada leitor, mas não são objectivos editoriais da aplicação.
+Cada mensagem deve criar um momento de reflexão com substância. Deve convidar o leitor a interromper o pensamento automático, considerar uma ideia ou perspectiva e chegar a uma compreensão própria. A mensagem pode deixar uma pergunta em aberto. Não precisa de surpreender, aconselhar ou terminar com uma tarefa.
 
 ## O que uma mensagem deve fazer
 
@@ -21,7 +19,7 @@ Uma mensagem só pertence à SAPIENTIA se oferecer matéria real para pensar. Po
 - explorar uma escolha, comportamento, relação ou acontecimento por outro ângulo;
 - deixar uma pergunta genuína sem impor uma resposta.
 
-A mensagem não precisa de surpreender, aconselhar ou terminar com uma tarefa. Precisa de justificar o instante de atenção que pede ao leitor.
+A reflexão deve ser capaz de produzir crescimento intelectual, emocional ou humano sem o declarar como uma lição. Não confundir crescimento com optimismo, produtividade, conformidade ou acumulação de informação.
 
 ## O que a SAPIENTIA não é
 
@@ -36,9 +34,7 @@ A mensagem não precisa de surpreender, aconselhar ou terminar com uma tarefa. P
 
 ## Os cinco temas
 
-Sabedoria, Comunidade, Resiliência, História e Descoberta são áreas temáticas para organizar conteúdos. Não são cinco objectivos diferentes.
-
-Cada tema deve cumprir exactamente o mesmo objectivo: **fazer as pessoas parar para pensar**.
+Sabedoria, Comunidade, Resiliência, História e Descoberta são áreas temáticas para organizar conteúdos. Não são cinco objectivos diferentes. Todos servem o mesmo propósito: ajudar uma pessoa a crescer através do pensamento.
 
 - **Sabedoria:** ideias, decisões, conhecimento, percepção e pensamento.
 - **Comunidade:** relações, convivência, cooperação, diferenças e responsabilidade partilhada.
@@ -64,7 +60,7 @@ Os campos são instrumentos editoriais. Não são uma fórmula que tenha de ser 
 
 Antes de aceitar uma entrada, verificar:
 
-1. Esta mensagem faz realmente parar para pensar?
+1. Esta mensagem pode ajudar alguém a crescer através do pensamento?
 2. Existe uma ideia concreta ou apenas informação, inspiração ou conselho?
 3. O leitor encontra uma perspectiva, tensão ou pergunta que merece atenção?
 4. O texto é claro, autónomo e rigoroso?
@@ -96,6 +92,4 @@ Se a resposta à primeira pergunta for não, a entrada não cumpre a filosofia d
 
 ## Regra final
 
-A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**.
-
-Toda a decisão editorial — criar, manter, rever, classificar ou remover uma mensagem — deve ser avaliada exclusivamente por este critério.
+A SAPIENTIA deve ajudar uma pessoa a crescer através do pensamento. Toda a decisão editorial — criar, manter, rever, classificar ou remover uma mensagem — deve ser avaliada por este único propósito.
