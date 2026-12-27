@@ -114,3 +114,27 @@ Este documento distingue **fontes directamente consultadas** de **pistas bibliog
 ## Regra de rastreabilidade
 
 Para cada nova verificação, registar o ID actual, URL directo, passagem que sustenta a afirmação, data de consulta, resultado (confirmado, confirmado com nuance ou corrigir) e qualquer alteração efectuada. A fonte tem de sustentar a afirmação concreta; tratar do mesmo assunto não é suficiente.
+
+
+## Fontes adicionais para entradas reescritas na consolidação final
+
+As fontes abaixo foram associadas às afirmações concretas das mensagens reescritas. Não representam uma verificação factual integral das restantes entradas.
+
+### Descoberta
+- **5000205 — A água atinge a sua densidade máxima perto dos 4 °C:** [U.S. Geological Survey — Water Density](https://www.usgs.gov/water-science-school/science/water-density).
+- **5000194 — Um odor pode despertar uma memória autobiográfica:** Lopis, Valentin & Manetta (2023), [Odor-evoked memories: The importance of choosing the right odor](https://doi.org/10.1016/j.actpsy.2023.103932). A mensagem mantém a ressalva de que o efeito depende do odor e não é universal.
+- **5000092 — O gelo antártico conserva amostras da atmosfera antiga:** [British Antarctic Survey — History of the atmosphere from ice cores](https://www.bas.ac.uk/data/our-data/publication/history-of-the-atmosphere-from-ice-cores/).
+- **5000158 — As rochas podem registar inversões do campo magnético terrestre:** [U.S. Geological Survey — Geophysics: A reversal of geomagnetic polarity](https://www.usgs.gov/publications/geophysics-a-reversal-geomagnetic-polarity).
+- **5000011 — Os números primos não têm fim:** Euclides, *Elementos*, Livro IX, Proposição 20, [texto e explicação](https://www.euclids-elements.org/elements/books/bookIX/propositions/propIX20/).
+- **5000188 — A água do mar é mais densa do que a água doce:** [U.S. Geological Survey — Water Density](https://www.usgs.gov/water-science-school/science/water-density).
+
+### História
+- **4000124 — O ostracismo ateniense protegia a democracia ou limitava-a?:** Thomas R. Martin, *An Overview of Classical Greek History*, [Perseus Digital Library](https://beta.perseus.tufts.edu/urn:cts:greekLit:viaf108815313.viaf001.perseus-eng1:9/); [Smithsonian Magazine — Ancient Greeks Voted to Kick Politicians Out of Athens](https://www.smithsonianmag.com/history/ancient-athenians-voted-kick-politicians-out-if-enough-people-didnt-them-180976138/).
+- **4000043 — A imagem de M87 depende de reconstrução científica:** [Event Horizon Telescope Collaboration — Imaging Reanalyses of EHT Data](https://eventhorizontelescope.org/blog/imaging-reanalyses-eht-data); Medeiros et al. (2023), [The Image of the M87 Black Hole Reconstructed with PRIMO](https://iopscience.iop.org/article/10.3847/2041-8213/acc32d).
+- **4000039 — Bhopal mostrou que a responsabilidade não termina no acidente:** Broughton (2005), *The Bhopal disaster and its aftermath*; BMJ Open (2023), [Long-term health and human capital effects of in utero exposure to an industrial disaster](https://bmjopen.bmj.com/content/13/6/e066733.long).
+
+### Materiais
+- **5000050 — O vidro comum é um sólido amorfo:** [Corning Museum of Glass — Glass science](https://allaboutglass.cmog.org/definition/glass).
+- **5000167 — A composição do vidro altera as suas propriedades:** [Corning Museum of Glass — Soda-lime glass](https://allaboutglass.cmog.org/definition/soda-lime-glass); [Corning Museum of Glass — Frequently Asked Questions](https://info.cmog.org/frequently-asked-questions); [SCHOTT — Borosilicate Glass](https://www.schott.com/en-gb/expertise/materials/borosilicate-glass).
+
+Uma referência no campo `origin` continua a ser uma pista editorial, salvo quando a afirmação concreta foi confrontada com a fonte indicada. «Prática Sapientia» não é uma fonte externa.
