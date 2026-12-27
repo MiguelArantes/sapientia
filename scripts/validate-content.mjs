@@ -58,7 +58,7 @@ for (const [theme, file] of Object.entries(themes)) {
     all.push(item);
   }
 }
-const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 215, História: 147, Descoberta: 211 };
+const expected = { Sabedoria: 116, Comunidade: 143, Resiliência: 215, História: 200, Descoberta: 211 };
 for (const [theme, count] of Object.entries(expected)) {
   if (counts[theme] !== count) errors.push(`Contagem de ${theme}: esperado ${count}, encontrado ${counts[theme] ?? 0}`);
 }
