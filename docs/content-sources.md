@@ -4,7 +4,7 @@ Este documento distingue **fontes directamente consultadas** de **pistas bibliog
 
 ## Verificações directas — História
 
-**48 das 147 entradas verificadas.** Os primeiros 33 registos foram recuperados do registo de auditoria anterior; os 15 seguintes foram verificados nesta ronda. As ressalvas fazem parte do resultado: uma fonte pode confirmar o núcleo factual sem sustentar todas as interpretações da reflexão.
+**48 das 200 entradas verificadas.** Os primeiros 33 registos foram recuperados do registo de auditoria anterior; os 15 seguintes foram verificados nesta ronda. As ressalvas fazem parte do resultado: uma fonte pode confirmar o núcleo factual sem sustentar todas as interpretações da reflexão.
 
 | ID actual | Título | Afirmação verificada | Fonte directa | Resultado |
 |---:|---|---|---|---|
@@ -101,7 +101,7 @@ Este documento distingue **fontes directamente consultadas** de **pistas bibliog
 
 ## Pistas bibliográficas ainda por verificar
 
-- **História:** 99 entradas continuam por confrontar individualmente. As referências em `origin` são pistas de pesquisa, não prova.
+- **História:** 152 entradas continuam por confrontar individualmente. As referências em `origin` são pistas de pesquisa, não prova.
 - **Descoberta:** 176 entradas continuam por confrontar individualmente. As referências em `origin` são pistas de pesquisa, não prova.
 - **Novo Testamento:** 225 reflexões estão identificadas como derivadas do Novo Testamento. A correspondência entre cada reflexão e a passagem indicada ainda precisa de verificação individual.
 
@@ -109,7 +109,7 @@ Este documento distingue **fontes directamente consultadas** de **pistas bibliog
 
 - As 80 entradas preexistentes de Descoberta que tinham exemplos repetidos literalmente do texto principal receberam exemplos distintos e acções revistas.
 - Foram integradas 15 novas mensagens de Descoberta, com fontes directas e ressalvas documentadas.
-- As entradas históricas 4000063–4000146 que tinham origem genérica passaram a ter pistas bibliográficas específicas; 15 dessas 84 entradas foram verificadas directamente nesta ronda.
+- As entradas históricas 4000063–4000146 que tinham origem genérica passaram a ter pistas bibliográficas específicas; 15 dessas 84 entradas foram verificadas directamente nesta ronda; no total, o registo contém 48 verificações directas de História.
 
 ## Regra de rastreabilidade
 
