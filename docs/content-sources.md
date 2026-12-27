@@ -302,3 +302,10 @@ Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 
 | 1772 | Tratado de Tordesilhas | [Arquivo Nacional da Torre do Tombo — Digitarq](https://digitarq.arquivos.pt/documentDetails/edab0db849294873911a6abccdf58199); [Museu de Marinha](https://cultura.marinha.pt/pt/museumarinha_web/multimedia_web/Paginas/efemeride-tratado-tordesilhas-2020.aspx) | Confirmado; acordo de 1494 entre as coroas ibéricas, que definiu uma linha de demarcação sem participação dos povos e territórios afectados. |
 
 **Resultado do lote:** 15/15 afirmações centrais confirmadas ou confirmadas com nuance. Os IDs 1757, 1760, 1763 e 1765 não existem no conjunto de dados e não foram tratados como entradas.
+
+
+## Novas entradas de Descoberta — lote de expansão (IDs 2145–2224)
+
+Foram acrescentadas 80 propostas à secção Descoberta. As referências indicadas no campo `origin` são pistas bibliográficas internas para a verificação editorial; não constituem, por si só, uma auditoria factual concluída. Antes de considerar este lote definitivamente validado, cada afirmação deve ser confrontada com a fonte primária ou institucional específica, registando URL directo, afirmação sustentada, data de consulta e eventuais limites ou simplificações. As referências destinam-se ao controlo interno da Sapientia e não implicam a apresentação de bibliografia na experiência de leitura.
+
+**Estado do lote:** 80 entradas integradas estruturalmente; verificação individual das afirmações e afinação editorial pendentes. Não contabilizar este lote como factualmente auditado.
