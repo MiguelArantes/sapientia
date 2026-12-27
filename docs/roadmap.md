@@ -10,11 +10,11 @@
 - [x] Interface responsiva
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após a primeira visita online
-- [x] 818 conteúdos distribuídos pelos cinco temas
+- [x] 833 conteúdos distribuídos pelos cinco temas
 - [x] 216 entradas de Sabedoria (mínimo solicitado: 200)
 - [x] IDs globais em intervalos exclusivos por tema
 - [x] Validação estrutural automatizada, unicidade de IDs, títulos e textos principais
-- [x] Validação automática do mínimo de 200 entradas de Sabedoria
+- [x] Validação automática do mínimo de 200 entradas de Sabedoria e Descoberta
 - [x] Correcção das 80 entradas de Descoberta com acções e exemplos genéricos
 - [x] Substituição das origens genéricas das entradas de História 4000063–4000146 por pistas de fontes específicas
 - [x] Interface, manifesto e documentação alinhados com o único objectivo da SAPIENTIA
@@ -23,10 +23,10 @@
 
 ## Auditorias ainda necessárias antes de declarar o projecto totalmente validado
 
-- [ ] Verificar individualmente as restantes 132 afirmações e fontes das entradas de História
-- [ ] Verificar individualmente todas as afirmações e fontes das 196 entradas de Descoberta
+- [ ] Verificar individualmente as restantes 99 afirmações e fontes das entradas de História
+- [ ] Verificar individualmente as restantes 176 afirmações e fontes das 211 entradas de Descoberta
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
-- [ ] Fazer leitura editorial humana das 818 mensagens, incluindo a expansão de Sabedoria, e corrigir repetições conceptuais, moralização ou acções artificiais
+- [ ] Fazer leitura editorial humana das 833 mensagens, incluindo a expansão de Sabedoria, e corrigir repetições conceptuais, moralização ou acções artificiais
 - [ ] Rever sobreposições e equilíbrio entre os cinco temas
 - [ ] Executar testes de navegador para pesquisa, filtros, gostos, leituras, partilha e ligações directas
 - [ ] Testar instalação, actualização e modo offline em Android, iOS e desktop reais
