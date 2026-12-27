@@ -9,13 +9,13 @@ Foi inspeccionado o conteúdo de `index.html` na branch `main`, bem como o manif
 | Tema | Entradas |
 |---|---:|
 | Sabedoria | 116 |
-| Comunidade | 143 |
+| Comunidade | 202 |
 | Resiliência | 116 |
 | História | 147 |
 | Descoberta | 116 |
-| **Total** | **638** |
+| **Total** | **777** |
 
-A validação estrutural confirmou 638 entradas, IDs únicos e presença dos campos essenciais: título, tema, texto, pergunta, acção, síntese, exemplo e origem.
+A validação estrutural confirmou 777 entradas, IDs únicos e presença dos campos essenciais: título, tema, texto, pergunta, acção, síntese, exemplo e origem.
 
 ## Achados da primeira passagem
 
@@ -23,7 +23,7 @@ A validação estrutural confirmou 638 entradas, IDs únicos e presença dos cam
 2. **Título repetido entre temas.** O título anterior da entrada 3000024 também existia na entrada 2000025, em Comunidade. A entrada 3000024 recebeu um título distinto.
 3. **Rastreabilidade das fontes.** As 147 entradas de História e as 116 de Descoberta identificam instituições ou obras no campo `origin`, mas a documentação de fontes é sobretudo uma lista de instituições e temas, não um registo individual com URL, página e afirmação sustentada para cada entrada. A presença de uma instituição não prova, por si só, que a formulação específica esteja confirmada.
 4. **Reflexões do Novo Testamento.** Existem 1000011 entradas identificadas como `source_testament: "Novo"`. A validação estrutural não confirma a correspondência teológica e textual de cada reflexão com a passagem indicada.
-5. **Conteúdo original de prática.** As restantes 150 entradas de Sabedoria, Comunidade e Resiliência devem ser revistas quanto a clareza, limites, aplicabilidade e ausência de generalizações apresentadas como regras universais.
+5. **Conteúdo original de prática.** As 209 entradas de prática de Sabedoria, Comunidade e Resiliência devem ser revistas quanto a clareza, limites, aplicabilidade e ausência de generalizações apresentadas como regras universais.
 
 ## Primeira verificação factual — IDs migrados
 
@@ -47,7 +47,7 @@ O workflow de GitHub Actions `Sapientia quality checks` foi executado com sucess
 
 ## Quarta verificação factual — IDs migrados
 
-Foi verificado um quarto lote de 1000002 entradas históricas. As afirmações centrais foram confirmadas ou confirmadas com nuance através de arquivos, organismos internacionais, museus e instituições científicas. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 53 entradas verificadas em 263 de História e Descoberta.
+Foi verificado um quarto lote de 1000002 entradas históricas. As afirmações centrais foram confirmadas ou confirmadas com nuance através de arquivos, organismos internacionais, museus e instituições científicas. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 53 entradas verificadas em 343 de História e Descoberta.
 
 ## Identidade, acessibilidade e PWA — correcções aplicadas
 
@@ -94,3 +94,12 @@ Foi acrescentada uma regra CSS para respeitar `prefers-reduced-motion`.
 ## Regra de comunicação
 
 A Sapientia só deve ser descrita como factualmente auditada quando as afirmações e as fontes das entradas relevantes tiverem sido verificadas individualmente. A validação estrutural e a revisão editorial são etapas necessárias, mas diferentes.
+
+
+## Revisão editorial — Comunidade (branch editorial/sapientia-single-purpose)
+
+A colecção de Comunidade foi ampliada de 143 para 202 entradas. A validação estrutural confirma 202 IDs únicos no intervalo reservado ao tema, campos obrigatórios preenchidos e ausência de títulos, textos, perguntas e exemplos exactamente duplicados.
+
+Foi feita uma revisão editorial dirigida às 59 entradas acrescentadas, substituindo perguntas, acções e exemplos genéricos por elementos específicos de cada reflexão. Foram também reescritas as entradas 2000103–2000124 para deixarem de funcionar como um manual de técnicas sociais e passarem a questionar a autenticidade, a reciprocidade, os limites e as relações de poder na comunicação.
+
+**Esta passagem não equivale a uma aprovação editorial integral das 202 entradas.** As restantes entradas de Comunidade ainda precisam de leitura individual para identificar sobreposições conceptuais, verificar a correspondência das 102 reflexões identificadas como Novo Testamento e avaliar a força reflexiva de cada texto. A contagem e a validação estrutural não substituem esse trabalho.
