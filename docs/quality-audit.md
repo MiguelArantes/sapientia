@@ -54,7 +54,7 @@ Todos os temas ultrapassam o mínimo de 200 mensagens. Os IDs são únicos e usa
 
 ## Compatibilidade de IDs
 
-A biblioteca anterior tinha 885 entradas. O mapa de migração cobre 857 identificadores. Vinte e sete mensagens antigas de Comunidade foram substituídas por conteúdos editorialmente diferentes e uma mensagem de Resiliência foi retirada por duplicação conceptual; esses 28 identificadores não têm correspondência automática. Os restantes gostos, leituras e links antigos são migrados para os novos IDs.
+A biblioteca anterior tinha 885 entradas. O mapa de migração cobre 575 identificadores. Vinte e sete mensagens antigas de Comunidade foram substituídas por conteúdos editorialmente diferentes e uma mensagem de Resiliência foi retirada por duplicação conceptual; esses 28 identificadores não têm correspondência automática. Os restantes gostos, leituras e links antigos são migrados para os novos IDs.
 
 ## Limites que permanecem
 
