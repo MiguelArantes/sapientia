@@ -1076,5 +1076,65 @@
     "takeaway": "Um plano de contingência não é pessimismo; é uma forma de proteger o que importa caso as circunstâncias mudem.",
     "action": "Escolhe um risco plausível, define um sinal de alerta e prepara uma alternativa simples que possas activar se necessário.",
     "example": "Organizas uma actividade ao ar livre. Manténs o plano principal, mas defines antecipadamente um espaço interior caso a previsão de chuva se confirme."
+  },
+  {
+    "id": 3000215,
+    "title": "Duas emoções diferentes podem ser verdade ao mesmo tempo",
+    "theme": "Resiliência",
+    "angle": "Literacia emocional",
+    "post": "Uma mudança importante pode trazer entusiasmo e medo; uma despedida pode trazer tristeza e alívio; uma conquista pode deixar orgulho e insegurança. Nem sempre precisamos de escolher uma emoção e negar a outra. Reconhecer sentimentos que coexistem ajuda a compreender melhor uma experiência que não é simples nem contraditória por isso.",
+    "question": "Que situação recente te despertou sentimentos diferentes que tiveste dificuldade em aceitar ao mesmo tempo?",
+    "action": "Se te ajudar, completa duas frases sobre a mesma situação: «Uma parte de mim sente ___ porque ___» e «Outra parte sente ___ porque ___». Não precisas de resolver a tensão imediatamente.",
+    "origin": "Síntese editorial original — literacia emocional; referências metodológicas: O Meu Diário das Emoções, de Catarina Raminhos e Ana Mota Veiga; Elisa Nebolsine, Thoughts and Feelings for Teens.",
+    "takeaway": "Sentimentos diferentes podem coexistir; reconhecer essa complexidade é mais honesto do que forçar uma resposta única.",
+    "example": "Podes estar contente por começar numa escola nova e, ao mesmo tempo, sentir falta dos amigos que deixaste."
+  },
+  {
+    "id": 3000216,
+    "title": "A tua dificuldade não precisa de competir com a dos outros",
+    "theme": "Resiliência",
+    "angle": "Autocompaixão e validação emocional",
+    "post": "Quando alguém enfrenta um problema maior, podemos concluir que não temos direito a sentir o que nos custa. Comparar sofrimentos desta maneira não ajuda quem está pior nem torna mais simples aquilo que estamos a viver. É possível reconhecer que outras pessoas enfrentam dificuldades graves e, ao mesmo tempo, levar a sério a nossa própria experiência e procurar uma resposta adequada.",
+    "question": "Já diminuíste aquilo que sentias por achares que havia pessoas com motivos mais fortes para sofrer?",
+    "action": "Descreve a dificuldade sem a comparar com a de outra pessoa. Depois identifica o que precisas de compreender, resolver ou pedir, mesmo que reconheças que existem problemas mais graves.",
+    "origin": "Síntese editorial original — autocompaixão e reconhecimento emocional; referências metodológicas: Kristin Neff, Autocompaixão; Karen Bluth, The Self-Compassion Workbook for Teens.",
+    "takeaway": "O sofrimento não é uma competição: reconhecer a tua dificuldade não retira importância à de ninguém.",
+    "example": "Depois de uma discussão com um amigo, evitas falar da tristeza porque sabes que outra pessoa está a atravessar uma perda. Podes respeitar essa perda sem fingir que a tua relação não te importa."
+  },
+  {
+    "id": 3000217,
+    "title": "Descansar não é um prémio por chegares ao limite",
+    "theme": "Resiliência",
+    "angle": "Autocuidado e limites",
+    "post": "Se só permites que pares quando já não consegues continuar, o descanso transforma-se numa consequência do esgotamento, não numa parte consciente da vida. Recuperar não é uma recompensa reservada a quem terminou tudo. É uma necessidade que ajuda a manter a atenção, a saúde e a capacidade de responder às responsabilidades ao longo do tempo.",
+    "question": "Esperas frequentemente por estar exausto para reconhecer que precisas de parar?",
+    "action": "Observa um sinal inicial de cansaço que costumas ignorar e decide que pausa realista poderias fazer antes de chegares ao limite.",
+    "origin": "Síntese editorial original — atenção aos limites e autocompaixão; referências metodológicas: Patricia Rockman, Allison McLay e M. Lee Freedman, The Mindful Teen Workbook; Kristin Neff, Autocompaixão.",
+    "takeaway": "O descanso faz parte de uma vida sustentável; não precisa de ser merecido através do esgotamento.",
+    "example": "Em vez de esperar pelo fim de uma semana de trabalho para recuperar, faz uma pausa durante o dia quando percebes que já estás a perder concentração."
+  },
+  {
+    "id": 3000218,
+    "title": "Podes corrigir-te sem te tratares com crueldade",
+    "theme": "Resiliência",
+    "angle": "Autocompaixão e responsabilidade",
+    "post": "Reconhecer uma atitude de que não gostas pode despertar vergonha ou vontade de te defenderes. Mas a crueldade dirigida a ti próprio não repara o que aconteceu. Uma resposta mais útil identifica quem foi afectado, assume a parte que te cabe e procura reparar o dano. Tratar-te com humanidade não diminui a responsabilidade; pode ajudar-te a sustentá-la.",
+    "question": "Quando percebes que magoaste alguém, concentras-te mais em te condenar ou em compreender o impacto e reparar o que for possível?",
+    "action": "Pensa numa situação em que tenhas falhado com alguém. Identifica o impacto, a tua responsabilidade e uma forma concreta e respeitosa de reparar, sem exigir que a outra pessoa te perdoe.",
+    "origin": "Síntese editorial original — autocompaixão, responsabilidade e reparação; referências metodológicas: Kristin Neff, Autocompaixão; Lorraine M. Hobbs e Niina Tamura, Teaching Self-Compassion to Teens.",
+    "takeaway": "A autocompaixão não apaga o dano: ajuda a assumir a responsabilidade sem transformar a culpa em auto-agressão.",
+    "example": "Depois de responderes de forma injusta a um familiar, reconheces o que disseste, pedes desculpa sem justificar o comportamento e aceitas que a confiança pode precisar de tempo."
+  },
+  {
+    "id": 3000219,
+    "title": "Nem sempre precisas de compreender tudo para pedir companhia",
+    "theme": "Resiliência",
+    "angle": "Vulnerabilidade e apoio",
+    "post": "Por vezes sabemos que alguma coisa nos pesa, mas ainda não conseguimos explicar o quê. A dificuldade em encontrar as palavras pode levar-nos a afastar quem gostaria de estar presente. Não é necessário apresentar uma explicação completa para pedir companhia. Podemos dizer apenas que estamos a atravessar um momento difícil e que, por agora, seria útil não estar sozinho.",
+    "question": "Já evitaste procurar alguém porque não sabias explicar exactamente o que estavas a sentir?",
+    "action": "Prepara uma frase simples que possas usar quando precisares de apoio sem teres ainda as palavras todas: «Não sei bem explicar, mas hoje está a ser difícil. Podes ficar um pouco comigo?»",
+    "origin": "Síntese editorial original — expressão emocional e procura de apoio; referências metodológicas: O Novelo de Emoções — O Meu Diário Secreto, de Elizabete Neves; Karen Bluth, The Self-Compassion Workbook for Teens.",
+    "takeaway": "Pedir companhia não exige ter uma explicação pronta para aquilo que estás a viver.",
+    "example": "Depois de um dia difícil, não consegues identificar se estás triste, frustrado ou cansado. Em vez de desapareceres, dizes a um amigo que precisas de conversar ou simplesmente de companhia."
   }
 ]
