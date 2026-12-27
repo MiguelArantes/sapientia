@@ -7,7 +7,7 @@ const themes = {
   História: { file: "história.json", min: 4000000, max: 4999999 },
   Descoberta: { file: "descoberta.json", min: 5000000, max: 5999999 }
 };
-const required = ["id", "title", "theme", "post", "question", "action", "takeaway", "example", "origin"];
+const required = ["id", "title", "theme", "post", "question", "takeaway", "example", "origin"];
 const errors = [];
 const ids = new Set();
 const counts = {};
@@ -40,6 +40,7 @@ for (const [theme, config] of Object.entries(themes)) {
     const normalizedPost = String(item.post ?? "").replace(/\s+/g, " ").trim();
     if (normalizedPost && posts.has(normalizedPost)) errors.push(`Texto principal duplicado: ${item.id}`);
     if (normalizedPost) posts.add(normalizedPost);
+    if (item.action !== undefined && (typeof item.action !== "string" || !item.action.trim())) errors.push(`${config.file}, entrada ${item.id}: acção opcional, quando presente, tem de conter texto.`);
     if (item.origin === "Prática Sapientia — História") errors.push(`Origem genérica sem rastreabilidade: ${item.id}`);
     if (ids.has(item.id)) errors.push(`ID duplicado globalmente: ${item.id}`);
     ids.add(item.id);
