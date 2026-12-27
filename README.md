@@ -24,10 +24,10 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 718 conteúdos distribuídos por cinco temas:
+A versão em revisão inclui 817 conteúdos distribuídos por cinco temas:
 - Sabedoria (116)
 - Comunidade (143)
-- Resiliência (116)
+- Resiliência (215)
 - História (147)
 - Descoberta (196)
 
