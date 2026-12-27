@@ -1064,20 +1064,6 @@
     "takeaway": "O ambiente contém sinais físicos que passam despercebidos aos sentidos humanos, mas são informação para outras espécies."
   },
   {
-    "id": 5000077,
-    "title": "O maior deserto do planeta é a Antártida",
-    "theme": "Descoberta",
-    "angle": "Ciência e natureza",
-    "post": "Um deserto é definido sobretudo pela baixa precipitação, não pela temperatura. Como recebe muito pouca precipitação, a Antártida é classificada como o maior deserto do planeta, apesar de estar coberta por gelo.",
-    "example": "O interior do continente antárctico é extremamente seco e algumas zonas recebem quantidades anuais de precipitação comparáveis às de desertos quentes.",
-    "question": "Como pode o maior deserto do planeta ser um lugar coberto de gelo?",
-    "action": "Compara a imagem mental que tens de um conceito com a definição usada para o classificar.",
-    "origin": "British Antarctic Survey — Antarctic climate",
-    "source_testament": "Não aplicável",
-    "likes": 0,
-    "takeaway": "A linguagem quotidiana associa conceitos a imagens; a ciência define-os através de critérios mensuráveis."
-  },
-  {
     "id": 5000078,
     "title": "As borboletas-monarca fazem migrações de milhares de quilómetros",
     "theme": "Descoberta",
@@ -1988,20 +1974,6 @@
     "likes": 0
   },
   {
-    "id": 5000143,
-    "title": "A deriva continental continua",
-    "theme": "Descoberta",
-    "angle": "Geologia",
-    "post": "As placas tectónicas deslocam-se, em geral, alguns centímetros por ano. Ao longo de milhões de anos, o movimento pode abrir oceanos, formar montanhas e reorganizar continentes.",
-    "question": "Como pode algo quase imperceptível no quotidiano transformar a superfície do planeta?",
-    "action": "Procura uma fonte fiável sobre este fenómeno e identifica que observação sustenta a explicação.",
-    "takeaway": "A lentidão não significa imobilidade; alguns dos maiores processos são quase invisíveis no nosso tempo de vida.",
-    "example": "As placas tectónicas deslocam-se, em geral, alguns centímetros por ano. Ao longo de milhões de anos, o movimento pode abrir oceanos, formar montanhas e reorganizar continentes.",
-    "origin": "USGS; NOAA",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 5000144,
     "title": "Lagos podem libertar gás subitamente",
     "theme": "Descoberta",
@@ -2110,20 +2082,6 @@
     "takeaway": "A identidade de um material inclui a sua estrutura e escala, não apenas a composição química.",
     "example": "Quando a estrutura de um material é reduzida a dimensões muito pequenas, efeitos de superfície e fenómenos quânticos podem alterar a cor, reactividade ou comportamento eléctrico.",
     "origin": "NIST; Royal Society of Chemistry",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 5000152,
-    "title": "O vidro é um sólido amorfo",
-    "theme": "Descoberta",
-    "angle": "Materiais",
-    "post": "O vidro comum é um sólido amorfo: os seus átomos não formam a organização periódica de um cristal. A ausência dessa ordem de longo alcance distingue-o de materiais cristalinos.",
-    "question": "Porque é que um sólido não tem obrigatoriamente uma estrutura ordenada como um cristal?",
-    "action": "Procura uma fonte fiável sobre este fenómeno e identifica que observação sustenta a explicação.",
-    "takeaway": "A palavra sólido descreve um comportamento físico, não uma única organização interna.",
-    "example": "O vidro comum é um sólido amorfo: os seus átomos não formam a organização periódica de um cristal. A ausência dessa ordem de longo alcance distingue-o de materiais cristalinos.",
-    "origin": "Corning Museum of Glass; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -2408,20 +2366,6 @@
     "likes": 0
   },
   {
-    "id": 5000173,
-    "title": "O sal altera o ponto de congelação da água",
-    "theme": "Descoberta",
-    "angle": "Química",
-    "post": "Quando o sal se dissolve, reduz o ponto de congelação da solução. Em condições adequadas, o gelo pode derreter abaixo de zero graus Celsius porque a água salgada congela a uma temperatura inferior.",
-    "question": "Porque espalhar sal pode ajudar a remover gelo sem aquecer a estrada?",
-    "action": "Procura uma fonte fiável sobre este fenómeno e identifica que observação sustenta a explicação.",
-    "takeaway": "Uma mudança nas condições de equilíbrio pode produzir um efeito sem acrescentar muito calor.",
-    "example": "Quando o sal se dissolve, reduz o ponto de congelação da solução. Em condições adequadas, o gelo pode derreter abaixo de zero graus Celsius porque a água salgada congela a uma temperatura inferior.",
-    "origin": "NOAA; American Chemical Society",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
     "id": 5000174,
     "title": "A ferrugem resulta de reacções com o ambiente",
     "theme": "Descoberta",
@@ -2488,20 +2432,6 @@
     "takeaway": "Muitos processos quotidianos dependem de actividade biológica que não vemos.",
     "example": "Leveduras e outros microrganismos metabolizam açúcares e produzem compostos como dióxido de carbono e etanol. Na massa do pão, o gás fica retido na rede de glúten e contribui para o crescimento.",
     "origin": "Britannica; King Arthur Baking",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 5000179,
-    "title": "O cheiro a terra depois da chuva tem origem em compostos naturais",
-    "theme": "Descoberta",
-    "angle": "Química e natureza",
-    "post": "O petricor resulta de uma mistura de compostos libertados por solos e plantas. A geosmina, produzida por certos microrganismos do solo, contribui para o cheiro característico associado à chuva.",
-    "question": "Porque é que um cheiro tão familiar pode resultar de processos microscópicos?",
-    "action": "Procura uma fonte fiável sobre este fenómeno e identifica que observação sustenta a explicação.",
-    "takeaway": "Uma experiência sensorial pode ser a porta de entrada para um mundo invisível.",
-    "example": "O petricor resulta de uma mistura de compostos libertados por solos e plantas. A geosmina, produzida por certos microrganismos do solo, contribui para o cheiro característico associado à chuva.",
-    "origin": "Nature; American Chemical Society",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -2642,20 +2572,6 @@
     "takeaway": "Um fenómeno quotidiano pode participar na evolução de um sistema astronómico.",
     "example": "As interacções de maré entre a Terra e a Lua transferem momento angular da rotação terrestre para a órbita lunar. Como resultado, a Lua afasta-se lentamente, em média alguns centímetros por ano.",
     "origin": "NASA; Apache Point Observatory",
-    "source_testament": "Não aplicável",
-    "likes": 0
-  },
-  {
-    "id": 5000190,
-    "title": "A água pode existir em três estados em equilíbrio",
-    "theme": "Descoberta",
-    "angle": "Química e física",
-    "post": "Em condições específicas de temperatura e pressão, água sólida, líquida e gasosa podem coexistir em equilíbrio. O ponto triplo é uma condição bem definida em que as três fases coexistem.",
-    "question": "Como pode a mesma substância existir em três estados ao mesmo tempo?",
-    "action": "Procura uma fonte fiável sobre este fenómeno e identifica que observação sustenta a explicação.",
-    "takeaway": "O estado da matéria depende das condições físicas, não apenas da identidade química.",
-    "example": "Em condições específicas de temperatura e pressão, água sólida, líquida e gasosa podem coexistir em equilíbrio. O ponto triplo é uma condição bem definida em que as três fases coexistem.",
-    "origin": "NIST; BIPM",
     "source_testament": "Não aplicável",
     "likes": 0
   },
