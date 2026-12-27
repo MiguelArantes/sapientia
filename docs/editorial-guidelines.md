@@ -50,14 +50,14 @@ A classificação temática não deve obrigar uma mensagem a seguir uma moral ou
 
 ## Estrutura das mensagens
 
-Os campos são instrumentos editoriais. Não são uma fórmula que tenha de ser preenchida mecanicamente.
+Os campos são instrumentos editoriais. Não são uma fórmula que tenha de ser preenchida mecanicamente. A reflexão não tem de incluir exemplo, acção ou síntese se esses elementos não acrescentarem valor.
 
 - **title — Título:** desperta interesse e apresenta o assunto ou a tensão central, sem recorrer a sensacionalismo.
 - **post — Reflexão:** contém a ideia principal. Deve ser clara, rigorosa, autónoma e suficientemente desenvolvida para sustentar a reflexão.
 - **question — Pergunta:** abre espaço para o leitor pensar. Não deve repetir o texto, conduzir a uma resposta moralmente correcta ou funcionar como pergunta retórica vazia.
 - **action — Acção:** só deve existir quando uma experiência, observação ou pesquisa acrescenta valor à reflexão. Deve ser concreta, voluntária e directamente ligada à ideia. Não inventar tarefas para preencher o campo.
-- **takeaway — Ideia a reter:** condensa uma descoberta ou tensão sem repetir simplesmente o título, dar uma ordem ou fechar a reflexão.
-- **example — Exemplo:** aproxima a ideia de uma situação concreta e credível. Não deve fingir provar uma regra universal.
+- **takeaway — Ideia a reter:** síntese opcional que acrescenta clareza; não deve ser uma moral ou uma ordem.
+- **example — Exemplo:** exemplo opcional que esclarece a ideia sem repetir o texto principal nem fingir provar uma regra universal.
 - **origin — Origem / referência interna:** identifica a passagem, obra ou fonte necessária para a verificação editorial. Não é apresentada na interface pública.
 
 ## Critérios de revisão
