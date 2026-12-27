@@ -78,7 +78,7 @@ Também permanecem por concluir:
 
 ## Revisão de sobreposições conceptuais — Dezembro de 2026
 
-Uma comparação lexical dos títulos e textos das 1043 mensagens assinalou 79 pares candidatos a revisão. A semelhança lexical não prova duplicação: em vários casos, o mesmo tema é abordado a partir de contextos diferentes. A revisão dos candidatos de maior proximidade levou à reescrita de quinze mensagens, em Sabedoria, Comunidade, Resiliência, História e Descoberta, para separar melhor os respectivos focos:
+Uma comparação lexical dos títulos e textos das 1043 mensagens assinalou 79 pares candidatos a revisão. A semelhança lexical não prova duplicação: em vários casos, o mesmo tema é abordado a partir de contextos diferentes. A revisão dos candidatos de maior proximidade levou à reescrita de dezassete mensagens, em Sabedoria, Comunidade, Resiliência, História e Descoberta, para separar melhor os respectivos focos:
 
 - confiança como consistência, em vez de verificação;
 - transparência institucional, em vez de transparência na gestão de recursos;
@@ -93,4 +93,7 @@ Uma comparação lexical dos títulos e textos das 1043 mensagens assinalou 79 p
 A validação estrutural continua a encontrar zero duplicações literais nos campos editoriais. Os restantes pares assinalados pela análise lexical não são declarados semanticamente aprovados; a revisão humana integral continua pendente.
 
 
-A segunda ronda acrescentou mais seis reescritas: pioneirismo de Tereshkova e mudança institucional; diversidade de mercadorias na Rota da Seda; presença indígena e ideia de natureza intocada em Yellowstone; transmissão contemporânea da navegação polinésia; paleomagnetismo como evidência da expansão dos fundos oceânicos; rotação síncrona da Lua. O total desta revisão direccionada é de quinze mensagens reescritas. As fontes directas estão registadas em `docs/content-sources.md`.
+A segunda ronda acrescentou mais seis reescritas: pioneirismo de Tereshkova e mudança institucional; diversidade de mercadorias na Rota da Seda; presença indígena e ideia de natureza intocada em Yellowstone; transmissão contemporânea da navegação polinésia; paleomagnetismo como evidência da expansão dos fundos oceânicos; rotação síncrona da Lua. O total desta revisão direccionada é de dezassete mensagens reescritas. As fontes directas estão registadas em `docs/content-sources.md`.
+
+
+A revisão de proximidade também diferenciou a reconstrução de confiança após uma quebra (2000137) da consistência quotidiana (1000157), e o recomeço de uma rotina (3000128) da recuperação irregular após uma dificuldade (3000123).
