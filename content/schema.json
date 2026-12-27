@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://miguelarantes.github.io/sapientia/content/schema.json",
   "title": "Conteúdos editoriais da SAPIENTIA",
-  "description": "O objectivo único da SAPIENTIA é fazer as pessoas parar para pensar; o seu propósito é ajudar cada pessoa a crescer através do pensamento. action, takeaway e example são campos complementares e opcionais.",
+  "description": "action, takeaway e example são campos obrigatórios e complementares.",
   "type": "array",
   "items": {
     "type": "object",
@@ -171,5 +171,10 @@
         }
       }
     ]
-  }
+  },
+  "required": [
+    "action",
+    "takeaway",
+    "example"
+  ]
 }
