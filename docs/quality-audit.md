@@ -11,26 +11,26 @@ O pensamento é o caminho; o crescimento é o efeito humano que a reflexão pode
 | Tema | Entradas |
 |---|---:|
 | Sabedoria | 216 |
-| Comunidade | 143 |
+| Comunidade | 202 |
 | Resiliência | 215 |
 | História | 200 |
-| Descoberta | 211 |
-| **Total** | **985** |
+| Descoberta | 206 |
+| **Total** | **1039** |
 
-Sabedoria e Descoberta ultrapassam o mínimo de 200 mensagens definido para cada um destes temas. História também chegou a 200 entradas.
+Sabedoria, Comunidade, Resiliência, História e Descoberta têm uma colecção consolidada. Sabedoria e Descoberta ultrapassam o mínimo de 200 mensagens definido para cada um destes temas; História e Comunidade também chegaram a 200.
 
 ## Verificações automatizadas
 
-O GitHub Actions confirmou a estrutura editorial de **985 entradas**, com IDs globais únicos dentro dos intervalos temáticos, títulos únicos após normalização, textos principais sem duplicação exacta e campos essenciais preenchidos. Distribuição validada: Sabedoria 216, Comunidade 143, Resiliência 215, História 200 e Descoberta 211.
+A execução anterior do GitHub Actions confirmou a estrutura editorial, os IDs globais únicos, os títulos únicos após normalização e os textos principais sem duplicação exacta. Nesta consolidação, os cinco ficheiros foram combinados preservando os conteúdos exclusivos de Sabedoria e Resiliência, integrando a expansão de Comunidade e mantendo as correcções de História e Descoberta. A validação será repetida no commit de integração.
 
-O teste de conteúdos passou no commit de integração anterior. O teste da aplicação detectou que o contador estático da interface ainda indicava 833, enquanto os cinco ficheiros JSON já totalizavam 985. A correcção do contador e o novo teste estão incluídos nesta actualização; o resultado da nova execução será confirmado antes do merge.
+A colecção consolidada contém 1039 entradas. A validação automática verifica IDs globais únicos nos intervalos temáticos, títulos únicos após normalização, textos principais sem duplicação exacta e campos essenciais preenchidos.
 
 A validação automática não prova qualidade reflexiva, não detecta necessariamente paráfrases ou ideias repetidas e não confirma a exactidão factual nem a correspondência das referências bíblicas.
 
 ## Verificação factual documentada
 
-- **História:** 48 entradas verificadas directamente, de um total actual de 200. Permanecem 152 por confrontar individualmente.
-- **Descoberta:** 35 entradas verificadas directamente, de um total actual de 211. Permanecem 176 por confrontar individualmente.
+- **História:** 33 entradas verificadas directamente, de um total actual de 200. Permanecem 167 por confrontar individualmente.
+- **Descoberta:** 35 entradas verificadas directamente, de um total actual de 206. Permanecem 171 por confrontar individualmente.
 - **Novo Testamento:** 225 reflexões estão identificadas como derivadas do Novo Testamento. A correspondência entre cada reflexão e a passagem indicada ainda precisa de verificação individual.
 
 As fontes, afirmações verificadas e ressalvas estão registadas em `docs/content-sources.md`. Uma referência em `origin` é uma pista editorial, não prova de que a afirmação concreta esteja confirmada.
@@ -43,9 +43,9 @@ A inspecção do código e os testes estáticos não substituem a execução em 
 
 ## Trabalho ainda necessário
 
-1. Verificar individualmente as restantes 152 afirmações de História e 176 de Descoberta, com URL e passagem exacta por ID.
+1. Verificar individualmente as restantes 167 afirmações de História e 171 de Descoberta, com URL e passagem exacta por ID.
 2. Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens.
-3. Fazer leitura editorial humana das 985 mensagens, avaliando se cada uma ajuda a crescer através do pensamento, sem moralização, repetição conceptual ou campos artificiais.
+3. Fazer leitura editorial humana das 1039 mensagens, avaliando se cada uma ajuda a crescer através do pensamento, sem moralização, repetição conceptual ou campos artificiais.
 4. Rever sobreposições e equilíbrio entre os cinco temas.
 5. Executar testes de navegador para pesquisa, filtros, gostos, leituras, partilha e ligações directas.
 6. Testar instalação, actualização e modo offline em Android, iOS e desktop reais.
