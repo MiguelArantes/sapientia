@@ -4,8 +4,8 @@ import { resolve } from "node:path";
 const themes = {
   Sabedoria: "sabedoria.json",
   Comunidade: "comunidade.json",
-  Resiliência: "resiliencia.json",
-  História: "historia.json",
+  Resiliência: "resiliência.json",
+  História: "história.json",
   Descoberta: "descoberta.json"
 };
 const required = ["id", "title", "theme", "post", "question", "action", "takeaway", "example", "origin"];
