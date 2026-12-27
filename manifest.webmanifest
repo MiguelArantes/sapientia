@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Sapientia — Ideias que ficam",
-  "short_name": "Sapientia",
-  "description": "Reflexões breves para pensar melhor e encontrar novas perspectivas.",
+  "name": "SAPIENTIA — Fazer as pessoas parar para pensar",
+  "short_name": "SAPIENTIA",
+  "description": "Fazer as pessoas parar para pensar. Reflexões breves para crescer através do pensamento.",
   "lang": "pt-PT",
   "start_url": "./",
   "scope": "./",
@@ -11,7 +11,17 @@
   "background_color": "#100f1b",
   "theme_color": "#100f1b",
   "icons": [
-    { "src": "./assets/icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
-    { "src": "./assets/icons/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+    {
+      "src": "./assets/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
   ]
 }
