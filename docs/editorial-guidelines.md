@@ -62,6 +62,8 @@ Uma mensagem sobre coragem não deve glorificar a ausência de medo. Pode explor
 
 A reflexão deve poder acompanhar o leitor para fora da aplicação, nas relações, nas decisões e nos pequenos gestos do quotidiano.
 
+Para propostas práticas já experimentadas no catálogo, consultar [Exercícios editoriais — aplicação prática](editorial-exercises.md). A bibliografia metodológica está em [Leituras de referência](reading-inspirations.md).
+
 ## Estrutura dos conteúdos
 
 - **title:** concreto, interessante e fiel à ideia central. Evitar títulos vagos, grandiosos ou com aparência de frase motivacional.
