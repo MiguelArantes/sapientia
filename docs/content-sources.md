@@ -309,3 +309,24 @@ Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 
 Foram acrescentadas 80 propostas à secção Descoberta. As referências indicadas no campo `origin` são pistas bibliográficas internas para a verificação editorial; não constituem, por si só, uma auditoria factual concluída. Antes de considerar este lote definitivamente validado, cada afirmação deve ser confrontada com a fonte primária ou institucional específica, registando URL directo, afirmação sustentada, data de consulta e eventuais limites ou simplificações. As referências destinam-se ao controlo interno da Sapientia e não implicam a apresentação de bibliografia na experiência de leitura.
 
 **Estado do lote:** 80 entradas integradas estruturalmente; verificação individual das afirmações e afinação editorial pendentes. Não contabilizar este lote como factualmente auditado.
+
+
+## Novas entradas propostas — IDs 5000001–5000015
+
+As novas mensagens usam fontes institucionais ou académicas como pontos de partida. Estas referências ainda não constituem uma verificação individual concluída de cada afirmação.
+
+- 5000001 — NASA Exoplanet Archive; ESA: método de trânsito na detecção de exoplanetas.
+- 5000002 — USGS; Smithsonian National Museum of Natural History: evidências da deriva continental e tectónica de placas.
+- 5000003 — CERN; Fermilab: propriedades e detecção de neutrinos.
+- 5000004 — NIH; NCCIH: efeito placebo e mecanismos associados.
+- 5000005 — NOAA Ocean Exploration; Smithsonian Ocean: ecossistemas de fontes hidrotermais.
+- 5000006 — Max Planck Institute; British Trust for Ornithology: orientação e migração animal.
+- 5000007 — NIH; Human Microbiome Project: microbioma humano.
+- 5000008 — CERN; Nobel Prize: experiências de dupla fenda e interferência quântica.
+- 5000009 — Kew Gardens; Millennium Seed Bank: dormência e germinação de sementes.
+- 5000010 — Monell Chemical Senses Center; NIH: olfacto e moléculas voláteis.
+- 5000011 — MacTutor History of Mathematics; Stanford Encyclopedia of Philosophy: cardinalidade e infinitos.
+- 5000012 — National Academies; Stanford Encyclopedia of Philosophy: hipóteses e testabilidade científica.
+- 5000013 — NASA; IPCC: efeito de estufa natural e intensificação antropogénica.
+- 5000014 — NASA; ESA: tempo de viagem da luz e observação astronómica.
+- 5000015 — IPBES; Convention on Biological Diversity: biodiversidade e estabilidade dos ecossistemas.
