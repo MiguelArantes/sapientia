@@ -37,6 +37,19 @@ Não acrescentar uma pergunta vagamente filosófica a uma curiosidade para justi
 - Ser prática quando adequado: ajudar a reconhecer algo, considerar uma alternativa ou perceber uma possível mudança de atitude.
 - Respeitar a liberdade do leitor e permitir discordância, dúvida e interpretações pessoais.
 
+## Exercícios e referências de leitura
+
+A SAPIENTIA pode recorrer a perguntas guiadas, exercícios breves de observação, actividades criativas e pequenas experiências práticas quando estes recursos ajudam a aprofundar uma ideia. São meios possíveis, não uma fórmula obrigatória para todas as mensagens.
+
+Um exercício deve:
+- nascer directamente do tema da mensagem e ajudar a compreendê-lo ou aplicá-lo;
+- respeitar o ritmo, a privacidade, a autonomia e as circunstâncias do leitor;
+- permitir respostas diferentes, incluindo não querer responder ou não estar preparado;
+- evitar positividade forçada, comparações e a ideia de que uma dificuldade se resolve apenas com esforço individual;
+- conduzir, quando adequado, a uma escolha ou acção realista, sem transformar a reflexão numa obrigação.
+
+Os livros e materiais de referência podem inspirar métodos — por exemplo, dar nome às emoções, reconhecer recursos pessoais, mapear redes de apoio ou praticar autocompaixão. Não devem determinar a identidade da SAPIENTIA nem ser reproduzidos. Os conteúdos têm de ser escritos de raiz e avaliados pelos mesmos critérios editoriais. A bibliografia de trabalho está em [Leituras de referência](reading-inspirations.md).
+
 ## O que significa ser prático
 
 Prático não significa transformar cada mensagem numa tarefa, num conselho ou numa lista de passos. Significa que a reflexão tem contacto com a vida real.
