@@ -1,4 +1,4 @@
-const CACHE_NAME = "sapientia-v54";
+const CACHE_NAME = "sapientia-v57";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const APP_SHELL = [
   "./content/resiliência.json",
   "./content/história.json",
   "./content/descoberta.json",
+  "./content/id-migrations.json",
   "./content/schema.json",
   "./manifest.webmanifest",
   "./assets/icons/icon-192.svg",
