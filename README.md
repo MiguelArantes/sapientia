@@ -54,12 +54,12 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 1043 mensagens, com pelo menos 200 em cada tema:
-- Sabedoria (216)
-- Comunidade (202)
-- Resiliência (214)
-- História (200)
-- Descoberta (211)
+A versão actual inclui 569 mensagens, após uma revisão editorial que retirou conteúdos genéricos, redundantes ou sem contributo humano suficientemente claro:
+- Sabedoria (147)
+- Comunidade (121)
+- Resiliência (77)
+- História (170)
+- Descoberta (54)
 
 ## Desenvolvimento
 
