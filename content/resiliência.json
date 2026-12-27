@@ -1629,13 +1629,13 @@
     "theme": "Resiliência",
     "angle": "Limites",
     "post": "Dizer sim a tudo pode parecer generosidade, mas também pode tornar-te incapaz de cumprir o que realmente importa. Um limite claro protege a qualidade do que ofereces.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O limite que protege: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Comunica o que consegues assumir e o que terá de ficar de fora, sem te justificares em excesso.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Dizer sim a tudo pode parecer generosidade, mas também pode tornar-te incapaz de cumprir o que realmente importa.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um colega pede-te que assumas mais uma tarefa quando já tens compromissos acordados; explicas o que consegues fazer sem comprometer o resto."
   },
   {
     "id": 3000118,
@@ -1643,13 +1643,13 @@
     "theme": "Resiliência",
     "angle": "Discernimento",
     "post": "Uma crítica pode conter informação útil, uma preferência pessoal ou uma tentativa de te controlar. Escuta, verifica e decide, sem entregar aos outros o poder de definir o teu caminho.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "Nem toda a crítica merece obediência: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Separa factos, interpretações e preferências antes de decidires se a crítica merece ser seguida.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Uma crítica pode conter informação útil, uma preferência pessoal ou uma tentativa de te controlar.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Recebes uma crítica sobre um relatório: separas o erro verificável da opinião sobre a tua capacidade."
   },
   {
     "id": 3000119,
@@ -1657,13 +1657,13 @@
     "theme": "Resiliência",
     "angle": "Autoimagem",
     "post": "Quando um erro passa de «fiz algo mal» para «sou um fracasso», deixa de ensinar e começa a aprisionar. Reconhecer a responsabilidade não exige transformar um episódio numa definição de quem és.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O erro não é uma identidade: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Descreve o comportamento ou resultado concreto sem o transformar numa definição global de quem és.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Quando um erro passa de «fiz algo mal» para «sou um fracasso», deixa de ensinar e começa a aprisionar.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Falhas uma apresentação e identificas o que precisas de treinar, sem concluir que és incapaz de comunicar."
   },
   {
     "id": 3000120,
@@ -1671,13 +1671,13 @@
     "theme": "Resiliência",
     "angle": "Mudança",
     "post": "Manter uma decisão depois de surgirem provas contrárias é teimosia, não integridade. A coerência também exige revisão.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A coragem de rever uma decisão: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Identifica o princípio que queres preservar e revê o método à luz da informação nova.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Manter uma decisão depois de surgirem provas contrárias é teimosia, não integridade.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um plano deixa de funcionar depois de uma mudança de contexto; alteras o método sem abandonar o objectivo."
   },
   {
     "id": 3000121,
@@ -1685,13 +1685,13 @@
     "theme": "Resiliência",
     "angle": "Recuperação",
     "post": "Se só descansas depois de terminares tudo, talvez nunca descanses. Recuperar energia faz parte da capacidade de continuar, não é um prémio por produtividade.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O descanso não é uma recompensa: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reserva um período realista de descanso antes de chegares ao limite.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Se só descansas depois de terminares tudo, talvez nunca descanses.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de vários dias exigentes, proteges uma noite de descanso em vez de acrescentares mais uma tarefa."
   },
   {
     "id": 3000122,
@@ -1699,13 +1699,13 @@
     "theme": "Resiliência",
     "angle": "Autoimagem",
     "post": "Comparar o teu interior com a imagem exterior dos outros cria uma competição desigual. A comparação pode inspirar, mas não deve decidir o teu valor.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A comparação escolhe mal a medida: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Descreve o comportamento ou resultado concreto sem o transformar numa definição global de quem és.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Comparar o teu interior com a imagem exterior dos outros cria uma competição desigual.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Falhas uma apresentação e identificas o que precisas de treinar, sem concluir que és incapaz de comunicar."
   },
   {
     "id": 3000123,
@@ -1713,13 +1713,13 @@
     "theme": "Resiliência",
     "angle": "Paciência",
     "post": "A paciência é útil quando existe uma razão para dar tempo e um momento para reavaliar; sem isso, pode esconder medo de agir.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A paciência também tem critérios: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Define que sinal ou prazo te levará a reavaliar a situação.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A paciência é útil quando existe uma razão para dar tempo e um momento para reavaliar; sem isso, pode esconder medo de agir.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Aguardas uma resposta importante, mas defines quando voltarás a contactar em vez de esperar indefinidamente."
   },
   {
     "id": 3000124,
@@ -1727,13 +1727,13 @@
     "theme": "Resiliência",
     "angle": "Relações",
     "post": "Evitar um conflito pode preservar a tranquilidade de uma tarde e prolongar um problema durante meses. Uma conversa honesta pode ser desconfortável e, ainda assim, necessária.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "Não confundas paz com silêncio: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Evitar um conflito pode preservar a tranquilidade de uma tarde e prolongar um problema durante meses.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
   },
   {
     "id": 3000125,
@@ -1741,13 +1741,13 @@
     "theme": "Resiliência",
     "angle": "Autonomia",
     "post": "O apoio saudável amplia a tua capacidade de pensar e agir; quando substitui sistematicamente a tua decisão, pode criar dependência ou ressentimento.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A ajuda certa não decide por ti: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Pede a orientação de que precisas e explicita qual decisão continua a ser tua.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "O apoio saudável amplia a tua capacidade de pensar e agir; quando substitui sistematicamente a tua decisão, pode criar dependência ou ressentimento.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Pedes a um colega que reveja o teu plano, mas manténs contigo a decisão final."
   },
   {
     "id": 3000126,
@@ -1755,13 +1755,13 @@
     "theme": "Resiliência",
     "angle": "Recomeço",
     "post": "Recordar o passado pode ajudar a reconhecer padrões e reparar danos. Mas voltar continuamente ao mesmo episódio sem produzir compreensão transforma a memória num julgamento sem fim.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O passado não é um tribunal permanente: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe uma acção pequena que repare ou retome aquilo que ficou interrompido.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Recordar o passado pode ajudar a reconhecer padrões e reparar danos.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de uma falha, corriges o processo que a provocou em vez de repetires a mesma promessa."
   },
   {
     "id": 3000127,
@@ -1769,13 +1769,13 @@
     "theme": "Resiliência",
     "angle": "Coragem",
     "post": "Nem toda a firmeza precisa de voz elevada. É possível manter uma posição com clareza, ouvir argumentos e recusar o que ultrapassa os teus limites sem humilhar ninguém.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A firmeza pode ser tranquila: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Diz com clareza o que consideras necessário, sem transformar a firmeza num ataque.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Nem toda a firmeza precisa de voz elevada.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Dizes que não concordas numa reunião e apresentas os motivos sem elevar o tom."
   },
   {
     "id": 3000128,
@@ -1783,13 +1783,13 @@
     "theme": "Resiliência",
     "angle": "Constância",
     "post": "O progresso real inclui pausas, regressos e ajustes. A questão não é nunca sair do caminho, mas perceber como voltar sem dramatizar.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O progresso raramente é linear: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Define uma versão mínima do compromisso que consigas cumprir num dia difícil.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "O progresso real inclui pausas, regressos e ajustes.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de interromperes o estudo durante alguns dias, regressas com uma sessão curta em vez de desistires do plano."
   },
   {
     "id": 3000129,
@@ -1797,13 +1797,13 @@
     "theme": "Resiliência",
     "angle": "Vulnerabilidade",
     "post": "A vergonha convence-te de que mostrar uma dificuldade fará os outros perderem o respeito por ti. Esconder o problema pode impedir a reparação e afastar quem poderia ajudar.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A vergonha pede esconderijo: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Partilha a dificuldade com uma pessoa segura e pede um apoio específico.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A vergonha convence-te de que mostrar uma dificuldade fará os outros perderem o respeito por ti.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Admites a um colega que precisas de ajuda para cumprir um prazo, antes de a dificuldade se tornar uma crise."
   },
   {
     "id": 3000130,
@@ -1811,13 +1811,13 @@
     "theme": "Resiliência",
     "angle": "Luto",
     "post": "Perante uma perda, procuramos muitas vezes uma razão que torne tudo suportável. Mas nem tudo tem uma explicação justa ou suficiente. Por vezes, o primeiro passo é reconhecer a ausência.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "Nem toda a perda precisa de explicação: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Dá espaço à emoção sem te obrigares a encontrar já uma explicação ou uma lição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Perante uma perda, procuramos muitas vezes uma razão que torne tudo suportável.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Recordas uma pessoa importante numa data especial e permites que a saudade exista sem te obrigares a parecer forte."
   },
   {
     "id": 3000131,
@@ -1825,13 +1825,13 @@
     "theme": "Resiliência",
     "angle": "Responsabilidade",
     "post": "Assumir a tua parte é diferente de te responsabilizares por tudo o que acontece. Quando tentas controlar as escolhas alheias, acabas por carregar culpas que não te pertencem.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A responsabilidade não é carregar tudo: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Comunica a tua parte, o impacto conhecido e o passo concreto que propões para corrigir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Assumir a tua parte é diferente de te responsabilizares por tudo o que acontece.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Avisas a equipa de um erro assim que o detectas e explicas o impacto e a forma de o corrigir."
   },
   {
     "id": 3000132,
@@ -1839,13 +1839,13 @@
     "theme": "Resiliência",
     "angle": "Confiança",
     "post": "A confiança em ti próprio torna-se mais sólida quando encontra provas na experiência. Pequenos compromissos cumpridos ensinam mais do que promessas grandiosas.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A confiança cresce com evidência: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe uma promessa pequena e verificável e cumpre-a no prazo combinado.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A confiança em ti próprio torna-se mais sólida quando encontra provas na experiência.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Escolhes um compromisso pequeno e cumpres a hora combinada durante vários dias."
   },
   {
     "id": 3000133,
@@ -1853,13 +1853,13 @@
     "theme": "Resiliência",
     "angle": "Coragem",
     "post": "O medo pode alertar para riscos reais, falta de preparação ou consequências que merecem atenção. O problema começa quando o aviso se transforma numa ordem automática para não tentar.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O medo pode informar sem comandar: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Diz com clareza o que consideras necessário, sem transformar a firmeza num ataque.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "O medo pode alertar para riscos reais, falta de preparação ou consequências que merecem atenção.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Dizes que não concordas numa reunião e apresentas os motivos sem elevar o tom."
   },
   {
     "id": 3000134,
@@ -1867,13 +1867,13 @@
     "theme": "Resiliência",
     "angle": "Autoconhecimento",
     "post": "É difícil mudar aquilo que não admitimos. Justificações podem proteger a imagem que temos de nós, mas também mantêm intacto o comportamento que causa dificuldades.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A mudança começa por uma verdade: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Nomeia a tua participação no problema sem acrescentar uma justificação automática.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "É difícil mudar aquilo que não admitimos.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Reconheces que evitaste uma conversa por receio e marcas um momento concreto para a iniciar."
   },
   {
     "id": 3000135,
@@ -1881,13 +1881,13 @@
     "theme": "Resiliência",
     "angle": "Incerteza",
     "post": "Preparar-te é útil; tentar garantir todos os resultados é impossível. A maturidade inclui agir sem garantias totais.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O controlo tem uma fronteira: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Distingue o que podes influenciar do que depende de terceiros e prepara apenas o próximo passo.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Preparar-te é útil; tentar garantir todos os resultados é impossível.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Preparas uma entrevista e aceitas que a decisão final depende também de outras pessoas."
   },
   {
     "id": 3000136,
@@ -1895,13 +1895,13 @@
     "theme": "Resiliência",
     "angle": "Presença",
     "post": "A tua atenção determina o que ganha espaço na experiência. Quando é constantemente interrompida, podes passar o dia ocupado sem estares verdadeiramente presente.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A atenção também é uma escolha: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe um momento diário para dar atenção inteira a uma pessoa ou actividade.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A tua atenção determina o que ganha espaço na experiência.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Durante uma refeição, pousas o telemóvel e escutas a pessoa que está contigo."
   },
   {
     "id": 3000137,
@@ -1909,13 +1909,13 @@
     "theme": "Resiliência",
     "angle": "Disciplina",
     "post": "A disciplina ganha consistência quando sabes que valor protege e quando pode ser ajustada sem perder o propósito.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A disciplina precisa de significado: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Liga o hábito a um valor e define uma rotina suficientemente realista para o manter.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A disciplina ganha consistência quando sabes que valor protege e quando pode ser ajustada sem perder o propósito.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Preparas os materiais na véspera para reduzir a fricção de começar uma tarefa importante."
   },
   {
     "id": 3000138,
@@ -1923,13 +1923,13 @@
     "theme": "Resiliência",
     "angle": "Identidade",
     "post": "Reconhecer o que sabes fazer não é arrogância, tal como admitir o que não sabes não é incompetência. A humildade permite ver ambas as coisas com clareza.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A humildade não apaga a competência: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Separa o resultado da tua avaliação global sobre ti e identifica o que o episódio realmente informa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Reconhecer o que sabes fazer não é arrogância, tal como admitir o que não sabes não é incompetência.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Uma candidatura é recusada e revês a preparação sem transformar a resposta numa sentença sobre o teu valor."
   },
   {
     "id": 3000139,
@@ -1937,13 +1937,13 @@
     "theme": "Resiliência",
     "angle": "Relações",
     "post": "Um desacordo pode mostrar que duas pessoas valorizam coisas diferentes, não necessariamente que uma delas está contra a outra.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O conflito revela prioridades: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Um desacordo pode mostrar que duas pessoas valorizam coisas diferentes, não necessariamente que uma delas está contra a outra.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
   },
   {
     "id": 3000140,
@@ -1951,13 +1951,13 @@
     "theme": "Resiliência",
     "angle": "Reparação",
     "post": "Perdoar, reconciliar e voltar a confiar não são a mesma decisão. Podes libertar-te do desejo de vingança e, ainda assim, precisar de distância.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O perdão não apaga os limites: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reconhece o impacto antes de explicares a intenção e pergunta o que pode ser reparado.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Perdoar, reconciliar e voltar a confiar não são a mesma decisão.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Reconheces que uma piada magoou alguém e escutas o impacto antes de explicares a intenção."
   },
   {
     "id": 3000141,
@@ -1965,13 +1965,13 @@
     "theme": "Resiliência",
     "angle": "Decisão",
     "post": "Decidir depressa pode ser necessário, mas também pode servir para acabar com o desconforto de não saber. Uma decisão importante merece distinguir urgência real de ansiedade.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A pressa pode esconder uma fuga: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Identifica a informação essencial em falta e define quando vais decidir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Decidir depressa pode ser necessário, mas também pode servir para acabar com o desconforto de não saber.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Antes de aceitares uma proposta, esclareces as condições que ainda não conheces."
   },
   {
     "id": 3000142,
@@ -1979,13 +1979,13 @@
     "theme": "Resiliência",
     "angle": "Gratidão",
     "post": "Reconhecer o que corre bem não obriga a fingir que o que corre mal é irrelevante. A gratidão honesta pode coexistir com a tristeza e a vontade de mudar.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A gratidão não exige negar a dificuldade: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reconhece algo que valorizas sem esconder aquilo que continua a precisar de mudança.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Reconhecer o que corre bem não obriga a fingir que o que corre mal é irrelevante.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Agradeces o apoio recebido e, ao mesmo tempo, explicas uma dificuldade que continua por resolver."
   },
   {
     "id": 3000143,
@@ -1993,13 +1993,13 @@
     "theme": "Resiliência",
     "angle": "Esperança",
     "post": "A esperança que sustenta escolhas observa a realidade, reconhece obstáculos e procura possibilidades concretas. Sem esse contacto, pode tornar-se uma forma de adiar decisões.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A esperança precisa de realidade: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Mantém uma possibilidade aberta e prepara uma alternativa realista para o obstáculo mais provável.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A esperança que sustenta escolhas observa a realidade, reconhece obstáculos e procura possibilidades concretas.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Continuas a preparar alternativas enquanto aguardas uma resposta positiva a uma candidatura."
   },
   {
     "id": 3000144,
@@ -2007,13 +2007,13 @@
     "theme": "Resiliência",
     "angle": "Aprendizagem",
     "post": "A experiência só se transforma em aprendizagem quando observas o que aconteceu, questionas as tuas interpretações e mudas alguma coisa na próxima tentativa.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A experiência não garante aprendizagem: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe uma observação concreta da experiência e testa uma alteração na próxima tentativa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A experiência só se transforma em aprendizagem quando observas o que aconteceu, questionas as tuas interpretações e mudas alguma coisa na próxima tentativa.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de receberes feedback, escolhes uma observação verificável para testar na próxima versão do trabalho."
   },
   {
     "id": 3000145,
@@ -2021,13 +2021,13 @@
     "theme": "Resiliência",
     "angle": "Relações",
     "post": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade. Nem sempre tens de falar imediatamente, mas podes explicar quando voltarás ao assunto.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O silêncio também comunica: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Não responder pode ser uma pausa necessária ou uma forma de evitar responsabilidade.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
   },
   {
     "id": 3000146,
@@ -2035,13 +2035,13 @@
     "theme": "Resiliência",
     "angle": "Autonomia",
     "post": "Saber quando procurar orientação é uma competência: permite reconhecer limites e decidir com mais informação sem entregar a responsabilidade final.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A autonomia inclui pedir orientação: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Pede a orientação de que precisas e explicita qual decisão continua a ser tua.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Saber quando procurar orientação é uma competência: permite reconhecer limites e decidir com mais informação sem entregar a responsabilidade final.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Pedes a um colega que reveja o teu plano, mas manténs contigo a decisão final."
   },
   {
     "id": 3000147,
@@ -2049,13 +2049,13 @@
     "theme": "Resiliência",
     "angle": "Compromisso",
     "post": "Assumir um compromisso é aceitar que ele ocupa tempo e pode exigir escolhas. Se prometes sem considerar os custos, a tua palavra perde força.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O compromisso tem custos reais: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Revê a disponibilidade antes de prometer e comunica cedo se as condições mudarem.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Assumir um compromisso é aceitar que ele ocupa tempo e pode exigir escolhas.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Percebes que não consegues cumprir um prazo e avisas antes de a equipa depender da entrega."
   },
   {
     "id": 3000148,
@@ -2063,13 +2063,13 @@
     "theme": "Resiliência",
     "angle": "Reparação",
     "post": "Quando alguém te diz que foi magoado, a vontade de explicar a tua intenção pode surgir antes de ouvires o impacto. Intenção e consequência não são iguais.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A reparação começa por escutar: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reconhece o impacto antes de explicares a intenção e pergunta o que pode ser reparado.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Quando alguém te diz que foi magoado, a vontade de explicar a tua intenção pode surgir antes de ouvires o impacto.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Reconheces que uma piada magoou alguém e escutas o impacto antes de explicares a intenção."
   },
   {
     "id": 3000149,
@@ -2077,13 +2077,13 @@
     "theme": "Resiliência",
     "angle": "Hábitos",
     "post": "Uma rotina que já foi útil pode deixar de servir quando as circunstâncias mudam. Rever hábitos não é desistir de disciplina; é garantir que continua ligada à realidade.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A rotina pode ser revista: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Altera uma variável da rotina e observa se a mudança facilita o comportamento pretendido.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Uma rotina que já foi útil pode deixar de servir quando as circunstâncias mudam.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Mudas o horário de estudo quando o anterior deixa de ser compatível com o trabalho."
   },
   {
     "id": 3000150,
@@ -2091,13 +2091,13 @@
     "theme": "Resiliência",
     "angle": "Início",
     "post": "O desejo de fazer algo importante pode tornar o primeiro passo tão grande que nunca acontece. Começar pequeno cria contacto com a realidade e permite descobrir o que o plano exige.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A coragem de começar pequeno: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Define uma primeira tarefa que consigas concluir hoje em quinze minutos.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "O desejo de fazer algo importante pode tornar o primeiro passo tão grande que nunca acontece.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Divides um projecto grande numa primeira tarefa que consigas terminar em quinze minutos."
   },
   {
     "id": 3000151,
@@ -2105,13 +2105,13 @@
     "theme": "Resiliência",
     "angle": "Integridade",
     "post": "A forma como falas de alguém quando essa pessoa não está presente revela o respeito que lhe reconheces. Defender a dignidade não exige concordar com tudo; exige não humilhar.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O respeito mede-se na ausência: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Corrige um detalhe ou reconhece um contributo mesmo que ninguém te peça.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A forma como falas de alguém quando essa pessoa não está presente revela o respeito que lhe reconheces.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Atribuis a um colega a ideia que ele trouxe para o projecto."
   },
   {
     "id": 3000152,
@@ -2119,13 +2119,13 @@
     "theme": "Resiliência",
     "angle": "Flexibilidade",
     "post": "Podes adaptar o método sem abandonar o que consideras essencial. Confundir princípios com procedimentos torna qualquer mudança uma ameaça.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A flexibilidade não é falta de princípios: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Identifica o valor que queres proteger e experimenta outra forma de o concretizar.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Podes adaptar o método sem abandonar o que consideras essencial.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Mudas o procedimento de uma equipa para melhorar a colaboração, mantendo o princípio de transparência."
   },
   {
     "id": 3000153,
@@ -2133,13 +2133,13 @@
     "theme": "Resiliência",
     "angle": "Sofrimento",
     "post": "Passar por dificuldades pode abrir perguntas importantes, mas não garante maturidade nem torna a dor necessária. Não tens de agradecer pelo sofrimento para reconhecer o que aprendeste depois dele.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O sofrimento não torna ninguém sábio: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reconhece o dano e procura o apoio adequado sem exigir que a experiência tenha um lado positivo.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Passar por dificuldades pode abrir perguntas importantes, mas não garante maturidade nem torna a dor necessária.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de uma experiência injusta, procuras apoio e reparação em vez de tentares encontrar uma lição obrigatória."
   },
   {
     "id": 3000154,
@@ -2147,13 +2147,13 @@
     "theme": "Resiliência",
     "angle": "Honestidade",
     "post": "Ser honesto não significa dizer tudo, de qualquer maneira e em qualquer momento. A verdade precisa de contexto, propósito e respeito.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A verdade exige proporção: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Distingue o que sabes, o que supões e o que precisas de comunicar.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Ser honesto não significa dizer tudo, de qualquer maneira e em qualquer momento.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Corriges um dado errado num relatório mesmo depois de o documento ter sido partilhado."
   },
   {
     "id": 3000155,
@@ -2161,13 +2161,13 @@
     "theme": "Resiliência",
     "angle": "Ritmo",
     "post": "Cada pessoa tem circunstâncias e ritmos diferentes. Isso não te dispensa de agir, mas também não te obriga a copiar a velocidade dos outros.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O teu ritmo não é uma dívida: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Define um progresso semanal exigente, mas compatível com as tuas circunstâncias reais.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Cada pessoa tem circunstâncias e ritmos diferentes.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Estudas em blocos curtos e regulares, ajustados ao tempo que realmente tens disponível."
   },
   {
     "id": 3000156,
@@ -2175,13 +2175,13 @@
     "theme": "Resiliência",
     "angle": "Decisão",
     "post": "Evitar uma decisão difícil pode parecer uma forma de proteger todos, mas a indefinição também tem consequências. Ser cuidadoso é considerar quem será afectado e agir com clareza.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A decisão difícil pode ser cuidadosa: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Identifica a informação essencial em falta e define quando vais decidir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Evitar uma decisão difícil pode parecer uma forma de proteger todos, mas a indefinição também tem consequências.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Antes de aceitares uma proposta, esclareces as condições que ainda não conheces."
   },
   {
     "id": 3000157,
@@ -2189,13 +2189,13 @@
     "theme": "Resiliência",
     "angle": "Maturidade",
     "post": "Podes sentir medo e avançar, gostar de alguém e discordar, estar grato e querer mudar. Exigir sentimentos perfeitamente coerentes pode levar-te a negar partes verdadeiras do que sentes.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A maturidade aceita contradições: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reconhece os dois lados da experiência antes de escolheres como agir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Podes sentir medo e avançar, gostar de alguém e discordar, estar grato e querer mudar.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Sentes saudades de uma fase da vida e reconheces, ao mesmo tempo, que não queres regressar a ela."
   },
   {
     "id": 3000158,
@@ -2203,13 +2203,13 @@
     "theme": "Resiliência",
     "angle": "Relações",
     "post": "Uma ligação em que só uma pessoa escuta, cede e repara pode tornar-se insustentável. A reciprocidade vê-se na disponibilidade ao longo do tempo.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O cuidado precisa de reciprocidade: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Uma ligação em que só uma pessoa escuta, cede e repara pode tornar-se insustentável.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
   },
   {
     "id": 3000159,
@@ -2217,13 +2217,13 @@
     "theme": "Resiliência",
     "angle": "Aprendizagem",
     "post": "Fingir certeza fecha a porta à aprendizagem e pode levar outros a confiar em informação errada. A credibilidade cresce quando distingues conhecimento de hipótese.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A humildade de dizer «não sei»: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe uma observação concreta da experiência e testa uma alteração na próxima tentativa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Fingir certeza fecha a porta à aprendizagem e pode levar outros a confiar em informação errada.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de receberes feedback, escolhes uma observação verificável para testar na próxima versão do trabalho."
   },
   {
     "id": 3000160,
@@ -2231,13 +2231,13 @@
     "theme": "Resiliência",
     "angle": "Constância",
     "post": "Continuar só porque já investiste muito pode transformar dedicação em aprisionamento. Parar, avaliar e redireccionar pode ser a forma mais fiel de continuar a cuidar do que importa.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A constância também sabe parar: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Define uma versão mínima do compromisso que consigas cumprir num dia difícil.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Continuar só porque já investiste muito pode transformar dedicação em aprisionamento.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de interromperes o estudo durante alguns dias, regressas com uma sessão curta em vez de desistires do plano."
   },
   {
     "id": 3000161,
@@ -2245,13 +2245,13 @@
     "theme": "Resiliência",
     "angle": "Identidade",
     "post": "Um resultado pode mostrar a qualidade de uma decisão num momento, mas não consegue resumir toda a tua história. Quando fazes da conquista a tua identidade, cada falha ameaça o teu valor inteiro.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A identidade não cabe num resultado: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Separa o resultado da tua avaliação global sobre ti e identifica o que o episódio realmente informa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Um resultado pode mostrar a qualidade de uma decisão num momento, mas não consegue resumir toda a tua história.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Uma candidatura é recusada e revês a preparação sem transformar a resposta numa sentença sobre o teu valor."
   },
   {
     "id": 3000162,
@@ -2259,13 +2259,13 @@
     "theme": "Resiliência",
     "angle": "Equilíbrio",
     "post": "Manter a calma não significa que nada te importe. Pode significar que reconheces a importância de uma situação e escolhes não acrescentar reacções que dificultem a solução.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A serenidade não é indiferença: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe uma resposta que respeite a importância do assunto e os teus limites de energia.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Manter a calma não significa que nada te importe.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Abordas um problema importante depois de te preparares, sem fingir que ele não te afectou."
   },
   {
     "id": 3000163,
@@ -2273,13 +2273,13 @@
     "theme": "Resiliência",
     "angle": "Adversidade",
     "post": "Nem todas as dificuldades resultam das tuas decisões. Reconhecer isso ajuda a não desperdiçar energia a procurar culpa onde o que existe é necessidade de resposta e apoio.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O que não escolhes também merece resposta: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Separa o que não escolheste da resposta que ainda podes construir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Nem todas as dificuldades resultam das tuas decisões.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Uma decisão externa altera os teus planos; procuras alternativas sem te culpares pelo que não escolheste."
   },
   {
     "id": 3000164,
@@ -2287,13 +2287,13 @@
     "theme": "Resiliência",
     "angle": "Empatia",
     "post": "Ouvir com atenção pode alterar a pergunta que estavas prestes a fazer. A empatia começa quando aceitas que a tua leitura pode estar incompleta.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A escuta muda a pergunta: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Faz uma pergunta aberta e confirma se compreendeste antes de oferecer uma solução.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Ouvir com atenção pode alterar a pergunta que estavas prestes a fazer.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um adolescente parece desinteressado; ao ouvi-lo, percebes que receia ser ridicularizado."
   },
   {
     "id": 3000165,
@@ -2301,13 +2301,13 @@
     "theme": "Resiliência",
     "angle": "Integridade",
     "post": "Uma promessa pode aliviar o momento em que é feita, mas o seu valor aparece depois. Se não consegues cumprir, avisar cedo e renegociar é mais honesto do que deixar o outro descobrir sozinho.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O valor de uma promessa está no seguimento: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Corrige um detalhe ou reconhece um contributo mesmo que ninguém te peça.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Uma promessa pode aliviar o momento em que é feita, mas o seu valor aparece depois.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Atribuis a um colega a ideia que ele trouxe para o projecto."
   },
   {
     "id": 3000166,
@@ -2315,13 +2315,13 @@
     "theme": "Resiliência",
     "angle": "Autonomia",
     "post": "Algumas estruturas reduzem o peso de decidir continuamente e protegem aquilo que valorizas. A estrutura torna-se prisão quando deixa de poder ser revista.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A liberdade precisa de estrutura: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Pede a orientação de que precisas e explicita qual decisão continua a ser tua.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Algumas estruturas reduzem o peso de decidir continuamente e protegem aquilo que valorizas.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Pedes a um colega que reveja o teu plano, mas manténs contigo a decisão final."
   },
   {
     "id": 3000167,
@@ -2329,13 +2329,13 @@
     "theme": "Resiliência",
     "angle": "Limites",
     "post": "Podes explicar o impacto de um comportamento e definir limites. Não podes garantir que a outra pessoa queira mudar. Aceitar esta fronteira impede que a tua vida fique suspensa.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A mudança dos outros não está nas tuas mãos: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Comunica o que consegues assumir e o que terá de ficar de fora, sem te justificares em excesso.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Podes explicar o impacto de um comportamento e definir limites.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um colega pede-te que assumas mais uma tarefa quando já tens compromissos acordados; explicas o que consegues fazer sem comprometer o resto."
   },
   {
     "id": 3000168,
@@ -2343,13 +2343,13 @@
     "theme": "Resiliência",
     "angle": "Presença",
     "post": "Tentar obrigar a mente a ficar tranquila pode aumentar a frustração. A presença não exige ausência de ruído; exige notar onde está a atenção e regressar ao que estás a fazer.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O silêncio interior não se impõe: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe um momento diário para dar atenção inteira a uma pessoa ou actividade.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Tentar obrigar a mente a ficar tranquila pode aumentar a frustração.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Durante uma refeição, pousas o telemóvel e escutas a pessoa que está contigo."
   },
   {
     "id": 3000169,
@@ -2357,13 +2357,13 @@
     "theme": "Resiliência",
     "angle": "Reparação",
     "post": "Nem todo o dano pode ser desfeito. Ainda assim, reconhecer, compensar quando possível e mudar o comportamento continua a ter valor, mesmo sem a recompensa do perdão.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A reparação pode ser incompleta: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reconhece o impacto antes de explicares a intenção e pergunta o que pode ser reparado.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Nem todo o dano pode ser desfeito.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Reconheces que uma piada magoou alguém e escutas o impacto antes de explicares a intenção."
   },
   {
     "id": 3000170,
@@ -2371,13 +2371,13 @@
     "theme": "Resiliência",
     "angle": "Sentido",
     "post": "Alcançar um objectivo não garante que ele continue a fazer sentido. Às vezes, o sucesso revela o custo que não tinhas considerado ou mostra que perseguias uma expectativa herdada.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O sucesso pode esconder uma pergunta: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Compara o objectivo com os valores que queres proteger e considera também o custo de o alcançar.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Alcançar um objectivo não garante que ele continue a fazer sentido.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Uma promoção parece desejável, mas ponderas se o custo no tempo familiar corresponde ao que realmente valorizas."
   },
   {
     "id": 3000171,
@@ -2385,13 +2385,13 @@
     "theme": "Resiliência",
     "angle": "Rejeição",
     "post": "Uma recusa pode doer sem ser uma sentença definitiva sobre a tua capacidade. Pode reflectir critérios, circunstâncias ou incompatibilidade.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A coragem de receber um não: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Retira da recusa apenas a informação que ela realmente contém e decide o próximo passo.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Uma recusa pode doer sem ser uma sentença definitiva sobre a tua capacidade.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Uma proposta é recusada; pedes feedback e distingues o que podes aprender do que não sabes sobre a decisão."
   },
   {
     "id": 3000172,
@@ -2399,13 +2399,13 @@
     "theme": "Resiliência",
     "angle": "Maturidade",
     "post": "Nem todas as mudanças importantes são visíveis para os outros. Às vezes, amadurecer é cumprir um compromisso discreto ou reconhecer um limite sem procurar aplauso.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A maturidade não precisa de espectáculo: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reconhece os dois lados da experiência antes de escolheres como agir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Nem todas as mudanças importantes são visíveis para os outros.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Sentes saudades de uma fase da vida e reconheces, ao mesmo tempo, que não queres regressar a ela."
   },
   {
     "id": 3000173,
@@ -2413,13 +2413,13 @@
     "theme": "Resiliência",
     "angle": "Cuidado",
     "post": "Ajudar depressa pode significar oferecer a solução que funcionaria para ti, não a que a outra pessoa precisa. O cuidado respeita a autonomia de quem recebe.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O cuidado começa por observar: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Pergunta à pessoa de que apoio precisa antes de ofereceres uma solução; confirma se a ajuda respeita a sua autonomia.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Ajudar depressa pode significar oferecer a solução que funcionaria para ti, não a que a outra pessoa precisa.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um amigo está preocupado; em vez de lhe dares logo conselhos, perguntas se quer ser ouvido ou pensar em soluções."
   },
   {
     "id": 3000174,
@@ -2427,13 +2427,13 @@
     "theme": "Resiliência",
     "angle": "Adaptação",
     "post": "Quando uma estratégia falha, insistir na mesma medida de sucesso pode impedir que vejas alternativas. Adaptar não é baixar a exigência; é escolher uma medida que permita avançar.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A dificuldade pode pedir outra medida: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Altera uma condição do ambiente ou do método antes de te exigires simplesmente mais esforço.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Quando uma estratégia falha, insistir na mesma medida de sucesso pode impedir que vejas alternativas.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um curso parece impossível em sessões longas, por isso organizas o estudo em blocos menores."
   },
   {
     "id": 3000175,
@@ -2441,13 +2441,13 @@
     "theme": "Resiliência",
     "angle": "Autoconhecimento",
     "post": "Reconhecer o que queres pode obrigar-te a alterar acordos ou desapontar expectativas. A honestidade interior impede que continues a construir escolhas sobre uma resposta que não é verdadeira.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A honestidade contigo tem consequências: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Nomeia a tua participação no problema sem acrescentar uma justificação automática.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Reconhecer o que queres pode obrigar-te a alterar acordos ou desapontar expectativas.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Reconheces que evitaste uma conversa por receio e marcas um momento concreto para a iniciar."
   },
   {
     "id": 3000176,
@@ -2455,13 +2455,13 @@
     "theme": "Resiliência",
     "angle": "Presença",
     "post": "É possível estar fisicamente presente e continuar ausente na atenção. O tempo com alguém ganha qualidade quando não é tratado como intervalo entre tarefas.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O tempo partilhado não se recupera: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe um momento diário para dar atenção inteira a uma pessoa ou actividade.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "É possível estar fisicamente presente e continuar ausente na atenção.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Durante uma refeição, pousas o telemóvel e escutas a pessoa que está contigo."
   },
   {
     "id": 3000177,
@@ -2469,13 +2469,13 @@
     "theme": "Resiliência",
     "angle": "Adaptação",
     "post": "Há contextos que tornam mais difícil manter escolhas importantes. Por vezes, a solução não está em exigir mais força de vontade, mas em alterar o ambiente.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A coragem também é mudar de ambiente: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Altera uma condição do ambiente ou do método antes de te exigires simplesmente mais esforço.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Há contextos que tornam mais difícil manter escolhas importantes.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um curso parece impossível em sessões longas, por isso organizas o estudo em blocos menores."
   },
   {
     "id": 3000178,
@@ -2483,13 +2483,13 @@
     "theme": "Resiliência",
     "angle": "Prioridades",
     "post": "O que faz mais ruído tende a ocupar o teu dia, mas nem sempre é o que merece mais cuidado. Se respondes apenas ao que chega primeiro, podes deixar para trás o que importa.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "Não confundas urgência com importância: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reserva tempo para uma prioridade importante antes de ela se tornar urgente.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "O que faz mais ruído tende a ocupar o teu dia, mas nem sempre é o que merece mais cuidado.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Reservas tempo para uma tarefa preventiva antes de ela se transformar numa urgência."
   },
   {
     "id": 3000179,
@@ -2497,13 +2497,13 @@
     "theme": "Resiliência",
     "angle": "Relações",
     "post": "A confiança não regressa apenas porque alguém decidiu que quer recomeçar. É construída através de comportamentos repetidos, previsíveis e coerentes.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A confiança entre pessoas precisa de tempo: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A confiança não regressa apenas porque alguém decidiu que quer recomeçar.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
   },
   {
     "id": 3000180,
@@ -2511,13 +2511,13 @@
     "theme": "Resiliência",
     "angle": "Luto",
     "post": "Sentir alegria depois de uma perda pode provocar culpa, como se continuar a viver fosse esquecer quem partiu. Mas a saudade e a alegria podem coexistir.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A dor não invalida a alegria: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Dá espaço à emoção sem te obrigares a encontrar já uma explicação ou uma lição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Sentir alegria depois de uma perda pode provocar culpa, como se continuar a viver fosse esquecer quem partiu.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Recordas uma pessoa importante numa data especial e permites que a saudade exista sem te obrigares a parecer forte."
   },
   {
     "id": 3000181,
@@ -2525,13 +2525,13 @@
     "theme": "Resiliência",
     "angle": "Limites",
     "post": "Ceder pode ser uma escolha generosa. Mas se cedes por medo de desagradar, podes acumular ressentimento e perder clareza sobre o que realmente aceitas.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A diferença entre ceder e escolher: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Comunica o que consegues assumir e o que terá de ficar de fora, sem te justificares em excesso.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Ceder pode ser uma escolha generosa.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um colega pede-te que assumas mais uma tarefa quando já tens compromissos acordados; explicas o que consegues fazer sem comprometer o resto."
   },
   {
     "id": 3000182,
@@ -2539,13 +2539,13 @@
     "theme": "Resiliência",
     "angle": "Atenção",
     "post": "A atenção repetida transforma alguns pensamentos em presenças dominantes. Não controlas tudo o que te ocorre, mas podes observar o que continuas a alimentar.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O que alimentas ganha força: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Observa onde estás a investir atenção e interrompe a repetição que não acrescenta informação nem acção.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A atenção repetida transforma alguns pensamentos em presenças dominantes.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de verificares uma informação, deixas de procurar confirmações repetidas e regressas ao que podes fazer."
   },
   {
     "id": 3000183,
@@ -2553,13 +2553,13 @@
     "theme": "Resiliência",
     "angle": "Responsabilidade",
     "post": "Nem sempre controlas o resultado, mas controlas parte da preparação, da comunicação e da forma como respondes aos imprevistos.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A responsabilidade começa antes do resultado: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Comunica a tua parte, o impacto conhecido e o passo concreto que propões para corrigir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Nem sempre controlas o resultado, mas controlas parte da preparação, da comunicação e da forma como respondes aos imprevistos.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Avisas a equipa de um erro assim que o detectas e explicas o impacto e a forma de o corrigir."
   },
   {
     "id": 3000184,
@@ -2567,13 +2567,13 @@
     "theme": "Resiliência",
     "angle": "Equilíbrio",
     "post": "A serenidade não exige ausência de desconforto; pode consistir em agir com respeito apesar dele. Nem sempre vais sentir-te pronto para fazer o que consideras necessário.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A serenidade pode incluir uma decisão firme: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe uma resposta que respeite a importância do assunto e os teus limites de energia.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A serenidade não exige ausência de desconforto; pode consistir em agir com respeito apesar dele.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Abordas um problema importante depois de te preparares, sem fingir que ele não te afectou."
   },
   {
     "id": 3000185,
@@ -2581,13 +2581,13 @@
     "theme": "Resiliência",
     "angle": "Sentido",
     "post": "O desenvolvimento pessoal perde sentido quando transforma cada momento numa avaliação de desempenho. A vida também inclui contemplar, brincar, criar e estar com os outros.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A vida não é uma lista de correcções: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Compara o objectivo com os valores que queres proteger e considera também o custo de o alcançar.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "O desenvolvimento pessoal perde sentido quando transforma cada momento numa avaliação de desempenho.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Uma promoção parece desejável, mas ponderas se o custo no tempo familiar corresponde ao que realmente valorizas."
   },
   {
     "id": 3000186,
@@ -2595,13 +2595,13 @@
     "theme": "Resiliência",
     "angle": "Coerência",
     "post": "Ser coerente é procurar alinhar escolhas e valores, não repetir para sempre a mesma resposta. Quando a realidade muda, uma decisão diferente pode expressar melhor o mesmo princípio.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A coerência não exige rigidez: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reavalia a decisão à luz do princípio que a justificou, não apenas do hábito de a repetir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Ser coerente é procurar alinhar escolhas e valores, não repetir para sempre a mesma resposta.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Reconsideras uma escolha antiga à luz de novas responsabilidades, explicando o que mudou."
   },
   {
     "id": 3000187,
@@ -2609,13 +2609,13 @@
     "theme": "Resiliência",
     "angle": "Reparação",
     "post": "A reparação começa por nomear o dano sem o diminuir. Um pedido de desculpa não resolve tudo, mas pode abrir espaço para uma resposta mais honesta.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O primeiro passo pode ser pedir desculpa: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reconhece o impacto antes de explicares a intenção e pergunta o que pode ser reparado.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A reparação começa por nomear o dano sem o diminuir.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Reconheces que uma piada magoou alguém e escutas o impacto antes de explicares a intenção."
   },
   {
     "id": 3000188,
@@ -2623,13 +2623,13 @@
     "theme": "Resiliência",
     "angle": "Autonomia",
     "post": "Escolher livremente inclui aceitar consequências e rever decisões quando afectam outras pessoas. A liberdade não é transferir sistematicamente o custo para os outros.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A autonomia precisa de responsabilidade: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Pede a orientação de que precisas e explicita qual decisão continua a ser tua.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Escolher livremente inclui aceitar consequências e rever decisões quando afectam outras pessoas.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Pedes a um colega que reveja o teu plano, mas manténs contigo a decisão final."
   },
   {
     "id": 3000189,
@@ -2637,13 +2637,13 @@
     "theme": "Resiliência",
     "angle": "Apoio",
     "post": "Nem sempre alguém precisa de uma solução imediata. Às vezes, precisa de alguém que permaneça presente sem prometer que tudo ficará bem.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A esperança pode ser partilhada: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Pede ou oferece ajuda numa tarefa concreta, preservando a participação de quem a recebe.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Nem sempre alguém precisa de uma solução imediata.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Pedes a um amigo que te acompanhe numa tarefa difícil e explicas exactamente de que ajuda precisas."
   },
   {
     "id": 3000190,
@@ -2651,13 +2651,13 @@
     "theme": "Resiliência",
     "angle": "Limites",
     "post": "Estar disponível permanentemente não é prova de amor nem de competência. Se nunca podes dizer que não, os teus compromissos deixam de ser escolhas.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O teu valor não depende de estar sempre disponível: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Comunica o que consegues assumir e o que terá de ficar de fora, sem te justificares em excesso.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Estar disponível permanentemente não é prova de amor nem de competência.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um colega pede-te que assumas mais uma tarefa quando já tens compromissos acordados; explicas o que consegues fazer sem comprometer o resto."
   },
   {
     "id": 3000191,
@@ -2665,13 +2665,13 @@
     "theme": "Resiliência",
     "angle": "Aprendizagem",
     "post": "Se interpretas a diferença entre o que imaginas e o que consegues fazer como incapacidade, abandonas antes de aprender. Ser principiante é uma fase, não uma identidade.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "Aprender exige tolerar a fase de principiante: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe uma observação concreta da experiência e testa uma alteração na próxima tentativa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Se interpretas a diferença entre o que imaginas e o que consegues fazer como incapacidade, abandonas antes de aprender.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de receberes feedback, escolhes uma observação verificável para testar na próxima versão do trabalho."
   },
   {
     "id": 3000192,
@@ -2679,13 +2679,13 @@
     "theme": "Resiliência",
     "angle": "Autocontrolo",
     "post": "Responder imediatamente pode fazer-te dizer algo que não representa aquilo que realmente pensas. Uma pausa cria espaço para escolher palavras e intenção.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A pausa pode evitar uma resposta injusta: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Faz uma pausa e responde ao problema real, não à provocação que o acompanha.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Responder imediatamente pode fazer-te dizer algo que não representa aquilo que realmente pensas.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Lês uma mensagem provocatória, esperas e respondes apenas ao assunto concreto."
   },
   {
     "id": 3000193,
@@ -2693,13 +2693,13 @@
     "theme": "Resiliência",
     "angle": "Mudança",
     "post": "Uma decisão intensa pode dar a sensação de transformação, mas a mudança torna-se real quando encontra lugar nos dias comuns.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A mudança precisa de continuidade: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Identifica o princípio que queres preservar e revê o método à luz da informação nova.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Uma decisão intensa pode dar a sensação de transformação, mas a mudança torna-se real quando encontra lugar nos dias comuns.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um plano deixa de funcionar depois de uma mudança de contexto; alteras o método sem abandonar o objectivo."
   },
   {
     "id": 3000194,
@@ -2707,13 +2707,13 @@
     "theme": "Resiliência",
     "angle": "Incerteza",
     "post": "Uma oportunidade que não aconteceu pode levar-te a procurar um significado escondido. Mas nem tudo é mensagem ou avaliação do teu valor.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "Nem todas as portas fechadas são um sinal: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Distingue o que podes influenciar do que depende de terceiros e prepara apenas o próximo passo.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Uma oportunidade que não aconteceu pode levar-te a procurar um significado escondido.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Preparas uma entrevista e aceitas que a decisão final depende também de outras pessoas."
   },
   {
     "id": 3000195,
@@ -2721,13 +2721,13 @@
     "theme": "Resiliência",
     "angle": "Identidade",
     "post": "Tentar agradar a todos pode levar-te a abandonar convicções e limites. A aprovação não deve ser o único critério para escolheres como agir.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A dignidade não depende da aprovação: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Separa o resultado da tua avaliação global sobre ti e identifica o que o episódio realmente informa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Tentar agradar a todos pode levar-te a abandonar convicções e limites.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Uma candidatura é recusada e revês a preparação sem transformar a resposta numa sentença sobre o teu valor."
   },
   {
     "id": 3000196,
@@ -2735,13 +2735,13 @@
     "theme": "Resiliência",
     "angle": "Cuidado",
     "post": "Ter boas intenções não garante que saibas cuidar bem. É preciso observar necessidades, reconhecer limites e aceitar feedback de quem recebe o cuidado.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O cuidado também se aprende: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Pergunta à pessoa de que apoio precisa antes de ofereceres uma solução; confirma se a ajuda respeita a sua autonomia.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Ter boas intenções não garante que saibas cuidar bem.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um amigo está preocupado; em vez de lhe dares logo conselhos, perguntas se quer ser ouvido ou pensar em soluções."
   },
   {
     "id": 3000197,
@@ -2749,13 +2749,13 @@
     "theme": "Resiliência",
     "angle": "Relações",
     "post": "Querer resolver tudo pode impedir que os outros encontrem as próprias respostas. Dar espaço é reconhecer que cada pessoa precisa de participar na sua mudança.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A coragem de deixar espaço: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Faz uma pergunta para compreender a necessidade da outra pessoa antes de defenderes a tua posição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Querer resolver tudo pode impedir que os outros encontrem as próprias respostas.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Numa conversa sobre tarefas domésticas, procuras perceber a necessidade de cada pessoa antes de propor uma divisão."
   },
   {
     "id": 3000198,
@@ -2763,13 +2763,13 @@
     "theme": "Resiliência",
     "angle": "Contentamento",
     "post": "Contentamento não é desistir de crescer; é evitar que cada conquista se transforme imediatamente numa nova insuficiência.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O suficiente pode ser difícil de reconhecer: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reconhece o que já foi alcançado antes de escolheres o próximo objectivo.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Contentamento não é desistir de crescer; é evitar que cada conquista se transforme imediatamente numa nova insuficiência.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de terminares um projecto exigente, reconheces o trabalho feito antes de começares a planear o seguinte."
   },
   {
     "id": 3000199,
@@ -2777,13 +2777,13 @@
     "theme": "Resiliência",
     "angle": "Integridade",
     "post": "A integridade aparece na forma como corriges um número, cumpres um acordo e reconheces um mérito que não é teu. São escolhas pequenas que tornam a confiança possível.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A integridade é uma prática discreta: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Corrige um detalhe ou reconhece um contributo mesmo que ninguém te peça.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A integridade aparece na forma como corriges um número, cumpres um acordo e reconheces um mérito que não é teu.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Atribuis a um colega a ideia que ele trouxe para o projecto."
   },
   {
     "id": 3000200,
@@ -2791,13 +2791,13 @@
     "theme": "Resiliência",
     "angle": "Comunidade",
     "post": "A ideia de que tens de ultrapassar tudo sozinho pode transformar resistência em isolamento. Relações de apoio oferecem perspectiva, recursos e descanso.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A resiliência também precisa de comunidade: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Partilha uma responsabilidade ou um progresso com alguém, sem transformar a relação numa competição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A ideia de que tens de ultrapassar tudo sozinho pode transformar resistência em isolamento.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Divides uma tarefa familiar exigente e explicas claramente o que precisas de cada pessoa."
   },
   {
     "id": 3000201,
@@ -2805,13 +2805,13 @@
     "theme": "Resiliência",
     "angle": "Discernimento",
     "post": "Às vezes, ficas bloqueado porque tentas responder a uma pergunta demasiado estreita. Uma pergunta melhor pode abrir alternativas que a pressa escondia.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A decisão pode começar por uma pergunta melhor: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Separa factos, interpretações e preferências antes de decidires se a crítica merece ser seguida.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Às vezes, ficas bloqueado porque tentas responder a uma pergunta demasiado estreita.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Recebes uma crítica sobre um relatório: separas o erro verificável da opinião sobre a tua capacidade."
   },
   {
     "id": 3000202,
@@ -2819,13 +2819,13 @@
     "theme": "Resiliência",
     "angle": "Esperança",
     "post": "O que viveste influencia as escolhas que fazes, mas não determina todos os capítulos seguintes. Reconhecer padrões não obriga a repetir o papel que desempenhaste até agora.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A tua história continua aberta: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Mantém uma possibilidade aberta e prepara uma alternativa realista para o obstáculo mais provável.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "O que viveste influencia as escolhas que fazes, mas não determina todos os capítulos seguintes.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Continuas a preparar alternativas enquanto aguardas uma resposta positiva a uma candidatura."
   },
   {
     "id": 3000203,
@@ -2833,13 +2833,13 @@
     "theme": "Resiliência",
     "angle": "Recuperação",
     "post": "Ignorar o cansaço não te torna mais responsável; pode diminuir a qualidade das tuas decisões. Reconhecer que precisas de recuperar é levar a sério o impacto que tens nos outros.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A coragem de reconhecer o cansaço: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Reserva um período realista de descanso antes de chegares ao limite.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Ignorar o cansaço não te torna mais responsável; pode diminuir a qualidade das tuas decisões.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de vários dias exigentes, proteges uma noite de descanso em vez de acrescentares mais uma tarefa."
   },
   {
     "id": 3000204,
@@ -2847,13 +2847,13 @@
     "theme": "Resiliência",
     "angle": "Presença",
     "post": "Esperar por grandes acontecimentos para sentir que a vida está a acontecer pode fazer passar despercebidos os momentos comuns.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A vida comum também merece atenção: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe um momento diário para dar atenção inteira a uma pessoa ou actividade.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Esperar por grandes acontecimentos para sentir que a vida está a acontecer pode fazer passar despercebidos os momentos comuns.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Durante uma refeição, pousas o telemóvel e escutas a pessoa que está contigo."
   },
   {
     "id": 3000205,
@@ -2861,13 +2861,13 @@
     "theme": "Resiliência",
     "angle": "Limites",
     "post": "Quando aceitas algo que sabes não conseguir cumprir, ofereces uma resposta agradável no presente e uma provável desilusão no futuro.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O limite pode ser uma forma de honestidade: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Comunica o que consegues assumir e o que terá de ficar de fora, sem te justificares em excesso.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Quando aceitas algo que sabes não conseguir cumprir, ofereces uma resposta agradável no presente e uma provável desilusão no futuro.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Um colega pede-te que assumas mais uma tarefa quando já tens compromissos acordados; explicas o que consegues fazer sem comprometer o resto."
   },
   {
     "id": 3000206,
@@ -2875,13 +2875,13 @@
     "theme": "Resiliência",
     "angle": "Aprendizagem",
     "post": "Quando recebes feedback, podes ouvir apenas a ameaça à tua imagem e perder a informação que te poderia ajudar.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A aprendizagem começa quando a defesa abranda: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Escolhe uma observação concreta da experiência e testa uma alteração na próxima tentativa.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Quando recebes feedback, podes ouvir apenas a ameaça à tua imagem e perder a informação que te poderia ajudar.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de receberes feedback, escolhes uma observação verificável para testar na próxima versão do trabalho."
   },
   {
     "id": 3000207,
@@ -2889,13 +2889,13 @@
     "theme": "Resiliência",
     "angle": "Acção",
     "post": "A pressão para encontrar a solução definitiva pode tornar qualquer passo insuficiente. Muitas situações pedem uma decisão provisória ou uma experiência que revele informação nova.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A escolha de hoje não precisa de resolver a vida: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Experimenta um passo reversível que te dê informação para a decisão seguinte.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A pressão para encontrar a solução definitiva pode tornar qualquer passo insuficiente.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Experimentas uma nova rotina durante duas semanas antes de decidires se a manténs."
   },
   {
     "id": 3000208,
@@ -2903,13 +2903,13 @@
     "theme": "Resiliência",
     "angle": "Autocontrolo",
     "post": "Quando repetes mentalmente uma ofensa, podes continuar a entregar-lhe atenção muito depois de a situação terminar. Não responder pode ser escolher onde não investir energia.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A paz começa por não alimentar a ofensa: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Faz uma pausa e responde ao problema real, não à provocação que o acompanha.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Quando repetes mentalmente uma ofensa, podes continuar a entregar-lhe atenção muito depois de a situação terminar.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Lês uma mensagem provocatória, esperas e respondes apenas ao assunto concreto."
   },
   {
     "id": 3000209,
@@ -2917,13 +2917,13 @@
     "theme": "Resiliência",
     "angle": "Comunidade",
     "post": "Ter pessoas com quem partilhar dúvidas e progresso ajuda a sustentar escolhas sem transformar o percurso numa competição.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "O crescimento não tem de ser solitário: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Partilha uma responsabilidade ou um progresso com alguém, sem transformar a relação numa competição.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Ter pessoas com quem partilhar dúvidas e progresso ajuda a sustentar escolhas sem transformar o percurso numa competição.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Divides uma tarefa familiar exigente e explicas claramente o que precisas de cada pessoa."
   },
   {
     "id": 3000210,
@@ -2931,13 +2931,13 @@
     "theme": "Resiliência",
     "angle": "Aceitação",
     "post": "Depois de fazeres o que estava ao teu alcance, pode chegar uma resposta que não desejavas. Aceitar não é gostar; é começar a lidar com a realidade.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A coragem de aceitar uma resposta: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Nomeia o facto que não podes alterar e escolhe o passo que continua ao teu alcance.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Depois de fazeres o que estava ao teu alcance, pode chegar uma resposta que não desejavas.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de perderes uma oportunidade, reorganizas os próximos passos sem negar a desilusão."
   },
   {
     "id": 3000211,
@@ -2945,13 +2945,13 @@
     "theme": "Resiliência",
     "angle": "Responsabilidade",
     "post": "Esconder uma falha pode parecer uma forma de proteger a equipa, mas retira aos outros a possibilidade de reagir a tempo. Comunicar cedo permite reduzir danos.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A responsabilidade também é dizer quando falhas: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Comunica a tua parte, o impacto conhecido e o passo concreto que propões para corrigir.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Esconder uma falha pode parecer uma forma de proteger a equipa, mas retira aos outros a possibilidade de reagir a tempo.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Avisas a equipa de um erro assim que o detectas e explicas o impacto e a forma de o corrigir."
   },
   {
     "id": 3000212,
@@ -2959,13 +2959,13 @@
     "theme": "Resiliência",
     "angle": "Escolhas",
     "post": "As prioridades aparecem na distribuição concreta do tempo, da atenção e dos recursos, não apenas naquilo que afirmas valorizar.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A vida pede escolhas, não apenas intenções: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Compara a prioridade que declaras com o tempo e os recursos que realmente lhe atribuis.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "As prioridades aparecem na distribuição concreta do tempo, da atenção e dos recursos, não apenas naquilo que afirmas valorizar.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Dizes que a família é prioridade e reservas um momento concreto para estar com ela."
   },
   {
     "id": 3000213,
@@ -2973,13 +2973,13 @@
     "theme": "Resiliência",
     "angle": "Aceitação",
     "post": "Reconhecer limites permite escolher melhor onde investir esforço e quando procurar ajuda. Aceitar limites não é desistir de crescer; é deixar de lutar contra a realidade errada.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A serenidade começa por aceitar limites: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Nomeia o facto que não podes alterar e escolhe o passo que continua ao teu alcance.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Reconhecer limites permite escolher melhor onde investir esforço e quando procurar ajuda.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Depois de perderes uma oportunidade, reorganizas os próximos passos sem negar a desilusão."
   },
   {
     "id": 3000214,
@@ -2987,13 +2987,13 @@
     "theme": "Resiliência",
     "angle": "Esperança",
     "post": "Um plano de contingência não é pessimismo; é uma forma de proteger o que importa caso as circunstâncias mudem.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A esperança não substitui a preparação: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Mantém uma possibilidade aberta e prepara uma alternativa realista para o obstáculo mais provável.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "Um plano de contingência não é pessimismo; é uma forma de proteger o que importa caso as circunstâncias mudem.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Continuas a preparar alternativas enquanto aguardas uma resposta positiva a uma candidatura."
   },
   {
     "id": 3000215,
@@ -3001,12 +3001,12 @@
     "theme": "Resiliência",
     "angle": "Autoconhecimento",
     "post": "A reflexão é útil enquanto clarifica; torna-se adiamento quando apenas repete o que já está claro. Há aprendizagens que só chegam depois da acção.",
-    "question": "Que parte desta reflexão reconheces na tua experiência e que pressuposto talvez precises de questionar?",
-    "action": "Identifica uma situação concreta em que esta ideia se aplica e escolhe um próximo passo pequeno, realista e coerente com aquilo que consideras importante.",
+    "question": "A mudança começa quando deixas de negociar com o óbvio: que situação concreta da tua vida te obriga a testar esta ideia?",
+    "action": "Nomeia a tua participação no problema sem acrescentar uma justificação automática.",
     "origin": "Prática Sapientia — Resiliência",
     "source_testament": "Não aplicável",
     "likes": 0,
     "takeaway": "A reflexão é útil enquanto clarifica; torna-se adiamento quando apenas repete o que já está claro.",
-    "example": "Aplica esta reflexão a uma situação quotidiana, observa primeiro os factos e escolhe depois uma resposta consciente."
+    "example": "Reconheces que evitaste uma conversa por receio e marcas um momento concreto para a iniciar."
   }
 ]
