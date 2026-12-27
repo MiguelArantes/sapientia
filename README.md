@@ -72,6 +72,7 @@ Ver:
 - [Roteiro](docs/roadmap.md)
 - [Arquitectura](docs/architecture.md)
 - [Orientações editoriais](docs/editorial-guidelines.md)
+- [Leituras de referência e inspiração editorial](docs/reading-inspirations.md)
 
 ## Licença
 
