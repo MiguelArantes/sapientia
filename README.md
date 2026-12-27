@@ -24,12 +24,12 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão actual inclui **938 mensagens** distribuídas por cinco temas:
-- Sabedoria (116)
-- Comunidade (202)
+A versão actual inclui **1036 mensagens** distribuídas por cinco temas:
+- Sabedoria (216)
+- Comunidade (201)
 - Resiliência (214)
 - História (200)
-- Descoberta (206)
+- Descoberta (205)
 
 ## Desenvolvimento
 
@@ -53,10 +53,11 @@ Código disponibilizado sob licença MIT. O conteúdo editorial da Sapientia nã
 - [Registo de fontes e verificações factuais](docs/content-sources.md)
 - [Roteiro de validação](docs/roadmap.md)
 
-Executar localmente a validação estrutural dos conteúdos:
+Executar localmente as validações:
 
 ```bash
 node scripts/validate-content.mjs
+node scripts/validate-app.mjs
 ```
 
-O GitHub Actions executa esta validação em cada push para `main` e em pull requests. O teste confirma estrutura, campos obrigatórios, IDs e distribuição por tema; não substitui a verificação factual das fontes nem os testes em dispositivos reais.
+O GitHub Actions executa ambas as validações em cada push para `main` e em pull requests. Os testes confirmam estrutura, campos, IDs, duplicações literais, HTML, manifesto PWA e alguns requisitos de acessibilidade estrutural; não substituem a verificação factual das fontes nem os testes em dispositivos reais.
