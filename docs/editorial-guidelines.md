@@ -21,12 +21,12 @@ Uma curiosidade só deve entrar se abrir espaço para pensar. A informação nã
 - **title:** desperta interesse e apresenta o assunto sem sensacionalismo.
 - **post:** desenvolve uma ideia central, com contexto suficiente e linguagem acessível.
 - **question:** abre uma reflexão real. Não deve limitar-se a pedir a repetição do texto nem pressupor uma resposta certa.
-- **action:** convite opcional para observar, comparar, investigar ou reconsiderar. Não deve ser uma ordem, uma receita ou uma tarefa artificial.
-- **takeaway:** síntese opcional que acrescenta clareza; não deve fechar a reflexão com uma moral ou uma resposta obrigatória.
-- **example:** exemplo concreto que esclarece a ideia, sem repetir o texto principal. Pode ficar ausente quando não acrescenta valor.
+- **action:** convite para observar, comparar, investigar ou reconsiderar. Não deve ser uma ordem, uma receita ou uma tarefa artificial. Embora seja um campo obrigatório no formato dos dados, nunca deve ser preenchido com uma frase genérica apenas para cumprir a estrutura.
+- **takeaway:** síntese que acrescenta clareza; não deve fechar a reflexão com uma moral ou uma resposta obrigatória. Se apenas repetir o texto principal, precisa de ser repensada.
+- **example:** exemplo concreto que esclarece a ideia, sem repetir o texto principal. Se não houver um exemplo que acrescente valor, é a própria mensagem que deve ser repensada — não se deve inventar um exemplo de enchimento.
 - **origin:** fonte ou referência interna que permita verificar afirmações. Não é apresentada na interface pública.
 
-Os campos devem servir a reflexão, não funcionar como uma fórmula mecânica. Se um campo não acrescentar valor, deve ser revisto em vez de preenchido com texto genérico.
+Os campos devem servir a reflexão, não funcionar como uma fórmula mecânica. A obrigatoriedade técnica de preencher todos os campos não justifica conteúdo artificial: se um campo não acrescentar valor, a mensagem deve ser reformulada até que a estrutura faça sentido.
 
 ## O que evitar
 
