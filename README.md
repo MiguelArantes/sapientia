@@ -24,18 +24,18 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 832 conteúdos distribuídos por cinco temas:
+A versão actual inclui **938 mensagens** distribuídas por cinco temas:
 - Sabedoria (116)
-- Comunidade (143)
-- Resiliência (215)
-- História (147)
-- Descoberta (211)
+- Comunidade (202)
+- Resiliência (214)
+- História (200)
+- Descoberta (206)
 
 ## Desenvolvimento
 
 É uma aplicação estática, sem contas, servidor de utilizadores ou sincronização entre dispositivos. Os gostos e as leituras ficam guardados localmente no navegador e não acompanham o utilizador para outro dispositivo.
 
-Os conteúdos são mantidos em cinco ficheiros JSON, um por tema, dentro de `content/`. O contrato comum está definido em `content/schema.json`. A aplicação carrega e agrega estes ficheiros no arranque; a validação estrutural é executada por `scripts/validate-content.mjs`.
+Os conteúdos são mantidos em cinco ficheiros JSON, um por tema, dentro de `content/`. Cada tema tem um intervalo exclusivo de IDs: Sabedoria 1000000–1999999, Comunidade 2000000–2999999, Resiliência 3000000–3999999, História 4000000–4999999 e Descoberta 5000000–5999999. Os IDs são únicos globalmente; IDs livres podem ser reutilizados. O contrato comum está definido em `content/schema.json`. A aplicação carrega e agrega estes ficheiros no arranque; a validação estrutural é executada por `scripts/validate-content.mjs`.
 
 Ver:
 - [Visão](docs/vision.md)
