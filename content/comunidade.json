@@ -2007,13 +2007,13 @@
     "theme": "Comunidade",
     "angle": "Conformidade",
     "post": "O consenso pode resultar de convicção, mas também do receio de ser o primeiro a discordar. A unanimidade não dispensa o exame das razões.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quando todos concordam, que custo teria seres tu a levantar a dúvida?",
+    "action": "Antes de fechar uma decisão, pede que alguém apresente uma objecção fundamentada e verifica se foi respondida.",
     "origin": "Prática Sapientia — Conformidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "O consenso pode resultar de convicção, mas também do receio de ser o primeiro a discordar.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "O consenso só vale pelas razões que o sustentam.",
+    "example": "Numa reunião, todos aprovam uma estimativa que ninguém verificou."
   },
   {
     "id": 2000145,
@@ -2021,13 +2021,13 @@
     "theme": "Comunidade",
     "angle": "Reconhecimento",
     "post": "Organizar, lembrar, limpar e acolher mantêm um grupo a funcionar, mas raramente aparecem nos elogios. Quando são tratados como naturais, concentram-se nas mesmas pessoas.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quem assegura estas tarefas quando a pessoa que costuma fazê-las não está?",
+    "action": "Torna visíveis as tarefas de bastidores e distribui-as antes de se tornarem uma sobrecarga.",
     "origin": "Prática Sapientia — Reconhecimento",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Organizar, lembrar, limpar e acolher mantêm um grupo a funcionar, mas raramente aparecem nos elogios.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "O trabalho invisível não deixa de ser trabalho.",
+    "example": "Numa associação, a mesma pessoa prepara a sala, confirma presenças e arruma no fim."
   },
   {
     "id": 2000146,
@@ -2035,13 +2035,13 @@
     "theme": "Comunidade",
     "angle": "Responsabilidade",
     "post": "A intenção ajuda a explicar o que aconteceu, mas não anula o efeito das nossas palavras ou decisões. Invocá-la para encerrar a conversa deixa a pessoa afectada sem espaço.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que efeito teve a tua atitude, independentemente do que pretendias?",
+    "action": "Reconhece primeiro o impacto descrito pela outra pessoa; explica a intenção depois, sem a usar para anular o dano.",
     "origin": "Prática Sapientia — Responsabilidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A intenção ajuda a explicar o que aconteceu, mas não anula o efeito das nossas palavras ou decisões.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A intenção explica; não apaga o impacto.",
+    "example": "Uma observação dita como brincadeira faz um colega deixar de participar."
   },
   {
     "id": 2000147,
@@ -2049,13 +2049,13 @@
     "theme": "Comunidade",
     "angle": "Justiça",
     "post": "Tratar duas partes da mesma forma pode preservar desigualdades quando uma tem muito mais poder ou recursos. A imparcialidade exige atenção às condições.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "As duas partes tinham o mesmo poder para se defender e influenciar o resultado?",
+    "action": "Antes de decidir, identifica diferenças de poder, recursos e risco de represália entre as partes.",
     "origin": "Prática Sapientia — Justiça",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Tratar duas partes da mesma forma pode preservar desigualdades quando uma tem muito mais poder ou recursos.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A mesma regra pode pesar de forma desigual.",
+    "example": "Num conflito laboral, uma das partes controla o horário e a avaliação da outra."
   },
   {
     "id": 2000148,
@@ -2063,13 +2063,13 @@
     "theme": "Comunidade",
     "angle": "Rótulos",
     "post": "Depois de alguém receber um rótulo, os comportamentos seguintes são interpretados à sua luz. A reputação pode deixar de descrever a pessoa e passar a filtrar o que vemos.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que evidência recente estás a desvalorizar porque contradiz o rótulo que atribuíste?",
+    "action": "Procura um comportamento concreto que contrarie a tua opinião e actualiza o julgamento se os factos o justificarem.",
     "origin": "Prática Sapientia — Rótulos",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Depois de alguém receber um rótulo, os comportamentos seguintes são interpretados à sua luz.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Um rótulo pode impedir-nos de ver a pessoa actual.",
+    "example": "Um aluno continua a ser tratado como irresponsável apesar de cumprir os compromissos recentes."
   },
   {
     "id": 2000149,
@@ -2077,13 +2077,13 @@
     "theme": "Comunidade",
     "angle": "Reciprocidade",
     "post": "Uma ajuda pode aproximar, mas também tornar-se controlo quando é usada para exigir obediência ou favores futuros.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "A pessoa ajudada poderia recusar um pedido teu sem recear perder o teu apoio?",
+    "action": "Oferece ajuda sem associá-la a favores futuros e explicita que a recusa não altera a relação.",
     "origin": "Prática Sapientia — Reciprocidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma ajuda pode aproximar, mas também tornar-se controlo quando é usada para exigir obediência ou favores futuros.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A ajuda não deve criar uma dívida escondida.",
+    "example": "Um familiar lembra um favor sempre que quer obter concordância."
   },
   {
     "id": 2000150,
@@ -2091,13 +2091,13 @@
     "theme": "Comunidade",
     "angle": "Convivência",
     "post": "Quando estamos focados numa tarefa, os outros podem parecer interrupções. A eficiência empobrece relações se cada dúvida for tratada como atraso.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "A pessoa que estás a apressar está a atrasar o trabalho ou a revelar uma falha no processo?",
+    "action": "Antes de classificar uma dúvida como atraso, verifica se as instruções ou o processo são claros para todos.",
     "origin": "Prática Sapientia — Convivência",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quando estamos focados numa tarefa, os outros podem parecer interrupções.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A eficiência não deve confundir pessoas com obstáculos.",
+    "example": "Um utente demora a preencher um formulário porque as instruções estão pouco claras."
   },
   {
     "id": 2000151,
@@ -2105,13 +2105,13 @@
     "theme": "Comunidade",
     "angle": "Participação",
     "post": "Quem fala mais influencia os assuntos considerados. Quem interrompe, define o ritmo e encerra a discussão exerce poder, mesmo sem cargo.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quem fala menos consegue alterar a decisão ou apenas assistir à conversa?",
+    "action": "Repara em quem é interrompido e reserva espaço para que a ideia seja considerada antes de avançar.",
     "origin": "Prática Sapientia — Participação",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quem fala mais influencia os assuntos considerados.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Ter voz sem influência é participação incompleta.",
+    "example": "Numa reunião, a proposta de um elemento novo é ignorada até ser repetida pela chefia."
   },
   {
     "id": 2000152,
@@ -2119,13 +2119,13 @@
     "theme": "Comunidade",
     "angle": "Autonomia",
     "post": "Decidir por alguém pode parecer generoso, mas retira-lhe a possibilidade de escolher. Cuidar também exige respeitar a autonomia.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que direito de escolha estás a retirar ao tentares resolver o problema por alguém?",
+    "action": "Pergunta primeiro se a pessoa quer ajuda e respeita a resposta, mesmo que escolha uma solução diferente da tua.",
     "origin": "Prática Sapientia — Autonomia",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Decidir por alguém pode parecer generoso, mas retira-lhe a possibilidade de escolher.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Cuidar também é respeitar a autonomia.",
+    "example": "Alguém reorganiza a casa de um familiar sem lhe perguntar o que prefere."
   },
   {
     "id": 2000153,
@@ -2133,13 +2133,13 @@
     "theme": "Comunidade",
     "angle": "Identidade",
     "post": "Alguns grupos acolhem a diferença em teoria, mas recompensam quem se adapta sem questionar. A pessoa aprende o que deve calar para não perder aceitação.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que opiniões ou características são toleradas apenas enquanto não desafiam o grupo?",
+    "action": "Identifica uma regra informal que penaliza a diferença e pergunta que interesse protege.",
     "origin": "Prática Sapientia — Identidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Alguns grupos acolhem a diferença em teoria, mas recompensam quem se adapta sem questionar.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A pertença condicionada exige ocultação.",
+    "example": "Um trabalhador evita questionar uma prática porque a equipa ridiculariza quem discorda."
   },
   {
     "id": 2000154,
@@ -2147,13 +2147,13 @@
     "theme": "Comunidade",
     "angle": "Confiança",
     "post": "Confiar não significa deixar de fazer perguntas ou acompanhar compromissos. A confiança madura permite verificar sem humilhar.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que verificação considerarias justa se fosses tu a prestar contas?",
+    "action": "Combina critérios e momentos de acompanhamento com as pessoas envolvidas, em vez de recorrer a vigilância improvisada.",
     "origin": "Prática Sapientia — Confiança",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Confiar não significa deixar de fazer perguntas ou acompanhar compromissos.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Confiança e prestação de contas podem coexistir.",
+    "example": "Uma equipa define marcos de progresso conhecidos por todos, sem monitorizar cada minuto."
   },
   {
     "id": 2000155,
@@ -2161,13 +2161,13 @@
     "theme": "Comunidade",
     "angle": "Humor",
     "post": "O humor aproxima quando rimos juntos; afasta quando escolhe sempre a mesma pessoa como alvo. Dizer que era brincadeira não elimina a exposição.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quem é sempre o alvo da piada e quem tem liberdade para dizer que não achou graça?",
+    "action": "Observa a repetição dos alvos e interrompe a humilhação sem exigir que a pessoa visada se justifique.",
     "origin": "Prática Sapientia — Humor",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "O humor aproxima quando rimos juntos; afasta quando escolhe sempre a mesma pessoa como alvo.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "O riso de muitos pode depender do desconforto de alguém.",
+    "example": "Num grupo, os comentários sobre a aparência recaem sempre sobre o mesmo membro."
   },
   {
     "id": 2000156,
@@ -2175,13 +2175,13 @@
     "theme": "Comunidade",
     "angle": "Compromisso",
     "post": "A ausência repetida sem comunicação deixa os outros a preencher o silêncio com hipóteses. A liberdade não elimina a responsabilidade pelos compromissos assumidos.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que compromisso estás a deixar a outra pessoa interpretar sozinha?",
+    "action": "Quando não puderes estar presente, comunica a mudança e esclarece se o compromisso será retomado.",
     "origin": "Prática Sapientia — Compromisso",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A ausência repetida sem comunicação deixa os outros a preencher o silêncio com hipóteses.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A ausência torna-se mais pesada quando não é explicada.",
+    "example": "Um amigo deixa de aparecer aos encontros e nunca diz se quer continuar a relação."
   },
   {
     "id": 2000157,
@@ -2189,13 +2189,13 @@
     "theme": "Comunidade",
     "angle": "Conflito",
     "post": "Uma discussão intensa pode ser apenas o momento visível de pequenas frustrações acumuladas. Resolver a explosão sem reconhecer as condições deixa o problema intacto.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que acontecimentos anteriores estão a ser reduzidos a uma discussão sobre o último incidente?",
+    "action": "Reconstrói a sequência de decisões e expectativas que antecedeu o conflito, distinguindo factos de interpretações.",
     "origin": "Prática Sapientia — Conflito",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma discussão intensa pode ser apenas o momento visível de pequenas frustrações acumuladas.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A explosão pode ser apenas a parte visível do conflito.",
+    "example": "Uma discussão por causa de uma tarefa doméstica revela meses de divisão desigual."
   },
   {
     "id": 2000158,
@@ -2203,13 +2203,13 @@
     "theme": "Comunidade",
     "angle": "Decisão",
     "post": "Um grupo pode concordar porque a proposta é boa ou porque questioná-la seria desconfortável. As dúvidas podem desaparecer da conversa sem desaparecerem da realidade.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que dúvida seria levantada se não houvesse receio de estragar a harmonia?",
+    "action": "Pede uma objecção concreta antes da decisão e agradece a análise, mesmo que não altere o resultado.",
     "origin": "Prática Sapientia — Decisão",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Um grupo pode concordar porque a proposta é boa ou porque questioná-la seria desconfortável.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A harmonia não é prova de que a decisão está certa.",
+    "example": "Uma equipa aprova um plano frágil porque ninguém quer prolongar a reunião."
   },
   {
     "id": 2000159,
@@ -2217,13 +2217,13 @@
     "theme": "Comunidade",
     "angle": "Gratidão",
     "post": "Receber muito de alguém pode dificultar a discordância. A gratidão não deve obrigar a concordar, esconder erros ou aceitar injustiças.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Consegues discordar de quem te ajudou sem sentires que estás a trair essa pessoa?",
+    "action": "Agradece o apoio recebido e avalia a decisão actual pelos seus próprios méritos.",
     "origin": "Prática Sapientia — Gratidão",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Receber muito de alguém pode dificultar a discordância.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A gratidão não compra concordância.",
+    "example": "Um mentor toma uma decisão errada, mas o aprendiz cala-se por dívida emocional."
   },
   {
     "id": 2000160,
@@ -2231,13 +2231,13 @@
     "theme": "Comunidade",
     "angle": "Equidade",
     "post": "Aplicar a mesma regra a todos parece justo, mas as pessoas podem partir de condições diferentes. Uma regra uniforme pode favorecer quem já tem recursos.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "A regra mede o mesmo esforço quando as condições de partida são diferentes?",
+    "action": "Analisa quem consegue cumprir a regra com facilidade e quem enfrenta obstáculos que a regra ignora.",
     "origin": "Prática Sapientia — Equidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Aplicar a mesma regra a todos parece justo, mas as pessoas podem partir de condições diferentes.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Igualdade formal pode perpetuar desigualdade real.",
+    "example": "Uma formação obrigatória decorre num horário inacessível a quem trabalha por turnos."
   },
   {
     "id": 2000161,
@@ -2245,13 +2245,13 @@
     "theme": "Comunidade",
     "angle": "Escuta",
     "post": "Uma história transmitida por terceiros inclui omissões e interpretações. Pode ser sincera e continuar incompleta.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que parte da história pode mudar quando ouvirmos directamente a pessoa ausente?",
+    "action": "Antes de formar uma opinião definitiva, procura a versão de quem será julgado e verifica os pontos concretos em disputa.",
     "origin": "Prática Sapientia — Escuta",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma história transmitida por terceiros inclui omissões e interpretações.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Um relato sincero pode continuar incompleto.",
+    "example": "Um colega é acusado com base numa conversa recontada por várias pessoas."
   },
   {
     "id": 2000162,
@@ -2259,13 +2259,13 @@
     "theme": "Comunidade",
     "angle": "Cidadania",
     "post": "Grande parte da vida colectiva depende de decisões que afectam pessoas que nunca conheceremos. A distância não elimina a interdependência.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que consequência da tua conveniência será suportada por alguém que não conheces?",
+    "action": "Identifica um custo que transferes para desconhecidos e considera se existe uma alternativa menos onerosa.",
     "origin": "Prática Sapientia — Cidadania",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Grande parte da vida colectiva depende de decisões que afectam pessoas que nunca conheceremos.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A interdependência não depende de nos conhecermos.",
+    "example": "Deixar objectos num passeio obriga alguém com mobilidade reduzida a desviar-se."
   },
   {
     "id": 2000163,
@@ -2273,13 +2273,13 @@
     "theme": "Comunidade",
     "angle": "Mérito",
     "post": "Quando o mérito é atribuído sempre às figuras visíveis, o grupo aprende que aparecer importa mais do que contribuir.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que contributo tornou o resultado possível sem aparecer associado ao sucesso?",
+    "action": "Ao reconhecer um resultado, identifica uma contribuição específica de bastidores e não apenas quem o apresentou.",
     "origin": "Prática Sapientia — Mérito",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quando o mérito é atribuído sempre às figuras visíveis, o grupo aprende que aparecer importa mais do que contribuir.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A visibilidade não é a mesma coisa que contribuição.",
+    "example": "O evento recebe elogios pelo palco, mas ninguém menciona a equipa de montagem."
   },
   {
     "id": 2000164,
@@ -2287,13 +2287,13 @@
     "theme": "Comunidade",
     "angle": "Liberdade",
     "post": "Invocar liberdade não resolve quem suporta as consequências de uma escolha. Uma decisão individual pode limitar opções alheias.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quem suporta o custo da tua escolha e teve oportunidade de o aceitar?",
+    "action": "Antes de invocar a liberdade individual, explicita os efeitos da decisão sobre o espaço e os recursos partilhados.",
     "origin": "Prática Sapientia — Liberdade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Invocar liberdade não resolve quem suporta as consequências de uma escolha.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A liberdade não elimina consequências para terceiros.",
+    "example": "Uma pessoa ocupa sistematicamente uma área comum com os seus pertences."
   },
   {
     "id": 2000165,
@@ -2301,13 +2301,13 @@
     "theme": "Comunidade",
     "angle": "Reparação",
     "post": "Um pedido de desculpa pode tornar-se uma exigência dirigida à pessoa afectada: que escute, perdoe e tranquilize quem a magoou.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "O teu pedido de desculpa deixa espaço à pessoa afectada ou pede-lhe que te tranquilize?",
+    "action": "Reconhece o dano, pergunta se há algo concreto a reparar e não exijas perdão nem resposta imediata.",
     "origin": "Prática Sapientia — Reparação",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Um pedido de desculpa pode tornar-se uma exigência dirigida à pessoa afectada: que escute, perdoe e tranquilize quem a magoou.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Desculpar-se não dá direito a ser absolvido depressa.",
+    "example": "Depois de pedir desculpa, alguém insiste para que o outro diga que está tudo bem."
   },
   {
     "id": 2000166,
@@ -2315,13 +2315,13 @@
     "theme": "Comunidade",
     "angle": "Lealdade",
     "post": "Ser leal não significa defender todas as decisões de alguém. Quando exige esconder erros, a lealdade protege o comportamento prejudicial.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que atitude de alguém estás a defender apenas porque essa pessoa te é próxima?",
+    "action": "Separa a lealdade à pessoa da avaliação do comportamento e recusa encobrir danos.",
     "origin": "Prática Sapientia — Lealdade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Ser leal não significa defender todas as decisões de alguém.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A lealdade não deve proteger a injustiça.",
+    "example": "Um amigo pede que confirmes uma versão falsa para evitar consequências."
   },
   {
     "id": 2000167,
@@ -2329,13 +2329,13 @@
     "theme": "Comunidade",
     "angle": "Solidão",
     "post": "É possível estar rodeado de pessoas e não sentir que se pode falar com nenhuma. A quantidade de interacções não garante intimidade.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Com quem podes estar em silêncio ou mostrar fragilidade sem representar um papel?",
+    "action": "Avalia a qualidade de uma relação pela segurança e reciprocidade, não pela frequência de contactos.",
     "origin": "Prática Sapientia — Solidão",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "É possível estar rodeado de pessoas e não sentir que se pode falar com nenhuma.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Muita ligação não garante intimidade.",
+    "example": "Alguém participa em vários grupos mas não sabe a quem pedir apoio num momento difícil."
   },
   {
     "id": 2000168,
@@ -2343,13 +2343,13 @@
     "theme": "Comunidade",
     "angle": "Diversidade",
     "post": "Uma experiência diferente pode revelar riscos que o grupo dominante não vê. Só contribui se houver espaço para a ouvir.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que perspectiva diferente foi ouvida, mas não teve qualquer efeito na decisão?",
+    "action": "Pergunta que pressuposto a experiência minoritária põe em causa e regista se a decisão mudou por causa dela.",
     "origin": "Prática Sapientia — Diversidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma experiência diferente pode revelar riscos que o grupo dominante não vê.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Incluir sem considerar é apenas presença simbólica.",
+    "example": "Uma equipa convida um utilizador para a reunião, mas ignora todas as suas observações."
   },
   {
     "id": 2000169,
@@ -2357,13 +2357,13 @@
     "theme": "Comunidade",
     "angle": "Instituições",
     "post": "Uma decisão opaca enfraquece a confiança mesmo quando é legal. Explicar critérios permite avaliar os motivos, mesmo quando há desacordo.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Consegues reconstruir os critérios de uma decisão institucional com a informação que foi divulgada?",
+    "action": "Quando participares numa decisão colectiva, torna públicos os critérios e explica as alternativas rejeitadas.",
     "origin": "Prática Sapientia — Instituições",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma decisão opaca enfraquece a confiança mesmo quando é legal.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A confiança precisa de razões que possam ser examinadas.",
+    "example": "Uma associação muda as regras de apoio sem explicar os critérios."
   },
   {
     "id": 2000170,
@@ -2371,13 +2371,13 @@
     "theme": "Comunidade",
     "angle": "Autoridade",
     "post": "Quem tem mais poder de escolha também tem maior capacidade de prevenir consequências e corrigir injustiças.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quem tinha poder para prevenir o problema e quem apenas recebeu as consequências?",
+    "action": "Ao avaliar uma falha, identifica quem controlava a decisão, os recursos e a informação relevante.",
     "origin": "Prática Sapientia — Autoridade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quem tem mais poder de escolha também tem maior capacidade de prevenir consequências e corrigir injustiças.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A responsabilidade acompanha o poder real de agir.",
+    "example": "Uma equipa é responsabilizada por um prazo que só a direcção podia tornar viável."
   },
   {
     "id": 2000171,
@@ -2385,13 +2385,13 @@
     "theme": "Comunidade",
     "angle": "Autonomia",
     "post": "A preocupação pode justificar apoio, mas também ser usada para vigiar e limitar. A diferença está em saber se a pessoa mantém voz e escolha.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "A pessoa que queres proteger pode discordar da forma como a estás a proteger?",
+    "action": "Pergunta que apoio é desejado e combina limites que respeitem a segurança e a autonomia.",
     "origin": "Prática Sapientia — Autonomia",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A preocupação pode justificar apoio, mas também ser usada para vigiar e limitar.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Cuidado sem autonomia pode tornar-se controlo.",
+    "example": "Um familiar exige acesso às mensagens privadas de um adulto para o proteger."
   },
   {
     "id": 2000172,
@@ -2399,13 +2399,13 @@
     "theme": "Comunidade",
     "angle": "Rumor",
     "post": "A repetição dá a um rumor aparência de confirmação, mesmo quando todos dependem da mesma fonte inicial.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quantas fontes independentes confirmam o que estás prestes a repetir?",
+    "action": "Segue a informação até à origem e não confundas várias repetições da mesma fonte com confirmação independente.",
     "origin": "Prática Sapientia — Rumor",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A repetição dá a um rumor aparência de confirmação, mesmo quando todos dependem da mesma fonte inicial.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A repetição não transforma rumor em prova.",
+    "example": "Cinco pessoas repetem uma acusação que ouviram todas do mesmo conhecido."
   },
   {
     "id": 2000173,
@@ -2413,13 +2413,13 @@
     "theme": "Comunidade",
     "angle": "Participação",
     "post": "Ser convidado a falar não significa participar numa decisão. Se as escolhas já estão fechadas, a consulta pode encenar envolvimento.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "O que foi dito ainda podia alterar a decisão ou a consulta aconteceu tarde demais?",
+    "action": "Antes de participar numa consulta, pergunta que elementos continuam em aberto e como serão usados os contributos.",
     "origin": "Prática Sapientia — Participação",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Ser convidado a falar não significa participar numa decisão.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Ser ouvido não significa ter influência.",
+    "example": "Os moradores comentam um projecto cujo orçamento já está fechado."
   },
   {
     "id": 2000174,
@@ -2427,13 +2427,13 @@
     "theme": "Comunidade",
     "angle": "Cooperação",
     "post": "A competição pode elevar o desempenho, mas também levar pessoas a esconder informação. O resultado individual melhora enquanto a capacidade colectiva enfraquece.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que colaboração útil é penalizada pelos incentivos que a equipa usa?",
+    "action": "Compara os critérios de reconhecimento com os comportamentos que ajudam realmente o resultado colectivo.",
     "origin": "Prática Sapientia — Cooperação",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A competição pode elevar o desempenho, mas também levar pessoas a esconder informação.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "O que se recompensa molda a cooperação.",
+    "example": "Uma equipa premia vendas individuais e os membros deixam de partilhar oportunidades."
   },
   {
     "id": 2000175,
@@ -2441,13 +2441,13 @@
     "theme": "Comunidade",
     "angle": "Vergonha",
     "post": "Quando uma dificuldade é tratada como falha moral, quem a enfrenta pode escondê-la. O silêncio preserva a aparência, mas impede a resolução.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que dificuldade continuaria escondida se a pessoa receasse ser ridicularizada?",
+    "action": "Cria condições para relatar problemas sem humilhação e distingue a responsabilidade pelo acto da dignidade de quem o cometeu.",
     "origin": "Prática Sapientia — Vergonha",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quando uma dificuldade é tratada como falha moral, quem a enfrenta pode escondê-la.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A vergonha pode proteger a aparência e agravar o problema.",
+    "example": "Um estudante esconde que não compreende a matéria porque os colegas gozam com as dúvidas."
   },
   {
     "id": 2000176,
@@ -2455,13 +2455,13 @@
     "theme": "Comunidade",
     "angle": "Bens comuns",
     "post": "Um espaço partilhado funciona porque pessoas aceitam limites e responsabilidades recíprocas. O custo de quem o usa como propriedade privada distribui-se pelos restantes.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que estado vais deixar o espaço comum para a próxima pessoa?",
+    "action": "Depois de usar um recurso partilhado, verifica se o deixaste em condições de ser usado pelos outros.",
     "origin": "Prática Sapientia — Bens comuns",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Um espaço partilhado funciona porque pessoas aceitam limites e responsabilidades recíprocas.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "O que é comum não é terra de ninguém.",
+    "example": "Uma sala partilhada fica desarrumada porque cada equipa espera que a seguinte limpe."
   },
   {
     "id": 2000177,
@@ -2469,13 +2469,13 @@
     "theme": "Comunidade",
     "angle": "Reconstrução",
     "post": "Depois de uma ruptura, desejar que tudo volte a ser como era pode impedir que se reconheça o que mudou.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que condições teriam de mudar para que a reconciliação não repetisse a ruptura?",
+    "action": "Nomeia o que precisa de ser reconhecido e acorda limites novos antes de retomar a proximidade.",
     "origin": "Prática Sapientia — Reconstrução",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Depois de uma ruptura, desejar que tudo volte a ser como era pode impedir que se reconheça o que mudou.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Reconciliar não é apagar o que aconteceu.",
+    "example": "Duas pessoas retomam contacto, mas estabelecem uma forma diferente de resolver desacordos."
   },
   {
     "id": 2000178,
@@ -2483,13 +2483,13 @@
     "theme": "Comunidade",
     "angle": "Maioria",
     "post": "A decisão da maioria não garante justiça. Uma maioria pode escolher uma solução conveniente e transferir o custo para um grupo menor.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que grupo suporta o custo desta decisão maioritária sem ter poder equivalente para o contestar?",
+    "action": "Antes de votar, identifica impactos sobre minorias e verifica se direitos básicos ficam protegidos.",
     "origin": "Prática Sapientia — Maioria",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A decisão da maioria não garante justiça.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A maioria não torna justo qualquer resultado.",
+    "example": "Um condomínio aprova uma alteração que dificulta o acesso de um morador com mobilidade reduzida."
   },
   {
     "id": 2000179,
@@ -2497,13 +2497,13 @@
     "theme": "Comunidade",
     "angle": "Conflito",
     "post": "É tentador atribuir toda a tensão a uma pessoa. Por vezes, o seu comportamento revela um problema que o grupo prefere ignorar.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que comportamento concreto é prejudicial e que problema do grupo pode estar a torná-lo recorrente?",
+    "action": "Separa os actos observáveis das condições que os favorecem antes de reduzir tudo a uma pessoa difícil.",
     "origin": "Prática Sapientia — Conflito",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "É tentador atribuir toda a tensão a uma pessoa.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Encontrar um culpado não explica o padrão.",
+    "example": "Um trabalhador é rotulado como resistente por apontar riscos que a equipa não avaliou."
   },
   {
     "id": 2000180,
@@ -2511,13 +2511,13 @@
     "theme": "Comunidade",
     "angle": "Tempo",
     "post": "Atrasos e reuniões sem propósito consomem tempo de muitas pessoas e comunicam que a disponibilidade delas vale menos.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que tempo dos outros estás a consumir por falta de preparação ou clareza?",
+    "action": "Chega preparado, define o propósito de uma reunião e avisa cedo quando o compromisso muda.",
     "origin": "Prática Sapientia — Tempo",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Atrasos e reuniões sem propósito consomem tempo de muitas pessoas e comunicam que a disponibilidade delas vale menos.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "O tempo dos outros também merece consideração.",
+    "example": "Uma reunião começa sempre tarde porque quem a coordena não prepara a agenda."
   },
   {
     "id": 2000181,
@@ -2525,13 +2525,13 @@
     "theme": "Comunidade",
     "angle": "Justiça",
     "post": "Agradecer a quem faz muito é importante, mas o elogio pode manter uma distribuição injusta. Reconhecer dedicação não substitui repartir o trabalho.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "O elogio está a reconhecer a pessoa ou a compensá-la por uma carga injusta?",
+    "action": "Depois de agradeceres uma contribuição repetida, verifica como a tarefa pode deixar de recair sempre na mesma pessoa.",
     "origin": "Prática Sapientia — Justiça",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Agradecer a quem faz muito é importante, mas o elogio pode manter uma distribuição injusta.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Gratidão não substitui distribuição justa.",
+    "example": "Uma voluntária é elogiada pela dedicação enquanto recebe todas as tarefas urgentes."
   },
   {
     "id": 2000182,
@@ -2539,13 +2539,13 @@
     "theme": "Comunidade",
     "angle": "Privacidade",
     "post": "Conhecer alguém de perto não significa ter acesso ilimitado à sua vida. Relações próximas também precisam de fronteiras.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que informação íntima estás a tratar como se te pertencesse por seres próximo?",
+    "action": "Pede consentimento antes de partilhar confidências, mesmo dentro da família ou de um círculo de amigos.",
     "origin": "Prática Sapientia — Privacidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Conhecer alguém de perto não significa ter acesso ilimitado à sua vida.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Proximidade não elimina privacidade.",
+    "example": "Um familiar conta a terceiros um assunto confidencial sem autorização."
   },
   {
     "id": 2000183,
@@ -2553,13 +2553,13 @@
     "theme": "Comunidade",
     "angle": "Normas",
     "post": "Muitas pessoas desaprovam um comportamento em privado e toleram-no em público porque acreditam que os outros o aceitam.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que comportamento continuaria a ser tolerado se todos expressassem em público o que dizem em privado?",
+    "action": "Quando for seguro, torna explícita a tua discordância e verifica se outros partilham a mesma reserva.",
     "origin": "Prática Sapientia — Normas",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Muitas pessoas desaprovam um comportamento em privado e toleram-no em público porque acreditam que os outros o aceitam.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "O silêncio pode fabricar um consenso inexistente.",
+    "example": "Todos desaprovam piadas ofensivas, mas ninguém o diz no grupo."
   },
   {
     "id": 2000184,
@@ -2567,13 +2567,13 @@
     "theme": "Comunidade",
     "angle": "Solidariedade",
     "post": "Ajudar em público pode mobilizar recursos, mas também transformar a dificuldade alheia num cenário para a reputação de quem ajuda.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "A pessoa apoiada escolheu como a sua história seria divulgada?",
+    "action": "Antes de publicar um acto de solidariedade, pede consentimento informado e considera se a identificação é necessária.",
     "origin": "Prática Sapientia — Solidariedade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Ajudar em público pode mobilizar recursos, mas também transformar a dificuldade alheia num cenário para a reputação de quem ajuda.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A necessidade de ajuda não elimina o direito à privacidade.",
+    "example": "Uma campanha divulga imagens de uma família vulnerável sem explicar onde serão usadas."
   },
   {
     "id": 2000185,
@@ -2581,13 +2581,13 @@
     "theme": "Comunidade",
     "angle": "Prevenção",
     "post": "Muitos danos resultam de sinais ignorados e responsabilidades sem dono. Prevenir exige atenção ao que ainda não aconteceu.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que sinal de risco já foi comunicado e continua sem responsável?",
+    "action": "Atribui a alguém o acompanhamento do problema antes de surgir uma consequência grave.",
     "origin": "Prática Sapientia — Prevenção",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Muitos danos resultam de sinais ignorados e responsabilidades sem dono.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Prevenir exige responsabilidade antes da urgência.",
+    "example": "Os moradores adiam uma reparação de segurança comunicada várias vezes."
   },
   {
     "id": 2000186,
@@ -2595,13 +2595,13 @@
     "theme": "Comunidade",
     "angle": "Discordância",
     "post": "Concordar para evitar desconforto pode privar alguém de uma avaliação honesta. Discordar com respeito reconhece que a ideia merece exame.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Consegues apresentar a tua discordância sem reduzir a pessoa à ideia que defendeu?",
+    "action": "Explica a razão concreta da discordância e reconhece o que consideras válido no argumento oposto.",
     "origin": "Prática Sapientia — Discordância",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Concordar para evitar desconforto pode privar alguém de uma avaliação honesta.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Respeitar não obriga a concordar.",
+    "example": "Um amigo aceita um plano arriscado para evitar que o outro se sinta contrariado."
   },
   {
     "id": 2000187,
@@ -2609,13 +2609,13 @@
     "theme": "Comunidade",
     "angle": "Acolhimento",
     "post": "Acolher não significa ignorar comportamentos que prejudicam os restantes. Uma comunidade pode manter a porta aberta e estabelecer condições claras.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que limite protege os membros vulneráveis sem transformar alguém num rótulo permanente?",
+    "action": "Define o comportamento inaceitável, uma consequência proporcional e condições claras para reparar o dano.",
     "origin": "Prática Sapientia — Acolhimento",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Acolher não significa ignorar comportamentos que prejudicam os restantes.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Acolhimento e responsabilização não são opostos.",
+    "example": "Uma associação permite o regresso de um membro após acordar medidas para impedir nova intimidação."
   },
   {
     "id": 2000188,
@@ -2623,13 +2623,13 @@
     "theme": "Comunidade",
     "angle": "Expectativas",
     "post": "As relações acumulam expectativas nunca conversadas. Quando divergem, cada pessoa pode interpretar a outra como indiferente.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que expectativa estás a tratar como obrigação sem nunca a teres conversado?",
+    "action": "Transforma uma expectativa recorrente numa conversa explícita sobre responsabilidades e possibilidades.",
     "origin": "Prática Sapientia — Expectativas",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "As relações acumulam expectativas nunca conversadas.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "O que não foi combinado pode ser vivido como promessa quebrada.",
+    "example": "Duas pessoas esperam que a outra organize os encontros e interpretam a inércia como desinteresse."
   },
   {
     "id": 2000189,
@@ -2637,13 +2637,13 @@
     "theme": "Comunidade",
     "angle": "Cultura",
     "post": "O que um grupo recompensa, ignora e imita ensina continuamente o que é aceitável. A cultura cresce em gestos que parecem não contar.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que comportamento teu é interpretado pelo grupo como aprovação, mesmo sem o dizeres?",
+    "action": "Repara nos risos, omissões e pequenas concessões que podem normalizar uma atitude que criticas.",
     "origin": "Prática Sapientia — Cultura",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "O que um grupo recompensa, ignora e imita ensina continuamente o que é aceitável.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A cultura também se constrói pelo que deixamos passar.",
+    "example": "Uma equipa diz valorizar respeito, mas ri quando alguém é humilhado."
   },
   {
     "id": 2000190,
@@ -2651,13 +2651,13 @@
     "theme": "Comunidade",
     "angle": "Memória",
     "post": "Quando um grupo esquece repetidamente o que correu mal, vive as mesmas falhas como se fossem inéditas.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que erro está a repetir-se porque a comunidade não preservou o que aprendeu?",
+    "action": "Regista a decisão, o resultado e a aprendizagem para que a mudança de pessoas não apague a memória.",
     "origin": "Prática Sapientia — Memória",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quando um grupo esquece repetidamente o que correu mal, vive as mesmas falhas como se fossem inéditas.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Sem memória, os mesmos erros parecem sempre novos.",
+    "example": "Uma associação repete um projecto que já falhou por falta de adesão."
   },
   {
     "id": 2000191,
@@ -2665,13 +2665,13 @@
     "theme": "Comunidade",
     "angle": "Representação",
     "post": "Quem será afectado pode não ter tempo, acesso ou confiança para participar. A ausência de uma voz pode revelar uma barreira.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quem será afectado por esta decisão e não teve condições para participar?",
+    "action": "Identifica as pessoas ausentes e procura conhecer as consequências que não chegaram à discussão.",
     "origin": "Prática Sapientia — Representação",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quem será afectado pode não ter tempo, acesso ou confiança para participar.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A ausência de voz não significa ausência de impacto.",
+    "example": "Uma escola altera horários sem ouvir famílias dependentes de transportes pouco frequentes."
   },
   {
     "id": 2000192,
@@ -2679,13 +2679,13 @@
     "theme": "Comunidade",
     "angle": "Perdão",
     "post": "Quem observa um conflito pode pressionar a pessoa magoada a perdoar para que tudo volte ao normal.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Estás a pedir perdão para reparar o dano ou para recuperar o conforto do grupo?",
+    "action": "Não imponhas prazos ao perdão; concentra-te na reparação e respeita a distância de quem foi afectado.",
     "origin": "Prática Sapientia — Perdão",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Quem observa um conflito pode pressionar a pessoa magoada a perdoar para que tudo volte ao normal.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A tranquilidade dos outros não pode exigir perdão.",
+    "example": "Um grupo pressiona alguém a esquecer uma ofensa para poder voltar à rotina."
   },
   {
     "id": 2000193,
@@ -2693,13 +2693,13 @@
     "theme": "Comunidade",
     "angle": "Cooperação",
     "post": "Se os contributos ficam invisíveis, as tarefas concentram-se em poucos e os restantes presumem que tudo está resolvido.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quem está a fazer tarefas que o resto do grupo presume estarem resolvidas?",
+    "action": "Torna visíveis tarefas, responsáveis e bloqueios para que a carga possa ser distribuída.",
     "origin": "Prática Sapientia — Cooperação",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Se os contributos ficam invisíveis, as tarefas concentram-se em poucos e os restantes presumem que tudo está resolvido.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Cooperar exige saber quem está a carregar o quê.",
+    "example": "Num projecto, todos dizem ajudar, mas só uma pessoa sabe o que falta fazer."
   },
   {
     "id": 2000194,
@@ -2707,13 +2707,13 @@
     "theme": "Comunidade",
     "angle": "Escuta",
     "post": "Ouvir alguém não significa aceitar a sua interpretação. Significa permitir que a experiência seja apresentada com fidelidade.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Consegues resumir a posição da outra pessoa de forma que ela a reconheça como justa?",
+    "action": "Confirma se compreendeste o argumento antes de apresentar a tua discordância.",
     "origin": "Prática Sapientia — Escuta",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Ouvir alguém não significa aceitar a sua interpretação.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Escutar com seriedade não obriga a concordar.",
+    "example": "Duas pessoas reconhecem os motivos uma da outra, mas mantêm posições diferentes."
   },
   {
     "id": 2000195,
@@ -2721,13 +2721,13 @@
     "theme": "Comunidade",
     "angle": "Dignidade",
     "post": "O carácter colectivo aparece na forma como são tratados os que dependem do serviço ou têm menos influência.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Como trata o grupo quem não tem poder, influência ou possibilidade de retribuir?",
+    "action": "Observa o comportamento com pessoas em posições menos valorizadas e compara-o com o tratamento dado a quem tem influência.",
     "origin": "Prática Sapientia — Dignidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "O carácter colectivo aparece na forma como são tratados os que dependem do serviço ou têm menos influência.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A dignidade não deve depender da utilidade.",
+    "example": "Uma equipa é cordial com clientes importantes e desrespeitosa com quem limpa o espaço."
   },
   {
     "id": 2000196,
@@ -2735,13 +2735,13 @@
     "theme": "Comunidade",
     "angle": "Escuta",
     "post": "A urgência de resolver pode fazer-nos interromper ou decidir pelo outro. Às vezes, a primeira necessidade é ter espaço para contar.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "A pessoa pediu uma solução ou precisava primeiro de ser ouvida?",
+    "action": "Pergunta se a pessoa quer escuta, ajuda a pensar ou apoio prático antes de aconselhar.",
     "origin": "Prática Sapientia — Escuta",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "A urgência de resolver pode fazer-nos interromper ou decidir pelo outro.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Ajudar começa por perceber o que foi pedido.",
+    "example": "Um amigo recebe conselhos imediatos quando ainda está a tentar explicar o problema."
   },
   {
     "id": 2000197,
@@ -2749,13 +2749,13 @@
     "theme": "Comunidade",
     "angle": "Mudança",
     "post": "Se nunca permitimos rever posições, transformamos consistência numa prisão. Mudar perante informação nova pode ser integridade.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que informação nova te faria mudar de opinião e porque ainda não a consideraste?",
+    "action": "Explica o que mudou quando revires uma posição, em vez de defenderes a antiga apenas por orgulho.",
     "origin": "Prática Sapientia — Mudança",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Se nunca permitimos rever posições, transformamos consistência numa prisão.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A coerência não exige persistir no erro.",
+    "example": "Uma direcção mantém um plano ultrapassado para não admitir que a decisão inicial estava errada."
   },
   {
     "id": 2000198,
@@ -2763,13 +2763,13 @@
     "theme": "Comunidade",
     "angle": "Participação",
     "post": "Uma comunidade enfraquece quando a maioria espera sempre que uma minoria faça acontecer.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Que parte do trabalho colectivo depende sempre das mesmas pessoas?",
+    "action": "Assume uma tarefa concreta e verifica se a responsabilidade está distribuída de forma sustentável.",
     "origin": "Prática Sapientia — Participação",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma comunidade enfraquece quando a maioria espera sempre que uma minoria faça acontecer.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Uma comunidade não pode viver apenas do esforço de poucos.",
+    "example": "Todos elogiam uma associação, mas quase ninguém ajuda a organizar a actividade seguinte."
   },
   {
     "id": 2000199,
@@ -2777,13 +2777,13 @@
     "theme": "Comunidade",
     "angle": "Legitimidade",
     "post": "Uma decisão pode ter resultado razoável e ainda deixar desconfiança se foi tomada sem ouvir quem seria afectado ou explicar critérios.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "As pessoas afectadas puderam influenciar a decisão enquanto ainda havia alternativas?",
+    "action": "Explica os critérios, as opções consideradas e o momento em que os contributos ainda podiam alterar o resultado.",
     "origin": "Prática Sapientia — Legitimidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma decisão pode ter resultado razoável e ainda deixar desconfiança se foi tomada sem ouvir quem seria afectado ou explicar critérios.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "Um bom resultado não corrige um processo que excluiu pessoas.",
+    "example": "Uma direcção consulta os membros quando a decisão já não pode ser alterada."
   },
   {
     "id": 2000200,
@@ -2791,13 +2791,13 @@
     "theme": "Comunidade",
     "angle": "Discordância",
     "post": "Uma relação madura suporta a diferença. O problema não é discordar, mas transformar a divergência numa medida do valor de alguém.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Consegues discordar sem transformar a divergência num julgamento sobre o carácter da pessoa?",
+    "action": "Nomeia a ideia de que discordas e apresenta razões sem atribuir intenções ou defeitos pessoais.",
     "origin": "Prática Sapientia — Discordância",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Uma relação madura suporta a diferença.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A dignidade da pessoa não depende da qualidade da sua ideia.",
+    "example": "Dois colegas discutem uma proposta sem se atacarem pessoalmente."
   },
   {
     "id": 2000201,
@@ -2805,13 +2805,13 @@
     "theme": "Comunidade",
     "angle": "Solidariedade",
     "post": "Apoiar alguém não dá direito a expor a sua história, decidir por essa pessoa ou exigir gratidão pública.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "A pessoa apoiada teve poder para decidir como receber ajuda e como a sua história seria contada?",
+    "action": "Antes de ajudar publicamente, combina com a pessoa o tipo de apoio e os limites de exposição.",
     "origin": "Prática Sapientia — Solidariedade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "Apoiar alguém não dá direito a expor a sua história, decidir por essa pessoa ou exigir gratidão pública.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A solidariedade não compra o direito de decidir pelo outro.",
+    "example": "Uma campanha angaria fundos usando a imagem de alguém que não escolheu ser identificado."
   },
   {
     "id": 2000202,
@@ -2819,12 +2819,12 @@
     "theme": "Comunidade",
     "angle": "Responsabilidade",
     "post": "É fácil celebrar quem contribui quando tudo corre bem. A forma como o grupo reage ao erro revela se procura reparar ou apenas encontrar um culpado.",
-    "question": "Que aspecto desta situação reconheces nas relações e nos grupos de que fazes parte?",
-    "action": "Observa uma situação concreta e verifica se a tua atitude reforça ou questiona este padrão.",
+    "question": "Quando alguém falha, o grupo procura compreender e reparar ou apenas afastar a culpa?",
+    "action": "Depois de identificar a responsabilidade, pergunta que reparação é possível e como evitar a repetição.",
     "origin": "Prática Sapientia — Responsabilidade",
     "source_testament": "Não aplicável",
     "likes": 0,
-    "takeaway": "É fácil celebrar quem contribui quando tudo corre bem.",
-    "example": "Numa família, equipa ou associação, este padrão pode surgir sem que ninguém o tenha decidido explicitamente."
+    "takeaway": "A resposta ao erro revela os valores reais do grupo.",
+    "example": "Um voluntário comete um erro e a associação decide se o apoia a corrigir ou o exclui sem ouvir."
   }
 ]
