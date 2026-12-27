@@ -12,6 +12,7 @@ const required = ["id", "title", "theme", "post", "question", "action", "takeawa
 const errors = [];
 const ids = new Set();
 const counts = {};
+const questions = new Set();
 const all = [];
 
 for (const [theme, file] of Object.entries(themes)) {
@@ -37,6 +38,9 @@ for (const [theme, file] of Object.entries(themes)) {
     if (ids.has(item.id)) errors.push(`ID duplicado: ${item.id}`);
     ids.add(item.id);
     if (item.theme !== theme) errors.push(`${file}, entrada ${item.id}: tema esperado "${theme}", encontrado "${item.theme}".`);
+    if (questions.has(item.question)) errors.push(`Pergunta duplicada: "${item.question}"`);
+    questions.add(item.question);
+    if (theme === "Resiliência" && (item.id < 3000001 || item.id > 3999999)) errors.push(`${file}, entrada ${item.id}: ID fora do intervalo reservado a Resiliência.`);
     all.push(item);
   }
 }
