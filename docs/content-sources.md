@@ -354,3 +354,14 @@ As seguintes afirmações foram confrontadas com as páginas institucionais indi
 | 4000114 | O Grande Zimbabwe foi um centro político e comercial ligado a redes regionais e ao comércio do oceano Índico. | [OpenStax — Medieval Sub-Saharan Africa](https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa) | Confirmado no essencial; a página sustenta a centralidade comercial e a ligação às redes costeiras suaílis. |
 
 **Resultado deste lote:** quatro entradas verificadas. Total de verificações directas registadas nesta ronda: 12 entradas históricas, sem contar lotes anteriores que permanecem documentados nas secções acima.
+
+
+## Verificação directa adicional — História, terceiro lote (27 de Dezembro de 2026)
+
+| ID | Afirmação verificada | Fonte consultada | Resultado |
+|---:|---|---|---|
+| 4000079 | Fomes medievais resultaram de interacções entre clima, colheitas, vulnerabilidade económica, acesso a alimentos e condições sociais. | [OpenStax — Famine, Climate Change, and Migration](https://openstax.org/books/world-history-volume-1/pages/16-2-famine-climate-change-and-migration) | Confirmado no essencial; a fonte sustenta a interacção entre alterações climáticas, quebra de colheitas e vulnerabilidade, sem reduzir todas as fomes a uma causa única. |
+| 4000081 | As conquistas mongóis destruíram cidades e, ao mesmo tempo, criaram redes de circulação comercial e administrativa em grandes áreas da Eurásia. | [OpenStax — Chinggis Khan and the Early Mongol Empire](https://openstax.org/books/world-history-volume-1/pages/14-2-chinggis-khan-and-the-early-mongol-empire) e [Asia, North Africa, and Europe in the Early Fourteenth Century](https://openstax.org/books/world-history-volume-1/pages/16-1-asia-north-africa-and-europe-in-the-early-fourteenth-century) | Confirmado no essencial; a reflexão evita reduzir o império apenas à violência ou apenas ao intercâmbio. |
+| 4000123 | A Grande Migração ocorreu entre as décadas de 1910 e 1970, envolvendo milhões de afro-americanos e transformando cidades e cultura nos Estados Unidos. | [Library of Congress — The Great Migration](https://www.loc.gov/classroom-materials/great-migration) | Confirmado. |
+
+**Resultado deste lote:** três entradas verificadas. Total de verificações directas registadas nesta ronda: 15 entradas históricas.
