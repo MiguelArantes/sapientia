@@ -34,10 +34,10 @@ for (const [theme, config] of Object.entries(themes)) {
       if (item[field] === undefined || item[field] === null || String(item[field]).trim() === "") errors.push(`${config.file}, posição ${index}: campo obrigatório vazio: ${field}`);
     }
     if (!Number.isInteger(item.id)) errors.push(`${config.file}, posição ${index}: ID não inteiro.`);
-    const normalizedTitle = String(item.title ?? "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("pt-PT").replace(/\\s+/g, " ").trim();
+    const normalizedTitle = String(item.title ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("pt-PT").replace(/\s+/g, " ").trim();
     if (normalizedTitle && titles.has(normalizedTitle)) errors.push(`Título duplicado (normalizado): ${item.title}`);
     if (normalizedTitle) titles.add(normalizedTitle);
-    const normalizedPost = String(item.post ?? "").replace(/\\s+/g, " ").trim();
+    const normalizedPost = String(item.post ?? "").replace(/\s+/g, " ").trim();
     if (normalizedPost && posts.has(normalizedPost)) errors.push(`Texto principal duplicado: ${item.id}`);
     if (normalizedPost) posts.add(normalizedPost);
     if (item.origin === "Prática Sapientia — História") errors.push(`Origem genérica sem rastreabilidade: ${item.id}`);
