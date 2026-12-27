@@ -24,12 +24,12 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão em revisão inclui 818 conteúdos distribuídos por cinco temas:
+A versão em revisão inclui 833 conteúdos distribuídos por cinco temas:
 - Sabedoria (216)
 - Comunidade (143)
 - Resiliência (116)
 - História (147)
-- Descoberta (196)
+- Descoberta (211)
 
 ## Desenvolvimento
 
@@ -57,6 +57,7 @@ Executar localmente a validação estrutural dos conteúdos:
 
 ```bash
 node scripts/validate-content.mjs
+node scripts/validate-app.mjs
 ```
 
-O GitHub Actions executa esta validação em cada push para `main` e em pull requests. O teste confirma estrutura, campos obrigatórios, IDs e distribuição por tema; não substitui a verificação factual das fontes nem os testes em dispositivos reais.
+O GitHub Actions executa ambas as validações em cada push para `main` e em pull requests. O teste confirma estrutura, campos obrigatórios, IDs e distribuição por tema; não substitui a verificação factual das fontes nem os testes em dispositivos reais.
