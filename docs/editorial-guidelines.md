@@ -4,7 +4,7 @@
 
 A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**.
 
-É um projecto de reflexão apresentado através de pequenas mensagens. O seu propósito é ajudar cada pessoa a crescer através do pensamento. Cada conteúdo deve criar uma oportunidade genuína de reflexão, mas não tem de ensinar uma lição, promover uma mudança pessoal imediata, sugerir uma acção ou chegar a uma conclusão positiva. O crescimento é o propósito global da experiência, não uma obrigação artificial imposta a cada mensagem.
+É um projecto de reflexão apresentado através de pequenas mensagens. O seu propósito é ajudar cada pessoa a crescer através do pensamento. Cada conteúdo deve criar uma oportunidade genuína de reflexão, mas não tem de ensinar uma lição, promover uma mudança pessoal imediata, sugerir uma acção ou chegar a uma conclusão positiva. O crescimento é o propósito global da experiência, não uma obrigação artificial imposta a cada mensagem. A SAPIENTIA não deve dizer às pessoas como crescer; deve dar-lhes motivos para pensar e permitir que o crescimento surja desse pensamento.
 
 ## O que uma mensagem deve fazer
 
@@ -21,9 +21,9 @@ Uma curiosidade só deve entrar se abrir espaço para pensar. A informação nã
 - **title:** desperta interesse e apresenta o assunto sem sensacionalismo.
 - **post:** desenvolve uma ideia central, com contexto suficiente e linguagem acessível.
 - **question:** abre uma reflexão real. Não deve limitar-se a pedir a repetição do texto nem pressupor uma resposta certa.
-- **action:** convite opcional e concreto para observar, comparar, investigar ou reconsiderar. Não é obrigatório transformar cada reflexão numa tarefa.
-- **takeaway:** síntese opcional que acrescenta clareza; não deve ser uma moral ou uma ordem.
-- **example:** exemplo concreto que esclarece a ideia, sem repetir o texto principal.
+- **action:** convite opcional para observar, comparar, investigar ou reconsiderar. Não deve ser uma ordem, uma receita ou uma tarefa artificial.
+- **takeaway:** síntese opcional que acrescenta clareza; não deve fechar a reflexão com uma moral ou uma resposta obrigatória.
+- **example:** exemplo concreto que esclarece a ideia, sem repetir o texto principal. Pode ficar ausente quando não acrescenta valor.
 - **origin:** fonte ou referência interna que permita verificar afirmações. Não é apresentada na interface pública.
 
 Os campos devem servir a reflexão, não funcionar como uma fórmula mecânica. Se um campo não acrescentar valor, deve ser revisto em vez de preenchido com texto genérico.
