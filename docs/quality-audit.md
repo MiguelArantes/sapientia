@@ -1,7 +1,7 @@
 # Auditoria editorial e de qualidade — SAPIENTIA
 
 **Data:** 27 de Dezembro de 2026  
-**Estado:** auditoria estrutural e revisão editorial integradas na branch de consolidação; aguarda CI, revisão final do diff e merge para `main`.
+**Estado:** consolidação integrada em `main`; as validações automáticas passaram. A auditoria semântica integral e a verificação factual completa continuam pendentes.
 
 ## Critério central
 
