@@ -12,6 +12,8 @@ const requiredHtml = [
   ["idioma PT-PT", /<html[^>]+lang=["']pt-PT["']/i],
   ["objectivo único no título principal", /<h1[^>]*>Fazer as pessoas parar para pensar\.<\/h1>/i],
   ["propósito no subtítulo", /crescer através do pensamento/i],
+  ["síntese opcional da reflexão", /id=.mTakeawayWrap./i],
+  ["ocultação da síntese quando ausente", /mTakeawayWrap.*hidden=!x\\.takeaway/s],
   ["atalho para o conteúdo", /class=["']skip-link["'][^>]*href=["']#feed["']/i],
   ["estado acessível do feed", /id=["']feedStatus["'][^>]*role=["']status["'][^>]*aria-live=["']polite["']/i],
   ["diálogo modal acessível", /role=["']dialog["'][^>]*aria-modal=["']true["']/i],
