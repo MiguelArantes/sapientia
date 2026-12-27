@@ -330,3 +330,8 @@ Consulta efectuada em 27 de Dezembro de 2026. A confirmação refere-se ao núcl
 | 5000015 | Biodiversidade e diversidade funcional podem contribuir para estabilidade de funções ecossistémicas | [IPBES — Key Findings, Chapter 4](https://catalog.ipbes.net/system/assessment/1/references/files/420/original/Ch4Biodiversity.pdf) | Confirmado com ressalva. A relação é geral e dependente do ecossistema; biodiversidade não garante invulnerabilidade. |
 
 **Resultado:** 15/15 núcleos factuais confirmados ou confirmados com ressalvas registadas. A revisão não substitui a validação de todas as mensagens preexistentes.
+
+
+## Verificação adicional — revisão de duplicação conceptual
+
+- ID 2180 — composição do vidro soda-cal e borossilicato, e diferenças de resistência térmica: [Corning Museum of Glass — Soda-lime glass](https://allaboutglass.cmog.org/definition/soda-lime-glass); [Corning Museum of Glass — Frequently Asked Questions](https://info.cmog.org/frequently-asked-questions); [SCHOTT — Borosilicate Glass](https://www.schott.com/en-gb/expertise/materials/borosilicate-glass). Confirmado; o conteúdo foi reformulado para deixar de repetir a entrada 1788 sobre a estrutura amorfa do vidro.
