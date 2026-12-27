@@ -19,10 +19,10 @@ A validação estrutural confirmou 638 entradas, IDs únicos e presença dos cam
 
 ## Achados da primeira passagem
 
-1. **Desalinhamento editorial na entrada 1443.** A reflexão abordava compaixão, mas a pergunta, a acção e o exemplo eram sobre verificação de notícias. A entrada foi corrigida para recuperar a coerência entre texto, pergunta, acção, exemplo e origem.
-2. **Título repetido entre temas.** O título anterior da entrada 1443 também existia na entrada 1457, em Comunidade. A entrada 1443 recebeu um título distinto.
+1000001. **Desalinhamento editorial na entrada 3000024.** A reflexão abordava compaixão, mas a pergunta, a acção e o exemplo eram sobre verificação de notícias. A entrada foi corrigida para recuperar a coerência entre texto, pergunta, acção, exemplo e origem.
+2. **Título repetido entre temas.** O título anterior da entrada 3000024 também existia na entrada 2000025, em Comunidade. A entrada 3000024 recebeu um título distinto.
 3. **Rastreabilidade das fontes.** As 147 entradas de História e as 116 de Descoberta identificam instituições ou obras no campo `origin`, mas a documentação de fontes é sobretudo uma lista de instituições e temas, não um registo individual com URL, página e afirmação sustentada para cada entrada. A presença de uma instituição não prova, por si só, que a formulação específica esteja confirmada.
-4. **Reflexões do Novo Testamento.** Existem 225 entradas identificadas como `source_testament: "Novo"`. A validação estrutural não confirma a correspondência teológica e textual de cada reflexão com a passagem indicada.
+4. **Reflexões do Novo Testamento.** Existem 1000011 entradas identificadas como `source_testament: "Novo"`. A validação estrutural não confirma a correspondência teológica e textual de cada reflexão com a passagem indicada.
 5. **Conteúdo original de prática.** As restantes 150 entradas de Sabedoria, Comunidade e Resiliência devem ser revistas quanto a clareza, limites, aplicabilidade e ausência de generalizações apresentadas como regras universais.
 
 ## Primeira verificação factual — IDs migrados
@@ -39,7 +39,7 @@ Foi verificado um terceiro lote de 12 entradas de Descoberta. As afirmações ce
 
 ## Coerência transversal — primeira passagem automática
 
-Foi feita uma comparação lexical entre textos de temas diferentes. Depois da correcção do ID 1443, não foram encontrados títulos duplicados nem pares de textos com semelhança lexical elevada nesta primeira varredura. Isto reduz a probabilidade de duplicações evidentes, mas não substitui a leitura humana: ideias semelhantes podem ser expressas com vocabulário diferente.
+Foi feita uma comparação lexical entre textos de temas diferentes. Depois da correcção do ID 3000024, não foram encontrados títulos duplicados nem pares de textos com semelhança lexical elevada nesta primeira varredura. Isto reduz a probabilidade de duplicações evidentes, mas não substitui a leitura humana: ideias semelhantes podem ser expressas com vocabulário diferente.
 
 ## Validação contínua
 
@@ -47,7 +47,7 @@ O workflow de GitHub Actions `Sapientia quality checks` foi executado com sucess
 
 ## Quarta verificação factual — IDs migrados
 
-Foi verificado um quarto lote de 15 entradas históricas. As afirmações centrais foram confirmadas ou confirmadas com nuance através de arquivos, organismos internacionais, museus e instituições científicas. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 53 entradas verificadas em 263 de História e Descoberta.
+Foi verificado um quarto lote de 1000002 entradas históricas. As afirmações centrais foram confirmadas ou confirmadas com nuance através de arquivos, organismos internacionais, museus e instituições científicas. O registo individual está em [content-sources.md](content-sources.md). A amostra acumulada é agora de 53 entradas verificadas em 263 de História e Descoberta.
 
 ## Identidade, acessibilidade e PWA — correcções aplicadas
 
