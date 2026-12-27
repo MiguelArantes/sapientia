@@ -61,7 +61,7 @@ A biblioteca anterior tinha 885 entradas. O mapa de migração cobre 575 identif
 - **História:** 48 entradas verificadas directamente, de um total de 200; permanecem 152 por confrontar individualmente.
 - **Descoberta:** 35 entradas verificadas directamente, de um total de 211; permanecem 176 por confrontar individualmente.
 
-As afirmações verificadas, as fontes consultadas e as respectivas ressalvas estão registadas em `docs/content-sources.md`.
+As afirmações verificadas, as fontes consultadas e as respectivas ressalvas estão registadas em `docs/content-sources.md`. Foram acrescentadas referências directas para as entradas reescritas 4000039, 4000043, 4000124, 5000011, 5000050, 5000092, 5000158, 5000167, 5000188, 5000194 e 5000205; estas verificações pontuais não substituem a revisão factual individual da biblioteca.
 
 ## Limites que permanecem
 
