@@ -1632,7 +1632,7 @@
     "question": "O que significa chamar planeta a um mundo sem uma estrela por perto?",
     "action": "Procura uma observação concreta que permita distinguir esta explicação de uma alternativa.",
     "takeaway": "A nossa experiência do céu não é uma regra universal para todos os mundos.",
-    "example": "Há planetas que não orbitam estrelas. Alguns terão sido ejectados dos seus sistemas por interacções gravitacionais; outros poderão ter-se formado isoladamente.",
+    "example": "Imagina um planeta a atravessar o espaço interestelar sem nascer do nascer do Sol de uma estrela. Que sinais teríamos de detectar para concluir que está mesmo lá?",
     "origin": "NASA Exoplanets; ESA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1646,7 +1646,7 @@
     "question": "Como investigamos algo que ainda não conseguimos observar directamente?",
     "action": "Explica esta ideia a alguém sem recorrer a termos técnicos e repara no que é difícil transmitir.",
     "takeaway": "A ciência também avança ao estudar efeitos consistentes cuja causa permanece desconhecida.",
-    "example": "Galáxias e aglomerados comportam-se como se contivessem mais massa do que a matéria visível permite explicar. A matéria escura é uma hipótese para essa componente, cuja natureza continua por identificar.",
+    "example": "Compara a velocidade a que uma estrela se move na periferia de uma galáxia com a massa que conseguimos ver nessa galáxia. Onde surge a diferença que a hipótese tenta explicar?",
     "origin": "NASA; ESA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1660,7 +1660,7 @@
     "question": "Que acontecimentos cósmicos poderíamos conhecer se só observássemos luz?",
     "action": "Identifica que parte desta explicação é observação e que parte é interpretação.",
     "takeaway": "O Universo tem mensageiros diferentes, cada um revelando aspectos que os outros não mostram.",
-    "example": "Ondas gravitacionais são deformações do espaço-tempo produzidas por movimentos acelerados de massas, como a fusão de buracos negros. Detectores sensíveis medem a sua passagem e revelam acontecimentos que não dependem da luz.",
+    "example": "Pensa numa fusão de buracos negros: a luz pode não trazer uma imagem directa do acontecimento, mas um detector pode registar a perturbação que atravessa a Terra.",
     "origin": "LIGO; Nobel Prize",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1674,7 +1674,7 @@
     "question": "Como pode uma radiação antiga continuar a atravessar o Universo e chegar até nós?",
     "action": "Encontra um caso real que confirme a ideia e outro que ajude a perceber os seus limites.",
     "takeaway": "Olhar para o céu é também olhar para diferentes momentos do passado.",
-    "example": "O fundo cósmico de micro-ondas é radiação libertada quando o Universo arrefeceu o suficiente para a luz viajar livremente. Hoje chega-nos de todas as direcções, depois de ter sido esticada pela expansão do Universo.",
+    "example": "A luz que hoje medimos como micro-ondas começou por ter outro comprimento de onda. Imagina comparar esse sinal com uma fotografia antiga que foi ampliada: que informação mudou e que informação ficou?",
     "origin": "ESA Planck; NASA WMAP",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1688,7 +1688,7 @@
     "question": "Porque é que a forma de um astro não depende apenas da gravidade?",
     "action": "Pergunta que informação adicional seria necessária para testar esta explicação.",
     "takeaway": "Mesmo objectos enormes e aparentemente estáveis podem ser moldados pelo movimento.",
-    "example": "A rotação rápida pode deformar uma estrela: a região equatorial fica mais afastada do centro do que os pólos. O movimento altera o equilíbrio entre a gravidade e as forças associadas à rotação.",
+    "example": "Compara duas estrelas semelhantes, uma de rotação lenta e outra de rotação rápida. A diferença na forma seria uma pista de que a gravidade não actua sozinha.",
     "origin": "ESO; NASA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1702,7 +1702,7 @@
     "question": "Se dois relógios podem discordar sem nenhum estar avariado, o que significa medir o tempo?",
     "action": "Compara este fenómeno com outro aparentemente semelhante e identifica a diferença decisiva.",
     "takeaway": "O tempo não é um cenário universal e imóvel: faz parte da estrutura física do Universo.",
-    "example": "Segundo a relatividade geral, relógios em campos gravitacionais diferentes não acumulam exactamente o mesmo tempo. Mais perto de uma massa, o tempo passa ligeiramente mais devagar em comparação com regiões de gravidade mais fraca.",
+    "example": "Dois relógios iguais, colocados a altitudes diferentes, podem acumular tempos ligeiramente diferentes. A diferença é minúscula, mas tem de ser considerada em sistemas de navegação por satélite.",
     "origin": "NIST; NASA GPS",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1716,7 +1716,7 @@
     "question": "Como pode algo invisível, como um campo gravitacional, alterar aquilo que vemos?",
     "action": "Procura a fonte original e confirma se sustenta exactamente a afirmação apresentada.",
     "takeaway": "O que vemos é influenciado pela fonte de luz e também pelo caminho que a luz percorreu.",
-    "example": "A gravidade pode desviar a trajectória da luz. Galáxias e aglomerados podem actuar como lentes gravitacionais, ampliando, deformando ou multiplicando a imagem de objectos muito distantes.",
+    "example": "Uma galáxia distante pode surgir distorcida ou repetida quando a sua luz passa perto de um aglomerado de galáxias. O aglomerado funciona como uma lente sem ser feito de vidro.",
     "origin": "NASA; ESA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1730,7 +1730,7 @@
     "question": "Até que ponto vemos o mundo e até que ponto o cérebro o interpreta?",
     "action": "Reformula a ideia com as tuas palavras, preservando as condições e excepções importantes.",
     "takeaway": "Ver é um processo activo de interpretação, não apenas receber luz.",
-    "example": "A percepção visual não é uma cópia passiva do que chega aos olhos. O cérebro combina sinais sensoriais com contexto e expectativas, preenchendo lacunas para produzir uma experiência visual coerente.",
+    "example": "Numa imagem com contornos incompletos, muitas pessoas vêem uma forma inteira. O cérebro usa o contexto para preencher o que não está desenhado.",
     "origin": "National Eye Institute; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1744,7 +1744,7 @@
     "question": "Porque procuramos tantas vezes uma única causa para experiências complexas?",
     "action": "Observa o fenómeno no quotidiano, se possível, e regista o que consegues realmente verificar.",
     "takeaway": "Fenómenos complexos raramente cabem numa localização ou numa causa simples.",
-    "example": "Emoções envolvem redes distribuídas de regiões cerebrais, corpo, memória e contexto. Não existe um botão cerebral isolado que produza cada emoção de forma independente.",
+    "example": "O medo pode envolver alterações no corpo, recordações e avaliação da situação ao mesmo tempo. Não é necessário encontrar um único ponto do cérebro para explicar toda a experiência.",
     "origin": "NIMH; Harvard Medical School",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1758,7 +1758,7 @@
     "question": "Porque é que estudar mais tempo nem sempre significa aprender mais?",
     "action": "Imagina uma experiência simples que pudesse pôr esta explicação à prova.",
     "takeaway": "Aprender não termina quando fechamos o livro; o cérebro continua a trabalhar durante o sono.",
-    "example": "Durante o sono, o cérebro reorganiza a actividade e participa na consolidação de certos tipos de memória. Não guarda tudo automaticamente, mas pode ajudar a estabilizar e integrar aprendizagens.",
+    "example": "Depois de aprender uma sequência, tenta recordá-la após uma noite de sono e compara com a recordação após um intervalo semelhante passado acordado. O resultado ajuda a pensar no papel do sono, sem provar que ele guarda tudo.",
     "origin": "NIH",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1772,7 +1772,7 @@
     "question": "Porque podem duas pessoas sentir dores diferentes perante situações semelhantes?",
     "action": "Identifica uma suposição escondida nesta ideia e pergunta se é sempre válida.",
     "takeaway": "A dor é real mesmo quando não pode ser explicada por um exame isolado.",
-    "example": "A dor é uma experiência produzida pelo sistema nervoso a partir de sinais do corpo, contexto e experiências anteriores. Pode existir dano sem dor intensa e dor intensa sem uma lesão proporcional identificável.",
+    "example": "Uma pessoa pode sentir dor intensa sem que uma imagem médica mostre uma lesão proporcional; outra pode ter uma lesão e sentir pouca dor. A experiência não é uma régua directa do dano.",
     "origin": "IASP; NIH",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1786,7 +1786,7 @@
     "question": "Como pode um órgão influenciar outro sem existir uma ligação simples de causa e efeito?",
     "action": "Procura saber como os investigadores mediram ou observaram este fenómeno.",
     "takeaway": "O corpo funciona através de sistemas interligados, não de peças independentes.",
-    "example": "O intestino e o cérebro comunicam através de vias nervosas, hormonais e imunitárias. Esta comunicação influencia funções digestivas e pode relacionar-se com estados emocionais, mas não significa que o intestino pense como um cérebro.",
+    "example": "Uma situação de stress pode coincidir com alterações digestivas. Isso não prova que uma emoção específica tenha uma única causa intestinal, mas mostra por que razão estudar os dois sistemas em conjunto é relevante.",
     "origin": "NIDDK; NIH",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1800,7 +1800,7 @@
     "question": "Quantas informações recebemos do mundo sem olhar para ele?",
     "action": "Escolhe um exemplo diferente e verifica se a mesma explicação continua a funcionar.",
     "takeaway": "O contacto com o mundo começa muito antes de o transformarmos em palavras.",
-    "example": "A pele contém receptores que respondem a pressão, vibração, temperatura e estímulos potencialmente lesivos. O cérebro integra esses sinais para construir a experiência do toque e orientar respostas.",
+    "example": "Fecha os olhos e identifica a textura de dois objectos apenas pelo toque. A informação que distingues não depende da visão.",
     "origin": "NINDS; Merck Manual",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1814,7 +1814,7 @@
     "question": "Se muitas células mudam, em que sentido continuamos a ser a mesma pessoa?",
     "action": "Pergunta o que mudaria se uma das condições descritas deixasse de existir.",
     "takeaway": "A continuidade de um ser vivo não depende de todas as suas partes permanecerem iguais.",
-    "example": "Muitas células do corpo são renovadas, mas a velocidade varia entre tecidos. Algumas vivem poucos dias; outras, como muitos neurónios, podem persistir durante décadas.",
+    "example": "Uma célula da pele e um neurónio não têm necessariamente o mesmo tempo de vida. A renovação do corpo é desigual, apesar de a pessoa manter continuidade.",
     "origin": "NIH; Nature Education",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1828,7 +1828,7 @@
     "question": "Como pode um organismo orientar-se sem cérebro nem músculos?",
     "action": "Procura uma explicação alternativa e compara que evidências apoiam cada uma.",
     "takeaway": "Orientação e resposta ao ambiente não são capacidades exclusivas dos animais.",
-    "example": "As plantas percebem a direcção da gravidade através de células especializadas e ajustam o crescimento das raízes e dos caules. Este fenómeno, chamado gravitropismo, orienta o crescimento sem sistema nervoso.",
+    "example": "Coloca uma planta deitada e observa, ao longo dos dias, a direcção em que o caule e as raízes crescem. O movimento lento revela uma resposta à gravidade.",
     "origin": "Royal Society of Biology; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1842,7 +1842,7 @@
     "question": "Que ideias mudam quando deixamos de usar o sistema nervoso como medida de toda a resposta biológica?",
     "action": "Repara na escala de tempo ou de espaço envolvida antes de tirares uma conclusão.",
     "takeaway": "A vida pode coordenar respostas complexas sem reproduzir a arquitectura dos animais.",
-    "example": "As plantas podem gerar e propagar sinais eléctricos em resposta a ferimentos, estímulos e alterações ambientais. Estes sinais participam em respostas fisiológicas, mas não equivalem a pensamentos ou mensagens conscientes.",
+    "example": "Quando uma folha é ferida, podem propagar-se sinais eléctricos que participam na resposta da planta. Isso é coordenação fisiológica, não evidência de pensamento consciente.",
     "origin": "Nature; University of Bonn",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1856,7 +1856,7 @@
     "question": "Quando observamos um ser vivo, estamos sempre a ver um indivíduo?",
     "action": "Descobre que instrumento ou método tornou possível observar este fenómeno.",
     "takeaway": "Na natureza, muitas formas de vida são construídas através de dependência e cooperação.",
-    "example": "Um líquen é uma associação estável entre um fungo e um parceiro fotossintético, geralmente uma alga ou cianobactéria. A forma visível resulta dessa relação, e não de um organismo simples e isolado.",
+    "example": "Observa um líquen numa rocha: a forma que vês resulta da associação entre organismos diferentes, não de uma única espécie a viver isolada.",
     "origin": "British Lichen Society; US Forest Service",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1870,7 +1870,7 @@
     "question": "Como pode uma ameaça transformar-se num sinal favorável para uma espécie?",
     "action": "Identifica o limite desta explicação: em que circunstâncias pode deixar de se aplicar?",
     "takeaway": "O mesmo acontecimento pode ser destrutivo para uns organismos e criar oportunidades para outros.",
-    "example": "Em certas espécies, compostos químicos do fumo ajudam a desencadear a germinação. Esta adaptação permite que algumas plantas aproveitem condições criadas por perturbações naturais, embora o fogo também possa destruir ecossistemas.",
+    "example": "Em algumas espécies adaptadas a ambientes sujeitos a incêndios, o fumo pode desencadear germinação. A mesma ocorrência que destrói uma planta pode criar condições para outra.",
     "origin": "Kew Science; CSIRO",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1884,7 +1884,7 @@
     "question": "Como pode a acção de organismos pequenos criar uma estrutura tão vasta?",
     "action": "Compara o que julgavas saber com o que a evidência permite afirmar.",
     "takeaway": "A escala de um resultado pode ser muito maior do que a escala de cada contribuição.",
-    "example": "Os recifes crescem pela acumulação de esqueletos calcários produzidos por corais e outros organismos. A estrutura transforma-se ao longo de escalas de tempo muito superiores à vida de um coral individual.",
+    "example": "Um coral individual é pequeno quando comparado com um recife. A estrutura extensa resulta da acumulação de contribuições de muitos organismos ao longo de gerações.",
     "origin": "NOAA; AIMS",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1898,7 +1898,7 @@
     "question": "Uma floresta recebe chuva ou também participa nos processos que a produzem?",
     "action": "Transforma a pergunta numa pequena investigação: o que observarias e como registarias o resultado?",
     "takeaway": "Os ecossistemas não são apenas moldados pelo clima: também o influenciam.",
-    "example": "A vegetação liberta vapor de água por transpiração e influencia a humidade atmosférica. Estes processos interagem com a formação de nuvens e a precipitação, embora os efeitos dependam das condições locais.",
+    "example": "Depois de uma área florestal ser alterada, podem mudar a humidade e os fluxos de água locais. A vegetação não é apenas utilizadora da água: também participa no ciclo que a distribui.",
     "origin": "NASA Earth Observatory; Nature",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1912,7 +1912,7 @@
     "question": "Porque é que aquilo que quase nunca vemos pode ser decisivo para a vida à superfície?",
     "action": "Procura uma observação concreta que permita distinguir esta explicação de uma alternativa.",
     "takeaway": "O invisível pode ser estrutural: muitas formas de vida dependem de processos discretos.",
-    "example": "O solo contém bactérias, fungos, pequenos animais e outros organismos. Participam na decomposição, circulação de nutrientes, estrutura do solo e relações que sustentam o crescimento das plantas.",
+    "example": "Uma amostra de solo aparentemente inerte pode conter raízes finas, fungos, bactérias e pequenos animais. A sua actividade ajuda a decompor matéria e a reciclar nutrientes.",
     "origin": "FAO; European Commission",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1926,7 +1926,7 @@
     "question": "Que sentidos podem existir sem se parecerem com os nossos?",
     "action": "Explica esta ideia a alguém sem recorrer a termos técnicos e repara no que é difícil transmitir.",
     "takeaway": "A experiência sensorial humana não define os limites do que outros animais percebem.",
-    "example": "Várias espécies detectam informação relacionada com o campo magnético terrestre e usam-na na orientação. Os mecanismos variam e continuam a ser investigados; em algumas aves, proteínas sensíveis à luz são uma hipótese estudada.",
+    "example": "Uma ave migratória pode orientar-se com informação do campo magnético terrestre, além de outros sinais. O exemplo lembra que os sentidos de outras espécies não têm de imitar os humanos.",
     "origin": "Royal Society; Nature",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1940,7 +1940,7 @@
     "question": "Uma flor comunica da mesma forma a todos os animais que a visitam?",
     "action": "Identifica que parte desta explicação é observação e que parte é interpretação.",
     "takeaway": "O mundo que vemos é apenas uma versão da informação disponível no ambiente.",
-    "example": "A atracção de polinizadores depende de cor, forma, cheiro e padrões ultravioletas. O que uma flor sinaliza pode ser diferente do que um ser humano consegue ver.",
+    "example": "Uma flor pode apresentar padrões ultravioletas que uma abelha consegue detectar, embora uma pessoa não os veja sem equipamento. A mesma flor oferece informação visual diferente a observadores diferentes.",
     "origin": "RHS; University of Cambridge",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1954,7 +1954,7 @@
     "question": "Quando duas coisas se parecem, isso significa que têm a mesma origem?",
     "action": "Encontra um caso real que confirme a ideia e outro que ajude a perceber os seus limites.",
     "takeaway": "A natureza pode chegar a soluções parecidas por caminhos evolutivos diferentes.",
-    "example": "A evolução convergente ocorre quando organismos de linhagens diferentes desenvolvem características semelhantes perante desafios parecidos. A semelhança não implica necessariamente herança de um antepassado recente comum.",
+    "example": "As asas de um morcego e as de um insecto permitem voar, mas não têm a mesma origem evolutiva. A semelhança da função não demonstra uma origem comum recente.",
     "origin": "Understanding Evolution; Natural History Museum",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1968,7 +1968,7 @@
     "question": "A hereditariedade acontece apenas de pais para filhos?",
     "action": "Pergunta que informação adicional seria necessária para testar esta explicação.",
     "takeaway": "A história da vida é feita de ramificações, mas também de trocas inesperadas.",
-    "example": "Alguns vírus, especialmente bacteriófagos, transferem material genético entre bactérias. A transdução é uma forma de transferência horizontal de genes e pode contribuir para a evolução bacteriana.",
+    "example": "Um bacteriófago pode transportar material genético de uma bactéria para outra. Assim, uma característica pode espalhar-se entre bactérias sem passar apenas de célula-mãe para descendente.",
     "origin": "Nature Education; NCBI",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1982,7 +1982,7 @@
     "question": "Como pode a actividade de organismos microscópicos mudar um planeta inteiro?",
     "action": "Compara este fenómeno com outro aparentemente semelhante e identifica a diferença decisiva.",
     "takeaway": "A vida não se limita a adaptar-se ao planeta: também pode transformá-lo.",
-    "example": "A fotossíntese oxigénica, realizada por organismos ancestrais como as cianobactérias, libertou oxigénio e contribuiu para a transformação gradual da atmosfera terrestre.",
+    "example": "A presença de oxigénio na atmosfera não foi sempre uma condição garantida. A actividade de microrganismos fotossintéticos alterou, ao longo de vastos períodos, a composição do planeta.",
     "origin": "NASA Astrobiology; Smithsonian",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -1996,7 +1996,7 @@
     "question": "Como pode algo quase imperceptível no quotidiano transformar a superfície do planeta?",
     "action": "Procura a fonte original e confirma se sustenta exactamente a afirmação apresentada.",
     "takeaway": "A lentidão não significa imobilidade; alguns dos maiores processos são quase invisíveis no nosso tempo de vida.",
-    "example": "As placas tectónicas deslocam-se, em geral, alguns centímetros por ano. Ao longo de milhões de anos, o movimento pode abrir oceanos, formar montanhas e reorganizar continentes.",
+    "example": "As medições por satélite permitem acompanhar deslocações de placas tectónicas que são demasiado lentas para serem percebidas numa observação casual. Uma diferença de centímetros por ano torna-se enorme em milhões de anos.",
     "origin": "USGS; NOAA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2010,7 +2010,7 @@
     "question": "Como pode um lago aparentemente tranquilo esconder um processo invisível?",
     "action": "Reformula a ideia com as tuas palavras, preservando as condições e excepções importantes.",
     "takeaway": "A aparência de tranquilidade não revela todos os processos de um sistema natural.",
-    "example": "Em raras condições, lagos profundos acumulam dióxido de carbono dissolvido nas águas profundas. Uma perturbação pode desencadear a libertação rápida do gás e formar uma nuvem perigosa junto à superfície.",
+    "example": "O lago Nyos, nos Camarões, é um exemplo documentado de libertação súbita de dióxido de carbono acumulado em águas profundas. A superfície tranquila não revelava o perigo invisível.",
     "origin": "USGS; Smithsonian Global Volcanism Program",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2024,7 +2024,7 @@
     "question": "A água que sai hoje de uma nascente pode ter entrado no solo há muito tempo?",
     "action": "Observa o fenómeno no quotidiano, se possível, e regista o que consegues realmente verificar.",
     "takeaway": "O ciclo da água tem ritmos muito diferentes, alguns quase invisíveis à escala humana.",
-    "example": "Parte da água armazenada em aquíferos pode permanecer no subsolo durante períodos muito longos. A idade varia com a geologia, profundidade e velocidade de recarga.",
+    "example": "Uma amostra de água retirada de um aquífero pode conter sinais que permitem estimar há quanto tempo se infiltrou. Duas nascentes próximas não têm necessariamente água da mesma idade.",
     "origin": "USGS; IAEA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2038,7 +2038,7 @@
     "question": "Como estudar o ar de uma época em que não existiam instrumentos de medição?",
     "action": "Imagina uma experiência simples que pudesse pôr esta explicação à prova.",
     "takeaway": "A Terra conserva vestígios do seu passado em materiais que continuam à nossa volta.",
-    "example": "A neve acumulada e comprimida em mantos de gelo pode aprisionar bolhas de ar. A análise dessas bolhas e da composição isotópica do gelo permite reconstruir aspectos da atmosfera e do clima do passado.",
+    "example": "Ao analisar bolhas de ar presas em gelo profundo, investigadores conseguem estudar amostras da atmosfera de épocas anteriores. O gelo funciona como um arquivo natural, embora não registe todos os detalhes do clima.",
     "origin": "British Antarctic Survey; NOAA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2052,7 +2052,7 @@
     "question": "Conseguimos reconhecer a história dos materiais que compõem uma paisagem?",
     "action": "Identifica uma suposição escondida nesta ideia e pergunta se é sempre válida.",
     "takeaway": "Uma paisagem pode ser o resultado acumulado de inúmeras vidas e transformações.",
-    "example": "Em muitas regiões tropicais, parte da areia é constituída por fragmentos de conchas, esqueletos de corais e outros materiais biológicos. A composição depende da geologia, correntes e organismos locais.",
+    "example": "Numa praia tropical, alguns grãos claros podem ser fragmentos de conchas ou de esqueletos de organismos marinhos. A areia não tem uma composição universal.",
     "origin": "NOAA; Smithsonian Ocean",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2066,7 +2066,7 @@
     "question": "Porque é que a mesma vibração pode viajar a velocidades tão diferentes?",
     "action": "Procura saber como os investigadores mediram ou observaram este fenómeno.",
     "takeaway": "Um fenómeno familiar revela propriedades profundas da matéria quando mudamos o meio.",
-    "example": "O som propaga-se através de vibrações em meios materiais. Em muitos sólidos viaja mais depressa do que no ar; a velocidade depende das propriedades elásticas e da densidade do material.",
+    "example": "Se encostares o ouvido a uma mesa enquanto alguém bate suavemente na outra ponta, o som chega de forma diferente do que pelo ar. O meio altera a velocidade e a transmissão da vibração.",
     "origin": "NIST; HyperPhysics",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2080,7 +2080,7 @@
     "question": "Como pode uma superfície aparentemente frágil comportar-se como uma película resistente?",
     "action": "Escolhe um exemplo diferente e verifica se a mesma explicação continua a funcionar.",
     "takeaway": "A escala e a organização das forças podem produzir efeitos inesperados.",
-    "example": "As moléculas de água atraem-se e criam tensão superficial. Esta propriedade permite que alguns insectos se desloquem sobre a superfície sem a romper, graças também à distribuição do peso e à estrutura das patas.",
+    "example": "Um alfaiate-d'água consegue deslocar-se sobre a superfície de um lago. O peso distribui-se pelas patas e a tensão superficial ajuda a suportá-lo.",
     "origin": "USGS; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2094,7 +2094,7 @@
     "question": "Porque é que uma colher metálica parece aquecer mais depressa do que uma de madeira?",
     "action": "Pergunta o que mudaria se uma das condições descritas deixasse de existir.",
     "takeaway": "Transportar energia não exige transportar o próprio material.",
-    "example": "Nos metais, a energia térmica é transportada com eficiência por electrões e vibrações da estrutura. Uma peça pode aquecer ao longo da sua extensão sem que o material se desloque como um fluido.",
+    "example": "Uma colher de metal deixada numa bebida quente aquece ao longo do cabo. O calor propaga-se pelo material sem que o metal tenha de fluir como a água.",
     "origin": "NIST; Engineering Toolbox",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2108,7 +2108,7 @@
     "question": "Uma substância mantém sempre as mesmas propriedades quando a dividimos em partes cada vez menores?",
     "action": "Procura uma explicação alternativa e compara que evidências apoiam cada uma.",
     "takeaway": "A identidade de um material inclui a sua estrutura e escala, não apenas a composição química.",
-    "example": "Quando a estrutura de um material é reduzida a dimensões muito pequenas, efeitos de superfície e fenómenos quânticos podem alterar a cor, reactividade ou comportamento eléctrico.",
+    "example": "Partículas de ouro muito pequenas podem apresentar cores diferentes das de uma peça de ouro maciço. A escala e a superfície alteram a forma como o material interage com a luz.",
     "origin": "NIST; Royal Society of Chemistry",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2122,7 +2122,7 @@
     "question": "Porque é que um sólido não tem obrigatoriamente uma estrutura ordenada como um cristal?",
     "action": "Repara na escala de tempo ou de espaço envolvida antes de tirares uma conclusão.",
     "takeaway": "A palavra sólido descreve um comportamento físico, não uma única organização interna.",
-    "example": "O vidro comum é um sólido amorfo: os seus átomos não formam a organização periódica de um cristal. A ausência dessa ordem de longo alcance distingue-o de materiais cristalinos.",
+    "example": "Um copo de vidro mantém a forma de sólido, mas a sua estrutura microscópica não está organizada como a de um cristal de sal. Ser sólido não exige uma rede cristalina regular.",
     "origin": "Corning Museum of Glass; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2136,7 +2136,7 @@
     "question": "Uma camisola tem uma cor fixa ou a cor depende também da luz que a ilumina?",
     "action": "Descobre que instrumento ou método tornou possível observar este fenómeno.",
     "takeaway": "A percepção de uma propriedade pode depender tanto do objecto como das condições de observação.",
-    "example": "A cor que percebemos resulta do espectro da luz que chega aos olhos depois de interagir com a superfície. Um objecto pode parecer diferente sob fontes de luz distintas porque a iluminação e a reflectância mudam.",
+    "example": "Uma camisola pode parecer de uma cor à luz do dia e de outra sob uma lâmpada de tonalidade diferente. A percepção depende da luz que ilumina o objecto, não apenas do tecido.",
     "origin": "CIE; National Eye Institute",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2150,7 +2150,7 @@
     "question": "Porque é que alguns materiais brilham apenas enquanto recebem luz e outros continuam depois?",
     "action": "Identifica o limite desta explicação: em que circunstâncias pode deixar de se aplicar?",
     "takeaway": "Fenómenos que parecem iguais aos nossos olhos podem resultar de mecanismos diferentes.",
-    "example": "Na fluorescência, a emissão de luz ocorre quase imediatamente após a absorção de energia e pára rapidamente quando a fonte é removida. Na fosforescência, a energia pode ser libertada mais lentamente.",
+    "example": "Uma tinta fluorescente brilha enquanto recebe luz adequada; certos materiais fosforescentes continuam a emitir luz depois de a fonte ser retirada. A duração da emissão distingue os fenómenos.",
     "origin": "Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2164,7 +2164,7 @@
     "question": "E se alguns limites do conhecimento fizerem parte da própria natureza?",
     "action": "Compara o que julgavas saber com o que a evidência permite afirmar.",
     "takeaway": "Nem toda a incerteza desaparece quando melhoramos os instrumentos.",
-    "example": "Na mecânica quântica, certas propriedades, como posição e quantidade de movimento, não podem ter simultaneamente valores arbitrariamente precisos. É uma limitação estrutural da teoria, não apenas dos instrumentos.",
+    "example": "Na experiência mental de medir a posição e o movimento de uma partícula, melhorar a precisão de uma grandeza limita a precisão simultânea da outra. Não se trata apenas de um aparelho pouco exacto.",
     "origin": "NIST; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2178,7 +2178,7 @@
     "question": "O que perdemos quando tentamos explicar uma ideia científica com uma única palavra?",
     "action": "Transforma a pergunta numa pequena investigação: o que observarias e como registarias o resultado?",
     "takeaway": "Uma metáfora abre a porta ao conhecimento, mas não deve ocupar o lugar da explicação.",
-    "example": "A entropia relaciona-se, na física estatística, com o número de configurações microscópicas compatíveis com um estado macroscópico. A palavra desordem pode ajudar numa primeira intuição, mas é incompleta.",
+    "example": "Um baralho ordenado pode ser descrito por uma configuração muito específica; depois de baralhado, há muito mais configurações possíveis. A comparação ajuda a perceber por que razão a palavra «desordem» é apenas uma aproximação à entropia.",
     "origin": "Stanford Encyclopedia of Philosophy; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2192,7 +2192,7 @@
     "question": "Porque podemos aproximar-nos de um limite sem nunca o alcançar?",
     "action": "Procura uma observação concreta que permita distinguir esta explicação de uma alternativa.",
     "takeaway": "Há limites que orientam a investigação mesmo quando não podem ser alcançados exactamente.",
-    "example": "O zero absoluto corresponde a 0 kelvin. A terceira lei da termodinâmica estabelece que não é possível atingir esse limite através de um número finito de operações físicas, embora seja possível aproximar-se dele.",
+    "example": "Um laboratório pode arrefecer uma amostra até temperaturas extremamente baixas, mas aproximar-se de zero kelvin não é o mesmo que atingir exactamente esse limite.",
     "origin": "NIST; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2206,7 +2206,7 @@
     "question": "Como pode uma operação ser simples para quem tem uma chave e impraticável para quem não a tem?",
     "action": "Explica esta ideia a alguém sem recorrer a termos técnicos e repara no que é difícil transmitir.",
     "takeaway": "A matemática pode proteger informação ao explorar assimetrias entre calcular e desfazer um cálculo.",
-    "example": "Muitos sistemas criptográficos assentam em operações fáceis de executar num sentido, mas computacionalmente difíceis de inverter sem informação adicional. A segurança depende de pressupostos matemáticos e do poder computacional disponível.",
+    "example": "Multiplicar dois números grandes é simples para um computador; recuperar os factores pode ser muito mais difícil em certos sistemas criptográficos. A segurança depende dessa assimetria e dos métodos disponíveis.",
     "origin": "NIST; RSA Laboratories",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2220,7 +2220,7 @@
     "question": "Que pergunta pode continuar sem resposta mesmo que os computadores se tornem muito mais rápidos?",
     "action": "Identifica que parte desta explicação é observação e que parte é interpretação.",
     "takeaway": "Aumentar o poder de cálculo não elimina todos os limites do que pode ser calculado.",
-    "example": "O problema da paragem demonstra que não existe um algoritmo geral capaz de decidir correctamente, para qualquer programa e entrada, se esse programa irá terminar. É um limite matemático da computação.",
+    "example": "É possível escrever um programa que analisa outros programas em muitos casos, mas não existe um método universal que decida correctamente se qualquer programa terminará para qualquer entrada.",
     "origin": "Stanford Encyclopedia of Philosophy; Computer History Museum",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2234,7 +2234,7 @@
     "question": "Como pode uma afirmação simples sobre mapas exigir uma demonstração tão complexa?",
     "action": "Encontra um caso real que confirme a ideia e outro que ajude a perceber os seus limites.",
     "takeaway": "Uma ideia intuitiva pode esconder uma prova que exige ferramentas inesperadas.",
-    "example": "O teorema dos quatro cores afirma que qualquer mapa plano pode ser colorido com no máximo quatro cores, sem que regiões vizinhas partilhem a mesma cor. A demonstração moderna envolveu verificação computacional de muitos casos.",
+    "example": "Imagina colorir um mapa com regiões que partilham fronteiras. O teorema dos quatro cores garante que quatro cores chegam, mesmo que o mapa tenha uma forma muito complexa.",
     "origin": "University of Illinois; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2248,7 +2248,7 @@
     "question": "Um intervalo muito pequeno pode conter mais possibilidades do que a nossa intuição sugere?",
     "action": "Pergunta que informação adicional seria necessária para testar esta explicação.",
     "takeaway": "A proximidade não elimina a riqueza matemática que existe entre dois pontos.",
-    "example": "Entre dois números racionais distintos existe sempre pelo menos um número irracional. Mesmo que dois números pareçam muito próximos numa recta, o intervalo contém números de tipos diferentes.",
+    "example": "Entre 1 e 2 há números racionais como 1,5 e irracionais como a raiz quadrada de 2. A proximidade entre dois pontos não elimina a diversidade dos números no intervalo.",
     "origin": "OpenStax; MIT OpenCourseWare",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2262,7 +2262,7 @@
     "question": "E se aquilo que aprendemos como inevitável depender de uma hipótese inicial?",
     "action": "Compara este fenómeno com outro aparentemente semelhante e identifica a diferença decisiva.",
     "takeaway": "Mudar as regras de partida pode revelar mundos coerentes que antes pareciam impossíveis.",
-    "example": "A geometria euclidiana não é a única geometria consistente. Ao alterar o postulado das paralelas surgem geometrias não euclidianas, usadas para descrever espaços curvos e com aplicações na relatividade geral.",
+    "example": "Na superfície de uma esfera, as linhas que parecem paralelas num mapa plano podem encontrar-se. A geometria depende dos axiomas e da estrutura do espaço considerado.",
     "origin": "Britannica; Khan Academy",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2276,7 +2276,7 @@
     "question": "Porque não existe uma técnica capaz de tornar tudo mais pequeno sem perder informação?",
     "action": "Procura a fonte original e confirma se sustenta exactamente a afirmação apresentada.",
     "takeaway": "A compressão aproveita estrutura; não cria espaço gratuito para toda a informação.",
-    "example": "Um algoritmo de compressão sem perdas não pode reduzir todos os ficheiros possíveis. Há mais ficheiros originais do que representações mais curtas disponíveis; alguns têm de permanecer iguais ou aumentar.",
+    "example": "Se todos os ficheiros fossem sempre comprimidos para uma versão mais curta, o número de versões curtas teria de representar mais originais do que aquelas que existem. A contagem mostra por que isso é impossível.",
     "origin": "Stanford Encyclopedia of Philosophy; MIT",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2290,7 +2290,7 @@
     "question": "Porque pode uma tecnologia revolucionária ser melhor apenas para alguns problemas?",
     "action": "Reformula a ideia com as tuas palavras, preservando as condições e excepções importantes.",
     "takeaway": "Uma ferramenta poderosa não é universal: o seu valor depende da tarefa e das condições.",
-    "example": "Computadores quânticos usam estados quânticos e operações específicas para resolver certos problemas com potencial vantagem. Não aceleram automaticamente todos os cálculos e enfrentam desafios de controlo, correcção de erros e escala.",
+    "example": "Um computador quântico pode ser promissor para certos problemas, mas não substitui automaticamente o computador convencional em tarefas como escrever um texto ou abrir uma página.",
     "origin": "NIST; IBM",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2304,7 +2304,7 @@
     "question": "Como seria a nossa vida digital se distinguíssemos a rede dos serviços que nela funcionam?",
     "action": "Observa o fenómeno no quotidiano, se possível, e regista o que consegues realmente verificar.",
     "takeaway": "Uma infraestrutura pode sustentar muitos mundos diferentes sem se confundir com nenhum deles.",
-    "example": "A Internet é a infraestrutura global de redes que comunica através de protocolos comuns. A World Wide Web é um dos serviços que funciona sobre essa infraestrutura, permitindo aceder a recursos ligados por hiperligações e URLs.",
+    "example": "Enviar uma mensagem pela Internet não é o mesmo que visitar uma página Web. A Web é um serviço que usa a infraestrutura mais ampla da Internet, tal como o correio electrónico.",
     "origin": "Internet Society; CERN",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2318,7 +2318,7 @@
     "question": "O que desaparece da nossa percepção quando uma tecnologia parece funcionar sem ocupar espaço?",
     "action": "Imagina uma experiência simples que pudesse pôr esta explicação à prova.",
     "takeaway": "O mundo digital é virtual na experiência, mas material na sua existência.",
-    "example": "A informação digital é armazenada e transmitida por dispositivos, cabos, antenas, centros de dados e sistemas de energia. A ideia de nuvem esconde uma infraestrutura material que precisa de ser construída, arrefecida e mantida.",
+    "example": "Quando guardas uma fotografia na nuvem, os dados ficam armazenados em equipamentos físicos e dependem de energia, redes e sistemas de refrigeração. A palavra «nuvem» descreve o serviço, não a ausência de matéria.",
     "origin": "IEA; Cloudflare",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2332,7 +2332,7 @@
     "question": "Como distinguimos uma resposta convincente de uma resposta fundamentada?",
     "action": "Identifica uma suposição escondida nesta ideia e pergunta se é sempre válida.",
     "takeaway": "A fluência de uma resposta não garante verdade nem compreensão.",
-    "example": "Modelos de IA aprendem regularidades a partir de dados e geram respostas através de cálculos sobre esses padrões. Podem ser úteis, mas isso não demonstra, por si só, compreensão consciente ou conhecimento do mundo como o humano.",
+    "example": "Um modelo pode produzir uma explicação fluente sobre um tema e ainda assim inventar uma referência. A qualidade da linguagem não substitui a verificação das fontes.",
     "origin": "NIST AI RMF; Stanford HAI",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2346,7 +2346,7 @@
     "question": "Como pode um conjunto pequeno de linhas alterar sistemas económicos inteiros?",
     "action": "Procura saber como os investigadores mediram ou observaram este fenómeno.",
     "takeaway": "Uma tecnologia discreta pode reorganizar processos que parecem não ter relação com ela.",
-    "example": "O código de barras permite identificar produtos de forma rápida e padronizada, ligando objectos físicos a sistemas de informação e gestão. A sua adopção mudou operações de retalho, logística e inventário.",
+    "example": "Num supermercado, a leitura de um código de barras liga um produto físico a uma entrada numa base de dados. As linhas impressas tornam possível automatizar uma parte do inventário e da venda.",
     "origin": "GS1; Smithsonian",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2360,7 +2360,7 @@
     "question": "Como pode uma diferença de tempo minúscula transformar-se numa diferença de distância?",
     "action": "Escolhe um exemplo diferente e verifica se a mesma explicação continua a funcionar.",
     "takeaway": "A precisão de uma tecnologia pode depender de medir aquilo que quase não conseguimos sentir.",
-    "example": "Os sistemas de navegação por satélite calculam posições a partir do tempo que os sinais demoram a chegar. Pequenos erros nos relógios podem produzir erros significativos na localização, exigindo correcções muito precisas.",
+    "example": "Um receptor de navegação estima a distância aos satélites a partir do tempo de chegada dos sinais. Um erro minúsculo no relógio pode deslocar a posição calculada.",
     "origin": "GPS.gov; NIST",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2374,7 +2374,7 @@
     "question": "Porque reciclar não significa que um material possa voltar ao início para sempre?",
     "action": "Pergunta o que mudaria se uma das condições descritas deixasse de existir.",
     "takeaway": "Os ciclos de reaproveitamento têm limites físicos e materiais, mesmo quando são valiosos.",
-    "example": "Durante a reciclagem, as fibras de celulose sofrem danos e podem encurtar, perdendo gradualmente algumas propriedades. Por isso, a fibra não pode ser reciclada indefinidamente sem acrescentar fibras novas.",
+    "example": "Uma folha de papel reciclada várias vezes pode perder qualidade porque as fibras se degradam e encurtam. A reciclagem prolonga o uso do material, mas não elimina os limites físicos.",
     "origin": "European Paper Recycling Council; EPA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2388,7 +2388,7 @@
     "question": "Como pode uma camada quase invisível proteger um objecto inteiro?",
     "action": "Procura uma explicação alternativa e compara que evidências apoiam cada uma.",
     "takeaway": "A resistência pode vir de uma transformação controlada na própria superfície.",
-    "example": "O crómio presente no aço inoxidável reage com o oxigénio e forma uma camada fina de óxido de crómio. Essa película passiva reduz a corrosão e pode voltar a formar-se quando a superfície é danificada.",
+    "example": "Quando uma pequena zona de aço inoxidável é riscada, a película protectora pode voltar a formar-se se houver condições adequadas. A resistência depende de uma reacção química na superfície.",
     "origin": "British Stainless Steel Association; World Stainless",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2402,7 +2402,7 @@
     "question": "Como pode um conjunto limitado de receptores ajudar a distinguir tantos cheiros?",
     "action": "Repara na escala de tempo ou de espaço envolvida antes de tirares uma conclusão.",
     "takeaway": "A variedade da experiência pode surgir da combinação de elementos relativamente simples.",
-    "example": "Moléculas voláteis interagem com receptores nas células sensoriais do nariz. O cérebro combina padrões de actividade desses receptores para distinguir cheiros; uma mesma molécula pode contribuir para percepções diferentes em contextos distintos.",
+    "example": "O café acabado de moer liberta moléculas voláteis que chegam ao nariz. O cheiro percebido resulta da combinação de sinais de vários receptores, não de um receptor exclusivo para cada aroma.",
     "origin": "NIH; Nature Education",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2416,7 +2416,7 @@
     "question": "Porque espalhar sal pode ajudar a remover gelo sem aquecer a estrada?",
     "action": "Descobre que instrumento ou método tornou possível observar este fenómeno.",
     "takeaway": "Uma mudança nas condições de equilíbrio pode produzir um efeito sem acrescentar muito calor.",
-    "example": "Quando o sal se dissolve, reduz o ponto de congelação da solução. Em condições adequadas, o gelo pode derreter abaixo de zero graus Celsius porque a água salgada congela a uma temperatura inferior.",
+    "example": "Numa estrada gelada, o sal dissolvido na água pode baixar a temperatura a que a solução congela. O efeito depende da quantidade de sal e das condições ambientais.",
     "origin": "NOAA; American Chemical Society",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2430,7 +2430,7 @@
     "question": "O que muda num material quando o ambiente participa activamente na sua transformação?",
     "action": "Identifica o limite desta explicação: em que circunstâncias pode deixar de se aplicar?",
     "takeaway": "O ambiente não é apenas o cenário onde os materiais existem; pode participar na sua transformação.",
-    "example": "A corrosão do ferro envolve reacções electroquímicas em que água e oxigénio desempenham papéis importantes. A ferrugem não é simplesmente ferro a envelhecer: é o resultado de processos químicos acelerados por certas condições.",
+    "example": "Um prego exposto à humidade e ao oxigénio pode ganhar ferrugem. O processo não é simplesmente envelhecimento: envolve reacções químicas e electroquímicas.",
     "origin": "NACE; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2444,7 +2444,7 @@
     "question": "Porque pode o mesmo alimento parecer diferente quente, frio ou triturado?",
     "action": "Compara o que julgavas saber com o que a evidência permite afirmar.",
     "takeaway": "A experiência de comer resulta de vários sentidos a trabalhar em conjunto.",
-    "example": "O aroma resulta de moléculas voláteis libertadas pelo alimento e detectadas pelo sistema olfactivo. Temperatura e preparação alteram a libertação dessas moléculas, pelo que a experiência pode mudar sem alterar os ingredientes.",
+    "example": "O cheiro de uma sopa pode parecer mais intenso quando está quente do que quando arrefece. A temperatura altera a libertação de moléculas aromáticas que chegam ao nariz.",
     "origin": "Institute of Food Technologists; NIH",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2458,7 +2458,7 @@
     "question": "Como podem duas substâncias tão diferentes ter o mesmo elemento químico?",
     "action": "Transforma a pergunta numa pequena investigação: o que observarias e como registarias o resultado?",
     "takeaway": "A estrutura pode ser tão importante para as propriedades como a própria composição.",
-    "example": "Diamante e grafite são formas diferentes de carbono. Os átomos estão organizados de maneiras distintas, dando propriedades muito diferentes: o diamante é extremamente duro, enquanto o grafite é macio e conduz electricidade ao longo das camadas.",
+    "example": "Um lápis de grafite e uma pedra de diamante contêm carbono, mas a organização dos átomos é diferente. A estrutura explica propriedades que a composição, sozinha, não permite prever.",
     "origin": "Royal Society of Chemistry; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2472,7 +2472,7 @@
     "question": "Como pode uma substância comum alterar as condições em que outros seres vivos conseguem crescer?",
     "action": "Procura uma observação concreta que permita distinguir esta explicação de uma alternativa.",
     "takeaway": "Conservar não significa necessariamente eliminar; pode significar mudar o ambiente.",
-    "example": "O sal ajuda a conservar certos alimentos porque reduz a disponibilidade de água para muitos microrganismos e pode criar condições osmóticas que dificultam o seu crescimento. A eficácia depende da concentração, alimento e método.",
+    "example": "A salga tradicional de certos alimentos reduz a água disponível para microrganismos. Não basta dizer que o sal «mata tudo»: a conservação depende da concentração e do alimento.",
     "origin": "FAO; USDA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2486,7 +2486,7 @@
     "question": "Como pode algo invisível, produzido por microrganismos, mudar a textura de um alimento?",
     "action": "Explica esta ideia a alguém sem recorrer a termos técnicos e repara no que é difícil transmitir.",
     "takeaway": "Muitos processos quotidianos dependem de actividade biológica que não vemos.",
-    "example": "Leveduras e outros microrganismos metabolizam açúcares e produzem compostos como dióxido de carbono e etanol. Na massa do pão, o gás fica retido na rede de glúten e contribui para o crescimento.",
+    "example": "Ao levedar, a massa do pão aumenta de volume porque o dióxido de carbono produzido pelas leveduras fica retido na sua estrutura. O gás é invisível, mas altera a textura.",
     "origin": "Britannica; King Arthur Baking",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2500,7 +2500,7 @@
     "question": "Porque é que um cheiro tão familiar pode resultar de processos microscópicos?",
     "action": "Identifica que parte desta explicação é observação e que parte é interpretação.",
     "takeaway": "Uma experiência sensorial pode ser a porta de entrada para um mundo invisível.",
-    "example": "O petricor resulta de uma mistura de compostos libertados por solos e plantas. A geosmina, produzida por certos microrganismos do solo, contribui para o cheiro característico associado à chuva.",
+    "example": "Depois da chuva, o cheiro a terra pode resultar de compostos como a geosmina, produzida por microrganismos do solo. Uma sensação familiar tem uma origem química e biológica.",
     "origin": "Nature; American Chemical Society",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2514,7 +2514,7 @@
     "question": "Uma flor tem a mesma aparência para todos os seres que a observam?",
     "action": "Encontra um caso real que confirme a ideia e outro que ajude a perceber os seus limites.",
     "takeaway": "A aparência de um objecto depende também das capacidades sensoriais de quem o observa.",
-    "example": "Muitas flores reflectem luz ultravioleta de forma desigual, criando padrões que alguns insectos conseguem ver. Esses padrões podem orientar polinizadores para zonas com néctar e pólen.",
+    "example": "Uma fotografia ultravioleta de uma flor pode revelar zonas de contraste que não aparecem numa fotografia comum. Para certos insectos, esses padrões fazem parte da informação visual disponível.",
     "origin": "University of Cambridge; RHS",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2528,7 +2528,7 @@
     "question": "Quando interpretas algo depressa, quanto vem dos sentidos e quanto vem das expectativas?",
     "action": "Pergunta que informação adicional seria necessária para testar esta explicação.",
     "takeaway": "O cérebro não espera passivamente pela realidade: tenta antecipá-la e corrigir-se.",
-    "example": "A percepção combina informação sensorial com expectativas e experiências anteriores. Estas previsões ajudam a interpretar sinais incompletos, mas também podem contribuir para ilusões e erros de percepção.",
+    "example": "Ao ouvir uma frase numa sala ruidosa, o cérebro usa o contexto para completar palavras que não ouviu bem. A expectativa ajuda a perceber, mas também pode levar a ouvir algo que não foi dito.",
     "origin": "Nature Reviews Neuroscience; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2542,7 +2542,7 @@
     "question": "Como pode um sistema biológico adaptar-se quando parte da sua estrutura deixa de funcionar?",
     "action": "Compara este fenómeno com outro aparentemente semelhante e identifica a diferença decisiva.",
     "takeaway": "A mudança é possível, mas acontece dentro de limites biológicos concretos.",
-    "example": "A neuroplasticidade permite que o sistema nervoso altere ligações e estratégias funcionais com a aprendizagem ou após uma lesão. A reorganização tem limites e não significa que qualquer função possa ser recuperada em qualquer circunstância.",
+    "example": "Após uma lesão, algumas pessoas recuperam parte de uma função através de reorganização do sistema nervoso e estratégias alternativas. Isso não significa que todas as lesões possam ser revertidas.",
     "origin": "NINDS; Stroke Association",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2556,7 +2556,7 @@
     "question": "Porque sentimos calor quando fazemos exercício mesmo sem estar ao sol?",
     "action": "Procura a fonte original e confirma se sustenta exactamente a afirmação apresentada.",
     "takeaway": "Nem toda a energia de um processo aparece na forma que pretendemos produzir.",
-    "example": "A contracção muscular transforma energia química; apenas parte é convertida em trabalho mecânico e uma parte significativa é libertada como calor. A actividade muscular ajuda, por isso, a regular a temperatura corporal.",
+    "example": "Depois de subir escadas, o corpo aquece porque a actividade muscular liberta energia sob a forma de calor, além de produzir movimento. O exercício não transforma toda a energia em deslocação.",
     "origin": "OpenStax; NIH",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2570,7 +2570,7 @@
     "question": "Como pode um padrão tão pequeno tornar-se uma característica tão persistente?",
     "action": "Reformula a ideia com as tuas palavras, preservando as condições e excepções importantes.",
     "takeaway": "A identidade biológica combina processos de desenvolvimento e variação individual.",
-    "example": "As impressões digitais desenvolvem-se durante a gestação através de interacções entre crescimento da pele, forças mecânicas e factores biológicos. O padrão é suficientemente estável para ajudar na identificação, embora lesões profundas o possam alterar.",
+    "example": "As impressões digitais já se desenvolvem no útero. Mesmo antes de uma pessoa tocar no mundo exterior, o crescimento e as condições locais contribuem para um padrão individual.",
     "origin": "NIST; Britannica",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2584,7 +2584,7 @@
     "question": "Quando dizemos que os dinossauros desapareceram, que parte da história estamos a deixar de fora?",
     "action": "Observa o fenómeno no quotidiano, se possível, e regista o que consegues realmente verificar.",
     "takeaway": "Uma grande extinção pode eliminar muitos ramos sem apagar toda a linhagem.",
-    "example": "As evidências fósseis e anatómicas mostram que as aves evoluíram dentro do grupo dos dinossauros terópodes. Em termos evolutivos, as aves actuais são dinossauros sobreviventes, não apenas descendentes de um grupo totalmente desaparecido.",
+    "example": "As penas e outras características anatómicas ligam as aves a dinossauros terópodes. Ver um pombo na rua é, em sentido evolutivo, observar um ramo vivo dos dinossauros.",
     "origin": "Natural History Museum; Smithsonian",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2598,7 +2598,7 @@
     "question": "Porque continuamos a imaginar a evolução como uma fila que termina em nós?",
     "action": "Imagina uma experiência simples que pudesse pôr esta explicação à prova.",
     "takeaway": "A história da vida não é uma marcha inevitável em direcção ao presente.",
-    "example": "A evolução humana é uma árvore com várias linhagens de hominínios que coexistiram em diferentes períodos. A nossa espécie não surgiu como destino inevitável de uma sequência linear de antepassados.",
+    "example": "Os fósseis de diferentes hominínios mostram que várias linhagens humanas antigas coexistiram. A história da evolução não é uma fila de espécies a passar o testemunho até chegar ao ser humano actual.",
     "origin": "Smithsonian Human Origins; Natural History Museum",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2612,7 +2612,7 @@
     "question": "Como pode uma rocha conservar informação sobre um campo invisível que existia há milhões de anos?",
     "action": "Identifica uma suposição escondida nesta ideia e pergunta se é sempre válida.",
     "takeaway": "O passado pode ficar registado em características que não foram criadas para guardar memória.",
-    "example": "Quando certas rochas se formam, minerais magnéticos podem conservar uma orientação relacionada com o campo magnético terrestre da época. O paleomagnetismo ajuda a reconstruir movimentos das placas e mudanças do campo.",
+    "example": "Minerais magnéticos em certas rochas conservam a orientação do campo terrestre no momento da sua formação. Ao comparar rochas de idades diferentes, os geólogos reconstroem movimentos antigos.",
     "origin": "USGS; NOAA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2626,7 +2626,7 @@
     "question": "Onde termina a Terra e começa o espaço?",
     "action": "Procura saber como os investigadores mediram ou observaram este fenómeno.",
     "takeaway": "Nem todas as fronteiras que usamos na ciência correspondem a uma linha visível na natureza.",
-    "example": "A atmosfera fica gradualmente mais rarefeita com a altitude, sem uma superfície sólida que marque o seu fim. A linha de Kármán é uma convenção usada para definir o início do espaço, não uma parede natural.",
+    "example": "Um avião a grande altitude continua dentro de uma atmosfera cada vez mais rarefeita; não existe uma parede natural que marque o seu fim. A linha de Kármán é uma convenção útil, não uma superfície física.",
     "origin": "FAI; NASA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2640,7 +2640,7 @@
     "question": "Como pode uma força que sentimos nas marés também alterar a distância entre dois astros?",
     "action": "Escolhe um exemplo diferente e verifica se a mesma explicação continua a funcionar.",
     "takeaway": "Um fenómeno quotidiano pode participar na evolução de um sistema astronómico.",
-    "example": "As interacções de maré entre a Terra e a Lua transferem momento angular da rotação terrestre para a órbita lunar. Como resultado, a Lua afasta-se lentamente, em média alguns centímetros por ano.",
+    "example": "As medições de distância entre a Terra e a Lua mostram que a órbita lunar se afasta lentamente. As marés fazem parte da transferência de energia e momento angular que explica esse movimento.",
     "origin": "NASA; Apache Point Observatory",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2654,7 +2654,7 @@
     "question": "Como pode a mesma substância existir em três estados ao mesmo tempo?",
     "action": "Pergunta o que mudaria se uma das condições descritas deixasse de existir.",
     "takeaway": "O estado da matéria depende das condições físicas, não apenas da identidade química.",
-    "example": "Em condições específicas de temperatura e pressão, água sólida, líquida e gasosa podem coexistir em equilíbrio. O ponto triplo é uma condição bem definida em que as três fases coexistem.",
+    "example": "No ponto triplo da água, gelo, água líquida e vapor podem coexistir em equilíbrio. Não é algo que aconteça em qualquer copo: exige uma combinação específica de temperatura e pressão.",
     "origin": "NIST; BIPM",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2668,7 +2668,7 @@
     "question": "Porque associamos tantas vezes hereditariedade apenas ao ADN?",
     "action": "Procura uma explicação alternativa e compara que evidências apoiam cada uma.",
     "takeaway": "A função pode manter-se mesmo quando a solução molecular muda.",
-    "example": "Embora o ADN seja o material genético de muitos organismos, existem vírus cujo genoma é constituído por ARN. A informação hereditária pode ser armazenada em moléculas diferentes, conforme o sistema biológico.",
+    "example": "O vírus da gripe tem genoma de ARN, ao contrário de muitos organismos cujo material genético é ADN. A hereditariedade pode ser transportada por moléculas diferentes.",
     "origin": "CDC; NCBI",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2682,7 +2682,7 @@
     "question": "Como pode uma população mudar através de informação que chega de fora da linhagem familiar?",
     "action": "Repara na escala de tempo ou de espaço envolvida antes de tirares uma conclusão.",
     "takeaway": "A evolução pode avançar também através de trocas laterais de informação genética.",
-    "example": "Bactérias podem adquirir material genético de outras células ou do ambiente por transformação, conjugação e transdução. Esta transferência horizontal permite que características se espalhem sem depender apenas da descendência directa.",
+    "example": "Uma bactéria pode receber genes de outra por conjugação ou captar ADN do ambiente por transformação. A informação genética nem sempre chega apenas através da reprodução.",
     "origin": "WHO; NCBI Bookshelf",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2696,7 +2696,7 @@
     "question": "Como pode haver movimentos semelhantes aos de rios num ambiente que parece uniforme?",
     "action": "Descobre que instrumento ou método tornou possível observar este fenómeno.",
     "takeaway": "Mesmo num ambiente aparentemente contínuo, diferenças invisíveis podem organizar movimentos complexos.",
-    "example": "Diferenças de temperatura, salinidade e densidade podem criar correntes profundas e cascatas submarinas. Estas massas de água deslocam-se pelo fundo oceânico e participam na circulação global dos oceanos.",
+    "example": "No estreito da Dinamarca, massas de água fria e densa descem para águas mais profundas, num processo frequentemente descrito como cascata submarina. O oceano tem correntes que não vemos à superfície.",
     "origin": "NOAA; National Geographic",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2710,7 +2710,7 @@
     "question": "Porque é que nem todo o gelo derretido tem o mesmo efeito no nível do mar?",
     "action": "Identifica o limite desta explicação: em que circunstâncias pode deixar de se aplicar?",
     "takeaway": "Para compreender uma consequência, importa saber onde estava o material antes de mudar de estado.",
-    "example": "O gelo que já flutua no oceano desloca água e, ao derreter, tem pouco efeito directo no nível do mar. Já o gelo em terra acrescenta água ao oceano quando derrete.",
+    "example": "O gelo de um cubo a flutuar num copo já desloca água antes de derreter; um glaciar em terra acrescenta água ao oceano quando derrete. A localização inicial do gelo muda a consequência.",
     "origin": "NASA; NOAA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2724,7 +2724,7 @@
     "question": "Porque é que o céu muda de cor ao longo do dia se a luz vem da mesma estrela?",
     "action": "Compara o que julgavas saber com o que a evidência permite afirmar.",
     "takeaway": "A aparência do céu revela como a luz interage com a atmosfera antes de chegar aos nossos olhos.",
-    "example": "A luz do Sol contém diferentes comprimentos de onda. A atmosfera dispersa mais fortemente os comprimentos de onda mais curtos, contribuindo para o céu azul; ao pôr do Sol, a luz atravessa mais atmosfera e os tons avermelhados destacam-se.",
+    "example": "Ao pôr do Sol, a luz atravessa uma camada maior da atmosfera antes de chegar aos olhos. A dispersão altera a mistura de cores que observamos, embora a fonte de luz seja a mesma.",
     "origin": "NASA; NOAA",
     "source_testament": "Não aplicável",
     "likes": 0
@@ -2738,7 +2738,7 @@
     "question": "Porque é que as categorias que usamos para objectos do dia-a-dia falham à escala quântica?",
     "action": "Transforma a pergunta numa pequena investigação: o que observarias e como registarias o resultado?",
     "takeaway": "A natureza pode exigir conceitos que ultrapassam as nossas analogias habituais.",
-    "example": "Na mecânica quântica, partículas como electrões apresentam propriedades ondulatórias, observáveis em fenómenos de difracção e interferência. A dualidade onda-partícula não significa que sejam pequenas ondas clássicas.",
+    "example": "No ensaio da dupla fenda, electrões produzem um padrão de interferência em condições apropriadas. O resultado desafia a ideia de que partículas microscópicas se comportam sempre como pequenas bolas clássicas.",
     "origin": "Nobel Prize; CERN",
     "source_testament": "Não aplicável",
     "likes": 0
