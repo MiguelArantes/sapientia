@@ -37,6 +37,8 @@ for (const [theme, file] of Object.entries(themes)) {
     if (ids.has(item.id)) errors.push(`ID duplicado: ${item.id}`);
     ids.add(item.id);
     if (item.theme !== theme) errors.push(`${file}, entrada ${item.id}: tema esperado "${theme}", encontrado "${item.theme}".`);
+    if (item.example === item.post) errors.push(`${file}, entrada ${item.id}: example repete literalmente o post.`);
+    if (item.id >= 5000000 && (theme !== "Descoberta" || item.id > 5999999)) errors.push(`${file}, entrada ${item.id}: ID fora do intervalo reservado para Descoberta.`);
     all.push(item);
   }
 }
