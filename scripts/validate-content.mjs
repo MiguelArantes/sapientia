@@ -7,7 +7,10 @@ const themes = {
   História: { file: "história.json", min: 4000000, max: 4999999 },
   Descoberta: { file: "descoberta.json", min: 5000000, max: 5999999 }
 };
-const required = ["id", "title", "theme", "post", "question", "takeaway", "example", "origin"];
+const required = ["id", "title", "theme", "post", "question", "origin"];
+const optionalText = ["action", "takeaway", "example"];
+const discoveryFields = ["title", "post", "question", "action", "takeaway", "example"];
+const discoverySeen = Object.fromEntries(discoveryFields.map(field => [field, new Set()]));
 const errors = [];
 const ids = new Set();
 const counts = {};
@@ -40,7 +43,9 @@ for (const [theme, config] of Object.entries(themes)) {
     const normalizedPost = String(item.post ?? "").replace(/\s+/g, " ").trim();
     if (normalizedPost && posts.has(normalizedPost)) errors.push(`Texto principal duplicado: ${item.id}`);
     if (normalizedPost) posts.add(normalizedPost);
-    if (item.action !== undefined && (typeof item.action !== "string" || !item.action.trim())) errors.push(`${config.file}, entrada ${item.id}: acção opcional, quando presente, tem de conter texto.`);
+    for (const field of optionalText) if (item[field] !== undefined && item[field] !== null && (typeof item[field] !== "string" || !item[field].trim())) errors.push(`${config.file}, entrada ${item.id}: ${field} tem de ser texto não vazio quando existe.`);
+    if (item.example && item.example === item.post) errors.push(`${config.file}, entrada ${item.id}: example repete literalmente o post.`);
+    if (theme === "Descoberta") for (const field of discoveryFields) { const value = String(item[field] ?? "").trim().toLocaleLowerCase("pt-PT"); if (value && discoverySeen[field].has(value)) errors.push(`${config.file}, entrada ${item.id}: valor repetido no campo ${field}.`); if (value) discoverySeen[field].add(value); }
     if (item.origin === "Prática Sapientia — História") errors.push(`Origem genérica sem rastreabilidade: ${item.id}`);
     if (ids.has(item.id)) errors.push(`ID duplicado globalmente: ${item.id}`);
     ids.add(item.id);
@@ -49,11 +54,12 @@ for (const [theme, config] of Object.entries(themes)) {
   }
 }
 if ((counts.Sabedoria ?? 0) < 200) errors.push(`Sabedoria tem ${counts.Sabedoria ?? 0} entradas; mínimo editorial definido: 200.`);
+if ((counts.Descoberta ?? 0) < 200) errors.push(`Descoberta tem ${counts.Descoberta ?? 0} entradas; mínimo editorial definido: 200.`)
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
   for (const error of errors) console.error(`- ${error}`);
   process.exitCode = 1;
 } else {
-  console.log(`Validação concluída: ${total} entradas; IDs globais únicos e nos intervalos temáticos; títulos e textos principais sem duplicados exactos; campos essenciais preenchidos; Sabedoria ≥ 200.`);
+  console.log(`Validação concluída: ${total} entradas; IDs globais únicos e nos intervalos temáticos; títulos e textos principais sem duplicados exactos; campos essenciais preenchidos; Sabedoria e Descoberta ≥ 200.`);
   console.log(Object.entries(counts).map(([theme, count]) => `${theme}: ${count}`).join(" | "));
 }
