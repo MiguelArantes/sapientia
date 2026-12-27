@@ -286,9 +286,9 @@ Em 26 de Dezembro de 2026 foram confrontadas as afirmações centrais destas 16 
 Estas 80 mensagens já faziam parte do conjunto anterior de Descoberta. A auditoria detectou que o campo `example` repetia literalmente o `post` em todas elas. Os 80 exemplos foram reescritos individualmente com situações concretas e relacionadas com cada assunto. Esta correcção editorial não equivale a uma verificação factual integral das afirmações das 80 mensagens; essa revisão permanece pendente.
 
 
-## Novas entradas propostas — IDs 5000001–5000015
+## Novas mensagens — IDs 5000001–5000015
 
-As novas mensagens usam fontes institucionais ou académicas como pontos de partida. Estas referências ainda não constituem uma verificação individual concluída de cada afirmação.
+As 15 novas mensagens foram verificadas individualmente contra as fontes directas indicadas abaixo.
 
 - 5000001 — NASA Exoplanet Archive; ESA: método de trânsito na detecção de exoplanetas.
 - 5000002 — USGS; Smithsonian National Museum of Natural History: evidências da deriva continental e tectónica de placas.
