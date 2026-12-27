@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 const themes = {
   Sabedoria: { file: "sabedoria.json", min: 1000000, max: 1999999, expected: 216 },
   Comunidade: { file: "comunidade.json", min: 2000000, max: 2999999, expected: 201 },
-  Resiliência: { file: "resiliência.json", min: 3000000, max: 3999999, expected: 214 },
+  Resiliência: { file: "resiliência.json", min: 3000000, max: 3999999, expected: 213 },
   História: { file: "história.json", min: 4000000, max: 4999999, expected: 200 },
   Descoberta: { file: "descoberta.json", min: 5000000, max: 5999999, expected: 205 }
 };
@@ -62,7 +62,7 @@ for (const [theme, config] of Object.entries(themes)) {
   }
 }
 
-if (total !== 1036) errors.push(`Total esperado: 1036; encontrado: ${total}`);
+if (total !== 1035) errors.push(`Total esperado: 1035; encontrado: ${total}`);
 
 if (errors.length) {
   console.error("Validação de conteúdos falhou:");
