@@ -1,6 +1,6 @@
 # Auditoria de qualidade — Sapientia
 
-**Estado:** revisão editorial aplicada na branch `audit/descoberta-210`; aguarda integração na `main` e execução dos testes no repositório.
+**Estado:** revisão quantitativa e estrutural anterior integrada na `main`. Esta auditoria de filosofia detectou e corrigiu uma contradição documental: o propósito de crescimento através do pensamento tinha sido excluído em vez de ser distinguido de um objectivo editorial por mensagem.
 
 ## Descoberta — estado quantitativo e estrutural
 
@@ -22,7 +22,13 @@ As 15 mensagens novas (5000001–5000015) foram confrontadas com fontes instituc
 
 ## Filosofia editorial
 
-A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. Os temas são territórios editoriais diferentes ao serviço desse mesmo objectivo. Crescimento pessoal, mudança de perspectiva, acção e conclusões positivas não são objectivos adicionais nem requisitos de cada mensagem.
+A SAPIENTIA tem um único objectivo: **fazer as pessoas parar para pensar**. O seu propósito é ajudar cada pessoa a crescer através do pensamento. Os temas são territórios editoriais diferentes ao serviço desse objectivo. Crescimento não é um segundo objectivo independente nem um requisito que cada mensagem tenha de cumprir; é o propósito global que a reflexão pode servir.
+
+## Resultado da auditoria filosófica
+
+A leitura dos documentos revelou uma contradição: as orientações editoriais diziam que não existia obrigação de promover crescimento pessoal, mas não distinguiam essa regra local do propósito global da aplicação. Essa formulação podia ser interpretada como se o crescimento não fizesse parte da identidade da SAPIENTIA. A visão, as orientações editoriais e este relatório foram alinhados: a aplicação ajuda a crescer através do pensamento, sem transformar cada mensagem numa lição, conselho ou tarefa.
+
+A auditoria do conteúdo disponível confirmou que há mensagens com perguntas reflexivas, mas também identificou risco de automatismo nos campos `action` e `takeaway`: alguns textos encaminham o leitor para uma resposta ou comportamento demasiado prescrito. A validação estrutural existente não mede profundidade, autonomia de pensamento, repetição conceptual nem adequação filosófica. Esses critérios exigem revisão semântica individual e não podem ser declarados aprovados apenas com base em contagens ou ausência de duplicados literais.
 
 ## Critérios ainda por concluir
 
