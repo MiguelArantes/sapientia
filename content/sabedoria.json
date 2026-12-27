@@ -2056,5 +2056,29 @@
     "origin": "Reflexão editorial original",
     "source_testament": "Não aplicável",
     "likes": 0
+  },
+  {
+    "id": 1000217,
+    "title": "A tua voz interior também merece critérios justos",
+    "theme": "Sabedoria",
+    "angle": "Autocompaixão e autoconhecimento",
+    "post": "A forma como falas contigo depois de um erro pode ajudar-te a compreender o que aconteceu ou tornar mais difícil olhar para isso com clareza. Insultar-te não torna a análise mais rigorosa; desculpar tudo também não. Uma voz interior justa reconhece o impacto das escolhas, distingue o comportamento da identidade e procura uma forma responsável de seguir em frente.",
+    "question": "Quando falhas, a maneira como te tratas ajuda-te a perceber o que podes corrigir ou limita-se a fazer-te sentir pior?",
+    "action": "Reformula uma crítica que costumas fazer a ti próprio: mantém o facto e a responsabilidade, mas retira o insulto ou a generalização. Pergunta-te depois que mudança concreta essa frase te permite fazer.",
+    "origin": "Síntese editorial original — autocompaixão e responsabilidade; referências metodológicas: Kristin Neff, Autocompaixão; Karen Bluth, The Self-Compassion Workbook for Teens.",
+    "takeaway": "Ser justo contigo não é desculpar o erro; é criar condições para o reconhecer e corrigir sem te reduzires a ele.",
+    "example": "Em vez de «sou um desastre», podes dizer «não preparei esta conversa como devia; preciso de rever os dados e pedir esclarecimento antes da próxima reunião»."
+  },
+  {
+    "id": 1000218,
+    "title": "Uma capacidade não tem de se transformar numa obrigação",
+    "theme": "Sabedoria",
+    "angle": "Identidade e expectativas",
+    "post": "Quando os outros reconhecem uma capacidade tua, podem começar a esperar que estejas sempre disponível para a usar. Com o tempo, aquilo que era uma qualidade pode parecer uma obrigação: não podes cansar-te, precisar de ajuda ou escolher outro caminho. Reconhecer uma capacidade é positivo, mas ela não define tudo o que tens de oferecer nem elimina os teus limites.",
+    "question": "Há alguma qualidade tua que os outros passaram a tratar como se fosse uma disponibilidade permanente?",
+    "action": "Escolhe uma expectativa associada a uma capacidade tua e distingue o que gostas de oferecer daquilo que já não consegues ou não queres assumir.",
+    "origin": "Síntese editorial original — identidade, expectativas e autonomia; referência metodológica: Lisa M. Schab, The Self-Esteem Workbook for Teens.",
+    "takeaway": "Uma qualidade faz parte de ti, mas não te obriga a estar sempre à disposição dos outros.",
+    "example": "Por seres bom a ouvir, os amigos procuram-te frequentemente para desabafar. Podes continuar a ser uma pessoa disponível sem teres de responder a todas as mensagens ou resolver todos os problemas."
   }
 ]
