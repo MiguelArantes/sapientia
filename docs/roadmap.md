@@ -10,19 +10,21 @@
 - [x] Interface responsiva para computador e dispositivos móveis
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] 938 mensagens distribuídas por cinco temas
-- [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
-- [x] IDs globais migrados para intervalos exclusivos por tema
+- [x] 1036 mensagens distribuídas por cinco temas
+- [x] Cada tema ultrapassa 200 mensagens
+- [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum e intervalos exclusivos de IDs
 - [x] Validação estrutural de IDs, campos e duplicações literais nos campos editoriais
-- [x] Sabedoria: 116; Comunidade: 202; Resiliência: 214; História: 200; Descoberta: 206
+- [x] Validação estrutural da aplicação, manifesto PWA e alguns requisitos de acessibilidade
+- [x] Sabedoria: 216; Comunidade: 201; Resiliência: 214; História: 200; Descoberta: 205
 - [x] Remoção de duplicações literais de acções e exemplos detectadas na revisão transversal
-- [x] Remoção de cinco entradas de Descoberta que repetiam factos já apresentados
+- [x] Remoção de seis entradas de Descoberta que repetiam factos já apresentados
+- [x] Integração de 48 verificações directas de História e 35 de Descoberta
 
 ## Auditorias e validação pendentes
-- [ ] Rever semanticamente todas as 938 mensagens à luz da filosofia: ajudar uma pessoa a crescer através do pensamento
-- [ ] Verificar individualmente as afirmações e fontes das 200 mensagens de História
-- [ ] Verificar individualmente as afirmações e fontes das 206 mensagens de Descoberta (15 mensagens novas já verificadas)
-- [ ] Confirmar a correspondência entre as reflexões identificadas como Novo Testamento e as respectivas passagens
+- [ ] Rever semanticamente todas as 1036 mensagens à luz da filosofia: ajudar uma pessoa a crescer através do pensamento
+- [ ] Verificar individualmente as afirmações e fontes das 152 mensagens de História ainda não verificadas
+- [ ] Verificar individualmente as afirmações e fontes das 170 mensagens de Descoberta ainda não verificadas
+- [ ] Confirmar a correspondência entre as 225 reflexões identificadas como provenientes do Novo Testamento e as respectivas passagens
 - [ ] Rever sobreposições conceptuais entre os cinco temas, para além de duplicações literais
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
 - [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas
