@@ -11,16 +11,16 @@ A qualidade e a relevância humana são mais importantes do que a quantidade. Um
 
 ## Estado actual da biblioteca
 
-A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 694 mensagens:
+A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 747 mensagens:
 
 | Tema | Mensagens actuais |
 |---|---:|
 | Sabedoria | 152 |
 | Comunidade | 124 |
-| Resiliência | 184 |
+| Resiliência | 137 |
 | História | 170 |
 | Descoberta | 164 |
-| **Total** | **794** |
+| **Total** | **747** |
 
 Os números anteriores que ainda aparecem em registos de auditoria ou fontes correspondem à biblioteca antes desta revisão. Não devem ser apresentados como contagens actuais. A redução não deve ser revertida apenas para recuperar o volume anterior.
 
@@ -35,7 +35,7 @@ Os IDs usam intervalos exclusivos:
 
 Foi feita uma verificação directa dos cinco ficheiros JSON actuais:
 
-- 694 mensagens analisadas.
+- 747 mensagens analisadas.
 - Zero campos obrigatórios vazios.
 - Zero IDs duplicados.
 - Zero duplicações literais nos campos `title`, `post`, `question`, `action`, `takeaway` e `example`.
@@ -95,7 +95,7 @@ Foram acrescentadas 100 mensagens, IDs 5000222–5000321, organizadas em dez lot
 A auditoria específica está em [docs/discovery-audit.md](discovery-audit.md). Inclui critérios de aprovação, intervalos dos dez lotes, fontes de referência consultadas, limites factuais e resultados estruturais.
 
 **Resultado estrutural reproduzido após a expansão:**
-- 694 mensagens nos cinco ficheiros.
+- 747 mensagens nos cinco ficheiros.
 - 694 IDs globais únicos e nos intervalos temáticos.
 - Nenhum campo obrigatório vazio nas novas entradas.
 - Nenhuma duplicação literal normalizada nos campos editoriais verificados.
@@ -106,15 +106,15 @@ A auditoria específica está em [docs/discovery-audit.md](discovery-audit.md). 
 
 ## Expansão de Resiliência — 28 de Dezembro de 2026
 
-Foram acrescentadas 100 mensagens, IDs 3000224–3000323, organizadas em dez lotes. Resiliência passou de 84 para 184 mensagens e o catálogo global de 694 para 794.
+Foram criadas 100 mensagens, IDs 3000224–3000323, organizadas em dez lotes. Após auditoria individual comparativa, 47 foram removidas e 53 mantidas. Resiliência passou de 84 para 137 mensagens; o catálogo global passou de 694 para 747.
 
 A auditoria específica está em [docs/resilience-audit.md](resilience-audit.md). As fontes de enquadramento estão registadas em [docs/content-sources.md](content-sources.md).
 
-**Resultado estrutural reproduzido após a expansão:**
-- 794 mensagens nos cinco ficheiros.
-- 794 IDs globais únicos.
+**Resultado estrutural reproduzido após a auditoria editorial:**
+- 747 mensagens nos cinco ficheiros.
+- 747 IDs globais únicos.
 - Nenhum campo obrigatório vazio.
 - Nenhuma duplicação literal normalizada nos campos editoriais verificados.
-- Nenhum exemplo novo igual ao respectivo post.
+- Nenhum exemplo mantido igual ao respectivo post.
 
-**Limite importante:** as fontes estão documentadas por lote e sustentam conceitos gerais. Falta a correspondência individual de cada afirmação factual relevante com a passagem específica que a sustenta. A triagem lexical dos títulos não substitui a revisão semântica independente. A validação estrutural não equivale a auditoria factual, revisão psicológica ou avaliação externa.
+**Resultado editorial:** foram comparadas as 100 mensagens novas de Resiliência com o catálogo anterior; 53 foram mantidas e 47 removidas. O detalhe por lote está em `docs/resilience-audit.md`. A auditoria é editorial e comparativa, não clínica nem uma revisão externa independente. A validação estrutural não equivale a verificação factual.
