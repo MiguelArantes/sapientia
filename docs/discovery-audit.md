@@ -67,7 +67,7 @@ A validação estrutural foi reproduzida de acordo com as regras de `scripts/val
 
 ### Lote 5 — Astronomia
 - [NASA — What is the Universe?](https://science.nasa.gov/exoplanets/what-is-the-universe/)
-- [NASA — Exoplanet Facts](https://science.nasa.gov/exoplanets/facts/)
+- [NASA — Exoplanet Facts](https://science.nasa.gov/exoplanets/facts/); [NASA — What’s a transit?](https://science.nasa.gov/exoplanets/whats-a-transit/); [NASA — Habitable Zone](https://science.nasa.gov/exoplanets/what-is-the-habitable-zone-or-goldilocks-zone/)
 - [NASA — Exoplanets](https://science.nasa.gov/exoplanets/)
 
 ### Lote 6 — Geologia
