@@ -17,10 +17,10 @@ A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anteri
 |---|---:|
 | Sabedoria | 152 |
 | Comunidade | 124 |
-| Resiliência | 84 |
+| Resiliência | 184 |
 | História | 170 |
 | Descoberta | 164 |
-| **Total** | **694** |
+| **Total** | **794** |
 
 Os números anteriores que ainda aparecem em registos de auditoria ou fontes correspondem à biblioteca antes desta revisão. Não devem ser apresentados como contagens actuais. A redução não deve ser revertida apenas para recuperar o volume anterior.
 
@@ -102,3 +102,19 @@ A auditoria específica está em [docs/discovery-audit.md](discovery-audit.md). 
 - Nenhum exemplo igual ao respectivo post.
 
 **Limite importante:** as fontes da expansão estão documentadas por lote e sustentam os conceitos factuais de partida. Nem todas as interpretações humanas são resultados demonstrados pelas fontes. A correspondência individual de cada afirmação com uma fonte continua identificada como trabalho a completar. A validação estrutural e a auditoria editorial não equivalem a uma auditoria factual individual completa nem a uma revisão independente externa.
+
+
+## Expansão de Resiliência — 28 de Dezembro de 2026
+
+Foram acrescentadas 100 mensagens, IDs 3000224–3000323, organizadas em dez lotes. Resiliência passou de 84 para 184 mensagens e o catálogo global de 694 para 794.
+
+A auditoria específica está em [docs/resilience-audit.md](resilience-audit.md). As fontes de enquadramento estão registadas em [docs/content-sources.md](content-sources.md).
+
+**Resultado estrutural reproduzido após a expansão:**
+- 794 mensagens nos cinco ficheiros.
+- 794 IDs globais únicos.
+- Nenhum campo obrigatório vazio.
+- Nenhuma duplicação literal normalizada nos campos editoriais verificados.
+- Nenhum exemplo novo igual ao respectivo post.
+
+**Limite importante:** as fontes estão documentadas por lote e sustentam conceitos gerais. Falta a correspondência individual de cada afirmação factual relevante com a passagem específica que a sustenta. A triagem lexical dos títulos não substitui a revisão semântica independente. A validação estrutural não equivale a auditoria factual, revisão psicológica ou avaliação externa.
