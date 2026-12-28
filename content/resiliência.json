@@ -1160,5 +1160,119 @@
     "origin": "Síntese editorial original — autocompaixão, expectativas e autoestima; referências metodológicas: Kristin Neff, Autocompaixão; The Essential Self-Compassion Workbook for Teens, Katie Krimer.",
     "takeaway": "Uma expectativa pode orientar o crescimento sem transformar uma versão idealizada de ti numa medida impossível.",
     "example": "Esperavas estudar todos os dias durante duas horas, mas as tuas responsabilidades mudaram. Reorganizas o plano para manter a aprendizagem sem fingir que o tempo disponível continua igual."
+  },
+  {
+    "id": 3000224,
+    "title": "Nem toda a dificuldade tem uma data para terminar",
+    "theme": "Resiliência",
+    "angle": "Adversidade prolongada",
+    "post": "Há problemas que não se resolvem com uma decisão rápida: uma doença, uma situação familiar difícil, uma incerteza profissional ou uma responsabilidade que se prolonga. Viver assim exige mais do que força de vontade. Pode ser necessário ajustar expectativas, distribuir esforços e reconhecer que alguns dias serão apenas de manutenção. Isso não é desistir; é adaptar a vida à realidade que existe.",
+    "question": "Que expectativa estás a exigir de ti numa situação que continua sem solução?",
+    "action": "Identifica uma exigência que podes tornar mais realista durante esta fase, sem abandonar aquilo que continua a ser importante.",
+    "origin": "Síntese editorial original sobre adaptação a adversidade prolongada; enquadramento: APA, Building Your Resilience; OMS, Stress.",
+    "takeaway": "Quando a dificuldade se prolonga, adaptar o ritmo pode ser uma forma de continuar.",
+    "example": "Durante um tratamento demorado, alguém pode reorganizar compromissos e aceitar ajuda prática em vez de tentar manter o ritmo habitual."
+  },
+  {
+    "id": 3000225,
+    "title": "Há dias em que manter o essencial já é muito",
+    "theme": "Resiliência",
+    "angle": "Adversidade prolongada",
+    "post": "Em períodos exigentes, a energia disponível nem sempre chega para cumprir tudo o que fazias antes. Comparar cada dia com o teu melhor desempenho pode aumentar a pressão e esconder o esforço real que estás a fazer. Distinguir o essencial do acessório permite proteger o que não pode esperar e adiar, simplificar ou partilhar o resto. Não é uma medida do teu valor; é uma resposta às condições do momento.",
+    "question": "O que precisa mesmo de ser mantido nesta fase e o que pode esperar?",
+    "action": "Divide as tuas responsabilidades em três grupos: essencial, adiável e partilhável. Escolhe uma tarefa para adiar ou pedir ajuda.",
+    "origin": "Síntese editorial original sobre gestão de exigências; enquadramento: APA, Building Your Resilience; OMS, Stress.",
+    "takeaway": "Em fases difíceis, priorizar é mais útil do que exigir de ti uma capacidade que hoje não tens.",
+    "example": "Quem acompanha um familiar doente pode manter os cuidados indispensáveis e pedir a outra pessoa que trate de tarefas administrativas."
+  },
+  {
+    "id": 3000226,
+    "title": "Não transformes uma pausa forçada numa derrota",
+    "theme": "Resiliência",
+    "angle": "Adversidade prolongada",
+    "post": "Uma circunstância difícil pode interromper planos, hábitos ou projectos que eram importantes. A interrupção não apaga o trabalho feito nem prova que perdeste a capacidade de continuar. Talvez seja necessário suspender, reduzir ou mudar o plano. Reconhecer essa realidade permite decidir com mais clareza se a pausa é temporária, se o objectivo precisa de ser adaptado ou se chegou a altura de escolher outro caminho.",
+    "question": "Que projecto estás a avaliar como fracassado apenas porque teve de parar?",
+    "action": "Escreve o que foi interrompido, o que continua a ter valor e qual das opções — retomar, adaptar ou terminar — faz sentido considerar agora.",
+    "origin": "Síntese editorial original sobre adaptação e continuidade; enquadramento: APA, Building Your Resilience.",
+    "takeaway": "Uma interrupção altera o percurso, mas não apaga automaticamente o seu significado.",
+    "example": "Uma pessoa que interrompe os estudos para cuidar de alguém pode mais tarde regressar, mudar de horário ou escolher outra formação."
+  },
+  {
+    "id": 3000227,
+    "title": "A incerteza prolongada também cansa",
+    "theme": "Resiliência",
+    "angle": "Adversidade prolongada",
+    "post": "Esperar por uma resposta, um diagnóstico, uma decisão ou uma mudança pode consumir atenção mesmo quando não há nada novo a fazer. Esse cansaço não significa falta de paciência. A espera ocupa espaço mental e pode dificultar outras escolhas. Criar momentos definidos para procurar actualizações e reservar períodos para outras partes da vida ajuda a impedir que a incerteza ocupe todos os dias.",
+    "question": "Que espera está a ocupar mais espaço na tua vida do que aquilo que consegues controlar?",
+    "action": "Define quando voltarás a procurar informação ou a pedir uma actualização. Entre esses momentos, escolhe uma actividade que mereça a tua atenção presente.",
+    "origin": "Síntese editorial original sobre stress e incerteza; enquadramento: OMS, Stress; APA, Building Your Resilience.",
+    "takeaway": "Não controlas o tempo da resposta, mas podes proteger parte da tua atenção enquanto esperas.",
+    "example": "Quem aguarda uma decisão profissional pode combinar uma data para voltar a contactar a entidade e continuar entretanto a tratar de outras oportunidades."
+  },
+  {
+    "id": 3000228,
+    "title": "Pedir que a situação mude não é falta de aceitação",
+    "theme": "Adversidade prolongada",
+    "post": "Aceitar que uma dificuldade existe não significa concordar com ela, resignar-se ou deixar de procurar mudanças. É possível reconhecer os factos actuais e, ao mesmo tempo, contestar uma injustiça, pedir melhores condições ou procurar alternativas. A aceitação ajuda a partir da realidade; não deve ser usada para convencer alguém a suportar aquilo que pode e deve ser alterado.",
+    "question": "Há alguma situação que te dizem para aceitares quando, na verdade, precisa de ser questionada ou transformada?",
+    "action": "Separa o que tens de reconhecer como realidade actual daquilo que ainda pode ser contestado, negociado ou alterado. Escolhe um canal seguro para agir.",
+    "origin": "Síntese editorial original sobre adaptação e agência; enquadramento: APA, Building Your Resilience.",
+    "takeaway": "Reconhecer a realidade não obriga a aprová-la nem a desistir de a transformar.",
+    "example": "Aceitar que existe uma decisão administrativa desfavorável não impede alguém de pedir fundamentação ou apresentar recurso."
+  },
+  {
+    "id": 3000229,
+    "title": "A tua capacidade não se mede pelo que consegues suportar sozinho",
+    "theme": "Adversidade prolongada",
+    "post": "Quando uma dificuldade dura muito tempo, é fácil começar a medir a própria força pela quantidade de coisas que se consegue aguentar sem ajuda. Esse critério confunde resistência com isolamento. A capacidade de mobilizar pessoas, serviços e recursos também faz parte de uma resposta eficaz. Não tens de chegar ao esgotamento para provar que a situação é séria.",
+    "question": "Que ajuda estás a adiar por achares que devias conseguir resolver tudo sozinho?",
+    "action": "Escolhe uma necessidade concreta e identifica quem pode ajudar — com escuta, tarefa prática, informação ou apoio especializado.",
+    "origin": "Síntese editorial original sobre apoio social; enquadramento: APA, Building Your Resilience; revisão sistemática sobre factores de resiliência após crises, PubMed 39369098.",
+    "takeaway": "Usar apoio disponível é uma competência de adaptação, não uma falha pessoal.",
+    "example": "Uma pessoa sobrecarregada por responsabilidades familiares pode pedir a alguém que assegure uma deslocação semanal."
+  },
+  {
+    "id": 3000230,
+    "title": "Nem todas as semanas difíceis precisam de uma grande vitória",
+    "theme": "Adversidade prolongada",
+    "post": "Em fases de pressão contínua, procurar uma transformação visível todas as semanas pode criar uma exigência injusta. Há períodos em que o progresso consiste em evitar que a situação piore, manter uma rotina possível ou proteger uma relação importante. Esses resultados podem parecer pequenos porque não resolvem o problema de fundo, mas continuam a ter valor. A medida certa depende do contexto e dos recursos disponíveis.",
+    "question": "Que esforço discreto tens desvalorizado por não produzir uma mudança espectacular?",
+    "action": "Regista uma coisa concreta que conseguiste preservar ou tornar um pouco mais suportável esta semana. Não a transformes numa obrigação para a semana seguinte.",
+    "origin": "Síntese editorial original sobre adaptação e metas realistas; enquadramento: APA, Building Your Resilience.",
+    "takeaway": "Nem todo o progresso é uma conquista visível; por vezes é preservar o que importa.",
+    "example": "Durante uma fase de desemprego, manter contacto com amigos e cumprir uma rotina básica pode ser um esforço significativo."
+  },
+  {
+    "id": 3000231,
+    "title": "A ajuda certa pode mudar quando a dificuldade muda",
+    "theme": "Adversidade prolongada",
+    "post": "Uma solução que foi útil no início de uma crise pode deixar de servir quando as circunstâncias se prolongam ou se alteram. Talvez agora precises de informação, mais tarde de descanso, e depois de apoio para reorganizar a vida. Reavaliar a ajuda necessária não é ingratidão nem instabilidade. É reconhecer que necessidades diferentes pedem respostas diferentes.",
+    "question": "A ajuda que tens recebido continua adequada à fase em que estás?",
+    "action": "Nomeia a tua necessidade mais importante neste momento e compara-a com o apoio disponível. Se houver uma diferença, comunica o que seria mais útil agora.",
+    "origin": "Síntese editorial original sobre apoio ajustado às necessidades; enquadramento: OMS, Mental Health and Psychosocial Support — Dealing with Stress; APA, Building Your Resilience.",
+    "takeaway": "O apoio eficaz acompanha a mudança das necessidades, em vez de repetir sempre a mesma resposta.",
+    "example": "Uma pessoa que recebeu refeições durante uma recuperação pode, meses depois, precisar mais de ajuda com transportes ou tarefas domésticas."
+  },
+  {
+    "id": 3000232,
+    "title": "Não tens de encontrar significado em tudo o que te acontece",
+    "theme": "Adversidade prolongada",
+    "post": "Há experiências que não precisam de ser transformadas numa lição para terem lugar na tua história. Procurar significado pode ajudar algumas pessoas, mas exigir uma explicação positiva pode acrescentar pressão a quem já está a sofrer. Podes reconhecer que algo foi injusto, doloroso ou absurdo e concentrar-te apenas em encontrar apoio e condições para seguir em frente.",
+    "question": "Estás a exigir de ti uma lição ou uma explicação que ainda não existe — ou talvez nunca exista?",
+    "action": "Permite-te descrever a experiência sem lhe atribuir um sentido final. Identifica apenas aquilo de que precisas agora para estar mais seguro ou acompanhado.",
+    "origin": "Síntese editorial original sobre sofrimento e adaptação; enquadramento: APA, Building Your Resilience; OMS, Stress.",
+    "takeaway": "Não é necessário justificar o sofrimento para merecer apoio e poder continuar.",
+    "example": "Depois de uma injustiça no trabalho, alguém pode procurar reparação e apoio sem ter de afirmar que a experiência o tornou melhor."
+  },
+  {
+    "id": 3000233,
+    "title": "A tua vida não fica suspensa enquanto o problema não se resolve",
+    "theme": "Adversidade prolongada",
+    "post": "Uma preocupação importante pode tornar-se o centro de todos os dias. Mesmo assim, podem continuar a existir momentos de amizade, interesse, descanso ou alegria que não anulam o problema. Dar-lhes espaço não é deslealdade para com aquilo que estás a viver. É impedir que uma dificuldade, por maior que seja, se torne a única realidade que ainda te permites viver.",
+    "question": "Que parte da tua vida tens colocado em espera até uma situação difícil ficar resolvida?",
+    "action": "Reserva um momento realista esta semana para uma relação ou actividade que te faça bem, sem exigir que a preocupação desapareça primeiro.",
+    "origin": "Síntese editorial original sobre bem-estar e adaptação; enquadramento: APA, Building Your Resilience; OMS, Stress.",
+    "takeaway": "É possível cuidar do presente sem negar o problema que continua por resolver.",
+    "example": "Enquanto aguarda uma resposta médica, alguém pode continuar a jantar com amigos, mantendo espaço para falar da preocupação se quiser."
   }
 ]
