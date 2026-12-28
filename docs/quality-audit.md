@@ -1,6 +1,6 @@
 # Auditoria editorial e de qualidade — SAPIENTIA
 
-**Data do retrato:** 27 de Dezembro de 2026  
+**Data do retrato:** 28 de Dezembro de 2026  
 **Estado:** biblioteca actual revista; verificação factual e revisão semântica integral pendentes.
 
 ## Critério central
@@ -86,3 +86,19 @@ A bibliografia e os padrões de exercícios estão em `docs/reading-inspirations
 A versão anterior da auditoria documentava 1043 mensagens, 79 pares candidatos a revisão lexical e várias rondas de reescrita. Esses resultados descrevem a biblioteca anterior à remoção de 474 entradas em 27 de Dezembro. A triagem lexical é apenas um instrumento para localizar possíveis sobreposições; não aprova nem reprova semanticamente uma mensagem.
 
 **Conclusão:** a biblioteca actual é mais selectiva e mantém a prioridade da relevância humana. A validação estrutural foi verificada nos ficheiros actuais, mas não declara concluída a revisão semântica, a verificação factual ou os testes em dispositivos reais.
+
+
+## Expansão de Descoberta — 28 de Dezembro de 2026
+
+Foram acrescentadas 100 mensagens, IDs 5000222–5000321, organizadas em dez lotes temáticos. A Descoberta passou de 64 para 164 mensagens e o catálogo global de 594 para 694.
+
+A auditoria específica está em [docs/discovery-audit.md](discovery-audit.md). Inclui critérios de aprovação, intervalos dos dez lotes, fontes de referência consultadas, limites factuais e resultados estruturais.
+
+**Resultado estrutural reproduzido após a expansão:**
+- 694 mensagens nos cinco ficheiros.
+- 694 IDs globais únicos e nos intervalos temáticos.
+- Nenhum campo obrigatório vazio nas novas entradas.
+- Nenhuma duplicação literal normalizada nos campos editoriais verificados.
+- Nenhum exemplo igual ao respectivo post.
+
+**Limite importante:** as fontes da expansão estão documentadas por lote e sustentam os conceitos factuais de partida. Nem todas as interpretações humanas são resultados demonstrados pelas fontes. A correspondência individual de cada afirmação com uma fonte continua identificada como trabalho a completar. A validação estrutural e a auditoria editorial não equivalem a uma auditoria factual individual completa nem a uma revisão independente externa.
