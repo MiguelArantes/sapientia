@@ -102,7 +102,7 @@ Este documento distingue **fontes directamente consultadas** de **pistas bibliog
 ## Pistas bibliográficas ainda por verificar
 
 - **História:** 148 das 170 mensagens actuais não têm verificação directa documentada neste registo. As referências em `origin` são pistas de pesquisa, não prova.
-- **Descoberta:** 37 das 54 mensagens actuais não têm verificação directa documentada neste registo. As referências em `origin` são pistas de pesquisa, não prova.
+- **Descoberta:** 47 das 64 mensagens actuais não têm verificação directa documentada neste registo. As referências em `origin` são pistas de pesquisa, não prova.
 - **Novo Testamento:** 225 reflexões estão identificadas como derivadas do Novo Testamento. A correspondência entre cada reflexão e a passagem indicada ainda precisa de verificação individual.
 
 ## Correcções editoriais associadas
