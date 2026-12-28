@@ -54,10 +54,10 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão actual inclui 794 mensagens, após uma revisão editorial que retirou conteúdos genéricos, redundantes ou sem contributo humano suficientemente claro:
+A versão actual inclui 747 mensagens, após uma revisão editorial que retirou conteúdos genéricos, redundantes ou sem contributo humano suficientemente claro:
 - Sabedoria (152)
 - Comunidade (124)
-- Resiliência (184)
+- Resiliência (137)
 - História (170)
 - Descoberta (164)
 
