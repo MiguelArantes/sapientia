@@ -1174,18 +1174,6 @@
     "example": "Durante um tratamento demorado, alguém pode reorganizar compromissos e aceitar ajuda prática em vez de tentar manter o ritmo habitual."
   },
   {
-    "id": 3000225,
-    "title": "Há dias em que manter o essencial já é muito",
-    "theme": "Resiliência",
-    "angle": "Adversidade prolongada",
-    "post": "Em períodos exigentes, a energia disponível nem sempre chega para cumprir tudo o que fazias antes. Comparar cada dia com o teu melhor desempenho pode aumentar a pressão e esconder o esforço real que estás a fazer. Distinguir o essencial do acessório permite proteger o que não pode esperar e adiar, simplificar ou partilhar o resto. Não é uma medida do teu valor; é uma resposta às condições do momento.",
-    "question": "O que precisa mesmo de ser mantido nesta fase e o que pode esperar?",
-    "action": "Divide as tuas responsabilidades em três grupos: essencial, adiável e partilhável. Escolhe uma tarefa para adiar ou pedir ajuda.",
-    "origin": "Síntese editorial original sobre gestão de exigências; enquadramento: APA, Building Your Resilience; OMS, Stress.",
-    "takeaway": "Em fases difíceis, priorizar é mais útil do que exigir de ti uma capacidade que hoje não tens.",
-    "example": "Quem acompanha um familiar doente pode manter os cuidados indispensáveis e pedir a outra pessoa que trate de tarefas administrativas."
-  },
-  {
     "id": 3000226,
     "title": "Não transformes uma pausa forçada numa derrota",
     "theme": "Resiliência",
@@ -1221,28 +1209,6 @@
     "example": "Aceitar que existe uma decisão administrativa desfavorável não impede alguém de pedir fundamentação ou apresentar recurso."
   },
   {
-    "id": 3000229,
-    "title": "A tua capacidade não se mede pelo que consegues suportar sozinho",
-    "theme": "Resiliência",
-    "post": "Quando uma dificuldade dura muito tempo, é fácil começar a medir a própria força pela quantidade de coisas que se consegue aguentar sem ajuda. Esse critério confunde resistência com isolamento. A capacidade de mobilizar pessoas, serviços e recursos também faz parte de uma resposta eficaz. Não tens de chegar ao esgotamento para provar que a situação é séria.",
-    "question": "Que ajuda estás a adiar por achares que devias conseguir resolver tudo sozinho?",
-    "action": "Escolhe uma necessidade concreta e identifica quem pode ajudar — com escuta, tarefa prática, informação ou apoio especializado.",
-    "origin": "Síntese editorial original sobre apoio social; enquadramento: APA, Building Your Resilience; revisão sistemática sobre factores de resiliência após crises, PubMed 39369098.",
-    "takeaway": "Usar apoio disponível é uma competência de adaptação, não uma falha pessoal.",
-    "example": "Uma pessoa sobrecarregada por responsabilidades familiares pode pedir a alguém que assegure uma deslocação semanal."
-  },
-  {
-    "id": 3000230,
-    "title": "Nem todas as semanas difíceis precisam de uma grande vitória",
-    "theme": "Resiliência",
-    "post": "Em fases de pressão contínua, procurar uma transformação visível todas as semanas pode criar uma exigência injusta. Há períodos em que o progresso consiste em evitar que a situação piore, manter uma rotina possível ou proteger uma relação importante. Esses resultados podem parecer pequenos porque não resolvem o problema de fundo, mas continuam a ter valor. A medida certa depende do contexto e dos recursos disponíveis.",
-    "question": "Que esforço discreto tens desvalorizado por não produzir uma mudança espectacular?",
-    "action": "Regista uma coisa concreta que conseguiste preservar ou tornar um pouco mais suportável esta semana. Não a transformes numa obrigação para a semana seguinte.",
-    "origin": "Síntese editorial original sobre adaptação e metas realistas; enquadramento: APA, Building Your Resilience.",
-    "takeaway": "Nem todo o progresso é uma conquista visível; por vezes é preservar o que importa.",
-    "example": "Durante uma fase de desemprego, manter contacto com amigos e cumprir uma rotina básica pode ser um esforço significativo."
-  },
-  {
     "id": 3000231,
     "title": "A ajuda certa pode mudar quando a dificuldade muda",
     "theme": "Resiliência",
@@ -1252,17 +1218,6 @@
     "origin": "Síntese editorial original sobre apoio ajustado às necessidades; enquadramento: OMS, Mental Health and Psychosocial Support — Dealing with Stress; APA, Building Your Resilience.",
     "takeaway": "O apoio eficaz acompanha a mudança das necessidades, em vez de repetir sempre a mesma resposta.",
     "example": "Uma pessoa que recebeu refeições durante uma recuperação pode, meses depois, precisar mais de ajuda com transportes ou tarefas domésticas."
-  },
-  {
-    "id": 3000232,
-    "title": "Não tens de encontrar significado em tudo o que te acontece",
-    "theme": "Resiliência",
-    "post": "Há experiências que não precisam de ser transformadas numa lição para terem lugar na tua história. Procurar significado pode ajudar algumas pessoas, mas exigir uma explicação positiva pode acrescentar pressão a quem já está a sofrer. Podes reconhecer que algo foi injusto, doloroso ou absurdo e concentrar-te apenas em encontrar apoio e condições para seguir em frente.",
-    "question": "Estás a exigir de ti uma lição ou uma explicação que ainda não existe — ou talvez nunca exista?",
-    "action": "Permite-te descrever a experiência sem lhe atribuir um sentido final. Identifica apenas aquilo de que precisas agora para estar mais seguro ou acompanhado.",
-    "origin": "Síntese editorial original sobre sofrimento e adaptação; enquadramento: APA, Building Your Resilience; OMS, Stress.",
-    "takeaway": "Não é necessário justificar o sofrimento para merecer apoio e poder continuar.",
-    "example": "Depois de uma injustiça no trabalho, alguém pode procurar reparação e apoio sem ter de afirmar que a experiência o tornou melhor."
   },
   {
     "id": 3000233,
@@ -1299,19 +1254,6 @@
     "origin": "Síntese editorial original sobre diversidade das reacções ao luto; NHS, Grief after bereavement or loss.",
     "takeaway": "Não há uma única reacção que prove a importância de quem ou do que perdeste.",
     "example": "Duas pessoas da mesma família podem reagir de formas muito diferentes à mesma morte.",
-    "likes": 0
-  },
-  {
-    "id": 3000236,
-    "title": "Podes sentir alívio e tristeza pela mesma mudança",
-    "theme": "Resiliência",
-    "angle": "Luto e ausência",
-    "post": "Uma perda pode trazer emoções aparentemente contraditórias. O fim de uma relação difícil, uma mudança de casa ou a morte de alguém após doença prolongada podem trazer tristeza e também alívio. Uma emoção não invalida a outra nem resume toda a história. Reconhecer essa mistura permite olhar para a experiência sem te condenares por sentires algo inesperado.",
-    "question": "Que emoção tens dificuldade em admitir porque parece incompatível com a tua perda?",
-    "action": "Escreve duas emoções que coexistem e o que cada uma parece reconhecer. Não precisas de escolher qual delas é a verdadeira.",
-    "origin": "Síntese editorial original sobre emoções no luto; NHS, Grief after bereavement or loss.",
-    "takeaway": "Sentimentos contraditórios podem coexistir sem tornar a tua experiência incoerente.",
-    "example": "Alguém pode sentir falta de um familiar e, ao mesmo tempo, alívio por ter terminado um período de sofrimento intenso.",
     "likes": 0
   },
   {
@@ -1367,19 +1309,6 @@
     "likes": 0
   },
   {
-    "id": 3000241,
-    "title": "Não precisas de esconder a alegria para provar saudade",
-    "theme": "Resiliência",
-    "angle": "Luto e ausência",
-    "post": "Voltar a rir, apaixonar-se ou desfrutar de um dia bom não significa esquecer quem morreu ou diminuir a importância da perda. A culpa pode surgir quando a alegria parece incompatível com a saudade. Mas a vida emocional não é uma escolha entre recordar e viver. Podes continuar ligado à memória de alguém e permitir-te experiências boas.",
-    "question": "Há algum momento feliz que tenhas sentido necessidade de justificar depois de uma perda?",
-    "action": "Quando surgir um momento bom, tenta vivê-lo sem o transformar numa prova contra a tua saudade. Se a culpa aparecer, reconhece-a sem lhe obedecer automaticamente.",
-    "origin": "Síntese editorial original sobre luto e emoções coexistentes; NHS, Grief after bereavement or loss.",
-    "takeaway": "A alegria não apaga a ligação a quem perdeste.",
-    "example": "Uma pessoa pode celebrar o nascimento de um neto e continuar a sentir profundamente a ausência de um familiar.",
-    "likes": 0
-  },
-  {
     "id": 3000242,
     "title": "Pedir companhia não obriga a falar da perda",
     "theme": "Resiliência",
@@ -1403,19 +1332,6 @@
     "origin": "Síntese editorial original; orientação de procura de ajuda baseada no NHS, Grief after bereavement or loss.",
     "takeaway": "Pedir apoio especializado não é falhar no luto; é reconhecer uma necessidade real.",
     "example": "Uma pessoa que continua sem conseguir retomar actividades essenciais pode falar com o médico de família ou um serviço de apoio ao luto.",
-    "likes": 0
-  },
-  {
-    "id": 3000244,
-    "title": "Não és obrigado a continuar a ser quem eras antes",
-    "theme": "Resiliência",
-    "angle": "Mudanças de identidade",
-    "post": "Uma mudança profunda pode alterar a forma como trabalhas, te relacionas, participas ou te vês a ti próprio. Tentar regressar exactamente à pessoa de antes pode tornar a adaptação mais difícil. Podes reconhecer o que perdeste e descobrir o que permanece, sem exigir que a nova versão de ti seja definida de imediato.",
-    "question": "Que expectativa tens de voltar a ser exactamente como eras antes de uma mudança?",
-    "action": "Identifica uma capacidade, valor ou relação que continua importante e uma parte da tua vida que precisa de ser reorganizada.",
-    "origin": "Síntese editorial original sobre identidade e adaptação; APA, Building Your Resilience.",
-    "takeaway": "Adaptar a identidade não é apagar o passado; é integrar a mudança.",
-    "example": "Depois de uma lesão que altera a prática desportiva, alguém pode manter o gosto pelo movimento e encontrar outra forma de o viver.",
     "likes": 0
   },
   {
@@ -1458,149 +1374,6 @@
     "likes": 0
   },
   {
-    "id": 3000248,
-    "title": "A tua história inclui mais do que a fase mais difícil",
-    "theme": "Resiliência",
-    "angle": "Mudanças de identidade",
-    "post": "Uma experiência marcante pode ocupar tanto espaço na memória que parece explicar toda a tua vida. Mas a tua história também inclui relações, escolhas, capacidades e momentos que não cabem nesse episódio. Reconhecer a importância do que aconteceu não exige dar-lhe o poder de definir tudo o que és ou tudo o que ainda podes vir a ser.",
-    "question": "Que episódio está a ocupar o lugar de toda a tua história quando pensas em ti?",
-    "action": "Escreve três aspectos da tua vida que existiam antes, durante ou depois desse episódio e que não são explicados apenas por ele.",
-    "origin": "Síntese editorial original sobre identidade narrativa; APA, Building Your Resilience.",
-    "takeaway": "Uma experiência pode marcar profundamente a tua história sem ser a sua única definição.",
-    "example": "Alguém que perdeu o emprego pode reconhecer a dificuldade sem reduzir a sua identidade ao estatuto profissional actual.",
-    "likes": 0
-  },
-  {
-    "id": 3000249,
-    "title": "Podes mudar de opinião sem desrespeitar quem foste",
-    "theme": "Resiliência",
-    "angle": "Mudanças de identidade",
-    "post": "As convicções e escolhas podem mudar quando aprendemos, vivemos novas experiências ou percebemos consequências que antes não víamos. Mudar de opinião não significa que a versão anterior de ti tenha sido falsa. Pode significar que estás a responder com mais informação e responsabilidade. O importante é reconhecer o que mudou e assumir as consequências da nova posição.",
-    "question": "Que ideia ou escolha antiga continuas a defender apenas para não pareceres incoerente?",
-    "action": "Identifica o que aprendeste desde então e explica, por escrito, por que razão a tua posição actual é diferente.",
-    "origin": "Síntese editorial original sobre mudança e coerência; APA, Building Your Resilience.",
-    "takeaway": "A coerência não exige imobilidade; exige honestidade sobre o que aprendeste.",
-    "example": "Uma pessoa pode rever uma escolha profissional depois de conhecer melhor o impacto que tem na família.",
-    "likes": 0
-  },
-  {
-    "id": 3000250,
-    "title": "A adaptação também pode incluir dizer que já não consegues",
-    "theme": "Resiliência",
-    "angle": "Mudanças de identidade",
-    "post": "Quando as circunstâncias mudam, as capacidades e os limites disponíveis também podem mudar. Continuar a aceitar exactamente as mesmas tarefas pode parecer uma prova de identidade, mas pode deixar de ser sustentável. Comunicar uma limitação não apaga a competência que demonstraste antes; permite ajustar expectativas à realidade actual.",
-    "question": "Que compromisso continuas a assumir por receio de deixares de ser visto como a pessoa que sempre resolveu tudo?",
-    "action": "Escolhe uma responsabilidade e comunica com clareza o que consegues assegurar agora e o que precisa de ser redistribuído.",
-    "origin": "Síntese editorial original sobre limites e adaptação; APA, Building Your Resilience; OMS, Stress.",
-    "takeaway": "Reconhecer uma capacidade que mudou é mais honesto do que prometer o que já não consegues cumprir.",
-    "example": "Após um problema de saúde, alguém pode negociar uma carga de trabalho diferente sem perder o orgulho na experiência que acumulou.",
-    "likes": 0
-  },
-  {
-    "id": 3000251,
-    "title": "Não confundas familiaridade com identidade",
-    "theme": "Resiliência",
-    "angle": "Mudanças de identidade",
-    "post": "Há hábitos, lugares e relações que parecem fazer parte de quem somos porque nos acompanharam durante muito tempo. Quando desaparecem, podemos sentir que também perdemos a identidade. Mas a familiaridade não é a única fonte de continuidade. Valores, interesses e formas de tratar os outros podem permanecer mesmo quando o cenário muda.",
-    "question": "Que elemento da tua rotina confundiste com aquilo que és?",
-    "action": "Escolhe um valor que continua importante e pensa numa maneira diferente de o expressar nas circunstâncias actuais.",
-    "origin": "Síntese editorial original sobre identidade e transição; APA, Building Your Resilience.",
-    "takeaway": "A continuidade pessoal pode estar nos valores, mesmo quando a rotina muda.",
-    "example": "Quem muda de cidade pode continuar a cultivar hospitalidade e amizade através de novas formas de encontro.",
-    "likes": 0
-  },
-  {
-    "id": 3000252,
-    "title": "Não tens de transformar uma escolha passada numa prisão",
-    "theme": "Resiliência",
-    "angle": "Mudanças de identidade",
-    "post": "Uma decisão antiga pode ter sido sensata com a informação e os recursos que tinhas. Se as circunstâncias mudaram, insistir apenas para provar que a escolha inicial estava certa pode limitar o futuro. Rever o caminho não apaga a responsabilidade pelo que aconteceu; permite decidir se continuar ainda serve os teus valores e necessidades.",
-    "question": "Que escolha estás a manter apenas porque já investiste muito nela?",
-    "action": "Avalia a situação actual como se estivesses a decidir hoje: o que ainda justifica continuar e o que mudou desde a decisão inicial?",
-    "origin": "Síntese editorial original sobre revisão de decisões e adaptação; APA, Building Your Resilience.",
-    "takeaway": "Podes honrar o esforço passado sem ficares obrigado a repetir a mesma escolha.",
-    "example": "Alguém pode terminar uma formação iniciada há anos se outra opção fizer mais sentido para a vida actual.",
-    "likes": 0
-  },
-  {
-    "id": 3000253,
-    "title": "A versão de ti que está a aprender merece respeito",
-    "theme": "Resiliência",
-    "angle": "Mudanças de identidade",
-    "post": "Recomeçar pode colocar-te numa posição de principiante, mesmo depois de muitos anos de experiência noutra área. É desconfortável não dominar códigos, ferramentas ou tarefas que antes pareciam simples. Mas a competência é contextual: não saber ainda fazer algo num ambiente novo não apaga o que já sabes. Dar espaço à aprendizagem protege a confiança sem fingir que não há trabalho a fazer.",
-    "question": "Em que área nova estás a julgar-te como se já devesses ter experiência?",
-    "action": "Escolhe uma competência específica para desenvolver e define uma forma de receber feedback sem transformar cada erro numa avaliação global de ti.",
-    "origin": "Síntese editorial original sobre aprendizagem em transições; APA, Building Your Resilience.",
-    "takeaway": "Ser principiante numa nova etapa não significa voltar a valer menos.",
-    "example": "Um profissional experiente que muda de sector pode precisar de tempo para aprender procedimentos que nunca utilizou.",
-    "likes": 0
-  },
-  {
-    "id": 3000254,
-    "title": "A decisão possível nem sempre é a decisão perfeita",
-    "theme": "Resiliência",
-    "angle": "Incerteza e falta de controlo",
-    "post": "Quando faltam dados, tempo ou garantias, esperar pela decisão perfeita pode deixar-te sem agir. Escolher com responsabilidade não exige prever tudo; exige reconhecer o que sabes, o que desconheces e quais são as consequências mais importantes. Podes também definir um momento para rever a decisão quando surgir nova informação.",
-    "question": "Que decisão estás a adiar à espera de uma certeza que talvez não exista?",
-    "action": "Escreve os factos disponíveis, a principal incógnita e uma decisão reversível que possas tomar agora.",
-    "origin": "Síntese editorial original sobre decisão sob incerteza; APA, Building Your Resilience; OMS, Stress.",
-    "takeaway": "Uma decisão responsável pode ser provisória e revista quando a informação muda.",
-    "example": "Escolher uma solução temporária para uma avaria pode permitir manter a segurança enquanto se investiga a causa.",
-    "likes": 0
-  },
-  {
-    "id": 3000255,
-    "title": "Não confundas possibilidade com probabilidade",
-    "theme": "Resiliência",
-    "angle": "Incerteza e falta de controlo",
-    "post": "A mente pode tratar tudo o que é possível como se fosse provável. Imaginar um cenário extremo não significa que ele esteja prestes a acontecer. Preparar riscos reais é útil; viver como se cada hipótese fosse uma previsão consome energia e distorce decisões. Uma avaliação mais equilibrada considera evidência, frequência e medidas concretas de prevenção.",
-    "question": "Que cenário tem ocupado os teus pensamentos apenas porque é possível?",
-    "action": "Pergunta que evidência tens, quão provável parece e que medida proporcional reduziria o risco. Evita tratar a imaginação como informação.",
-    "origin": "Síntese editorial original sobre avaliação de risco; enquadramento: APA, Building Your Resilience; OMS, Stress.",
-    "takeaway": "O facto de algo poder acontecer não significa que seja o desfecho mais provável.",
-    "example": "Uma pessoa pode preparar um plano alternativo para uma viagem sem passar a semana a assumir que tudo vai correr mal.",
-    "likes": 0
-  },
-  {
-    "id": 3000256,
-    "title": "Deixar uma pergunta em aberto também pode ser uma escolha",
-    "theme": "Resiliência",
-    "angle": "Incerteza e falta de controlo",
-    "post": "Nem todas as questões precisam de resposta imediata. Algumas dependem de decisões alheias, de tempo ou de acontecimentos que ainda não ocorreram. Tentar fechá-las mentalmente pode produzir respostas inventadas em vez de clareza. Reconhecer que uma questão permanece aberta permite voltar a ela quando houver condições, sem fingir que deixou de importar.",
-    "question": "Que pergunta estás a tentar resolver repetidamente sem teres novos elementos?",
-    "action": "Anota a questão e define qual seria o sinal ou a informação que justificaria voltar a analisá-la. Até lá, devolve atenção a algo que possas fazer.",
-    "origin": "Síntese editorial original sobre tolerância à incerteza; OMS, Stress; APA, Building Your Resilience.",
-    "takeaway": "Adiar uma conclusão até haver informação pode ser uma forma de rigor e serenidade.",
-    "example": "Esperar por uma resposta de candidatura não exige decidir antecipadamente que foste rejeitado.",
-    "likes": 0
-  },
-  {
-    "id": 3000257,
-    "title": "O plano alternativo não é uma previsão de fracasso",
-    "theme": "Resiliência",
-    "angle": "Incerteza e falta de controlo",
-    "post": "Preparar uma alternativa pode ser um acto de cuidado, não uma declaração de falta de confiança. Um plano B reduz a pressão de depender de um único resultado e permite responder melhor se as circunstâncias mudarem. O cuidado está em preparar o suficiente para ter opções, sem passar a viver antecipadamente o cenário que desejas evitar.",
-    "question": "Que alternativa te daria margem de escolha sem te fazer abandonar o plano principal?",
-    "action": "Define uma opção de reserva simples e o acontecimento concreto que te levaria a activá-la.",
-    "origin": "Síntese editorial original sobre preparação e adaptação; APA, Building Your Resilience.",
-    "takeaway": "Ter uma alternativa pode aumentar a liberdade de agir, não diminuir a esperança.",
-    "example": "Uma família pode preparar uma solução de transporte de reserva sem deixar de contar com a viagem planeada.",
-    "likes": 0
-  },
-  {
-    "id": 3000258,
-    "title": "Há limites para a responsabilidade que podes assumir",
-    "theme": "Resiliência",
-    "angle": "Incerteza e falta de controlo",
-    "post": "Quando algo corre mal, é comum procurar o que poderias ter feito de diferente. Essa análise é útil até ao ponto em que começa a atribuir-te controlo sobre decisões, condições ou acontecimentos que não dependiam de ti. Assumir responsabilidade real é importante; assumir responsabilidade ilimitada cria culpa sem aumentar a capacidade de agir.",
-    "question": "Que parte de um resultado estás a carregar como se dependesse inteiramente de ti?",
-    "action": "Divide o acontecimento entre decisões tuas, decisões de outras pessoas e factores que ninguém controlava. Retira conclusões apenas da parte que te pertence.",
-    "origin": "Síntese editorial original sobre responsabilidade e controlo; APA, Building Your Resilience.",
-    "takeaway": "Responsabilidade justa reconhece a tua influência sem te atribuir o controlo de tudo.",
-    "example": "Um organizador pode rever o que preparou para um evento sem assumir como culpa pessoal uma falha externa de energia.",
-    "likes": 0
-  },
-  {
     "id": 3000259,
     "title": "Não precisas de interpretar cada silêncio",
     "theme": "Resiliência",
@@ -1627,19 +1400,6 @@
     "likes": 0
   },
   {
-    "id": 3000261,
-    "title": "Nem sempre tens de escolher entre agir e esperar",
-    "theme": "Resiliência",
-    "angle": "Incerteza e falta de controlo",
-    "post": "Algumas decisões podem ser divididas: há passos seguros que podes dar agora e outros que dependem de informação futura. Pensar em termos de tudo ou nada pode deixar-te paralisado ou levar-te a comprometer demasiado cedo. Identificar acções reversíveis permite avançar sem fechar opções que ainda precisam de ser avaliadas.",
-    "question": "Que parte da situação podes preparar sem tomar já a decisão final?",
-    "action": "Escolhe uma acção preparatória que não te comprometa irreversivelmente e define que informação falta para decidir o resto.",
-    "origin": "Síntese editorial original sobre decisões faseadas; APA, Building Your Resilience.",
-    "takeaway": "Preparar o terreno pode ser uma forma de agir enquanto aguardas clareza.",
-    "example": "Alguém que pondera mudar de emprego pode actualizar o currículo e investigar o mercado antes de aceitar uma proposta.",
-    "likes": 0
-  },
-  {
     "id": 3000262,
     "title": "A incerteza dos outros não precisa de se tornar a tua urgência",
     "theme": "Resiliência",
@@ -1650,19 +1410,6 @@
     "origin": "Síntese editorial original sobre limites e incerteza relacional; APA, Building Your Resilience.",
     "takeaway": "Podes respeitar o tempo de outra pessoa sem abdicar indefinidamente do teu.",
     "example": "Se alguém não confirma uma viagem, podes definir uma data-limite antes de perderes a possibilidade de reservar outra opção.",
-    "likes": 0
-  },
-  {
-    "id": 3000263,
-    "title": "A confiança também pode consistir em saber rever o caminho",
-    "theme": "Resiliência",
-    "angle": "Incerteza e falta de controlo",
-    "post": "Confiar em ti não significa acreditar que todas as tuas primeiras decisões estarão certas. Significa saber que podes observar resultados, reconhecer erros e corrigir o percurso. Uma decisão revista com base em informação nova não é necessariamente uma derrota. Pode ser precisamente o sinal de que estás a prestar atenção à realidade.",
-    "question": "Que decisão continuas a defender por receio de admitir que as circunstâncias mudaram?",
-    "action": "Identifica um facto novo que mereça ser considerado e decide se justifica manter, ajustar ou abandonar o plano.",
-    "origin": "Síntese editorial original sobre flexibilidade psicológica e adaptação; revisão sistemática sobre factores de resiliência em crises, PubMed 39369098.",
-    "takeaway": "A confiança madura inclui a capacidade de corrigir uma decisão.",
-    "example": "Uma pessoa pode alterar um plano financeiro quando muda o rendimento familiar, em vez de insistir num orçamento que já não é realista.",
     "likes": 0
   },
   {
@@ -1770,19 +1517,6 @@
     "likes": 0
   },
   {
-    "id": 3000272,
-    "title": "Uma conversa honesta pode começar por reconhecer o impacto",
-    "theme": "Resiliência",
-    "angle": "Relações em tempos difíceis",
-    "post": "Em momentos de tensão, explicar as tuas intenções pode parecer suficiente. Mas a outra pessoa pode continuar a sentir o impacto do que aconteceu. Reconhecer esse impacto não obriga a aceitar uma interpretação com que não concordas; mostra que estás disposto a escutar antes de defender a tua posição. A reparação começa muitas vezes por compreender o que precisa de ser reconhecido.",
-    "question": "Tens explicado o que querias fazer sem escutar o efeito que teve no outro?",
-    "action": "Antes de justificares a tua intenção, pergunta que impacto a situação teve e repete o que compreendeste para confirmar se ouviste bem.",
-    "origin": "Síntese editorial original sobre comunicação e reparação; OMS, Stress; APA, Building Your Resilience.",
-    "takeaway": "A intenção importa, mas não substitui a escuta do impacto.",
-    "example": "Depois de cancelar repetidamente um compromisso, podes reconhecer a desilusão causada antes de explicar as razões.",
-    "likes": 0
-  },
-  {
     "id": 3000273,
     "title": "O apoio pode ser prático sem ser invasivo",
     "theme": "Resiliência",
@@ -1806,19 +1540,6 @@
     "origin": "Síntese editorial original sobre limites e autoprotecção; APA, Building Your Resilience.",
     "takeaway": "Um limite protege melhor quando corresponde a uma acção possível e segura.",
     "example": "Se alguém continuar a telefonar fora do horário combinado, podes deixar de atender e responder no período acordado.",
-    "likes": 0
-  },
-  {
-    "id": 3000275,
-    "title": "Não precisas de esperar por uma crise para te proteger",
-    "theme": "Resiliência",
-    "angle": "Limites e autoprotecção",
-    "post": "Muitas pessoas só procuram apoio quando a situação já se tornou insustentável. Mas sinais repetidos de desrespeito, exaustão ou insegurança merecem atenção antes de chegar ao limite. Agir cedo pode significar documentar acontecimentos, conversar com alguém de confiança, procurar aconselhamento ou preparar uma saída. Não é necessário provar que a situação piorou para levares a sério o que estás a viver.",
-    "question": "Que sinal tens desvalorizado por ainda não ter acontecido algo mais grave?",
-    "action": "Regista o padrão observado e identifica um recurso seguro a quem possas pedir orientação antes de a situação escalar.",
-    "origin": "Síntese editorial original sobre prevenção e segurança; OMS, Stress; APA, Building Your Resilience.",
-    "takeaway": "A autoprotecção começa quando reconheces padrões, não apenas quando surge uma emergência.",
-    "example": "Uma pessoa pode procurar aconselhamento laboral ao notar humilhações repetidas, sem esperar por uma situação extrema.",
     "likes": 0
   },
   {
@@ -1858,32 +1579,6 @@
     "origin": "Síntese editorial original sobre autoprotecção e relações; APA, Building Your Resilience.",
     "takeaway": "A distância pode proteger quando a proximidade continua a produzir dano.",
     "example": "Alguém pode limitar o contacto a mensagens escritas e assuntos práticos enquanto avalia uma relação conflituosa.",
-    "likes": 0
-  },
-  {
-    "id": 3000279,
-    "title": "Não és responsável por impedir todas as reacções dos outros",
-    "theme": "Resiliência",
-    "angle": "Limites e autoprotecção",
-    "post": "Estabelecer um limite pode desiludir, irritar ou frustrar alguém. Isso não significa automaticamente que o limite seja injusto. És responsável pela forma como comunicas e pelas consequências previsíveis das tuas escolhas, mas não podes garantir que todos gostem delas. Tentar controlar cada reacção pode levar-te a abandonar necessidades legítimas.",
-    "question": "Que limite tens evitado por medo da reacção que outra pessoa poderá ter?",
-    "action": "Formula o limite de forma respeitosa e distingue aquilo que podes controlar — a tua comunicação e a tua acção — da reacção alheia.",
-    "origin": "Síntese editorial original sobre autonomia e limites; APA, Building Your Resilience.",
-    "takeaway": "Respeitar os outros não exige controlar todas as suas emoções ou reacções.",
-    "example": "Recusar um turno extra pode desagradar a um colega, mas pode continuar a ser necessário para respeitar um compromisso familiar.",
-    "likes": 0
-  },
-  {
-    "id": 3000280,
-    "title": "O descanso também pode exigir defender espaço",
-    "theme": "Resiliência",
-    "angle": "Limites e autoprotecção",
-    "post": "Descansar nem sempre acontece quando sobra tempo. As solicitações podem ocupar todos os intervalos, sobretudo quando és visto como alguém disponível. Proteger espaço para recuperar pode exigir dizer não, negociar horários ou desligar notificações. Não se trata de ignorar responsabilidades, mas de reconhecer que a disponibilidade contínua reduz a capacidade de responder bem.",
-    "question": "Que pedido ocupa repetidamente o tempo de que precisas para recuperar?",
-    "action": "Escolhe um período de descanso realista e comunica uma regra concreta de disponibilidade, mantendo uma alternativa para urgências verdadeiras.",
-    "origin": "Síntese editorial original sobre limites e recuperação; OMS, Stress; APA, Building Your Resilience.",
-    "takeaway": "Proteger tempo de recuperação é uma forma de cuidar da capacidade de responder.",
-    "example": "Uma equipa pode combinar que mensagens não urgentes ficam para o horário de trabalho.",
     "likes": 0
   },
   {
@@ -1939,58 +1634,6 @@
     "likes": 0
   },
   {
-    "id": 3000285,
-    "title": "Uma interrupção pode revelar que o plano precisava de mudar",
-    "theme": "Resiliência",
-    "angle": "Recaídas e interrupções",
-    "post": "Quando uma rotina falha repetidamente, a resposta não tem de ser aumentar a disciplina. Talvez o horário, o ambiente, os recursos ou a dimensão da tarefa não sejam compatíveis com a tua vida actual. Observar o que tornou a continuidade difícil permite ajustar o plano sem transformar cada interrupção numa falha moral.",
-    "question": "O que tornou difícil manter o plano — falta de tempo, recursos, apoio, clareza ou uma meta demasiado exigente?",
-    "action": "Escolhe uma alteração concreta ao contexto ou à dimensão da tarefa antes de tentares novamente.",
-    "origin": "Síntese editorial original sobre adaptação de objectivos; APA, Building Your Resilience.",
-    "takeaway": "Uma rotina que não encaixa na realidade precisa de ser redesenhada, não apenas exigida.",
-    "example": "Se estudar à noite falha por cansaço, podes testar sessões mais curtas noutro período do dia.",
-    "likes": 0
-  },
-  {
-    "id": 3000286,
-    "title": "Um dia fora do plano não decide o resto da semana",
-    "theme": "Resiliência",
-    "angle": "Recaídas e interrupções",
-    "post": "Quando um compromisso é quebrado, a frustração pode levar a abandonar também os passos seguintes. Essa reacção transforma um episódio limitado numa desistência maior. Retomar na próxima oportunidade é diferente de fingir que nada aconteceu: podes perceber o que falhou e ajustar o plano, sem usar o erro como autorização para desistir de tudo.",
-    "question": "Que episódio isolado estás a usar como razão para abandonar o plano inteiro?",
-    "action": "Identifica o próximo momento realista em que podes retomar e escolhe apenas o passo seguinte, sem tentar compensar o que não fizeste.",
-    "origin": "Síntese editorial original sobre consistência e retoma; APA, Building Your Resilience.",
-    "takeaway": "Um desvio pontual não precisa de se transformar numa desistência prolongada.",
-    "example": "Falhar um treino não impede alguém de regressar à rotina no dia seguinte ou quando estiver recuperado.",
-    "likes": 0
-  },
-  {
-    "id": 3000287,
-    "title": "O progresso anterior não desaparece quando precisas de parar",
-    "theme": "Resiliência",
-    "angle": "Recaídas e interrupções",
-    "post": "Uma pausa pode interromper a prática, mas não apaga automaticamente o conhecimento, a experiência ou as mudanças que já construíste. Talvez precises de recuperar ritmo ou reaprender algumas coisas; isso não significa começar do zero. Reconhecer o que permanece ajuda a retomar com uma avaliação mais justa e menos punitiva.",
-    "question": "O que aprendeste ou construíste continua contigo apesar da interrupção?",
-    "action": "Regista três capacidades ou recursos que ainda tens e escolhe como os podes usar no regresso.",
-    "origin": "Síntese editorial original sobre aprendizagem e continuidade; APA, Building Your Resilience.",
-    "takeaway": "Uma pausa altera a prática, mas não apaga necessariamente aquilo que já desenvolveste.",
-    "example": "Depois de meses sem tocar num instrumento, alguém pode ainda recordar técnicas e músicas que aprendeu.",
-    "likes": 0
-  },
-  {
-    "id": 3000288,
-    "title": "Podes recomeçar sem anunciar uma transformação",
-    "theme": "Resiliência",
-    "angle": "Recaídas e interrupções",
-    "post": "Depois de falhar um objectivo, podemos sentir necessidade de fazer uma promessa grandiosa para provar que desta vez será diferente. Mas declarações intensas não substituem condições concretas. Um recomeço discreto, com uma tarefa clara e recursos adequados, pode ser mais honesto do que uma promessa que depende de motivação constante.",
-    "question": "Que promessa estás prestes a fazer para compensar a frustração de uma tentativa anterior?",
-    "action": "Troca a promessa por uma acção específica, um horário possível e uma forma simples de perceber se está a funcionar.",
-    "origin": "Síntese editorial original sobre metas realistas; APA, Building Your Resilience.",
-    "takeaway": "Um recomeço credível depende de condições e acções, não de promessas grandiosas.",
-    "example": "Em vez de prometer estudar todos os dias durante horas, alguém pode começar por reservar três períodos curtos na semana.",
-    "likes": 0
-  },
-  {
     "id": 3000289,
     "title": "A recaída merece cuidado, não segredo",
     "theme": "Resiliência",
@@ -2001,71 +1644,6 @@
     "origin": "Síntese editorial original sobre retoma e procura de apoio; OMS, Stress; APA, Building Your Resilience.",
     "takeaway": "Uma recaída não define todo o percurso, mas merece ser levada a sério.",
     "example": "Alguém que voltou a consumir uma substância pode procurar apoio clínico em vez de esconder o episódio e enfrentar o risco sozinho.",
-    "likes": 0
-  },
-  {
-    "id": 3000290,
-    "title": "Não uses a vergonha como combustível para mudar",
-    "theme": "Resiliência",
-    "angle": "Recaídas e interrupções",
-    "post": "A vergonha pode produzir uma vontade intensa de corrigir tudo, mas também pode levar ao isolamento e à desistência. Tratar-te com dureza não garante mudança duradoura. É mais útil reconhecer o comportamento, perceber as condições que o favoreceram e assumir uma acção concreta de reparação ou prevenção. A responsabilidade não precisa de humilhação para ser real.",
-    "question": "Que frase dura estás a usar contigo para tentar garantir que não voltas a falhar?",
-    "action": "Reescreve-a como uma descrição factual do que aconteceu e acrescenta uma medida concreta que depende de ti.",
-    "origin": "Síntese editorial original sobre autocompaixão e responsabilidade; enquadramento metodológico: Kristin Neff, Autocompaixão; APA, Building Your Resilience.",
-    "takeaway": "A mudança exige responsabilidade e aprendizagem, não auto-humilhação.",
-    "example": "Em vez de te chamares irresponsável por um prazo falhado, identifica o que correu mal e combina uma forma de avisar mais cedo.",
-    "likes": 0
-  },
-  {
-    "id": 3000291,
-    "title": "O regresso pode exigir ajuda diferente da que tiveste antes",
-    "theme": "Resiliência",
-    "angle": "Recaídas e interrupções",
-    "post": "Uma estratégia que ajudou no primeiro recomeço pode deixar de ser suficiente quando a situação se repete ou muda. Talvez agora precises de acompanhamento, formação, alterações no ambiente ou apoio mais regular. Pedir uma resposta diferente não significa que a ajuda anterior tenha falhado; significa que estás a reconhecer novas necessidades.",
-    "question": "Que recurso te faltou na última tentativa de retomar?",
-    "action": "Identifica o obstáculo que continua a repetir-se e procura um recurso específico para o enfrentar, em vez de depender apenas de mais esforço individual.",
-    "origin": "Síntese editorial original sobre apoio e adaptação; APA, Building Your Resilience; revisão sistemática PubMed 39369098.",
-    "takeaway": "Quando o contexto muda, o apoio também pode precisar de mudar.",
-    "example": "Uma pessoa que não conseguiu retomar os estudos sozinha pode procurar tutoria ou ajustar a carga lectiva.",
-    "likes": 0
-  },
-  {
-    "id": 3000292,
-    "title": "Terminar uma tentativa não obriga a abandonar o propósito",
-    "theme": "Resiliência",
-    "angle": "Recaídas e interrupções",
-    "post": "Às vezes, a forma escolhida para alcançar um objectivo deixa de funcionar. Continuar a insistir pode consumir recursos sem aproximar-te do que importa. Podes terminar uma estratégia e manter o propósito, procurando outro caminho. A distinção entre o fim de um método e o fim de um valor ajuda a escolher com mais liberdade.",
-    "question": "Que método estás a confundir com o próprio objectivo?",
-    "action": "Escreve o que queres preservar e lista uma alternativa que respeite esse propósito sem repetir a estratégia que falhou.",
-    "origin": "Síntese editorial original sobre flexibilidade e metas; APA, Building Your Resilience.",
-    "takeaway": "Abandonar um método pode ser a condição para continuar a perseguir aquilo que importa.",
-    "example": "Se um horário de voluntariado deixou de ser possível, alguém pode contribuir de outra forma para a mesma causa.",
-    "likes": 0
-  },
-  {
-    "id": 3000293,
-    "title": "Pedir uma segunda oportunidade inclui aceitar responsabilidade",
-    "theme": "Resiliência",
-    "angle": "Recaídas e interrupções",
-    "post": "Querer recomeçar depois de falhar pode ser legítimo, mas não elimina o impacto que a falha teve nos outros. Uma segunda oportunidade torna-se mais credível quando reconheces o que aconteceu, escutas as consequências e apresentas mudanças concretas. Não podes exigir confiança imediata; podes criar condições para a reconstruir com consistência.",
-    "question": "Se pedires outra oportunidade, que mudança concreta poderás demonstrar em vez de apenas prometer?",
-    "action": "Reconhece o impacto, propõe uma medida verificável e aceita que a outra pessoa precise de tempo para decidir.",
-    "origin": "Síntese editorial original sobre responsabilidade e reparação; APA, Building Your Resilience.",
-    "takeaway": "Recomeçar com os outros exige reconhecer o que aconteceu e reconstruir confiança através de acções.",
-    "example": "Depois de falhar repetidamente um compromisso, alguém pode propor um prazo menor e cumprir antes de pedir mais responsabilidade.",
-    "likes": 0
-  },
-  {
-    "id": 3000294,
-    "title": "Quando tudo parece urgente, procura o que é irreversível",
-    "theme": "Resiliência",
-    "angle": "Pressão e sobrecarga",
-    "post": "Sob pressão, todas as tarefas podem parecer igualmente urgentes. Mas algumas consequências são reversíveis e outras não. Distinguir o que ameaça a segurança, um prazo real ou uma necessidade básica ajuda a escolher por onde começar. Não é preciso resolver tudo ao mesmo tempo; é preciso impedir que a urgência aparente esconda aquilo que realmente não pode esperar.",
-    "question": "Que tarefa parece urgente apenas porque alguém a pede com insistência?",
-    "action": "Lista as tarefas e identifica quais têm consequências concretas se forem adiadas. Começa pela que protege pessoas, segurança ou um prazo incontornável.",
-    "origin": "Síntese editorial original sobre priorização sob stress; OMS, Stress; APA, Building Your Resilience.",
-    "takeaway": "A prioridade deve seguir as consequências reais, não apenas o volume de pressão.",
-    "example": "Numa avaria num evento, garantir a segurança vem antes de responder a mensagens sobre detalhes menores.",
     "likes": 0
   },
   {
@@ -2095,19 +1673,6 @@
     "likes": 0
   },
   {
-    "id": 3000297,
-    "title": "Uma lista curta pode devolver-te margem de acção",
-    "theme": "Resiliência",
-    "angle": "Pressão e sobrecarga",
-    "post": "Quando a cabeça está cheia, tentar recordar tudo aumenta a sensação de caos. Uma lista curta não resolve a origem da sobrecarga, mas pode retirar tarefas da memória e tornar visível o próximo passo. O objectivo não é criar mais um sistema para cumprir; é simplificar o suficiente para conseguires agir com menos ruído.",
-    "question": "Que tarefas estás a tentar manter todas na cabeça ao mesmo tempo?",
-    "action": "Escreve apenas as três coisas que realmente precisam da tua atenção hoje. Guarda o restante numa lista separada, sem o transformar em prioridade imediata.",
-    "origin": "Síntese editorial original sobre organização e stress; OMS, Stress; APA, Building Your Resilience.",
-    "takeaway": "Externalizar tarefas pode libertar atenção para decidir e agir.",
-    "example": "Num dia de consultas e compromissos, escrever moradas e horários reduz a necessidade de tentar memorizar tudo.",
-    "likes": 0
-  },
-  {
     "id": 3000298,
     "title": "Não confundas produtividade com capacidade de resposta",
     "theme": "Resiliência",
@@ -2134,32 +1699,6 @@
     "likes": 0
   },
   {
-    "id": 3000300,
-    "title": "Uma pausa breve não resolve tudo, mas pode evitar mais erros",
-    "theme": "Resiliência",
-    "angle": "Pressão e sobrecarga",
-    "post": "Em momentos de tensão, continuar sem interrupção pode parecer a única forma de recuperar tempo. Mas quando a atenção está saturada, insistir pode aumentar erros e retrabalho. Uma pausa breve não substitui descanso suficiente nem corrige uma carga impossível; pode apenas criar o espaço necessário para retomar uma tarefa com mais cuidado.",
-    "question": "Estás a insistir numa tarefa apesar de já não conseguires verificar o que estás a fazer?",
-    "action": "Se a situação permitir, faz uma pausa curta, afasta-te do ecrã e regressa revendo primeiro os pontos de maior risco.",
-    "origin": "Síntese editorial original sobre stress e recuperação; OMS, Stress.",
-    "takeaway": "Uma pausa proporcional pode proteger a qualidade do trabalho quando a atenção está saturada.",
-    "example": "Antes de validar números importantes após horas de trabalho, alguém pode interromper por alguns minutos e rever com atenção renovada.",
-    "likes": 0
-  },
-  {
-    "id": 3000301,
-    "title": "Não deixes que a urgência dos outros apague as tuas necessidades básicas",
-    "theme": "Resiliência",
-    "angle": "Pressão e sobrecarga",
-    "post": "Responder a pedidos pode parecer mais importante do que comer, dormir, tomar medicação prescrita ou fazer uma pausa. Mas ignorar necessidades básicas pode agravar a dificuldade de responder a tudo o resto. Proteger essas necessidades não significa desinteresse; significa reconhecer que também és uma pessoa com limites físicos e responsabilidades sobre o próprio bem-estar.",
-    "question": "Que necessidade básica tens adiado repetidamente para responder a pedidos de outras pessoas?",
-    "action": "Escolhe uma necessidade concreta e define quando a vais assegurar hoje. Comunica a tua indisponibilidade durante esse período, salvo uma emergência real.",
-    "origin": "Síntese editorial original sobre stress e bem-estar; OMS, Stress; APA, Building Your Resilience.",
-    "takeaway": "As necessidades básicas não deixam de existir porque o dia está cheio.",
-    "example": "Reservar tempo para almoçar pode ser necessário mesmo num dia de reuniões consecutivas.",
-    "likes": 0
-  },
-  {
     "id": 3000302,
     "title": "Pedir uma decisão ao grupo também é distribuir responsabilidade",
     "theme": "Resiliência",
@@ -2170,19 +1709,6 @@
     "origin": "Síntese editorial original sobre apoio e responsabilidade partilhada; revisão sistemática PubMed 39369098.",
     "takeaway": "A responsabilidade partilhada pode melhorar a decisão e reduzir a sobrecarga individual.",
     "example": "Uma família pode decidir em conjunto como distribuir os cuidados de um familiar em vez de deixar tudo para uma pessoa.",
-    "likes": 0
-  },
-  {
-    "id": 3000303,
-    "title": "Reconhecer que chegaste ao limite é informação, não vergonha",
-    "theme": "Resiliência",
-    "angle": "Pressão e sobrecarga",
-    "post": "Chegar ao limite pode revelar que as exigências ultrapassaram os recursos disponíveis durante demasiado tempo. Esconder esse sinal para manter uma imagem de competência pode atrasar mudanças necessárias. Reconhecê-lo não resolve automaticamente a situação, mas permite pedir apoio, procurar orientação e rever compromissos antes de o desgaste aumentar.",
-    "question": "Que sinal te mostra que a tua capacidade actual já não acompanha as exigências?",
-    "action": "Nomeia o sinal, identifica o que o está a provocar e escolhe uma pessoa ou serviço a quem possas comunicar a situação com clareza.",
-    "origin": "Síntese editorial original sobre stress e procura de apoio; OMS, Stress; OMS, Dealing with Stress.",
-    "takeaway": "O limite é um dado sobre as condições actuais, não uma sentença sobre o teu valor.",
-    "example": "Uma pessoa com insónias persistentes e dificuldade em funcionar pode falar com um profissional de saúde em vez de continuar a normalizar o desgaste.",
     "likes": 0
   },
   {
@@ -2199,19 +1725,6 @@
     "likes": 0
   },
   {
-    "id": 3000305,
-    "title": "Manter um valor pode exigir rever a estratégia",
-    "theme": "Resiliência",
-    "angle": "Coragem e integridade",
-    "post": "Quando defendemos algo importante, podemos ficar presos à primeira forma de o fazer. Mas a integridade está no valor que procuramos respeitar, não necessariamente no método inicial. Rever a estratégia pode tornar a acção mais eficaz e reduzir danos, sem significar que abandonaste aquilo em que acreditas.",
-    "question": "Que método continuas a defender mesmo quando já não serve o valor que queres proteger?",
-    "action": "Escreve o valor central e avalia se a estratégia actual o respeita. Se não, procura outra forma de agir coerente com esse valor.",
-    "origin": "Síntese editorial original sobre integridade e flexibilidade; APA, Building Your Resilience.",
-    "takeaway": "Ser fiel a um valor pode exigir mudar a forma de o defender.",
-    "example": "Uma pessoa pode continuar a defender transparência e substituir uma exposição pública por um processo formal que proteja os envolvidos.",
-    "likes": 0
-  },
-  {
     "id": 3000306,
     "title": "Não precisas de vencer para agir com dignidade",
     "theme": "Resiliência",
@@ -2225,19 +1738,6 @@
     "likes": 0
   },
   {
-    "id": 3000307,
-    "title": "Admitir que tens medo não entrega a decisão ao medo",
-    "theme": "Resiliência",
-    "angle": "Coragem e integridade",
-    "post": "O medo pode sinalizar riscos reais e também amplificar consequências imaginadas. Fingir que não existe impede-te de o avaliar. Reconhecê-lo permite perguntar o que está a proteger, que informação falta e que acção proporcional é possível. Coragem não significa ausência de medo; significa não deixar que ele decida sozinho.",
-    "question": "Que risco o teu medo está a tentar proteger e que parte dele precisa de ser verificada?",
-    "action": "Escreve o receio, a evidência que o sustenta e uma acção segura que te permita avançar sem ignorar o risco.",
-    "origin": "Síntese editorial original sobre medo e decisão; APA, Building Your Resilience.",
-    "takeaway": "O medo merece ser escutado, mas não precisa de ser o único decisor.",
-    "example": "Alguém com receio de denunciar uma irregularidade pode procurar primeiro aconselhamento confidencial sobre os canais seguros.",
-    "likes": 0
-  },
-  {
     "id": 3000308,
     "title": "A pressão para pertencer pode afastar-te dos teus valores",
     "theme": "Resiliência",
@@ -2248,19 +1748,6 @@
     "origin": "Síntese editorial original sobre integridade e pertença; APA, Building Your Resilience.",
     "takeaway": "Pertencer não deve exigir que abandones continuamente os teus valores.",
     "example": "Alguém pode recusar partilhar uma piada humilhante e continuar ligado ao grupo através de outras actividades.",
-    "likes": 0
-  },
-  {
-    "id": 3000309,
-    "title": "Ser honesto pode exigir reconhecer a tua parte sem assumir a dos outros",
-    "theme": "Resiliência",
-    "angle": "Coragem e integridade",
-    "post": "Em conflitos complexos, é possível que várias pessoas tenham contribuído para o problema de formas diferentes. Reconhecer a tua parte demonstra responsabilidade; assumir também a responsabilidade alheia pode impedir que a situação seja compreendida com justiça. A honestidade exige precisão, mesmo quando seria mais confortável atribuir tudo a um lado.",
-    "question": "Que parte do conflito te pertence e que parte estás a assumir apenas para terminar a tensão?",
-    "action": "Descreve os teus actos concretos e as consequências que tiveram. Se necessário, reconhece-os sem falar em nome das outras pessoas.",
-    "origin": "Síntese editorial original sobre responsabilidade e justiça; APA, Building Your Resilience.",
-    "takeaway": "A responsabilidade é mais justa quando é específica e não absorve a dos outros.",
-    "example": "Numa discussão familiar, podes pedir desculpa pelo tom usado sem aceitar como tua a decisão que outra pessoa tomou.",
     "likes": 0
   },
   {
@@ -2303,19 +1790,6 @@
     "likes": 0
   },
   {
-    "id": 3000313,
-    "title": "A integridade também aparece quando ninguém está a avaliar-te",
-    "theme": "Resiliência",
-    "angle": "Coragem e integridade",
-    "post": "Em períodos difíceis, pode ser tentador justificar pequenos desvios porque ninguém parece reparar ou porque o resultado final parece mais importante. Mas as escolhas repetidas em privado moldam a confiança que podes ter em ti e nos outros. Agir com integridade não garante que tudo corra bem; ajuda a evitar que a adversidade te afaste dos princípios que queres preservar.",
-    "question": "Que escolha pequena estás a justificar apenas porque provavelmente ninguém vai saber?",
-    "action": "Identifica o valor envolvido e escolhe a acção que conseguirias explicar honestamente a alguém afectado por ela.",
-    "origin": "Síntese editorial original sobre integridade e carácter; APA, Building Your Resilience.",
-    "takeaway": "A integridade é uma prática quotidiana, não apenas uma posição pública.",
-    "example": "Entregar um trabalho com rigor mesmo sem supervisão protege a confiança construída com a equipa.",
-    "likes": 0
-  },
-  {
     "id": 3000314,
     "title": "Reconstruir começa por perceber o que continua de pé",
     "theme": "Resiliência",
@@ -2342,19 +1816,6 @@
     "likes": 0
   },
   {
-    "id": 3000316,
-    "title": "Não precisas de agradecer por uma experiência dolorosa",
-    "theme": "Resiliência",
-    "angle": "Reconstrução e sentido",
-    "post": "A gratidão pode ajudar a reconhecer o que é valioso, mas não deve ser exigida como prova de maturidade depois de uma experiência dolorosa. Podes reconhecer apoios recebidos sem agradecer pela injustiça, pela doença ou pela perda. A tua experiência não precisa de ser apresentada como um presente para que possas construir algo bom a partir do presente.",
-    "question": "Estás a sentir pressão para encontrar algo pelo qual agradecer numa experiência que continua a ser dolorosa?",
-    "action": "Se fizer sentido, identifica uma pessoa ou gesto que te ajudou, sem transformar isso numa justificação para o que aconteceu.",
-    "origin": "Síntese editorial original sobre sofrimento e gratidão; APA, Building Your Resilience; OMS, Stress.",
-    "takeaway": "Reconhecer o que ajudou não obriga a agradecer pelo sofrimento.",
-    "example": "Alguém pode agradecer o apoio recebido durante uma doença sem dizer que a doença foi uma bênção.",
-    "likes": 0
-  },
-  {
     "id": 3000317,
     "title": "Ajudar os outros não deve ser a única forma de voltares a sentir valor",
     "theme": "Resiliência",
@@ -2368,19 +1829,6 @@
     "likes": 0
   },
   {
-    "id": 3000318,
-    "title": "Uma vida reconstruída não tem de parecer a vida antiga",
-    "theme": "Resiliência",
-    "angle": "Reconstrução e sentido",
-    "post": "Quando imaginamos recuperar, podemos pensar em regressar exactamente ao que existia. Mas certas perdas ou mudanças tornam esse regresso impossível, e insistir nessa imagem pode impedir novas possibilidades. Reconstruir pode significar criar uma rotina diferente, relações novas ou objectivos que respeitem a realidade actual. Não é uma versão inferior só por ser diferente.",
-    "question": "Que imagem da vida antiga estás a usar como única medida para avaliar o presente?",
-    "action": "Descreve uma vida suficientemente boa para as condições actuais, incluindo uma relação, uma actividade e uma necessidade que queres proteger.",
-    "origin": "Síntese editorial original sobre adaptação e reconstrução; APA, Building Your Resilience.",
-    "takeaway": "Uma vida diferente pode continuar a ser uma vida com valor e possibilidades.",
-    "example": "Depois de uma incapacidade adquirida, alguém pode construir uma rotina e participação social diferentes das que tinha antes.",
-    "likes": 0
-  },
-  {
     "id": 3000319,
     "title": "Não precisas de transformar a tua experiência em conselho",
     "theme": "Resiliência",
@@ -2391,58 +1839,6 @@
     "origin": "Síntese editorial original sobre autonomia narrativa e experiência; APA, Building Your Resilience.",
     "takeaway": "A tua experiência tem valor mesmo quando não é convertida em ensinamento público.",
     "example": "Alguém que superou uma situação difícil pode escolher não falar dela numa reunião ou nas redes sociais.",
-    "likes": 0
-  },
-  {
-    "id": 3000320,
-    "title": "O futuro pode começar por uma rotina pequena e habitável",
-    "theme": "Resiliência",
-    "angle": "Reconstrução e sentido",
-    "post": "Depois de uma crise, pensar em grandes objectivos pode parecer distante. Uma rotina simples pode devolver alguma previsibilidade: horários possíveis, refeições, contacto com alguém ou uma actividade que te faça sair de casa. Não precisa de ser perfeita nem de ocupar o dia inteiro. Pode apenas criar uma estrutura mínima enquanto outras decisões amadurecem.",
-    "question": "Que pequena rotina te daria alguma estabilidade sem se transformar numa exigência excessiva?",
-    "action": "Escolhe um hábito simples, ligado a uma necessidade real, e testa-o durante alguns dias. Ajusta-o se não for adequado às tuas condições.",
-    "origin": "Síntese editorial original sobre rotinas e adaptação; NHS, Grief after bereavement or loss; APA, Building Your Resilience.",
-    "takeaway": "Uma rotina modesta pode oferecer estrutura enquanto o resto da vida se reorganiza.",
-    "example": "Depois de uma perda, alguém pode combinar uma caminhada curta com um amigo em dois dias da semana.",
-    "likes": 0
-  },
-  {
-    "id": 3000321,
-    "title": "Reconstruir confiança exige tempo e provas pequenas",
-    "theme": "Resiliência",
-    "angle": "Reconstrução e sentido",
-    "post": "Depois de uma falha, de uma traição ou de um período em que não conseguiste cumprir o que prometeste, a confiança pode ficar abalada. Exigir que regresse imediatamente não ajuda. Pequenas acções consistentes, transparência e respeito pelos limites de quem foi afectado podem criar condições para a reconstrução. Nem sempre a confiança volta ao que era, e isso também precisa de ser reconhecido.",
-    "question": "Que prova concreta de consistência podes oferecer sem exigir confiança imediata?",
-    "action": "Escolhe um compromisso pequeno e verificável, cumpre-o e deixa que a outra pessoa decida o ritmo a que volta a confiar.",
-    "origin": "Síntese editorial original sobre reparação e confiança; APA, Building Your Resilience.",
-    "takeaway": "A confiança reconstrói-se com consistência ao longo do tempo, não com exigências ou promessas.",
-    "example": "Depois de falhar um prazo, alguém pode passar a enviar actualizações regulares e cumprir marcos menores.",
-    "likes": 0
-  },
-  {
-    "id": 3000322,
-    "title": "O que te aconteceu merece lugar, mas não precisa de ocupar tudo",
-    "theme": "Resiliência",
-    "angle": "Reconstrução e sentido",
-    "post": "Uma experiência marcante pode continuar presente sem ter de dominar todas as conversas, decisões e relações. Não precisas de a esquecer nem de a esconder. Podes escolher quando lhe dás atenção e quando te permites estar envolvido noutras partes da vida. Esse equilíbrio não é negação; é recuperar a possibilidade de escolher onde colocas a tua atenção.",
-    "question": "Que espaço da tua vida gostarias de recuperar sem sentires que estás a desrespeitar aquilo por que passaste?",
-    "action": "Reserva um momento para uma actividade que não esteja ligada ao problema e observa como te sentes, sem exigir que a experiência difícil desapareça.",
-    "origin": "Síntese editorial original sobre adaptação e atenção; APA, Building Your Resilience; OMS, Stress.",
-    "takeaway": "A experiência pode continuar a fazer parte de ti sem ocupar todos os espaços da tua vida.",
-    "example": "Alguém que atravessou uma doença pode voltar a dedicar tempo a um hobby sem deixar de cuidar da saúde.",
-    "likes": 0
-  },
-  {
-    "id": 3000323,
-    "title": "Procurar ajuda é também uma forma de construir futuro",
-    "theme": "Resiliência",
-    "angle": "Reconstrução e sentido",
-    "post": "Há dificuldades que ultrapassam aquilo que a reflexão individual, os amigos ou a força de vontade conseguem resolver. Procurar apoio profissional, comunitário ou institucional pode abrir recursos que não estavam disponíveis. Isso não retira mérito ao que já fizeste; reconhece que a reconstrução depende também de condições, conhecimento e apoio adequados.",
-    "question": "Que dificuldade continua sem melhorar apesar dos esforços que já fizeste?",
-    "action": "Identifica o tipo de ajuda mais adequado — saúde, apoio psicológico, orientação jurídica, serviço social ou outro — e dá um primeiro passo para o contactar.",
-    "origin": "Síntese editorial original sobre procura de apoio e recursos; OMS, Stress; NHS, Grief after bereavement or loss; revisão sistemática PubMed 39369098.",
-    "takeaway": "Nem todos os problemas devem ser enfrentados apenas com recursos individuais; pedir ajuda pode abrir caminhos reais.",
-    "example": "Uma pessoa com dificuldades persistentes em dormir e funcionar pode marcar consulta em vez de continuar a tentar resolver tudo sozinha.",
     "likes": 0
   }
 ]
