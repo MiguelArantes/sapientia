@@ -1045,7 +1045,7 @@
     "action": "Avalia uma decisão pendente como se estivesses a escolhê-la hoje, sem contar o investimento que já não podes recuperar. Depois considera o que aprendeste com esse investimento.",
     "takeaway": "Persistir só faz sentido quando o caminho futuro ainda justifica o esforço.",
     "example": "Continuar num projecto que já não serve o objectivo apenas porque consumiu meses de trabalho pode impedir que uses esses recursos numa alternativa melhor.",
-    "origin": "Economia comportamental: NCBI Bookshelf, Foundational Behavioral and Economic Ideas (https://www.ncbi.nlm.nih.gov/books/NBK593520/); revisão sobre aversão à perda e contexto (PubMed, PMID 34547221, https://pubmed.ncbi.nlm.nih.gov/34547221/). As mensagens tratam estes efeitos como tendências contextuais, não leis universais nem diagnósticos individuais.",
+    "origin": "Conceito de custo irrecuperável (sunk cost fallacy): revisão em PMC — https://pmc.ncbi.nlm.nih.gov/articles/PMC6486937/; enquadramento em economia comportamental: NCBI Bookshelf — https://www.ncbi.nlm.nih.gov/books/NBK593520/.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1213,7 +1213,7 @@
     "action": "Se estás a atravessar uma mudança, identifica o que gostarias de preservar e o que talvez precise de ser reconstruído de outra maneira. Não imponhas um prazo artificial.",
     "takeaway": "Recuperar pode significar construir uma nova estabilidade, não reproduzir exactamente o estado anterior.",
     "example": "Depois de uma doença ou de uma mudança familiar, uma pessoa pode precisar de uma rotina diferente, mesmo quando continua a valorizar as mesmas relações.",
-    "origin": "Conceitos de sucessão ecológica e recuperação após perturbações, apresentados como analogia limitada; referência geral: USGS, Fossils, Rocks, and Time — https://pubs.usgs.gov/gip/fossils/intro.html.",
+    "origin": "OpenStax Biology 2e, 45.6 Community Ecology — sucessão ecológica e mudanças após perturbações: https://openstax.org/books/biology-2e/pages/45-6-community-ecology.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1227,7 +1227,7 @@
     "action": "Escolhe uma solução que utilizas frequentemente e escreve o que ela protege e o que pode estar a custar. Procura uma alternativa que reduza esse custo sem ignorar a necessidade inicial.",
     "takeaway": "Uma solução pode ser útil e, ainda assim, ter custos que merecem ser reconhecidos.",
     "example": "Evitar qualquer conflito pode proteger a tranquilidade imediata, mas também impedir conversas necessárias e acumular ressentimento.",
-    "origin": "Princípio biológico geral dos compromissos adaptativos (trade-offs) em evolução; interpretação humana explicitamente metafórica, não uma equivalência entre evolução e escolhas morais.",
+    "origin": "OpenStax Biology 2e, 19.3 Adaptive Evolution — selecção natural não produz organismos perfeitos e características podem ter efeitos favoráveis e desfavoráveis: https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1283,7 +1283,7 @@
     "action": "Numa tarefa partilhada, clarifica o que cada pessoa espera, o que pode oferecer e que limites não deve ultrapassar.",
     "takeaway": "Uma cooperação saudável reconhece diferenças em vez de fingir que todos precisam do mesmo.",
     "example": "Duas organizações podem colaborar num projecto comunitário por razões distintas, desde que acordem objectivos e responsabilidades sem esconder conflitos relevantes.",
-    "origin": "Ecologia: National Geographic Education, Keystone Species (https://education.nationalgeographic.org/resource/keystone-species/). Saúde e contexto: Organização Mundial da Saúde, Determinants of health (https://www.who.int/news-room/questions-and-answers/item/determinants-of-health/). Os exemplos biológicos são analogias limitadas e não modelos morais para pessoas.",
+    "origin": "OpenStax Biology 2e, 46.1 Ecology of Ecosystems — relações entre espécies, incluindo mutualismo: https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1297,7 +1297,7 @@
     "action": "Identifica um comportamento que queres desenvolver e escolhe um sinal realista de progresso para observar ao longo do tempo.",
     "takeaway": "Nem toda a mudança é rápida, linear ou garantida; isso não torna inúteis os passos consistentes.",
     "example": "Uma pessoa que aprende a ouvir melhor pode continuar a interromper ocasionalmente, mas reconhecer mais cedo o impulso já é um passo observável.",
-    "origin": "Ecologia: National Geographic Education, Keystone Species (https://education.nationalgeographic.org/resource/keystone-species/). Saúde e contexto: Organização Mundial da Saúde, Determinants of health (https://www.who.int/news-room/questions-and-answers/item/determinants-of-health/). Os exemplos biológicos são analogias limitadas e não modelos morais para pessoas.",
+    "origin": "OpenStax Biology 2e, 18.1 Understanding Evolution — evolução por selecção natural ao longo de gerações e dependência das condições ambientais: https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1311,7 +1311,7 @@
     "action": "Identifica uma pessoa, serviço ou condição que contribui para algo importante na tua vida e pensa em como podes reconhecer essa dependência de forma digna e recíproca.",
     "takeaway": "A autonomia amadurece quando reconhece as relações que a tornam possível.",
     "example": "Um profissional competente depende também de colegas, infra-estruturas, educação e pessoas que asseguram tarefas menos visíveis.",
-    "origin": "Ecologia: National Geographic Education, Keystone Species (https://education.nationalgeographic.org/resource/keystone-species/). Saúde e contexto: Organização Mundial da Saúde, Determinants of health (https://www.who.int/news-room/questions-and-answers/item/determinants-of-health/). Os exemplos biológicos são analogias limitadas e não modelos morais para pessoas.",
+    "origin": "OpenStax Biology 2e, 46.1 Ecology of Ecosystems — cadeias e redes alimentares e interacções ecológicas: https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1325,7 +1325,7 @@
     "action": "Antes de atribuíres uma causa, lista duas ou três explicações possíveis e identifica que informação permitiria distingui-las.",
     "takeaway": "Um sinal pode orientar a investigação sem determinar, por si só, a explicação.",
     "example": "Uma pessoa pode notar que um colega deixou de participar e concluir que perdeu interesse, quando podem existir várias causas que ainda não conhece.",
-    "origin": "NASA Science, Exoplanet Facts — métodos de detecção e confirmação de exoplanetas: https://science.nasa.gov/exoplanets/facts/.",
+    "origin": "NASA Science — métodos de detecção de exoplanetas, incluindo trânsito e velocidade radial: https://science.nasa.gov/exoplanets/facts/; https://science.nasa.gov/exoplanets/whats-a-transit/.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1353,7 +1353,7 @@
     "action": "Antes de partilhares uma acusação ou conclusão, identifica o que sabes directamente, o que apenas inferes e que confirmação independente seria necessária.",
     "takeaway": "Uma hipótese pode merecer investigação sem merecer ainda ser tratada como verdade.",
     "example": "Uma mensagem incompleta pode sugerir que alguém falou mal de ti, mas não prova o contexto nem a intenção.",
-    "origin": "NASA Science: What is the Universe? (https://science.nasa.gov/exoplanets/what-is-the-universe/) e Exoplanet Facts — distinção entre candidatos e planetas confirmados (https://science.nasa.gov/exoplanets/facts/). As metáforas sobre escala não devem diminuir o valor da vida humana.",
+    "origin": "NASA Science — distinção entre candidatos e exoplanetas confirmados e necessidade de observações de seguimento: https://science.nasa.gov/exoplanets/facts/; https://science.nasa.gov/universe/exoplanets/10-steps-to-confirm-a-planet-around-another-star/.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1367,7 +1367,7 @@
     "action": "Escolhe um objectivo e identifica as condições necessárias para o alcançar, distinguindo as que controlas das que apenas podes influenciar.",
     "takeaway": "Uma condição favorável abre possibilidades; não garante, por si só, um resultado.",
     "example": "Ter acesso a uma formação pode abrir uma oportunidade profissional, mas o resultado também depende de tempo, apoio, prática e condições do mercado.",
-    "origin": "NASA Science, Exoplanet exploration and habitability — https://science.nasa.gov/exoplanets/.",
+    "origin": "NASA Science — zona habitável e factores adicionais necessários à habitabilidade: https://science.nasa.gov/exoplanets/what-is-the-habitable-zone-or-goldilocks-zone/; https://science.nasa.gov/blogs/webb/2024/06/05/reconnaissance-of-potentially-habitable-worlds-with-nasas-webb/.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1395,7 +1395,7 @@
     "action": "Escolhe uma avaliação que estejas a fazer e pergunta que outras informações seriam necessárias para a tornar mais justa e completa.",
     "takeaway": "Um indicador pode ser útil sem representar a totalidade daquilo que queremos compreender.",
     "example": "Avaliar um aluno apenas pela nota de um teste pode ignorar progresso, condições de aprendizagem e outras competências relevantes.",
-    "origin": "NASA Science, métodos de observação e caracterização de exoplanetas: https://science.nasa.gov/exoplanets/facts/.",
+    "origin": "NASA Science — diferentes métodos de observação e caracterização de exoplanetas: https://science.nasa.gov/exoplanets/facts/.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1423,7 +1423,7 @@
     "action": "Ao explicar uma conclusão, distingue o que observaste directamente, o que estimaste e o que permanece incerto.",
     "takeaway": "A precisão inclui declarar os limites daquilo que conseguimos medir ou conhecer.",
     "example": "Dizer «demorou cerca de meia hora» é mais honesto do que afirmar um tempo exacto quando não olhaste para o relógio.",
-    "origin": "Princípios de medição e incerteza em observações astronómicas; NASA Science, Exoplanet Facts — https://science.nasa.gov/exoplanets/facts/.",
+    "origin": "Princípios de incerteza de medição e interpretação de observações; NASA Science, métodos de detecção e confirmação de exoplanetas: https://science.nasa.gov/exoplanets/facts/.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
@@ -1437,7 +1437,7 @@
     "action": "Identifica uma pessoa, equipa ou conhecimento que tornou possível algo que fizeste. Reconhece concretamente esse contributo, sem diminuir o teu próprio esforço.",
     "takeaway": "O mérito individual pode ser real e, ao mesmo tempo, depender de uma construção colectiva.",
     "example": "Um investigador pode assinar uma descoberta graças a décadas de dados, métodos e instrumentos desenvolvidos por outras equipas.",
-    "origin": "NASA Science, história e métodos da exploração de exoplanetas: https://science.nasa.gov/exoplanets/facts/.",
+    "origin": "NASA Science — desenvolvimento colectivo e progressivo da investigação de exoplanetas: https://science.nasa.gov/exoplanets/.",
     "source_testament": "Não aplicável",
     "likes": 0
   },
