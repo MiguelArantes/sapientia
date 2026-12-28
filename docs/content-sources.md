@@ -161,3 +161,19 @@ Os IDs 5000222–5000321 correspondem a dez lotes de dez mensagens. As referênc
 | Literatura, narrativas e compreensão humana | 5000312–5000321 | [Open University — Approaching Prose Fiction glossary](https://www.open.edu/openlearn/history-the-arts/literature/approaching-prose-fiction/content-section--glossary); [Oregon State University — Unreliable Narrator](https://liberalarts.oregonstate.edu/wlf/what-unreliable-narrator) | Os conceitos de focalização, caracterização e narrador não fiável são conceitos de análise literária. As aplicações à autojustificação e ao julgamento são reflexões originais, não efeitos psicológicos demonstrados por estas fontes. |
 
 **Nota de rigor:** esta tabela documenta as fontes de referência consultadas por lote. As 100 novas mensagens têm fontes de referência associadas ao lote, mas não têm ainda todas uma ficha individual que ligue cada frase factual a uma passagem específica. Por isso, continuam incluídas na contagem das mensagens sem verificação directa individual documentada. Não significa que cada interpretação humana ou cada exemplo seja uma conclusão demonstrada pelas fontes. Os factos de partida e as analogias editoriais são coisas distintas e devem continuar a ser avaliados separadamente.
+
+
+## Novos lotes de Resiliência — 28 de Dezembro de 2026
+
+Foram integradas 100 mensagens, IDs 3000224–3000323, em dez lotes: adversidade prolongada; luto e ausência; mudanças de identidade; incerteza e falta de controlo; relações em tempos difíceis; limites e autoprotecção; recaídas e interrupções; pressão e sobrecarga; coragem e integridade; reconstrução e sentido.
+
+**Fontes de enquadramento consultadas:**
+- [APA — Building Your Resilience](https://www.apa.org/topics/resilience/building-your-resilience/)
+- [APA — Resilience](https://www.apa.org/topics/resilience)
+- [OMS — Stress](https://www.who.int/news-room/questions-and-answers/item/stress)
+- [OMS/EMRO — Dealing with Stress](https://www.emro.who.int/mhps/dealing_with_stress.html)
+- [NHS — Grief after bereavement or loss](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/)
+- [Systematic review — resilience factors in societal challenges (PubMed 39369098)](https://pubmed.ncbi.nlm.nih.gov/39369098/)
+- [Umbrella review — resilience after adversity (PubMed 39429523)](https://pubmed.ncbi.nlm.nih.gov/39429523/)
+
+**Nota de rigor:** estas referências sustentam conceitos gerais e orientam a concepção dos lotes. Não constituem correspondência individual entre cada frase factual e uma passagem específica. As interpretações e exemplos são reflexões editoriais originais, não resultados directamente demonstrados pelas fontes. A verificação factual individual e a revisão semântica independente continuam pendentes. O relatório específico está em [docs/resilience-audit.md](resilience-audit.md).
