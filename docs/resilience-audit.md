@@ -1,74 +1,148 @@
-# Auditoria dos novos lotes de Resiliência
+# Auditoria editorial dos novos lotes de Resiliência
 
 **Data:** 28 de Dezembro de 2026  
-**Âmbito:** 100 mensagens, IDs 3000224–3000323, organizadas em dez lotes de dez.  
-**Estado:** integração e validação estrutural concluídas; primeira revisão editorial realizada; verificação factual individual e revisão semântica independente ainda pendentes.
+**Âmbito:** revisão individual das 100 mensagens inicialmente criadas, IDs 3000224–3000323, comparadas com o catálogo anterior de Resiliência.  
+**Resultado:** 53 mantidas; 47 removidas.  
+**Estado:** primeira auditoria editorial comparativa concluída. A validação estrutural automatizada correu separadamente. A verificação factual individual e uma revisão externa independente continuam a ser trabalhos distintos.
 
-## Critério editorial
+## Critério aplicado
 
-A Resiliência na SAPIENTIA não significa suportar tudo, esconder sofrimento, regressar rapidamente ao estado anterior ou transformar cada adversidade numa lição. O tema deve ajudar a pessoa a enfrentar dificuldades reais, adaptar expectativas, reconhecer limites, pedir apoio, proteger-se e reconstruir possibilidades sem romantizar o sofrimento.
+Uma mensagem só foi mantida quando acrescentava uma perspectiva humana suficientemente distinta das mensagens já existentes. Foram removidas mensagens que repetiam ideias já cobertas, mesmo quando a formulação era boa: pedir ajuda, não suportar tudo sozinho, distinguir controlo, aceitar incerteza, recomeçar, gerir o descanso, assumir responsabilidade, reconstruir confiança ou não romantizar o sofrimento.
 
-Cada mensagem foi construída para ter uma ligação humana explícita no próprio texto. Pergunta, acção e exemplo devem aprofundar essa ligação, não acrescentar uma moral artificial. As acções são convites opcionais e não substituem apoio clínico, jurídico, social ou institucional quando necessário.
+A comparação considerou o sentido do texto, não apenas a semelhança literal de títulos. A presença de uma pergunta, acção e exemplo não foi considerada suficiente para justificar uma mensagem.
 
-## Lotes integrados
+## Decisão por lote
 
-| Lote | IDs | Foco | Critério de distinção |
-|---|---:|---|---|
-| 1. Adversidade prolongada | 3000224–3000233 | Viver com dificuldades sem prazo claro | Gestão de expectativas, recursos, espera e vida quotidiana durante problemas persistentes. |
-| 2. Luto e ausência | 3000234–3000243 | Perdas, memória e reacções diversas | Não impor fases ou prazos; reconhecer perdas visíveis e invisíveis, ambivalência e procura de apoio. |
-| 3. Mudanças de identidade | 3000244–3000253 | Reorganizar a relação consigo após transições | Papéis, identidade, continuidade de valores e permissão para voltar a ser principiante. |
-| 4. Incerteza e falta de controlo | 3000254–3000263 | Decidir sem garantias | Distinguir possibilidade de probabilidade, factos de suposições e acções reversíveis de decisões finais. |
-| 5. Relações em tempos difíceis | 3000264–3000273 | Dar e receber apoio sem perder autonomia | Apoio responsivo, comunicação, privacidade, reciprocidade e limites de disponibilidade. |
-| 6. Limites e autoprotecção | 3000274–3000283 | Proteger segurança, dignidade e recursos | Consequências proporcionais, prevenção, segurança e distinção entre culpa e responsabilidade. |
-| 7. Recaídas e interrupções | 3000284–3000293 | Retomar sem castigo ou promessas irreais | Recomeço gradual, revisão de estratégias, responsabilidade e apoio ajustado. |
-| 8. Pressão e sobrecarga | 3000294–3000303 | Preservar clareza sob exigências elevadas | Prioridades reais, distribuição de carga, atenção, descanso e procura de ajuda. |
-| 9. Coragem e integridade | 3000304–3000313 | Agir de acordo com valores sob pressão | Discordância respeitosa, responsabilidade, pertença, justiça e coragem com discernimento. |
-| 10. Reconstrução e sentido | 3000314–3000323 | Construir uma vida possível depois da mudança | Recursos remanescentes, propósito flexível, rotinas, confiança e apoio; sem exigir crescimento a partir da dor. |
+### 1. Adversidade prolongada — IDs 3000224–3000233
+**Mantidas:** 3000224, 3000226, 3000227, 3000228, 3000231, 3000233.  
+**Removidas:** 3000225, 3000229, 3000230, 3000232.
 
-## Referências de enquadramento consultadas
+- 3000225 repetia a ideia de reconhecer limites e redistribuir exigências já presente em 3000025 e noutras mensagens sobre prioridades.
+- 3000229 repetia directamente a crítica à força entendida como suportar tudo sozinho (3000025) e a procura de ajuda (3000051).
+- 3000230 era uma formulação genérica de progresso pequeno, já coberta por 3000072 e 3000027.
+- 3000232 repetia a ideia central de 3000153: o sofrimento não tem de produzir uma lição ou sabedoria.
 
-As fontes seguintes sustentam os conceitos gerais usados na concepção dos lotes. Não devem ser interpretadas como prova directa de cada frase, exemplo ou aplicação humana das mensagens.
+As seis mantidas acrescentam ângulos específicos: duração sem prazo, pausa forçada, espera prolongada, aceitação sem resignação, revisão das necessidades de apoio e continuidade da vida durante um problema não resolvido.
 
-- **American Psychological Association — Building Your Resilience:** relações de apoio, metas realistas, acção por etapas, adaptação à mudança e aprendizagem com experiências anteriores.  
-  https://www.apa.org/topics/resilience/building-your-resilience/
-- **American Psychological Association — Resilience:** definição de resiliência como processo de adaptação flexível a experiências difíceis, influenciado por recursos pessoais, sociais e estratégias de coping.  
-  https://www.apa.org/topics/resilience
-- **Organização Mundial da Saúde — Stress (30 de Março de 2026):** resposta ao stress, efeitos possíveis no corpo e na mente, diferenças individuais e importância de estratégias de coping.  
-  https://www.who.int/news-room/questions-and-answers/item/stress
-- **OMS/EMRO — Dealing with Stress:** sinais psicológicos, físicos e sociais de stress; importância de redes de apoio e de ajuda prática, emocional e comunitária.  
-  https://www.emro.who.int/mhps/dealing_with_stress.html
-- **NHS — Grief after bereavement or loss (revisto em 14 de Julho de 2026):** diversidade de reacções ao luto, perdas não associadas à morte, apoio social e sinais para procurar ajuda.  
-  https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/
-- **Systematic review — individual, social and societal resilience factors (PubMed 39369098):** revisão de 50 estudos; associações entre respostas resilientes, apoio social percebido, regulação emocional e flexibilidade psicológica, com limitações metodológicas e resultados dependentes do contexto.  
-  https://pubmed.ncbi.nlm.nih.gov/39369098/
-- **Umbrella review — resilience after adversity (PubMed 39429523):** síntese de 44 revisões/estudos agregados sobre factores protectores e intervenções promotoras de resiliência.  
-  https://pubmed.ncbi.nlm.nih.gov/39429523/
+### 2. Luto e ausência — IDs 3000234–3000243
+**Mantidas:** 3000234, 3000235, 3000237, 3000238, 3000239, 3000240, 3000242, 3000243.  
+**Removidas:** 3000236, 3000241.
 
-## Resultado estrutural reproduzido
+- 3000236 repetia a coexistência de emoções já abordada em 3000215, sem acrescentar suficiente especificidade.
+- 3000241 era redundante com 3000180 («A dor não invalida a alegria»).
 
-Foi feita leitura directa dos cinco ficheiros de conteúdo após a integração:
+As mantidas cobrem datas marcantes, diversidade de reacções, rituais de memória, perdas invisíveis, perguntas sem resposta, apoio sem apressar, companhia sem conversa e procura de ajuda quando o luto compromete a vida diária.
 
-- Sabedoria: 152
-- Comunidade: 124
-- Resiliência: 184
-- História: 170
-- Descoberta: 164
-- **Total: 794 mensagens**
-- 794 IDs globais únicos.
-- 100 mensagens novas em Resiliência, IDs 3000224–3000323.
-- Nenhum campo obrigatório vazio nas 794 mensagens.
-- Nenhuma duplicação literal normalizada nos campos editoriais verificados.
-- Nenhum exemplo novo é cópia literal do respectivo texto principal.
-- Todas as novas entradas usam o tema Resiliência e o intervalo de IDs reservado.
+### 3. Mudanças de identidade — IDs 3000244–3000253
+**Mantidas:** 3000245, 3000246, 3000247.  
+**Removidas:** 3000244, 3000248, 3000249, 3000250, 3000251, 3000252, 3000253.
 
-Foi também feita uma triagem de proximidade lexical dos títulos novos face às 84 mensagens anteriores de Resiliência. Um par de títulos apresentou proximidade lexical moderada, mas a leitura dos respectivos conteúdos confirmou focos distintos: um aborda a decisão de permanecer ou sair de uma situação; o outro, a possibilidade de deixar uma pergunta sem resposta imediata. Esta triagem não substitui uma revisão semântica independente, incluindo comparação do sentido dos textos, perguntas, acções e exemplos.
+- 3000244 e 3000251 repetiam a adaptação à perda e a continuidade da identidade já abordadas em 3000034 e 3000202.
+- 3000248 repetia a ideia de que a história pessoal não se reduz a uma fase ou resultado, presente em 3000161 e 3000202.
+- 3000249 repetia a flexibilidade e coerência sem rigidez de 3000186.
+- 3000250 repetia a mensagem de reconhecer limites e não carregar tudo, já presente em 3000025.
+- 3000252 repetia o custo afundado e a possibilidade de parar ou mudar, cobertos por 3000160.
+- 3000253 repetia a aprendizagem na fase de principiante de 3000191.
 
-## Limites e pendências
+As três mantidas acrescentam foco em transições de papéis, tempo para redefinir o futuro e não apressar a substituição do que se perdeu.
 
-1. **Verificação factual individual:** as referências acima são fontes de enquadramento por lote. Falta associar cada afirmação factual relevante à passagem específica que a sustenta. As mensagens são sobretudo reflexões editoriais originais; as fontes não provam automaticamente as suas interpretações.
-2. **Revisão semântica independente:** fazer uma segunda leitura de cada mensagem contra o catálogo anterior e entre os dez lotes, procurando redundância de ideia, não apenas repetição de palavras.
-3. **Revisão de segurança editorial:** confirmar que as mensagens sobre luto, saúde, violência, abuso e sofrimento não sugerem que a pessoa deve enfrentar situações perigosas sozinha, nem substituem apoio especializado.
-4. **Revisão externa:** uma pessoa independente poderá avaliar clareza, adequação a adolescentes e adultos, sensibilidade e utilidade real.
-5. **Validação técnica:** o validador e o GitHub Actions verificam estrutura e aplicação; não medem qualidade editorial, verdade factual ou adequação psicológica.
+### 4. Incerteza e falta de controlo — IDs 3000254–3000263
+**Mantidas:** 3000259, 3000260, 3000262.  
+**Removidas:** 3000254, 3000255, 3000256, 3000257, 3000258, 3000261, 3000263.
 
-**Conclusão:** os dez lotes estão integrados e passaram a primeira validação estrutural. A expansão aumenta a diversidade temática de Resiliência, mas não deve ser declarada factualmente auditada em detalhe nem semanticamente validada de forma independente até concluir as pendências acima.
+- 3000254 e 3000261 repetiam decisões provisórias e passos reversíveis, já cobertos por 3000207.
+- 3000255 repetia a distinção entre preparação e preocupação de 3000010 e a avaliação do medo em 3000049/3000133.
+- 3000256 repetia a gestão de questões sem resposta e a espera, sem acrescentar um contributo próprio suficientemente claro.
+- 3000257 repetia o plano alternativo já presente em 3000214.
+- 3000258 repetia a distinção entre responsabilidade própria e alheia de 3000131 e 3000163.
+- 3000263 repetia a revisão de decisões e a flexibilidade já cobertas por 3000160 e 3000186.
+
+As mantidas tratam três situações mais específicas: interpretar o silêncio alheio, comunicar honestamente que ainda não se sabe e não deixar a indecisão de outra pessoa suspender indefinidamente a própria organização.
+
+### 5. Relações em tempos difíceis — IDs 3000264–3000273
+**Mantidas:** 3000264, 3000265, 3000266, 3000267, 3000268, 3000269, 3000270, 3000271, 3000273.  
+**Removida:** 3000272.
+
+- 3000272 repetia quase directamente 3000148 («A reparação começa por escutar»): reconhecer o impacto antes de explicar a intenção.
+
+As nove mantidas acrescentam aspectos distintos de apoio responsivo, conversas repetidamente improdutivas, autonomia ao receber ajuda, preocupação que se transforma em vigilância, diversificação da rede de apoio, discordância sem abandono, limites de quem ajuda, espaço na relação e ajuda prática respeitando a privacidade.
+
+### 6. Limites e autoprotecção — IDs 3000274–3000283
+**Mantidas:** 3000274, 3000276, 3000277, 3000278, 3000281, 3000282, 3000283.  
+**Removidas:** 3000275, 3000279, 3000280.
+
+- 3000275 era uma formulação genérica de prevenção e preparação já coberta por 3000004 e 3000022.
+- 3000279 repetia a fronteira entre as próprias escolhas e as reacções dos outros de 3000167.
+- 3000280 repetia o valor do descanso antes do esgotamento, já tratado em 3000217 e 3000087.
+
+As mantidas preservam ângulos mais concretos: consequências seguras de um limite, segurança antes de confronto, disponibilidade sem dívida, afastamento protector, lealdade sem encobrir dano, renegociação de acordos e culpa depois de dizer não.
+
+### 7. Recaídas e interrupções — IDs 3000284–3000293
+**Mantidas:** 3000284, 3000289.  
+**Removidas:** 3000285, 3000286, 3000287, 3000288, 3000290, 3000291, 3000292, 3000293.
+
+- 3000285 repetia a adaptação de estratégia perante falhas, já presente em 3000002.
+- 3000286 e 3000287 repetiam a valorização do progresso e a continuidade depois de uma pausa, já cobertas por 3000072 e 3000087.
+- 3000288 era uma formulação genérica de metas pequenas, presente em 3000027.
+- 3000290 repetia directamente a distinção entre vergonha e responsabilidade de 3000222.
+- 3000291 repetia a adequação do apoio às necessidades, já coberta por 3000231.
+- 3000292 repetia a distinção entre objectivo e estratégia de 3000002 e a possibilidade de parar de 3000160.
+- 3000293 repetia a reconstrução da confiança e a responsabilidade por falhas, cobertas por 3000179, 3000169 e 3000211.
+
+Foi mantida 3000284 por abordar especificamente a pressão para compensar o tempo perdido ao retomar uma rotina; 3000289 por tratar a recaída e a necessidade de procurar apoio, sem a esconder.
+
+### 8. Pressão e sobrecarga — IDs 3000294–3000303
+**Mantidas:** 3000295, 3000296, 3000298, 3000299, 3000302.  
+**Removidas:** 3000294, 3000297, 3000300, 3000301, 3000303.
+
+- 3000294 e 3000297 repetiam a priorização e organização do próximo passo de 3000015.
+- 3000300 e 3000301 repetiam descanso e necessidades básicas, já abordados em 3000217 e 3000087.
+- 3000303 repetia o reconhecimento dos sinais de limite de 3000064 e 3000025.
+
+As mantidas focam o efeito da pressão na clareza, decisões em exaustão, produtividade sem resposta real, sobrecarga estrutural e responsabilidade partilhada.
+
+### 9. Coragem e integridade — IDs 3000304–3000313
+**Mantidas:** 3000304, 3000306, 3000308, 3000310, 3000311, 3000312.  
+**Removidas:** 3000305, 3000307, 3000309, 3000313.
+
+- 3000305 repetia a coerência flexível de 3000186.
+- 3000307 repetia o medo como informação e não comando de 3000049 e 3000133.
+- 3000309 repetia a distinção de responsabilidade própria/alheia e a reparação já presentes em 3000131, 3000218 e 3000222.
+- 3000313 era uma reflexão genérica sobre integridade, com ligação insuficientemente específica à resiliência e sobreposição com 3000029.
+
+As mantidas tratam discordância, dignidade perante uma derrota, pressão de pertença, normalização da injustiça, firmeza sem agressividade e escolha do momento seguro para falar.
+
+### 10. Reconstrução e sentido — IDs 3000314–3000323
+**Mantidas:** 3000314, 3000315, 3000317, 3000319.  
+**Removidas:** 3000316, 3000318, 3000320, 3000321, 3000322, 3000323.
+
+- 3000316 repetia 3000153 e 3000142: não romantizar o sofrimento nem exigir gratidão pela dificuldade.
+- 3000318 repetia a adaptação a uma perda e a reconstrução de identidade de 3000034 e 3000244.
+- 3000320 repetia a rotina e a recuperação gradual de 3000087 e 3000217.
+- 3000321 repetia directamente a reconstrução de confiança de 3000179.
+- 3000322 repetia a ideia de que a história não se reduz a uma experiência, já presente em 3000202 e 3000161.
+- 3000323 repetia o pedido de ajuda e os recursos de apoio de 3000051 e 3000025.
+
+As quatro mantidas acrescentam recursos remanescentes após uma mudança, sentido que muda de forma, limites da ajuda como fonte de valor e autonomia sobre o que partilhar da própria experiência.
+
+## Resultado
+
+- 100 mensagens analisadas individualmente.
+- 53 mantidas.
+- 47 removidas por redundância, generalidade ou insuficiente contributo distintivo.
+- As mensagens mantidas preservam os IDs originais; os IDs removidos ficam livres e não são reutilizados nesta revisão.
+- Resiliência passa de 184 para **137 mensagens**.
+- A biblioteca global passa de 794 para **747 mensagens**.
+
+## Fundamentação e limites
+
+A orientação geral é coerente com a definição da APA: resiliência é um processo de adaptação perante adversidade e não ausência de sofrimento; inclui ligação social, bem-estar, pensamento flexível, propósito e procura de ajuda. Para luto, a APA e o NHS reconhecem diversidade de reacções e ausência de um calendário universal. Estas fontes sustentam o enquadramento geral, não provam cada exemplo ou aplicação editorial.
+
+Referências:
+- [APA — Building Your Resilience](https://www.apa.org/topics/resilience/building-your-resilience)
+- [APA — Resilience](https://www.apa.org/topics/resilience)
+- [APA — Grief: Coping with the loss of your loved one](https://www.apa.org/topics/death)
+- [NHS — Grief after bereavement or loss](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/)
+- [NHS — Get help with stress](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/)
+
+Esta auditoria é editorial e comparativa. Não equivale a uma avaliação clínica, nem substitui revisão externa independente. Afirmações factuais específicas que venham a ser introduzidas ou reforçadas devem continuar a ser verificadas individualmente.
