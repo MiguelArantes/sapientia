@@ -10,8 +10,8 @@
 - [x] Interface responsiva para computador e dispositivos móveis
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] Biblioteca revista editorialmente; 694 mensagens permanecem distribuídas pelos cinco temas
-- [x] Integração de dez lotes de Descoberta (100 mensagens) com auditoria estrutural, editorial e referências factuais por lote
+- [x] Biblioteca revista editorialmente; 794 mensagens permanecem distribuídas pelos cinco temas
+- [x] Integração de dez lotes de Descoberta e dez lotes de Resiliência (200 mensagens no total), com auditoria estrutural, primeira revisão editorial e referências de enquadramento por lote
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
 - [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
 - [x] Validação estrutural automatizada dos conteúdos JSON
@@ -26,6 +26,9 @@
 - [ ] Verificar individualmente as afirmações e fontes das 148 entradas actuais de História sem verificação directa documentada
 - [ ] Completar a correspondência individual entre afirmações e fontes nas 100 mensagens novas de Descoberta; as referências actuais estão documentadas por lote
 - [ ] Verificar individualmente as 47 mensagens anteriores de Descoberta ainda sem verificação directa documentada
+- [ ] Completar a correspondência individual entre afirmações factuais relevantes e fontes nas 100 mensagens novas de Resiliência; as referências actuais são de enquadramento por lote
+- [ ] Fazer segunda revisão semântica independente das 100 mensagens novas de Resiliência face ao catálogo anterior e entre lotes
+- [ ] Rever segurança editorial das mensagens sobre luto, saúde, violência, abuso e sofrimento
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
 - [ ] Rever semanticamente as 694 entradas actuais e avaliar o equilíbrio entre os cinco temas; não recuperar volume sem cumprir os critérios editoriais
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
@@ -56,3 +59,8 @@ Os IDs continuam separados por intervalos temáticos. O schema actual exige `act
 Foram integradas práticas editoriais originais inspiradas em leituras sobre autoconhecimento, literacia emocional e autocompaixão: distinguir factos de interpretações (1000213), mapear recursos de apoio (2000167), rever falhas sem auto-agressão (3000016) e nomear emoções com maior precisão (3000065). A bibliografia e os exercícios estão documentados em `docs/reading-inspirations.md` e `docs/editorial-exercises.md`.
 
 A auditoria factual individual, a revisão semântica integral e os testes em dispositivos reais continuam pendentes. A validação estrutural não equivale a uma avaliação de qualidade ou de rigor factual.
+
+
+## Expansão de Resiliência — 28 de Dezembro de 2026
+
+Foram integradas 100 mensagens em dez lotes (IDs 3000224–3000323). O relatório [docs/resilience-audit.md](resilience-audit.md) documenta os focos, critérios, fontes de enquadramento, resultados estruturais e limitações. A expansão está integrada; a verificação factual individual e a segunda revisão semântica independente permanecem pendentes.
