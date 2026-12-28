@@ -10,8 +10,8 @@
 - [x] Interface responsiva para computador e dispositivos móveis
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] Biblioteca revista editorialmente; 794 mensagens permanecem distribuídas pelos cinco temas
-- [x] Integração de dez lotes de Descoberta e dez lotes de Resiliência (200 mensagens no total), com auditoria estrutural, primeira revisão editorial e referências de enquadramento por lote
+- [x] Biblioteca revista editorialmente; 747 mensagens permanecem distribuídas pelos cinco temas
+- [x] Integração de dez lotes de Descoberta e criação/auditoria de dez lotes de Resiliência; 47 entradas redundantes removidas e 53 mantidas
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
 - [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
 - [x] Validação estrutural automatizada dos conteúdos JSON
@@ -26,11 +26,11 @@
 - [ ] Verificar individualmente as afirmações e fontes das 148 entradas actuais de História sem verificação directa documentada
 - [ ] Completar a correspondência individual entre afirmações e fontes nas 100 mensagens novas de Descoberta; as referências actuais estão documentadas por lote
 - [ ] Verificar individualmente as 47 mensagens anteriores de Descoberta ainda sem verificação directa documentada
-- [ ] Completar a correspondência individual entre afirmações factuais relevantes e fontes nas 100 mensagens novas de Resiliência; as referências actuais são de enquadramento por lote
-- [ ] Fazer segunda revisão semântica independente das 100 mensagens novas de Resiliência face ao catálogo anterior e entre lotes
+- [ ] Verificar individualmente afirmações factuais específicas que permaneçam nas 53 mensagens de Resiliência, caso existam; as fontes actuais são de enquadramento geral
+- [ ] Obter revisão editorial externa independente das 53 mensagens de Resiliência mantidas
 - [ ] Rever segurança editorial das mensagens sobre luto, saúde, violência, abuso e sofrimento
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
-- [ ] Rever semanticamente as 794 entradas actuais e avaliar o equilíbrio entre os cinco temas; não recuperar volume sem cumprir os critérios editoriais
+- [ ] Rever semanticamente as 747 entradas actuais e avaliar o equilíbrio entre os cinco temas; não recuperar volume sem cumprir os critérios editoriais
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
 - [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas (link de salto e estado de pesquisa já implementados)
 - [ ] Testar pesquisa, filtros, partilha, leitura, migração de IDs e Ideia do Dia em navegadores reais
@@ -63,4 +63,4 @@ A auditoria factual individual, a revisão semântica integral e os testes em di
 
 ## Expansão de Resiliência — 28 de Dezembro de 2026
 
-Foram integradas 100 mensagens em dez lotes (IDs 3000224–3000323). O relatório [docs/resilience-audit.md](resilience-audit.md) documenta os focos, critérios, fontes de enquadramento, resultados estruturais e limitações. A expansão está integrada; a verificação factual individual e a segunda revisão semântica independente permanecem pendentes.
+Foram criadas 100 mensagens em dez lotes (IDs 3000224–3000323). Após leitura individual e comparação com o catálogo anterior, 47 foram removidas por redundância ou falta de contributo distintivo e 53 foram mantidas. O relatório [docs/resilience-audit.md](resilience-audit.md) regista as decisões por lote. Resiliência ficou com 137 mensagens e o catálogo global com 747. As fontes de enquadramento não substituem a verificação de afirmações factuais específicas nem uma revisão externa independente.
