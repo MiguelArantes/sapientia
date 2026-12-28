@@ -107,3 +107,12 @@ O segundo lote foi composto por dez candidatos. Após comparação semântica co
 - **Resiliência:** 3000222 (distinguir vergonha de responsabilidade) e 3000223 (rever a comparação com uma versão idealizada de si próprio).
 
 Foram removidos cinco candidatos por repetirem demasiado conteúdos já existentes: 2000206 (privacidade e confidências), 2000207 (escolha da participação), 3000220 (confiança através da experiência), 3000221 (rejeição e valor pessoal) e 3000224 (reconhecimento de necessidades). A remoção foi feita antes de fechar a validação do lote. Esta decisão confirma que a meta é acrescentar valor, não atingir um número de entradas.
+
+
+## Expansão do tema Descoberta — dez lotes de dez candidatos
+
+Foram preparados dez lotes de dez candidatos para reforçar a diversidade de Descoberta. Os temas incluem astronomia e exploração espacial; oceanos e geologia; biodiversidade e relações ecológicas; sentidos humanos; história da matemática; instrumentos científicos; física e materiais; e história de descobertas científicas.
+
+A revisão semântica manteve 94 conteúdos e removeu seis candidatos por repetirem mensagens já existentes: 5000219, 5000261, 5000271, 5000281, 5000300 e 5000308. A decisão foi tomada por comparação com o catálogo completo, não por falta de campos ou por limite de quantidade.
+
+As mensagens mantidas foram escritas de raiz. As fontes institucionais e científicas estão indicadas em `origin` e agrupadas em `docs/content-sources.md`. O registo de uma referência não deve ser confundido com uma auditoria factual concluída; as afirmações precisam de continuar a ser verificadas individualmente. O princípio editorial mantém-se: conhecimento concreto, contexto rigoroso e uma ligação humana que não seja forçada.
