@@ -11,7 +11,7 @@ A qualidade e a relevância humana são mais importantes do que a quantidade. Um
 
 ## Estado actual da biblioteca
 
-A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 594 mensagens:
+A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 694 mensagens:
 
 | Tema | Mensagens actuais |
 |---|---:|
@@ -19,8 +19,8 @@ A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anteri
 | Comunidade | 124 |
 | Resiliência | 84 |
 | História | 170 |
-| Descoberta | 64 |
-| **Total** | **594** |
+| Descoberta | 164 |
+| **Total** | **694** |
 
 Os números anteriores que ainda aparecem em registos de auditoria ou fontes correspondem à biblioteca antes desta revisão. Não devem ser apresentados como contagens actuais. A redução não deve ser revertida apenas para recuperar o volume anterior.
 
@@ -35,7 +35,7 @@ Os IDs usam intervalos exclusivos:
 
 Foi feita uma verificação directa dos cinco ficheiros JSON actuais:
 
-- 594 mensagens analisadas.
+- 694 mensagens analisadas.
 - Zero campos obrigatórios vazios.
 - Zero IDs duplicados.
 - Zero duplicações literais nos campos `title`, `post`, `question`, `action`, `takeaway` e `example`.
@@ -55,7 +55,7 @@ O script `scripts/validate-content.mjs` verifica campos obrigatórios, intervalo
 O documento `docs/content-sources.md` conserva registos de verificação da versão anterior. A correspondência com a biblioteca actual foi reavaliada:
 
 - **História:** 22 IDs com verificação directa documentada continuam presentes, num catálogo de 170 mensagens; 148 mensagens actuais não têm verificação directa documentada.
-- **Descoberta:** 17 IDs com verificação directa documentada continuam presentes, num catálogo de 64 mensagens; 47 mensagens actuais não têm verificação directa documentada.
+- **Descoberta:** 17 IDs com verificação directa documentada continuam presentes, num catálogo de 164 mensagens; 147 mensagens actuais não têm verificação directa documentada.
 
 As restantes referências das tabelas históricas dizem respeito a IDs que já não estão presentes na biblioteca actual. Devem ser mantidas como histórico, não contadas como verificações de conteúdos activos.
 
