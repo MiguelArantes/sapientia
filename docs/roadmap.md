@@ -10,7 +10,7 @@
 - [x] Interface responsiva para computador e dispositivos móveis
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
-- [x] Biblioteca revista editorialmente; 678 mensagens permanecem distribuídas pelos cinco temas
+- [x] Biblioteca revista editorialmente; 584 mensagens permanecem distribuídas pelos cinco temas
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
 - [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
 - [x] Validação estrutural automatizada dos conteúdos JSON
@@ -20,14 +20,12 @@
 - [x] Correcção de uma entrada com pergunta, acção e exemplo desalinhados
 - [x] Respeito pela preferência do sistema por movimento reduzido
 - [x] Ícone PNG dedicado para ecrã inicial iOS e incluído na cache PWA
-- [x] Expansão editorial de Descoberta em dez lotes de dez candidatos; 94 aprovados e seis removidos após revisão semântica
 
 ## Auditorias e validação pendentes
 - [ ] Verificar individualmente as afirmações e fontes das 148 entradas actuais de História sem verificação directa documentada
-- [ ] Verificar individualmente as afirmações e fontes das 37 entradas anteriores de Descoberta sem verificação directa documentada
-- [ ] Confirmar afirmação a afirmação a correspondência entre as fontes indicadas e as 94 novas mensagens de Descoberta
+- [ ] Verificar individualmente as afirmações e fontes das 37 entradas actuais de Descoberta sem verificação directa documentada
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
-- [ ] Rever semanticamente as 678 entradas actuais e avaliar o equilíbrio entre os cinco temas; não recuperar volume sem cumprir os critérios editoriais
+- [ ] Rever semanticamente as 584 entradas actuais e avaliar o equilíbrio entre os cinco temas; não recuperar volume sem cumprir os critérios editoriais
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
 - [ ] Testar acessibilidade com teclado, leitores de ecrã e ferramentas automáticas (link de salto e estado de pesquisa já implementados)
 - [ ] Testar pesquisa, filtros, partilha, leitura, migração de IDs e Ideia do Dia em navegadores reais
@@ -49,10 +47,10 @@
 
 ## Consolidação editorial — 27 de Dezembro de 2026
 
-A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 678 mensagens: Sabedoria 152, Comunidade 124, Resiliência 84, História 170 e Descoberta 148. Esta redução não deve ser revertida apenas para recuperar um objectivo quantitativo antigo.
+A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 569 mensagens: Sabedoria 152, Comunidade 124, Resiliência 84, História 170 e Descoberta 54. Esta redução não deve ser revertida apenas para recuperar um objectivo quantitativo antigo.
 
 Os IDs continuam separados por intervalos temáticos. O schema actual exige `action`, `takeaway` e `example`; estes campos têm de acrescentar valor e não podem ser preenchidos artificialmente. A migração de IDs preserva referências antigas sempre que existe correspondência.
 
 Foram integradas práticas editoriais originais inspiradas em leituras sobre autoconhecimento, literacia emocional e autocompaixão: distinguir factos de interpretações (1000213), mapear recursos de apoio (2000167), rever falhas sem auto-agressão (3000016) e nomear emoções com maior precisão (3000065). A bibliografia e os exercícios estão documentados em `docs/reading-inspirations.md` e `docs/editorial-exercises.md`.
 
-A auditoria factual individual, a revisão semântica integral das 678 mensagens e os testes em dispositivos reais continuam pendentes. A validação estrutural não equivale a uma avaliação de qualidade ou de rigor factual.
+A auditoria factual individual, a revisão semântica integral e os testes em dispositivos reais continuam pendentes. A validação estrutural não equivale a uma avaliação de qualidade ou de rigor factual.
