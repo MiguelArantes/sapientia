@@ -11,6 +11,7 @@
 - [x] Manifesto PWA, ícones e service worker
 - [x] Cache essencial e fallback offline após uma primeira visita online
 - [x] Biblioteca revista editorialmente; 694 mensagens permanecem distribuídas pelos cinco temas
+- [x] Integração de dez lotes de Descoberta (100 mensagens) com auditoria estrutural, editorial e referências factuais por lote
 - [x] Separação dos conteúdos em cinco ficheiros JSON, com schema comum
 - [x] Carregamento dos ficheiros JSON pela aplicação e inclusão na cache offline
 - [x] Validação estrutural automatizada dos conteúdos JSON
@@ -23,7 +24,8 @@
 
 ## Auditorias e validação pendentes
 - [ ] Verificar individualmente as afirmações e fontes das 148 entradas actuais de História sem verificação directa documentada
-- [ ] Verificar individualmente as afirmações e fontes das 147 entradas actuais de Descoberta sem verificação directa documentada
+- [ ] Completar a correspondência individual entre afirmações e fontes nas 100 mensagens novas de Descoberta; as referências actuais estão documentadas por lote
+- [ ] Verificar individualmente as 47 mensagens anteriores de Descoberta ainda sem verificação directa documentada
 - [ ] Confirmar a correspondência entre as 225 reflexões do Novo Testamento e as respectivas passagens
 - [ ] Rever semanticamente as 694 entradas actuais e avaliar o equilíbrio entre os cinco temas; não recuperar volume sem cumprir os critérios editoriais
 - [ ] Testar instalação e funcionamento offline em Android, iOS e desktop reais
