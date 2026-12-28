@@ -49,7 +49,7 @@
 
 ## Consolidação editorial — 27 de Dezembro de 2026
 
-A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 569 mensagens: Sabedoria 152, Comunidade 124, Resiliência 84, História 170 e Descoberta 148. Esta redução não deve ser revertida apenas para recuperar um objectivo quantitativo antigo.
+A revisão editorial de 27 de Dezembro retirou 474 entradas da biblioteca anterior de 1043, por serem genéricas, redundantes ou não demonstrarem contributo humano suficientemente claro. O catálogo actual tem 678 mensagens: Sabedoria 152, Comunidade 124, Resiliência 84, História 170 e Descoberta 148. Esta redução não deve ser revertida apenas para recuperar um objectivo quantitativo antigo.
 
 Os IDs continuam separados por intervalos temáticos. O schema actual exige `action`, `takeaway` e `example`; estes campos têm de acrescentar valor e não podem ser preenchidos artificialmente. A migração de IDs preserva referências antigas sempre que existe correspondência.
 
