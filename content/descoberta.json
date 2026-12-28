@@ -840,18 +840,6 @@
     "example": "Uma árvore pode absorver determinados nutrientes com maior eficácia graças à associação entre as suas raízes e os fungos do solo."
   },
   {
-    "id": 5000219,
-    "title": "O aroma faz parte do sabor",
-    "theme": "Descoberta",
-    "angle": "Sentidos e percepção",
-    "post": "Aquilo a que chamamos sabor resulta de mais do que a língua detectar doce, salgado, ácido, amargo ou umami. Enquanto mastigamos, moléculas libertadas pelos alimentos chegam também às células olfactivas através da ligação entre a boca e o nariz. É por isso que a experiência de comer muda tanto quando o olfacto está reduzido.",
-    "question": "Quantas experiências do quotidiano dependem de sentidos que normalmente não distingues uns dos outros?",
-    "action": "Na próxima refeição, presta atenção separadamente ao gosto, ao aroma e à textura. Observa como cada componente contribui para a experiência, sem precisares de a avaliar.",
-    "origin": "National Institutes of Health — What Your Nose Knows; NIH Health — Smell and Taste Disorders.",
-    "takeaway": "Uma experiência que parece simples pode resultar da colaboração de vários sistemas sensoriais.",
-    "example": "O aroma do café chega ao nariz enquanto o bebes e contribui para aquilo que reconheces como o seu sabor."
-  },
-  {
     "id": 5000220,
     "title": "As correntes oceânicas transportam calor pelo planeta",
     "theme": "Descoberta",
@@ -1344,18 +1332,6 @@
     "example": "Ao sair de uma rua muito iluminada e entrar numa sala escura, a pupila dilata para permitir a entrada de mais luz."
   },
   {
-    "id": 5000261,
-    "title": "O ouvido interno também ajuda a perceber a gravidade",
-    "theme": "Descoberta",
-    "angle": "Sistema vestibular e orientação",
-    "post": "Além dos canais semicirculares, o ouvido interno contém estruturas vestibulares que ajudam a detectar a posição da cabeça em relação à gravidade e as acelerações em linha recta. O cérebro usa esses sinais para perceber se estamos inclinados, a acelerar ou a mudar de direcção, mesmo quando não conseguimos ver o movimento.",
-    "question": "Que informação sobre o mundo consegues obter sem olhar directamente para ele?",
-    "action": "Num lugar seguro, repara na sensação de inclinação quando te sentas ou te levantas devagar. Investiga que estruturas do ouvido interno contribuem para essa percepção.",
-    "origin": "NIDCD — Balance Disorders; Enlarged Vestibular Aqueducts and Childhood Hearing Loss.",
-    "takeaway": "A orientação depende de sinais internos que complementam a visão e ajudam a construir uma percepção estável do espaço.",
-    "example": "Num elevador que começa a subir, o ouvido interno detecta a aceleração mesmo que os olhos não mostrem qualquer mudança de cenário."
-  },
-  {
     "id": 5000262,
     "title": "A divisão do tempo ainda guarda uma herança da Babilónia",
     "theme": "Descoberta",
@@ -1464,18 +1440,6 @@
     "example": "Os algarismos 0 a 9 chegaram à Europa através de uma longa transmissão de conhecimentos matemáticos desenvolvidos na Índia e no mundo árabe."
   },
   {
-    "id": 5000271,
-    "title": "Uma demonstração pode ser mais poderosa do que milhares de exemplos",
-    "theme": "Descoberta",
-    "angle": "Matemática e prova",
-    "post": "Um padrão pode aparecer em centenas ou milhares de casos e, ainda assim, falhar no seguinte. Em matemática, uma demonstração válida procura estabelecer por que razão uma afirmação é verdadeira em todos os casos abrangidos, e não apenas nos exemplos testados. Esta distinção está no centro do rigor matemático.",
-    "question": "Em que situação estás a tratar uma sequência de exemplos como se fosse uma prova definitiva?",
-    "action": "Escolhe uma afirmação que pareça verdadeira por causa de vários exemplos. Tenta encontrar um contra-exemplo ou identifica o que faltaria para a demonstrar.",
-    "origin": "MacTutor History of Mathematics — Euclid; Prime Numbers.",
-    "takeaway": "Exemplos ajudam a explorar uma ideia; uma demonstração estabelece a razão pela qual a conclusão se mantém.",
-    "example": "Verificar que a soma de dois números ímpares é par em muitos casos não substitui a demonstração algébrica de que isso acontece sempre."
-  },
-  {
     "id": 5000272,
     "title": "Um telescópio recolhe luz, não aproxima os astros",
     "theme": "Descoberta",
@@ -1582,18 +1546,6 @@
     "origin": "U.S. Department of Energy — Solar Photovoltaic Technology Basics.",
     "takeaway": "Compreender um fenómeno natural pode permitir criar soluções tecnológicas, desde que também se conheçam os seus limites.",
     "example": "Num painel solar, as células fotovoltaicas convertem parte da luz recebida em corrente eléctrica."
-  },
-  {
-    "id": 5000281,
-    "title": "A luz permite estudar estrelas sem recolher amostras delas",
-    "theme": "Descoberta",
-    "angle": "Astronomia e métodos científicos",
-    "post": "Os astrónomos não precisam de recolher material de uma estrela para estudar algumas das suas propriedades. A luz que chega à Terra contém padrões relacionados com a composição, a temperatura e o movimento do objecto. Instrumentos e métodos de análise permitem transformar essa radiação numa fonte de informação sobre lugares inacessíveis.",
-    "question": "Que conhecimento pode ser obtido sem contacto directo com aquilo que queremos compreender?",
-    "action": "Escolhe uma área científica e procura um exemplo em que os investigadores estudam um objecto à distância. Identifica que sinal recolhem e como o interpretam.",
-    "origin": "NASA Science — What Webb Learns from Light; Spectroscopy 101: Introduction.",
-    "takeaway": "A distância não impede necessariamente o conhecimento, mas exige métodos adequados e interpretação cuidadosa.",
-    "example": "A luz de uma estrela pode revelar a presença de certos elementos químicos através das linhas do seu espectro."
   },
   {
     "id": 5000282,
@@ -1812,18 +1764,6 @@
     "example": "A chapa fotográfica escureceu mesmo sem luz solar, levando Becquerel a reconhecer a emissão espontânea de radiação pelos sais de urânio."
   },
   {
-    "id": 5000300,
-    "title": "A teoria das placas tectónicas ganhou força com novas medições do fundo do mar",
-    "theme": "Descoberta",
-    "angle": "História da geologia e evidência",
-    "post": "A ideia de que os continentes se moviam ganhou uma explicação mais sólida quando novas tecnologias permitiram mapear o fundo oceânico, estudar o magnetismo das rochas e reconhecer padrões de sismos e vulcões. Estas linhas independentes de evidência ajudaram a construir a teoria da tectónica de placas. Uma hipótese tornou-se mais convincente quando passou a explicar muitos fenómenos em conjunto.",
-    "question": "Que explicação se torna mais forte quando consegue reunir evidências de origens diferentes?",
-    "action": "Escolhe uma afirmação importante e procura duas fontes independentes de evidência. Verifica se apoiam a mesma explicação ou se apontam para limites diferentes.",
-    "origin": "U.S. Geological Survey — Developing the Theory; This Dynamic Earth.",
-    "takeaway": "Uma teoria científica ganha força quando explica de forma coerente evidências diferentes e pode ser confrontada com novas observações.",
-    "example": "O mapeamento do fundo oceânico e os padrões magnéticos das rochas ajudaram a sustentar a expansão dos fundos oceânicos e a tectónica de placas."
-  },
-  {
     "id": 5000301,
     "title": "O genoma humano foi sequenciado por uma colaboração internacional",
     "theme": "Descoberta",
@@ -1906,18 +1846,6 @@
     "origin": "NOAA JetStream — How Radar Works; Weather Glossary: Radar.",
     "takeaway": "Medir um sinal reflectido pode revelar a posição e o movimento de algo que não observamos directamente.",
     "example": "Um radar meteorológico envia ondas de rádio e analisa a energia reflectida pelas gotas de chuva ou partículas de gelo."
-  },
-  {
-    "id": 5000308,
-    "title": "O radar meteorológico não fotografa directamente as nuvens",
-    "theme": "Descoberta",
-    "angle": "Meteorologia e interpretação de dados",
-    "post": "As imagens coloridas dos radares meteorológicos representam medições da energia que regressa depois de as ondas de rádio encontrarem partículas de precipitação. As cores são uma escala visual para comunicar a intensidade do sinal, não fotografias de nuvens. Interpretar correctamente estes mapas exige conhecer aquilo que o instrumento mede e aquilo que não mede.",
-    "question": "Que imagens ou gráficos interpretas como fotografias da realidade, quando são representações de dados?",
-    "action": "Abre um mapa de radar meteorológico e consulta a legenda. Identifica que grandeza está representada e que informação não pode ser deduzida apenas pelas cores.",
-    "origin": "NOAA JetStream — How Radar Works; Radar Images: Reflectivity.",
-    "takeaway": "Uma visualização ajuda a compreender dados, mas não é o próprio fenómeno nem contém toda a informação sobre ele.",
-    "example": "Uma mancha colorida num mapa de radar indica o sinal reflectido por partículas de precipitação, não uma fotografia da nuvem."
   },
   {
     "id": 5000309,
