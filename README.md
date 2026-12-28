@@ -54,10 +54,10 @@ A aplicação guarda a estrutura essencial em cache para permitir a abertura off
 
 ## Conteúdo
 
-A versão actual inclui 694 mensagens, após uma revisão editorial que retirou conteúdos genéricos, redundantes ou sem contributo humano suficientemente claro:
+A versão actual inclui 794 mensagens, após uma revisão editorial que retirou conteúdos genéricos, redundantes ou sem contributo humano suficientemente claro:
 - Sabedoria (152)
 - Comunidade (124)
-- Resiliência (84)
+- Resiliência (184)
 - História (170)
 - Descoberta (164)
 
@@ -80,6 +80,8 @@ Ver:
 Código disponibilizado sob licença MIT. O conteúdo editorial da Sapientia não deve ser republicado ou reutilizado separadamente sem autorização.
 
 ## Qualidade e auditorias
+
+- [Auditoria dos dez novos lotes de Resiliência](docs/resilience-audit.md)
 
 - [Estado das auditorias](docs/quality-audit.md)
 - [Registo de fontes e verificações factuais](docs/content-sources.md)
