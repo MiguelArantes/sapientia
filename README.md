@@ -83,6 +83,7 @@ Código disponibilizado sob licença MIT. O conteúdo editorial da Sapientia nã
 
 - [Estado das auditorias](docs/quality-audit.md)
 - [Registo de fontes e verificações factuais](docs/content-sources.md)
+- [Auditoria dos dez novos lotes de Descoberta](docs/discovery-audit.md)
 - [Roteiro de validação](docs/roadmap.md)
 
 Executar localmente a validação estrutural dos conteúdos:
